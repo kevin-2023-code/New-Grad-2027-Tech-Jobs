@@ -1,6 +1,6 @@
 # 2026 & 2027 New Grad Tech Jobs
 
-Use this list to find **entry-level, full-time tech roles** in software engineering, data science, AI/ML, quant, hardware and product. It is rebuilt every hour from the [TrueInterview](https://trueinterview.io) job catalog, and every Apply button goes straight to the employer's own posting.
+Use this list to find **entry-level, full-time tech roles** in software engineering, data science, AI/ML, quant, hardware and product. It is rebuilt every hour from the [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) job catalog, and every Apply button goes straight to the employer's own posting.
 
 🙏 **Found a role that is missing, closed or wrong? [Open an issue](../../issues/new/choose)** — the [contribution guide](./CONTRIBUTING.md) explains how the list is built.
 
