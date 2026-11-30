@@ -8,15 +8,15 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 906 new-grad roles by category
+### Browse 909 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (255)
+💻 **[Software Engineering](#-software-engineering)** (256)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (8)
 
-🔧 **[Hardware & Engineering](#-hardware--engineering)** (498)
+🔧 **[Hardware & Engineering](#-hardware--engineering)** (500)
 
 📱 **[Product & Design](#-product--design)** (16)
 
@@ -31,7 +31,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (813)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (718)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -302,6 +302,7 @@ _Roles in the United States & Canada. Posted in the last 30 days, each with a di
 <tr><td><strong>ServiceTitan</strong></td><td>AI Engineer</td><td>United States</td><td><a href="https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/AI-Engineer_JR116391"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/servicetitan-ai-engineer-d8fabd9085a7"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Urban Science</strong></td><td>Associate Software Engineer</td><td>Detroit, MI</td><td><a href="https://careers-urbanscience.icims.com/jobs/5234/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/urban-science-associate-software-engineer-7f5f3130b41b"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Collins Aerospace</strong></td><td>Entry-Level Software Developer - Application Support &amp; Sustainment (Remote)</td><td>Remote — United States</td><td><a href="https://careers.rtx.com/global/en/job/01885356"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/collins-aerospace-entry-level-software-developer-application-e7995ffd4ff0"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
+<tr><td><strong>IPolarity LLC</strong></td><td>Facets</td><td>Remote — United States</td><td><a href="https://ipolarity-llc.careerplug.com/j/036pdzm"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/ipolarity-llc-facets-31f0190119ea"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Kairos Power</strong></td><td>Firmware Development Engineer</td><td>Alameda, CA</td><td><a href="https://job-boards.greenhouse.io/kairospower/jobs/6193295004"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/kairos-power-firmware-development-engineer-e197459d58c1"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 </tbody>
 </table>
@@ -926,8 +927,10 @@ _Roles in the United States & Canada. Posted in the last 30 days, each with a di
 <tr><td><strong>ISC Constructors, LLC</strong></td><td>Electrical Engineer | Entry Level</td><td>Baton Rouge, LA</td><td><a href="https://jobs.ourcareerpages.com/job/1014868"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/isc-constructors-llc-electrical-engineer-entry-level-e39d25be69e1"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
 <tr><td><strong>IXS Coatings</strong></td><td>Electrical Engineer on-site</td><td>Sterling Heights, MI</td><td><a href="https://ixscoatings.rec.pro.ukg.net/IXS1500IXS/JobBoard/66d3f471-419d-4416-bf48-b629a26ebc41/OpportunityDetail?opportunityId=8c071922-52e5-42f5-8a40-2fac1165d4bb&amp;postingId=68f20e53-e0cf-41fd-a966-edfbf9dc1431"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/ixs-coatings-electrical-engineer-on-site-40f35318ecad"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
 <tr><td><strong>Jacobs</strong></td><td>Entry Level Building Automation Systems (BAS) Engineer - Summer 2027</td><td>Conshohocken, PA</td><td><a href="https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Building-Automation-Systems-BAS-Engineer-Summer-2027/47735"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/jacobs-entry-level-building-automation-systems-bas-engineer-summer-4e075c98b916"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
+<tr><td><strong>Jefferson Lab</strong></td><td>Mechanical Engineer I</td><td>Newport News, VA</td><td><a href="https://jobs.jlab.org/job/Newport-News-Mechanical-Engineer-I-Virg-23606/1446709300/"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/jefferson-lab-mechanical-engineer-i-16a221841af6"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
 <tr><td><strong>Jensen Hughes</strong></td><td>Associate Fire Protection Engineer - DOE</td><td>Denver, Colorado, United States<br>Allen, TX</td><td><a href="https://job-boards.greenhouse.io/jensenhughes/jobs/5465862008"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/jensen-hughes-associate-fire-protection-engineer-doe-7a73f3ab7b95"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
-<tr><td><strong>Keysight Technologies</strong></td><td>Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication</td><td>Santa Rosa, CA</td><td><a href="https://jobs.keysight.com/jobs/55351/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/keysight-technologies-recent-graduate-process-engineer-cd7b7a1bb364"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
+<tr><td><strong>Keysight Technologies</strong></td><td>Process Engineer – Advanced Semiconductor Packaging</td><td>Santa Rosa, CA</td><td><a href="https://jobs.keysight.com/jobs/55350/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/keysight-technologies-process-engineer-advanced-semiconductor-2708f2e092a6"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
+<tr><td>↳</td><td>Recent Graduate-Process Engineer – Semiconductor Wafer Fabrication</td><td>Santa Rosa, CA</td><td><a href="https://jobs.keysight.com/jobs/55351/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/keysight-technologies-recent-graduate-process-engineer-cd7b7a1bb364"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
 <tr><td><strong>Louisville/Jefferson County Metropolitan Sewer District</strong></td><td>Electrical Engineer I</td><td>Louisville, KY</td><td><a href="https://www.governmentjobs.com/careers/louisvillemsd/jobs/5536769/electrical-engineer-i"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/louisville-jefferson-county-metropolitan-sewer-district-electrical-4198150db831"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
 <tr><td><strong>Metropolitan Transportation Authority</strong></td><td>Junior Engineer - Signal Design</td><td>Queens, NY</td><td><a href="https://careers.mta.org/jobs/18432600-junior-engineer-signal-design"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/metropolitan-transportation-authority-junior-engineer-signal-design-4ba7b1ecd9e4"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>28d</td></tr>
 <tr><td><strong>Mission Critical Group</strong></td><td>CAD Designer</td><td>Brookston, Indiana, United States</td><td><a href="https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990016569126-cad-designer"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/mission-critical-group-cad-designer-8ec72c2b4bef"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
