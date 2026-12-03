@@ -6,7 +6,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T15:13:16.318Z",
+  "listingsChangedAt": "2026-12-03T18:14:51.564Z",
   "count": 11314,
   "listings": [
     {
@@ -56567,6 +56567,33 @@
       "url": "https://trueinterview.io/jobs/fedstack-entry-level-software-developer-ai-native-a9e7c6084949",
       "postedAt": "2026-11-06T20:42:00.000Z",
       "updatedAt": "2026-11-06T20:44:00.000Z"
+    },
+    {
+      "id": "3888ca76-88d6-4ada-9d0b-06f26ec6dbdd",
+      "company": "Base Power",
+      "title": "Compliance Engineer",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/base-power/2bd109c9-5043-4dd4-9e87-5b8f12172ff8",
+      "url": "https://trueinterview.io/jobs/base-power-compliance-engineer-3888ca7688d6",
+      "postedAt": "2026-11-06T20:42:22.000Z",
+      "updatedAt": "2026-11-06T20:42:22.000Z"
     },
     {
       "id": "13d94749-a8fb-4f45-9571-1f164efac8cd",
@@ -289263,36 +289290,6 @@
       "url": "https://trueinterview.io/jobs/wayve-adas-feature-engineer-app-sw-1e91b5ab4156",
       "postedAt": "2026-10-06T08:06:06.000Z",
       "updatedAt": "2026-10-06T08:06:06.000Z"
-    },
-    {
-      "id": "7888b058-ffd2-4656-a7f8-b1af9ccfda29",
-      "company": "Spotify",
-      "title": "Backend Engineer - Platform Security",
-      "locations": [
-        "London",
-        "Stockholm"
-      ],
-      "cities": [
-        "London",
-        "Stockholm"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/spotify/71eb64a0-ce99-4166-8462-bad3901a967c",
-      "url": "https://trueinterview.io/jobs/spotify-backend-engineer-platform-security-7888b058ffd2",
-      "postedAt": "2026-10-06T08:03:08.000Z",
-      "updatedAt": "2026-10-06T08:03:08.000Z"
     },
     {
       "id": "d4f42662-68a9-4d5a-a2bf-b30b7ded24f5",
