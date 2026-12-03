@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T22:11:42.583Z",
-  "count": 11309,
+  "listingsChangedAt": "2026-12-03T23:13:11.975Z",
+  "count": 11308,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -197182,34 +197182,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4467413522/",
       "url": "https://trueinterview.io/jobs/amazon-system-development-engineer-secure-endpoint-connectivity-cs-b2480603930c",
-      "postedAt": "2026-10-28T13:54:00.000Z",
-      "updatedAt": "2026-10-28T13:54:00.000Z"
-    },
-    {
-      "id": "7f566975-898e-4741-82f2-8aa17d2dd0a0",
-      "company": "Helsing",
-      "title": "Production Engineer - Software Integration",
-      "locations": [
-        "Munich, Bavaria, Germany",
-        "Munich"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://helsing.ai/jobs/4788891101?gh_jid=4788891101",
-      "url": "https://trueinterview.io/jobs/helsing-production-engineer-software-integration-7f566975898e",
       "postedAt": "2026-10-28T13:54:00.000Z",
       "updatedAt": "2026-10-28T13:54:00.000Z"
     },
