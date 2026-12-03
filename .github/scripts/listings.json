@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T06:20:34.056Z",
-  "count": 11322,
+  "listingsChangedAt": "2026-12-03T07:19:47.808Z",
+  "count": 11321,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -41826,34 +41826,6 @@
       "url": "https://trueinterview.io/jobs/cisco-software-engineer-splunk-product-sizing-and-packaging-86915e438d39",
       "postedAt": "2026-11-12T20:06:00.000Z",
       "updatedAt": "2026-11-12T20:06:00.000Z"
-    },
-    {
-      "id": "93ac16cf-7992-4042-b139-91911c096be9",
-      "company": "NURO",
-      "title": "Systems Engineering, New Grad 2027",
-      "locations": [
-        "Mountain View, CA",
-        "Mountain View, California (HQ)"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://nuro.ai/careersitem?gh_jid=8360415",
-      "url": "https://trueinterview.io/jobs/nuro-systems-engineering-new-grad-2027-93ac16cf7992",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T19:34:27.000Z"
     },
     {
       "id": "2b05e01c-d3dc-4d43-97c5-624365f54305",
