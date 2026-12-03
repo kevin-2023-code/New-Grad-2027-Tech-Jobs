@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T20:12:40.121Z",
-  "count": 11312,
+  "listingsChangedAt": "2026-12-03T21:11:18.410Z",
+  "count": 11311,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -260533,31 +260533,6 @@
       "url": "https://trueinterview.io/jobs/deutsche-glasfaser-cyber-security-engineer-w-m-d-e0ae96f40b4d",
       "postedAt": "2026-10-22T07:57:35.000Z",
       "updatedAt": "2026-10-22T07:57:35.000Z"
-    },
-    {
-      "id": "cae68033-d685-4334-b35e-562a0c815d8a",
-      "company": "Mobileye",
-      "title": "Embedded Software Engineer",
-      "locations": [
-        "Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.eu.lever.co/mobileye/98234741-a2d2-406a-ac14-7010e3ba3f0f",
-      "url": "https://trueinterview.io/jobs/mobileye-embedded-software-engineer-cae68033d685",
-      "postedAt": "2026-10-22T07:01:38.000Z",
-      "updatedAt": "2026-10-22T07:01:38.000Z"
     },
     {
       "id": "1ba93db2-795a-47c7-b61e-138e9dc72c06",
