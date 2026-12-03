@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T11:13:34.164Z",
-  "count": 11317,
+  "listingsChangedAt": "2026-12-03T12:17:51.767Z",
+  "count": 11316,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -56567,33 +56567,6 @@
       "url": "https://trueinterview.io/jobs/fedstack-entry-level-software-developer-ai-native-a9e7c6084949",
       "postedAt": "2026-11-06T20:42:00.000Z",
       "updatedAt": "2026-11-06T20:44:00.000Z"
-    },
-    {
-      "id": "3888ca76-88d6-4ada-9d0b-06f26ec6dbdd",
-      "company": "Base Power",
-      "title": "Compliance Engineer",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/base-power/2bd109c9-5043-4dd4-9e87-5b8f12172ff8",
-      "url": "https://trueinterview.io/jobs/base-power-compliance-engineer-3888ca7688d6",
-      "postedAt": "2026-11-06T20:42:22.000Z",
-      "updatedAt": "2026-11-06T20:42:22.000Z"
     },
     {
       "id": "13d94749-a8fb-4f45-9571-1f164efac8cd",
