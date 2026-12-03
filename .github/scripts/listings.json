@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T14:13:35.920Z",
-  "count": 11315,
+  "listingsChangedAt": "2026-12-03T15:13:16.318Z",
+  "count": 11314,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -278847,33 +278847,6 @@
       "url": "https://trueinterview.io/jobs/wsp-research-scientist-pavements-and-materials-2d9f2f331ebe",
       "postedAt": "2026-10-14T00:00:00.000Z",
       "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "feb854fc-a48b-4b82-99f4-848390ae8a5e",
-      "company": "Valinor Enterprises, Inc",
-      "title": "Firmware Engineer, Embedded Systems",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/valinor/9cf3a121-579b-47f2-b2b0-ecfc9281bfe7",
-      "url": "https://trueinterview.io/jobs/valinor-enterprises-inc-firmware-engineer-embedded-systems-feb854fca48b",
-      "postedAt": "2026-10-13T21:36:41.000Z",
-      "updatedAt": "2026-10-13T21:36:41.000Z"
     },
     {
       "id": "d11db5d8-14ef-4f70-987b-61a1c765e380",
