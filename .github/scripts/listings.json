@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-03T21:11:18.410Z",
-  "count": 11311,
+  "listingsChangedAt": "2026-12-03T22:11:42.583Z",
+  "count": 11309,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -140549,31 +140549,6 @@
       "source": "1point3acres",
       "applyUrl": "https://job-boards.greenhouse.io/firmus/jobs/5464412008",
       "url": "https://trueinterview.io/jobs/firmus-technologies-platform-reliability-engineer-c07d915595bf",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
-    },
-    {
-      "id": "d2ddb3f5-3d4f-493b-a54b-dab01dd92ba8",
-      "company": "ford",
-      "title": "Ford Racing Motorsports Vehicle Dynamics Simulation Engineer",
-      "locations": [
-        "Concord, NC, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73054",
-      "url": "https://trueinterview.io/jobs/ford-racing-motorsports-vehicle-dynamics-simulation-engineer-d2ddb3f53d4f",
       "postedAt": "2026-10-29T00:00:00.000Z",
       "updatedAt": "2026-10-29T00:00:00.000Z"
     },
@@ -284171,29 +284146,6 @@
       "url": "https://trueinterview.io/jobs/lyceum-forward-deployed-engineer-ai-inference-483428f550b1",
       "postedAt": "2026-10-09T10:30:06.000Z",
       "updatedAt": "2026-10-09T10:30:06.000Z"
-    },
-    {
-      "id": "1ee642cd-3f09-45a8-97f7-85c0b8c8041d",
-      "company": "Skelar",
-      "title": "Analytics Engineer - Brighterly",
-      "locations": [
-        "Kyiv or Lviv Office"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/SKELAR/2c390bd0-d641-4901-a097-f5e0ee14e6a6",
-      "url": "https://trueinterview.io/jobs/skelar-analytics-engineer-brighterly-1ee642cd3f09",
-      "postedAt": "2026-10-09T09:49:33.000Z",
-      "updatedAt": "2026-10-09T09:49:33.000Z"
     },
     {
       "id": "5849ad3d-3190-40c5-9f34-9aa3d7627a2d",
