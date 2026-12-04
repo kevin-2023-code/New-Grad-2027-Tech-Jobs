@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T11:10:19.428Z",
-  "count": 11257,
+  "listingsChangedAt": "2026-12-04T12:13:30.238Z",
+  "count": 11255,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -290210,59 +290210,6 @@
       "url": "https://trueinterview.io/jobs/constellation-technologies-inc-software-engineer-level-03-fully-74325fd5b1e2",
       "postedAt": "2026-10-05T13:01:32.000Z",
       "updatedAt": "2026-10-05T13:01:32.000Z"
-    },
-    {
-      "id": "7dc3c3ca-9db0-44a9-8e54-a60f5730c4ad",
-      "company": "Riverty",
-      "title": "Network Engineer (m/w/d)",
-      "locations": [
-        "St. Gallen, Switzerland",
-        "Leipzig, Sachsen, Germany",
-        "Luxembourg, Luxembourg"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland",
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000153481269-network-engineer-m-w-d-",
-      "url": "https://trueinterview.io/jobs/riverty-network-engineer-m-w-d-7dc3c3ca9db0",
-      "postedAt": "2026-10-05T12:01:34.000Z",
-      "updatedAt": "2026-10-05T12:01:34.000Z"
-    },
-    {
-      "id": "25674cfc-667c-492d-831e-2abdabc312aa",
-      "company": "Apex Companies",
-      "title": "Structural Bridge Engineer",
-      "locations": [
-        "Boise, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/apexcompanies/jobs/5439266008",
-      "url": "https://trueinterview.io/jobs/apex-companies-structural-bridge-engineer-25674cfc667c",
-      "postedAt": "2026-10-05T11:53:42.000Z",
-      "updatedAt": "2026-10-05T11:53:42.000Z"
     }
   ]
 }
