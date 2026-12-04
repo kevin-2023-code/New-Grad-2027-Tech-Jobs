@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T19:08:45.442Z",
-  "count": 11237,
+  "listingsChangedAt": "2026-12-04T20:10:24.193Z",
+  "count": 11236,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -289718,33 +289718,6 @@
       "url": "https://trueinterview.io/jobs/tenstorrent-performance-analysis-engineer-ec577568aeed",
       "postedAt": "2026-10-05T20:14:35.000Z",
       "updatedAt": "2026-10-05T20:14:35.000Z"
-    },
-    {
-      "id": "744eae6f-60a9-4203-92c4-8b9397c0021e",
-      "company": "Wispr Flow",
-      "title": "GTM Engineer",
-      "locations": [
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wispr-flow/d9afac35-0c0f-45b0-88cb-f6d5440bb688",
-      "url": "https://trueinterview.io/jobs/wispr-flow-gtm-engineer-744eae6f60a9",
-      "postedAt": "2026-10-05T19:22:42.000Z",
-      "updatedAt": "2026-10-05T19:22:42.000Z"
     }
   ]
 }
