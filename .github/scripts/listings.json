@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T21:09:55.716Z",
-  "count": 11233,
+  "listingsChangedAt": "2026-12-04T22:09:15.957Z",
+  "count": 11230,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -22716,34 +22716,6 @@
       "url": "https://trueinterview.io/jobs/torentify-data-analyst-entry-level-remote-1f37dc967e7e",
       "postedAt": "2026-11-19T13:18:00.000Z",
       "updatedAt": "2026-11-19T13:18:00.000Z"
-    },
-    {
-      "id": "d250f1ff-229e-42d1-b5dc-377305340e84",
-      "company": "Celonis",
-      "title": "Associate AI and Data Consultant - Galaxy Graduate Program",
-      "locations": [
-        "Munich, Bavaria, Germany",
-        "Munich, Germany"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003",
-      "url": "https://trueinterview.io/jobs/celonis-associate-ai-and-data-consultant-galaxy-graduate-program-d250f1ff229e",
-      "postedAt": "2026-11-19T13:15:00.000Z",
-      "updatedAt": "2026-11-19T13:15:00.000Z"
     },
     {
       "id": "db12b213-8974-4103-84cf-885afd8056eb",
@@ -289585,56 +289557,6 @@
       "url": "https://trueinterview.io/jobs/gdh-waste-management-engineering-graduate-cd3d1abb4c58",
       "postedAt": "2026-10-06T00:00:00.000Z",
       "updatedAt": "2026-10-06T00:00:00.000Z"
-    },
-    {
-      "id": "d9423f45-2211-41b1-ba75-06c278863791",
-      "company": "Wsp",
-      "title": "Graduate Project Engineer or Geoscientist",
-      "locations": [
-        "St Catharines, ON, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96715",
-      "url": "https://trueinterview.io/jobs/wsp-graduate-project-engineer-or-geoscientist-d9423f452211",
-      "postedAt": "2026-10-06T00:00:00.000Z",
-      "updatedAt": "2026-10-06T00:00:00.000Z"
-    },
-    {
-      "id": "62d49ff9-3286-43bb-8448-2562b344c584",
-      "company": "Smiths Group",
-      "title": "Wet Seals CAD Design Engineer",
-      "locations": [
-        "Tlalnepantla, ESTADO DE MÉXICO, Mexico"
-      ],
-      "cities": [],
-      "countries": [
-        "Mexico"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SmithsGroup2/744000153612379-wet-seals-cad-design-engineer",
-      "url": "https://trueinterview.io/jobs/smiths-group-wet-seals-cad-design-engineer-62d49ff93286",
-      "postedAt": "2026-10-05T21:14:05.000Z",
-      "updatedAt": "2026-10-05T21:14:05.000Z"
     }
   ]
 }
