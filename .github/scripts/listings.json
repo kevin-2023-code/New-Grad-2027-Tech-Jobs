@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T03:12:53.217Z",
-  "count": 11290,
+  "listingsChangedAt": "2026-12-04T04:10:46.678Z",
+  "count": 11286,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -290890,29 +290890,6 @@
       "updatedAt": "2026-10-05T05:00:00.000Z"
     },
     {
-      "id": "656e9789-aa6c-4b00-92a8-abb0a09266ec",
-      "company": "AXA Germany",
-      "title": "Java-Developer (m/w/d) LifeFactory",
-      "locations": [
-        "Köln, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.axa.com/jobs/28593/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/axa-germany-java-developer-m-w-d-lifefactory-656e9789aa6c",
-      "postedAt": "2026-10-05T05:00:00.000Z",
-      "updatedAt": "2026-10-05T05:00:00.000Z"
-    },
-    {
       "id": "1a2f2ebd-ad09-4316-bcdc-2aab640aa61b",
       "company": "Cecil College",
       "title": "IT Service Desk Support Technician",
@@ -291036,96 +291013,6 @@
       "url": "https://trueinterview.io/jobs/wynn-al-marjan-island-software-engineer-applications-and-digital-af6e08e155de",
       "postedAt": "2026-10-05T05:00:00.000Z",
       "updatedAt": "2026-10-05T05:00:00.000Z"
-    },
-    {
-      "id": "08cedaf8-c82d-4ef1-8272-a0409ad6c1e3",
-      "company": "Spaitial",
-      "title": "ML Inference Engineer",
-      "locations": [
-        "London",
-        "Munich"
-      ],
-      "cities": [
-        "London",
-        "Munich"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/spaitial/40802930-88dd-4922-a9ef-2549f241e71a",
-      "url": "https://trueinterview.io/jobs/spaitial-ml-inference-engineer-08cedaf8c82d",
-      "postedAt": "2026-10-05T03:34:48.000Z",
-      "updatedAt": "2026-10-05T03:34:48.000Z"
-    },
-    {
-      "id": "3ee0845b-b37f-42c5-9c2c-e1c7406bb6e7",
-      "company": "Spaitial",
-      "title": "Research Engineer - 3D Reconstruction",
-      "locations": [
-        "London",
-        "Munich"
-      ],
-      "cities": [
-        "London",
-        "Munich"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/spaitial/3bc2cc9e-cba0-494d-b742-80cbb105283b",
-      "url": "https://trueinterview.io/jobs/spaitial-research-engineer-3d-reconstruction-3ee0845bb37f",
-      "postedAt": "2026-10-05T03:34:07.000Z",
-      "updatedAt": "2026-10-05T03:34:07.000Z"
-    },
-    {
-      "id": "099fb2f1-ea4f-4126-9a65-f3a33393e96c",
-      "company": "Spaitial",
-      "title": "Research Scientist - 3D Reconstruction & Novel View Synthesis",
-      "locations": [
-        "London",
-        "Munich"
-      ],
-      "cities": [
-        "London",
-        "Munich"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/spaitial/28838287-1364-49a7-b842-920525666f61",
-      "url": "https://trueinterview.io/jobs/spaitial-research-scientist-3d-reconstruction-and-novel-view-099fb2f1ea4f",
-      "postedAt": "2026-10-05T03:33:39.000Z",
-      "updatedAt": "2026-10-05T03:33:39.000Z"
     }
   ]
 }
