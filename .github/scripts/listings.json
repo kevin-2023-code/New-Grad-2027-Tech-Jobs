@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T17:10:17.925Z",
-  "count": 11239,
+  "listingsChangedAt": "2026-12-04T19:08:45.442Z",
+  "count": 11237,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -289745,59 +289745,6 @@
       "url": "https://trueinterview.io/jobs/wispr-flow-gtm-engineer-744eae6f60a9",
       "postedAt": "2026-10-05T19:22:42.000Z",
       "updatedAt": "2026-10-05T19:22:42.000Z"
-    },
-    {
-      "id": "ecb6735d-3488-4dba-9c42-57d91eaf4e43",
-      "company": "Envato",
-      "title": "Product Designer - Visual Craft & AI",
-      "locations": [
-        "Australia & New Zealand"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia",
-        "New Zealand"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/envato-2/8a43d593-8341-4bb8-ab61-6c03a12ca1fe",
-      "url": "https://trueinterview.io/jobs/envato-product-designer-visual-craft-and-ai-ecb6735d3488",
-      "postedAt": "2026-10-05T18:29:35.000Z",
-      "updatedAt": "2026-10-05T18:29:35.000Z"
-    },
-    {
-      "id": "01054dfa-d6ec-45c6-a9c8-e018b0eb165a",
-      "company": "fal",
-      "title": "Developer Advocate",
-      "locations": [
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/fal-ai/7d237e4c-f8cf-4b8c-a587-466c32bfefae",
-      "url": "https://trueinterview.io/jobs/fal-developer-advocate-01054dfad6ec",
-      "postedAt": "2026-10-05T18:26:14.000Z",
-      "updatedAt": "2026-10-05T18:26:14.000Z"
     }
   ]
 }
