@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T13:10:54.050Z",
-  "count": 11254,
+  "listingsChangedAt": "2026-12-04T14:10:46.157Z",
+  "count": 11249,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -248476,34 +248476,6 @@
       "updatedAt": "2026-10-27T00:00:00.000Z"
     },
     {
-      "id": "a022acf5-3ff0-4899-b8f3-84c2e7202402",
-      "company": "Wsp",
-      "title": "Engineer - Airfield",
-      "locations": [
-        "Noida, Uttar Pradesh, India",
-        "Bengaluru, Karnataka, India"
-      ],
-      "cities": [
-        "Bengaluru"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98190",
-      "url": "https://trueinterview.io/jobs/wsp-engineer-airfield-a022acf53ff0",
-      "postedAt": "2026-10-27T00:00:00.000Z",
-      "updatedAt": "2026-10-27T00:00:00.000Z"
-    },
-    {
       "id": "57f202a3-fcf0-4da8-aac4-64dc30651808",
       "company": "Wsp",
       "title": "Roadway Lighting & Electrical Civil Engineer",
@@ -290082,109 +290054,6 @@
       "url": "https://trueinterview.io/jobs/beyondtrust-site-reliability-engineer-826d8ed95661",
       "postedAt": "2026-10-05T14:15:02.000Z",
       "updatedAt": "2026-10-05T14:15:02.000Z"
-    },
-    {
-      "id": "159b456a-dab3-46c9-a2b7-cd4487bbe34a",
-      "company": "Constellation Technologies, Inc",
-      "title": "DevOps Engineer - Level 03 - FULLY CLEARED with POLYGRAPH REQUIRED",
-      "locations": [
-        "Columbia, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/cti-md/68dc4e23-c6b4-40e2-aca4-236357e5cbd6",
-      "url": "https://trueinterview.io/jobs/constellation-technologies-inc-devops-engineer-level-03-fully-159b456adab3",
-      "postedAt": "2026-10-05T14:06:13.000Z",
-      "updatedAt": "2026-10-05T14:06:13.000Z"
-    },
-    {
-      "id": "3cf1a43f-1422-4fd1-b5b0-f4ee7fe29356",
-      "company": "Wabtec",
-      "title": "Embedded Software Engineer Specialist",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "cities": [
-        "Bengaluru"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Wabtec/3743990015888876-embedded-software-engineer-specialist",
-      "url": "https://trueinterview.io/jobs/wabtec-embedded-software-engineer-specialist-3cf1a43f1422",
-      "postedAt": "2026-10-05T13:55:49.000Z",
-      "updatedAt": "2026-10-05T13:55:49.000Z"
-    },
-    {
-      "id": "9e2f6c18-9ee1-485f-b40c-720f972e6750",
-      "company": "Capco",
-      "title": "Java Developer",
-      "locations": [
-        "India - Pune",
-        "Italy - Milan"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/capco/jobs/8255708",
-      "url": "https://trueinterview.io/jobs/capco-java-developer-9e2f6c189ee1",
-      "postedAt": "2026-10-05T13:42:16.000Z",
-      "updatedAt": "2026-10-05T13:42:16.000Z"
-    },
-    {
-      "id": "5e1a83af-dfb9-4039-95b3-ab43fef422bf",
-      "company": "Döhler GmbH",
-      "title": "Developer R&D (m/f/d) Natural Colours, Coatings & Glazes (Digital & AI-Forward)",
-      "locations": [
-        "Darmstadt, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/DohlerGmbH/744000153509031-developer-r-d-m-f-d-natural-colours-coatings-glazes-digital-ai-forward-",
-      "url": "https://trueinterview.io/jobs/dohler-gmbh-developer-r-and-d-m-f-d-natural-colours-coatings-5e1a83afdfb9",
-      "postedAt": "2026-10-05T13:32:53.000Z",
-      "updatedAt": "2026-10-05T13:32:53.000Z"
     }
   ]
 }
