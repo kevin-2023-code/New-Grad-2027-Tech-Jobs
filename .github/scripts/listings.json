@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T20:10:24.193Z",
-  "count": 11236,
+  "listingsChangedAt": "2026-12-04T21:09:55.716Z",
+  "count": 11233,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -289635,89 +289635,6 @@
       "url": "https://trueinterview.io/jobs/smiths-group-wet-seals-cad-design-engineer-62d49ff93286",
       "postedAt": "2026-10-05T21:14:05.000Z",
       "updatedAt": "2026-10-05T21:14:05.000Z"
-    },
-    {
-      "id": "c259443d-2b94-4082-bf3e-c2041e536e44",
-      "company": "Apex Companies",
-      "title": "Water Resources Engineer",
-      "locations": [
-        "Fort Myers, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/apexcompanies/jobs/5444159008",
-      "url": "https://trueinterview.io/jobs/apex-companies-water-resources-engineer-c259443d2b94",
-      "postedAt": "2026-10-05T20:59:54.000Z",
-      "updatedAt": "2026-10-05T20:59:54.000Z"
-    },
-    {
-      "id": "158795fd-1418-4392-a69f-4c904c14ebb2",
-      "company": "ID.me",
-      "title": "Software Development Engineer II – Life Hub (Super App) (New Grad / Early Career)",
-      "locations": [
-        "Mountain View, California, United States"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/idme/jobs/8011095003",
-      "url": "https://trueinterview.io/jobs/id-me-software-development-engineer-ii-life-hub-super-app-new-grad-158795fd1418",
-      "postedAt": "2026-10-05T20:42:09.000Z",
-      "updatedAt": "2026-10-05T20:42:09.000Z"
-    },
-    {
-      "id": "ec577568-aeed-4040-a3c1-cbd0e94f5a2a",
-      "company": "Tenstorrent",
-      "title": "Performance Analysis Engineer",
-      "locations": [
-        "Santa Clara, California, United States",
-        "Toronto, Ontario, Canada",
-        "North America"
-      ],
-      "cities": [
-        "Santa Clara, CA",
-        "Toronto, ON"
-      ],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/tenstorrent/jobs/5257063007",
-      "url": "https://trueinterview.io/jobs/tenstorrent-performance-analysis-engineer-ec577568aeed",
-      "postedAt": "2026-10-05T20:14:35.000Z",
-      "updatedAt": "2026-10-05T20:14:35.000Z"
     }
   ]
 }
