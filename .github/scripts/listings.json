@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T09:11:38.779Z",
-  "count": 11262,
+  "listingsChangedAt": "2026-12-04T11:10:19.428Z",
+  "count": 11257,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -290263,141 +290263,6 @@
       "url": "https://trueinterview.io/jobs/apex-companies-structural-bridge-engineer-25674cfc667c",
       "postedAt": "2026-10-05T11:53:42.000Z",
       "updatedAt": "2026-10-05T11:53:42.000Z"
-    },
-    {
-      "id": "2e4a7dbf-f460-4c7f-976a-b8dc3a827fba",
-      "company": "Eunetworks",
-      "title": "NOC Engineer",
-      "locations": [
-        "Sofia, Bulgaria"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/eunetworks/jobs/8009032003",
-      "url": "https://trueinterview.io/jobs/eunetworks-noc-engineer-2e4a7dbff460",
-      "postedAt": "2026-10-05T11:08:03.000Z",
-      "updatedAt": "2026-10-05T11:08:03.000Z"
-    },
-    {
-      "id": "5f72a46f-91c5-4bce-9deb-b97bd35e7535",
-      "company": "O-I (Owens-Illinois)",
-      "title": "Project Engineer – Quality and Manufacturing Development Program",
-      "locations": [
-        "Perrysburg, Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/O-I/744000153468649-project-engineer-quality-and-manufacturing-development-program",
-      "url": "https://trueinterview.io/jobs/o-i-owens-illinois-project-engineer-quality-and-manufacturing-5f72a46f91c5",
-      "postedAt": "2026-10-05T11:03:26.000Z",
-      "updatedAt": "2026-10-05T11:03:26.000Z"
-    },
-    {
-      "id": "fa70b844-2167-4863-bf49-89ab037ee869",
-      "company": "Wayve",
-      "title": "Software Engineer, AI Libraries",
-      "locations": [
-        "London, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/82f389e1-b856-4157-ab24-f83f467329e5",
-      "url": "https://trueinterview.io/jobs/wayve-software-engineer-ai-libraries-fa70b8442167",
-      "postedAt": "2026-10-05T11:01:31.000Z",
-      "updatedAt": "2026-10-05T11:01:31.000Z"
-    },
-    {
-      "id": "7997c991-52cb-412b-8414-44ecaf7fc1ab",
-      "company": "Intercom",
-      "title": "Forward Deployed Data Scientist",
-      "locations": [
-        "Dublin, Ireland",
-        "London, England",
-        "San Francisco, California"
-      ],
-      "cities": [
-        "Dublin",
-        "London",
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "Ireland",
-        "United Kingdom",
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/intercom/jobs/8245700",
-      "url": "https://trueinterview.io/jobs/intercom-forward-deployed-data-scientist-7997c99152cb",
-      "postedAt": "2026-10-05T10:28:11.000Z",
-      "updatedAt": "2026-10-05T10:28:11.000Z"
-    },
-    {
-      "id": "68092e2b-1744-407e-a027-1295bcaf2124",
-      "company": "Capco",
-      "title": "UI/UX Designer | Banking",
-      "locations": [
-        "China - Hong Kong"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/capco/jobs/8255801",
-      "url": "https://trueinterview.io/jobs/capco-ui-ux-designer-banking-68092e2b1744",
-      "postedAt": "2026-10-05T10:26:16.000Z",
-      "updatedAt": "2026-10-05T10:26:16.000Z"
     }
   ]
 }
