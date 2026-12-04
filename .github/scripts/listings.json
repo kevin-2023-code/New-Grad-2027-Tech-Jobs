@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T06:15:56.387Z",
-  "count": 11273,
+  "listingsChangedAt": "2026-12-04T08:13:08.673Z",
+  "count": 11269,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -290576,108 +290576,6 @@
       "url": "https://trueinterview.io/jobs/sopra-steria-data-engineer-big-data-aerospatial-toulouse-7f6e6c38061e",
       "postedAt": "2026-10-05T08:19:32.000Z",
       "updatedAt": "2026-10-05T08:19:32.000Z"
-    },
-    {
-      "id": "964fabce-4b31-41d2-a5f5-f55104ac7e8c",
-      "company": "Proxima Fusion",
-      "title": "Software Engineer - Simulation Platform",
-      "locations": [
-        "Munich"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/proxima-fusion/0186dc7c-d6b1-44e0-aa35-dee6536eac78",
-      "url": "https://trueinterview.io/jobs/proxima-fusion-software-engineer-simulation-platform-964fabce4b31",
-      "postedAt": "2026-10-05T07:59:57.000Z",
-      "updatedAt": "2026-10-05T07:59:57.000Z"
-    },
-    {
-      "id": "63310256-d68c-478a-96f0-d2b2dc5074d6",
-      "company": "Wayve",
-      "title": "Field Engineer",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/9612bd13-f0c5-4d51-9349-8ecfdeac0498",
-      "url": "https://trueinterview.io/jobs/wayve-field-engineer-63310256d68c",
-      "postedAt": "2026-10-05T07:52:23.000Z",
-      "updatedAt": "2026-10-05T07:52:23.000Z"
-    },
-    {
-      "id": "af18b50e-2a6f-4456-974d-ad98f0c7fb8e",
-      "company": "Nebius Group",
-      "title": "Offensive Security Engineer",
-      "locations": [
-        "Remote - Europe"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://careers.nebius.com/?gh_jid=4982966101",
-      "url": "https://trueinterview.io/jobs/nebius-group-offensive-security-engineer-af18b50e2a6f",
-      "postedAt": "2026-10-05T07:49:35.000Z",
-      "updatedAt": "2026-10-05T07:49:35.000Z"
-    },
-    {
-      "id": "a50a8509-017f-47d9-93dd-8b08ba583dab",
-      "company": "ALTEN",
-      "title": "Aerospace Data Analyst",
-      "locations": [
-        "Belfast, Northern Ireland, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/ALTEN/744000153421319-aerospace-data-analyst",
-      "url": "https://trueinterview.io/jobs/alten-aerospace-data-analyst-a50a8509017f",
-      "postedAt": "2026-10-05T07:42:15.000Z",
-      "updatedAt": "2026-10-05T07:42:15.000Z"
     }
   ]
 }
