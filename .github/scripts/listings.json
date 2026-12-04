@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T14:10:46.157Z",
-  "count": 11249,
+  "listingsChangedAt": "2026-12-04T15:10:22.723Z",
+  "count": 11244,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -250669,6 +250669,33 @@
       "updatedAt": "2026-10-26T06:00:00.000Z"
     },
     {
+      "id": "4565a1a9-1466-4259-bfd0-39a9d39efe31",
+      "company": "Siteminder",
+      "title": "Data Scientist",
+      "locations": [
+        "Pune"
+      ],
+      "cities": [
+        "Pune"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/SiteMinder/13fe3bcb-0852-4036-ab9a-dfee21b3bf1f",
+      "url": "https://trueinterview.io/jobs/siteminder-data-scientist-4565a1a91466",
+      "postedAt": "2026-10-26T05:21:32.000Z",
+      "updatedAt": "2026-10-26T05:21:32.000Z"
+    },
+    {
       "id": "84dcc4e8-e687-473a-a7b6-f350b41a64b5",
       "company": "ACCELA RECRUITMENT SERVICES PTE. LTD.",
       "title": "Quantitative Researcher (Graduate)",
@@ -289899,161 +289926,6 @@
       "url": "https://trueinterview.io/jobs/inter-carreiras-desenvolvedor-a-android-especialista-e98d378c8437",
       "postedAt": "2026-10-05T15:24:27.000Z",
       "updatedAt": "2026-10-05T15:24:27.000Z"
-    },
-    {
-      "id": "8a7295ed-0ae2-47d9-bb1c-06367cfcb372",
-      "company": "Bees",
-      "title": "AI Engineer",
-      "locations": [
-        "Campinas, São Paulo, Brazil"
-      ],
-      "cities": [],
-      "countries": [
-        "Brazil"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/bees/jobs/8868236002",
-      "url": "https://trueinterview.io/jobs/bees-ai-engineer-8a7295ed0ae2",
-      "postedAt": "2026-10-05T15:02:19.000Z",
-      "updatedAt": "2026-10-05T15:02:19.000Z"
-    },
-    {
-      "id": "099e474f-66b3-4f74-a9ea-a004341dbbd1",
-      "company": "Wade Trim",
-      "title": "Entry Level Civil/Environmental Engineer - #3068.08",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/wadetrim/bc096290-b74b-487a-8d3d-0e3369fd8ab2",
-      "url": "https://trueinterview.io/jobs/wade-trim-entry-level-civil-environmental-engineer-3068-08-099e474f66b3",
-      "postedAt": "2026-10-05T14:55:32.000Z",
-      "updatedAt": "2026-10-05T14:55:32.000Z"
-    },
-    {
-      "id": "3e509c52-6f21-41fb-8945-25162356203f",
-      "company": "Capco",
-      "title": "DvP Orchestration Engineer",
-      "locations": [
-        "Poland - Warsaw"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/capco/jobs/8256184",
-      "url": "https://trueinterview.io/jobs/capco-dvp-orchestration-engineer-3e509c526f21",
-      "postedAt": "2026-10-05T14:48:31.000Z",
-      "updatedAt": "2026-10-05T14:48:31.000Z"
-    },
-    {
-      "id": "9054b158-7e60-4d0e-bb51-37e99e7ab16c",
-      "company": "ubiquiti",
-      "title": "Embedded Firmware Engineer - UniFi Protect",
-      "locations": [
-        "Bucharest, Romania",
-        "Stockholm"
-      ],
-      "cities": [
-        "Stockholm"
-      ],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/ubiquiti/jobs/4429246009",
-      "url": "https://trueinterview.io/jobs/ubiquiti-embedded-firmware-engineer-unifi-protect-9054b1587e60",
-      "postedAt": "2026-10-05T14:29:55.000Z",
-      "updatedAt": "2026-10-05T14:29:55.000Z"
-    },
-    {
-      "id": "5f9f08b7-515d-4f90-9985-a35f1dcb4ef8",
-      "company": "B2C2",
-      "title": "Trading - Trader (Market Making) - London",
-      "locations": [
-        "London"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Trader",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/b2c2/jobs/4997630101",
-      "url": "https://trueinterview.io/jobs/b2c2-trading-trader-market-making-london-5f9f08b7515d",
-      "postedAt": "2026-10-05T14:19:36.000Z",
-      "updatedAt": "2026-10-05T14:19:36.000Z"
-    },
-    {
-      "id": "826d8ed9-5661-43e8-8c4c-3eb3fee806b5",
-      "company": "Beyondtrust",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "Remote United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/beyondtrust/jobs/8256040",
-      "url": "https://trueinterview.io/jobs/beyondtrust-site-reliability-engineer-826d8ed95661",
-      "postedAt": "2026-10-05T14:15:02.000Z",
-      "updatedAt": "2026-10-05T14:15:02.000Z"
     }
   ]
 }
