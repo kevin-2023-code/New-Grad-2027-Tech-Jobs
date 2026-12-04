@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T05:10:50.090Z",
-  "count": 11275,
+  "listingsChangedAt": "2026-12-04T06:15:56.387Z",
+  "count": 11273,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -290678,60 +290678,6 @@
       "url": "https://trueinterview.io/jobs/alten-aerospace-data-analyst-a50a8509017f",
       "postedAt": "2026-10-05T07:42:15.000Z",
       "updatedAt": "2026-10-05T07:42:15.000Z"
-    },
-    {
-      "id": "4fc42e0f-de62-4aed-b97f-7cd056d2406e",
-      "company": "Wayve",
-      "title": "Data Engineer, Application Software",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/4e64b149-dbd7-4d00-a162-1aa5d2d69038",
-      "url": "https://trueinterview.io/jobs/wayve-data-engineer-application-software-4fc42e0fde62",
-      "postedAt": "2026-10-05T06:01:55.000Z",
-      "updatedAt": "2026-10-05T06:01:55.000Z"
-    },
-    {
-      "id": "a4e1377a-3a86-4604-9f36-b56299e50847",
-      "company": "Wayve",
-      "title": "ML Triaging Engineer",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/eb5d4f5a-2b04-438b-9450-59da39d64714",
-      "url": "https://trueinterview.io/jobs/wayve-ml-triaging-engineer-a4e1377a3a86",
-      "postedAt": "2026-10-05T06:01:45.000Z",
-      "updatedAt": "2026-10-05T06:01:45.000Z"
     }
   ]
 }
