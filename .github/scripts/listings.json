@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T15:10:22.723Z",
-  "count": 11244,
+  "listingsChangedAt": "2026-12-04T16:11:35.514Z",
+  "count": 11241,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -20505,60 +20505,6 @@
       "applyUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Test-Engineer-I--Component_JR100362",
       "url": "https://trueinterview.io/jobs/firefly-aerospace-test-engineer-i-component-9611ac327e4b",
       "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "bab60e3a-a779-43ee-a473-05613ab5b2b5",
-      "company": "GHD",
-      "title": "GHD Graduate Program 2026/27 – Project Management & Civil Engineering – Geelong",
-      "locations": [
-        "GEELONG, VICTORIA, Australia",
-        "Geelong, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/27713",
-      "url": "https://trueinterview.io/jobs/ghd-graduate-program-2026-27-project-management-and-civil-bab60e3aa779",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "212b39d4-6447-4917-994d-973093ea4969",
-      "company": "GHD",
-      "title": "GHD Graduate Program 2026/27 – Project Management & Civil Engineering – Melbourne",
-      "locations": [
-        "MELBOURNE, VICTORIA, Australia",
-        "Melbourne, Australia"
-      ],
-      "cities": [
-        "Melbourne"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29551",
-      "url": "https://trueinterview.io/jobs/ghd-graduate-program-2026-27-project-management-and-civil-212b39d46447",
-      "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
@@ -289903,29 +289849,6 @@
       "url": "https://trueinterview.io/jobs/yipitdata-solutions-engineering-analyst-9f068d9ea69f",
       "postedAt": "2026-10-05T16:53:36.000Z",
       "updatedAt": "2026-10-05T16:53:36.000Z"
-    },
-    {
-      "id": "e98d378c-8437-4b67-8d7b-eea5997bda0a",
-      "company": "Inter Carreiras",
-      "title": "Desenvolvedor(a) Android Especialista",
-      "locations": [
-        "Belo Horizonte, MG"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/inter/jobs/4731721005?gh_jid=4731721005",
-      "url": "https://trueinterview.io/jobs/inter-carreiras-desenvolvedor-a-android-especialista-e98d378c8437",
-      "postedAt": "2026-10-05T15:24:27.000Z",
-      "updatedAt": "2026-10-05T15:24:27.000Z"
     }
   ]
 }
