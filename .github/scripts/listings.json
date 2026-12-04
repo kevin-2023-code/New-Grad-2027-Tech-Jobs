@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T08:13:08.673Z",
-  "count": 11269,
+  "listingsChangedAt": "2026-12-04T09:11:38.779Z",
+  "count": 11262,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -20505,34 +20505,6 @@
       "applyUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Test-Engineer-I--Component_JR100362",
       "url": "https://trueinterview.io/jobs/firefly-aerospace-test-engineer-i-component-9611ac327e4b",
       "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "a8197317-1450-4685-b517-178b5e879842",
-      "company": "GHD",
-      "title": "GHD Graduate Program 2026/27 – Brisbane – Graduate Chemical/Process Engineer",
-      "locations": [
-        "BRISBANE, QUEENSLAND, Australia",
-        "Brisbane, Australia"
-      ],
-      "cities": [
-        "Brisbane"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29550",
-      "url": "https://trueinterview.io/jobs/ghd-graduate-program-2026-27-brisbane-graduate-chemical-process-a81973171450",
-      "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
@@ -50852,31 +50824,6 @@
       "source": "ats-boards",
       "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28423",
       "url": "https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-brisbane-graduate-structural-521229e54842",
-      "postedAt": "2026-11-10T00:00:00.000Z",
-      "updatedAt": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "id": "b295d3d9-17e9-485c-b654-d16fe762fe16",
-      "company": "Gdh",
-      "title": "GHD Graduate Program 2026/27 – Townsville – Graduate Civil Engineer",
-      "locations": [
-        "TOWNSVILLE, QUEENSLAND, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29403",
-      "url": "https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-townsville-graduate-civil-engineer-b295d3d917e9",
       "postedAt": "2026-11-10T00:00:00.000Z",
       "updatedAt": "2026-11-10T00:00:00.000Z"
     },
@@ -290451,131 +290398,6 @@
       "url": "https://trueinterview.io/jobs/capco-ui-ux-designer-banking-68092e2b1744",
       "postedAt": "2026-10-05T10:26:16.000Z",
       "updatedAt": "2026-10-05T10:26:16.000Z"
-    },
-    {
-      "id": "f784cd0d-6d32-4a24-99e4-4873ca58ce93",
-      "company": "ubiquiti",
-      "title": "FullStack Developer",
-      "locations": [
-        "Taipei"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/ubiquiti/jobs/4433138009",
-      "url": "https://trueinterview.io/jobs/ubiquiti-fullstack-developer-f784cd0d6d32",
-      "postedAt": "2026-10-05T09:08:07.000Z",
-      "updatedAt": "2026-10-05T09:08:07.000Z"
-    },
-    {
-      "id": "3d174f29-231c-41cd-99a6-ffdb575d14af",
-      "company": "Inetum",
-      "title": "Engineer Data GCP / Azure (H/F)",
-      "locations": [
-        "SAINT OUEN, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Inetum2/744000153437550-engineer-data-gcp-azure-h-f-",
-      "url": "https://trueinterview.io/jobs/inetum-engineer-data-gcp-azure-h-f-3d174f29231c",
-      "postedAt": "2026-10-05T08:56:43.000Z",
-      "updatedAt": "2026-10-05T08:56:43.000Z"
-    },
-    {
-      "id": "f3f82533-e05a-41c3-a52c-0baa163ad0d1",
-      "company": "Inetum",
-      "title": "Data Engineer Databricks (H/F)",
-      "locations": [
-        "SAINT OUEN, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Inetum2/744000153435259-data-engineer-databricks-h-f-",
-      "url": "https://trueinterview.io/jobs/inetum-data-engineer-databricks-h-f-f3f82533e05a",
-      "postedAt": "2026-10-05T08:38:30.000Z",
-      "updatedAt": "2026-10-05T08:38:30.000Z"
-    },
-    {
-      "id": "d29386ed-871a-4e2c-b476-a46100ee9b26",
-      "company": "ALTEN",
-      "title": "Cabin Designer – New Development Floor to Floor (all gender)",
-      "locations": [
-        "Hamburg, Hamburg, Germany"
-      ],
-      "cities": [
-        "Hamburg"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/ALTEN/744000153433749-cabin-designer-new-development-floor-to-floor-all-gender-",
-      "url": "https://trueinterview.io/jobs/alten-cabin-designer-new-development-floor-to-floor-all-gender-d29386ed871a",
-      "postedAt": "2026-10-05T08:34:22.000Z",
-      "updatedAt": "2026-10-05T08:34:22.000Z"
-    },
-    {
-      "id": "7f6e6c38-061e-491d-a5f2-bdb1a3c4ce17",
-      "company": "Sopra Steria",
-      "title": "Data Engineer - Big Data - Aerospatial - Toulouse",
-      "locations": [
-        "Colomiers, Occitanie, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000153429736-data-engineer-big-data-aerospatial-toulouse",
-      "url": "https://trueinterview.io/jobs/sopra-steria-data-engineer-big-data-aerospatial-toulouse-7f6e6c38061e",
-      "postedAt": "2026-10-05T08:19:32.000Z",
-      "updatedAt": "2026-10-05T08:19:32.000Z"
     }
   ]
 }
