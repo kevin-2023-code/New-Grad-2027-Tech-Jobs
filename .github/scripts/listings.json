@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T16:11:35.514Z",
-  "count": 11241,
+  "listingsChangedAt": "2026-12-04T17:10:17.925Z",
+  "count": 11239,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -272197,32 +272197,6 @@
       "updatedAt": "2026-10-16T21:54:58.000Z"
     },
     {
-      "id": "8af4fe13-ef36-483d-bc15-4d553dc5c109",
-      "company": "Trail Appliances",
-      "title": "Product Owner - Business Systems (1026)",
-      "locations": [
-        "3388 Sweden Way, Richmond, BC"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada",
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/trailappliances/09e543c6-0570-467c-b1f0-3514243de2ea",
-      "url": "https://trueinterview.io/jobs/trail-appliances-product-owner-business-systems-1026-8af4fe13ef36",
-      "postedAt": "2026-10-16T21:34:39.000Z",
-      "updatedAt": "2026-10-16T21:34:39.000Z"
-    },
-    {
       "id": "833609ab-0c89-4b4c-ac31-647c936d7c49",
       "company": "Kepler Communications Inc.",
       "title": "FPGA Digital Design Engineer",
@@ -289824,31 +289798,6 @@
       "url": "https://trueinterview.io/jobs/fal-developer-advocate-01054dfad6ec",
       "postedAt": "2026-10-05T18:26:14.000Z",
       "updatedAt": "2026-10-05T18:26:14.000Z"
-    },
-    {
-      "id": "9f068d9e-a69f-4f16-9144-ac030f8a5cbc",
-      "company": "YipitData",
-      "title": "Solutions Engineering Analyst",
-      "locations": [
-        "US Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/yipitdata/jobs/8164264",
-      "url": "https://trueinterview.io/jobs/yipitdata-solutions-engineering-analyst-9f068d9ea69f",
-      "postedAt": "2026-10-05T16:53:36.000Z",
-      "updatedAt": "2026-10-05T16:53:36.000Z"
     }
   ]
 }
