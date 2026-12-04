@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T01:31:41.131Z",
-  "count": 11294,
+  "listingsChangedAt": "2026-12-04T02:15:49.757Z",
+  "count": 11291,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -91222,31 +91222,6 @@
       "url": "https://trueinterview.io/jobs/howard-hughes-communities-building-engineer-23cee7e66f57",
       "postedAt": "2026-10-29T13:46:00.000Z",
       "updatedAt": "2026-10-29T13:46:00.000Z"
-    },
-    {
-      "id": "c4196f93-11f2-4d17-bc44-cb25d371e058",
-      "company": "Nice",
-      "title": "Implementation Engineer (Professional Services Engineer)",
-      "locations": [
-        "Philippines - Manila"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.eu.greenhouse.io/nice/jobs/5020530101?gh_jid=5020530101",
-      "url": "https://trueinterview.io/jobs/nice-implementation-engineer-professional-services-engineer-c4196f9311f2",
-      "postedAt": "2026-10-29T13:45:03.000Z",
-      "updatedAt": "2026-10-29T13:45:03.000Z"
     },
     {
       "id": "f979aad9-64f1-4743-9abd-ba3351319af2",
@@ -290813,31 +290788,6 @@
       "updatedAt": "2026-10-05T06:01:45.000Z"
     },
     {
-      "id": "22c04355-377c-45e4-89e8-004045184c8d",
-      "company": "Hyliion",
-      "title": "Engineer, Test & Validation",
-      "locations": [
-        "Cincinnati, Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/hyliion/jobs/6214576004",
-      "url": "https://trueinterview.io/jobs/hyliion-engineer-test-and-validation-22c04355377c",
-      "postedAt": "2026-10-05T05:02:29.000Z",
-      "updatedAt": "2026-10-05T05:02:29.000Z"
-    },
-    {
       "id": "b1b067cd-bab7-4107-86a5-1356490ec4c1",
       "company": "Pure Storage",
       "title": "MTS - Performance Engineering",
@@ -291202,31 +291152,6 @@
       "url": "https://trueinterview.io/jobs/spaitial-research-scientist-3d-reconstruction-and-novel-view-099fb2f1ea4f",
       "postedAt": "2026-10-05T03:33:39.000Z",
       "updatedAt": "2026-10-05T03:33:39.000Z"
-    },
-    {
-      "id": "b33f36c9-6f8e-45b6-a9d1-892af4a8279d",
-      "company": "Pure Storage",
-      "title": "System Engineer, Queensland",
-      "locations": [
-        "Remote, Queensland, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8210093",
-      "url": "https://trueinterview.io/jobs/pure-storage-system-engineer-queensland-b33f36c96f8e",
-      "postedAt": "2026-10-05T01:48:36.000Z",
-      "updatedAt": "2026-10-05T01:48:36.000Z"
     }
   ]
 }
