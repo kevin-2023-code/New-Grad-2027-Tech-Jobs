@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T13:08:04.889Z",
-  "count": 11179,
+  "listingsChangedAt": "2026-12-05T14:08:19.975Z",
+  "count": 11175,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -288111,116 +288111,6 @@
       "url": "https://trueinterview.io/jobs/olsson-civil-designer-site-design-feb715e3abf9",
       "postedAt": "2026-10-06T14:22:06.000Z",
       "updatedAt": "2026-10-06T14:22:06.000Z"
-    },
-    {
-      "id": "8f36f92f-6b23-4dd4-913d-a10ea33626b3",
-      "company": "Mistral AI",
-      "title": "LLM Scientist, AI for Science",
-      "locations": [
-        "Paris"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029",
-      "url": "https://trueinterview.io/jobs/mistral-ai-llm-scientist-ai-for-science-8f36f92f6b23",
-      "postedAt": "2026-10-06T14:03:22.000Z",
-      "updatedAt": "2026-10-06T14:03:22.000Z"
-    },
-    {
-      "id": "0fb03017-20ef-444d-abf0-cdbcd97e8099",
-      "company": "Olsson",
-      "title": "Geotechnical Engineer",
-      "locations": [
-        "Fayetteville, AR",
-        "Springfield, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/olsson/jobs/5444913008",
-      "url": "https://trueinterview.io/jobs/olsson-geotechnical-engineer-0fb0301720ef",
-      "postedAt": "2026-10-06T13:24:22.000Z",
-      "updatedAt": "2026-10-06T13:24:22.000Z"
-    },
-    {
-      "id": "857d7b7e-8608-4836-b881-d47018e6d206",
-      "company": "CRB",
-      "title": "Process Engineer I",
-      "locations": [
-        "Conshohocken, Pennsylvania, United States",
-        "Kansas City, Missouri, United States",
-        "Rockville, Maryland, United States",
-        "Irvine, California, United States",
-        "San Diego, California, United States",
-        "Atlanta, Georgia, United States"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CRB/744000153760685-process-engineer-i",
-      "url": "https://trueinterview.io/jobs/crb-process-engineer-i-857d7b7e8608",
-      "postedAt": "2026-10-06T13:20:57.000Z",
-      "updatedAt": "2026-10-06T13:20:57.000Z"
-    },
-    {
-      "id": "28ad4c4b-4c48-4821-9210-6cb91cf42c6e",
-      "company": "LELY",
-      "title": "Data Engineer",
-      "locations": [
-        "Maassluis, Zuid-Holland, Netherlands"
-      ],
-      "cities": [],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Lely1/744000153758949-data-engineer",
-      "url": "https://trueinterview.io/jobs/lely-data-engineer-28ad4c4b4c48",
-      "postedAt": "2026-10-06T13:10:00.000Z",
-      "updatedAt": "2026-10-06T13:10:00.000Z"
     }
   ]
 }
