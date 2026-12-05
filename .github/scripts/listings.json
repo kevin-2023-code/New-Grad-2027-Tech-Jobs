@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T08:10:28.984Z",
-  "count": 11194,
+  "listingsChangedAt": "2026-12-05T09:08:43.157Z",
+  "count": 11191,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -288540,79 +288540,6 @@
       "url": "https://trueinterview.io/jobs/loveholidays-data-scientist-f394e1f73aec",
       "postedAt": "2026-10-06T09:22:59.000Z",
       "updatedAt": "2026-10-06T09:22:59.000Z"
-    },
-    {
-      "id": "8c701756-ee44-4e0f-9e21-9c1c32a67716",
-      "company": "Alchemy",
-      "title": "Customer Product Engineer, EMEA",
-      "locations": [
-        "Bucharest"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/alchemy/219eea0d-a9f4-4ad4-93b5-8e9fce60275f",
-      "url": "https://trueinterview.io/jobs/alchemy-customer-product-engineer-emea-8c701756ee44",
-      "postedAt": "2026-10-06T08:38:11.000Z",
-      "updatedAt": "2026-10-06T08:38:11.000Z"
-    },
-    {
-      "id": "e3d6f17b-fa34-4068-aea4-45465ec88218",
-      "company": "Citech",
-      "title": "Digital Product Owner – Web & eBusiness (H/F)",
-      "locations": [
-        "Marseille, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CITECH/744000153691809-digital-product-owner-web-ebusiness-h-f-",
-      "url": "https://trueinterview.io/jobs/citech-digital-product-owner-web-and-ebusiness-h-f-e3d6f17bfa34",
-      "postedAt": "2026-10-06T08:22:56.000Z",
-      "updatedAt": "2026-10-06T08:22:56.000Z"
-    },
-    {
-      "id": "699809e6-798e-445f-89fc-8f87a7d52c3d",
-      "company": "Wayve",
-      "title": "Customer Integration Engineer, App SW",
-      "locations": [
-        "Leonberg, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/43dcc581-59b0-45a5-96f3-6c3eaac157c4",
-      "url": "https://trueinterview.io/jobs/wayve-customer-integration-engineer-app-sw-699809e6798e",
-      "postedAt": "2026-10-06T08:10:45.000Z",
-      "updatedAt": "2026-10-06T08:10:45.000Z"
     }
   ]
 }
