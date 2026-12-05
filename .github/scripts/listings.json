@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T20:08:14.775Z",
-  "count": 11159,
+  "listingsChangedAt": "2026-12-05T21:07:36.658Z",
+  "count": 11157,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287646,56 +287646,6 @@
       "url": "https://trueinterview.io/jobs/wsp-utilities-engineer-roads-d808bd01a472",
       "postedAt": "2026-10-07T00:00:00.000Z",
       "updatedAt": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "f758d75a-3ea0-4c7c-a492-78ef4d357b88",
-      "company": "Agile Defense",
-      "title": "Cleared IT, Cybersecurity, Engineering, Data, and Program Support Professionals",
-      "locations": [
-        "Quantico, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/597a12b0-1234-4cd9-a6b4-24d4694ca151/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-cleared-it-cybersecurity-engineering-data-and-program-f758d75a3ea0",
-      "postedAt": "2026-10-06T20:36:43.000Z",
-      "updatedAt": "2026-10-06T20:36:43.000Z"
-    },
-    {
-      "id": "d9546a35-227e-4f30-af48-85a33601cebc",
-      "company": "Mach Industries",
-      "title": "Project Engineer",
-      "locations": [
-        "Victorville, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/machindustries/jobs/4435791009",
-      "url": "https://trueinterview.io/jobs/mach-industries-project-engineer-d9546a35227e",
-      "postedAt": "2026-10-06T20:11:22.000Z",
-      "updatedAt": "2026-10-06T20:11:22.000Z"
     }
   ]
 }
