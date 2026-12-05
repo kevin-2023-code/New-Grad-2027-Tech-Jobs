@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T10:08:11.864Z",
-  "count": 11187,
+  "listingsChangedAt": "2026-12-05T11:07:33.038Z",
+  "count": 11185,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -276039,31 +276039,6 @@
       "updatedAt": "2026-10-14T23:32:36.000Z"
     },
     {
-      "id": "b713df04-4ffb-4c58-8b0f-2031fa4baf93",
-      "company": "Shield AI",
-      "title": "Presentation Designer (R5945)",
-      "locations": [
-        "Arlington, VA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/shield/6ad0d18f-5e5d-43f9-a1e0-0b1da3e47d6e",
-      "url": "https://trueinterview.io/jobs/shield-ai-presentation-designer-r5945-b713df044ffb",
-      "postedAt": "2026-10-14T22:00:25.000Z",
-      "updatedAt": "2026-10-14T22:00:25.000Z"
-    },
-    {
       "id": "4f1f8231-b304-4958-85f5-5b672023ba08",
       "company": "Sonicwall",
       "title": "Platform Engineer- GCP and Kubernetes experience is a must",
@@ -288408,33 +288383,6 @@
       "url": "https://trueinterview.io/jobs/city-of-new-york-application-security-engineer-22d56e04aae6",
       "postedAt": "2026-10-06T11:14:02.000Z",
       "updatedAt": "2026-10-06T11:14:02.000Z"
-    },
-    {
-      "id": "db8d9d4b-038c-48e4-826a-1e52c41e2b12",
-      "company": "Inetum",
-      "title": "Conversational Experience Designer",
-      "locations": [
-        "Lisbon, Lisbon, Portugal"
-      ],
-      "cities": [
-        "Lisbon"
-      ],
-      "countries": [
-        "Portugal"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Inetum2/744000153727889-conversational-experience-designer",
-      "url": "https://trueinterview.io/jobs/inetum-conversational-experience-designer-db8d9d4b038c",
-      "postedAt": "2026-10-06T10:57:30.000Z",
-      "updatedAt": "2026-10-06T10:57:30.000Z"
     }
   ]
 }
