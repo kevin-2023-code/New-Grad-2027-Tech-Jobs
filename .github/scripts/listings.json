@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T02:13:09.721Z",
-  "count": 11218,
+  "listingsChangedAt": "2026-12-05T03:11:41.113Z",
+  "count": 11216,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -284342,33 +284342,6 @@
       "updatedAt": "2026-10-08T21:34:18.000Z"
     },
     {
-      "id": "e985ba5f-b537-4b2a-92c1-b636be6e079f",
-      "company": "Quantinuum",
-      "title": "Quantum Computer Operations Engineer - 1059",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.eu.lever.co/quantinuum/f30c5d73-f9ad-4163-ab2f-1e68c6cdcce1",
-      "url": "https://trueinterview.io/jobs/quantinuum-quantum-computer-operations-engineer-1059-e985ba5fb537",
-      "postedAt": "2026-10-08T20:32:33.000Z",
-      "updatedAt": "2026-10-08T20:32:33.000Z"
-    },
-    {
       "id": "a7196daa-b156-4b57-94d2-7c3bc9929ddb",
       "company": "Public Storage",
       "title": "Cybersecurity Administrator",
@@ -289216,33 +289189,6 @@
       "url": "https://trueinterview.io/jobs/western-digital-ai-research-scientist-scientific-ml-6abeb7e222e3",
       "postedAt": "2026-10-06T03:18:11.000Z",
       "updatedAt": "2026-10-06T03:18:11.000Z"
-    },
-    {
-      "id": "c5ae11d8-8d0a-4f80-bda3-de55269b72a0",
-      "company": "Eurofins",
-      "title": "Assistant Environmental Engineer/ Environmental Engineer",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000153655839-assistant-environmental-engineer-environmental-engineer",
-      "url": "https://trueinterview.io/jobs/eurofins-assistant-environmental-engineer-environmental-engineer-c5ae11d88d0a",
-      "postedAt": "2026-10-06T02:47:10.000Z",
-      "updatedAt": "2026-10-06T02:47:10.000Z"
     }
   ]
 }
