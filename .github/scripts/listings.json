@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T00:21:57.072Z",
-  "count": 11224,
+  "listingsChangedAt": "2026-12-05T02:13:09.721Z",
+  "count": 11218,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -268452,31 +268452,6 @@
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
-      "id": "c1b2ea51-e681-4d20-b69c-cc0b405471f2",
-      "company": "BMO",
-      "title": "Specialist II-IC Infrastructure Engineering (New or Recent Graduate)",
-      "locations": [
-        "Barrie, ON, CAN"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/External/job/Barrie-ON-CAN/Specialist-II-IC-Infrastructure-Engineering--New-or-Recent-Graduate-_R260028509-1",
-      "url": "https://trueinterview.io/jobs/bmo-specialist-ii-ic-infrastructure-engineering-new-or-recent-c1b2ea51e681",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
       "id": "d9d4b232-1da3-4885-87f0-16188fcffb1a",
       "company": "Emerson",
       "title": "EMI / EMC Engineer (m/w/d)",
@@ -272010,31 +271985,6 @@
       "url": "https://trueinterview.io/jobs/amazon-com-business-intelligence-engineer-na-rme-strategy-76aac5e72e2c",
       "postedAt": "2026-10-17T05:00:00.000Z",
       "updatedAt": "2026-10-17T05:00:00.000Z"
-    },
-    {
-      "id": "be319e92-04f6-47b9-a9dc-3c433fddbf74",
-      "company": "Abnormalsecurity",
-      "title": "Software Engineer 1 - Cloud Infrastructure",
-      "locations": [
-        "Remote - USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
-      "url": "https://trueinterview.io/jobs/abnormalsecurity-software-engineer-1-cloud-infrastructure-be319e9204f6",
-      "postedAt": "2026-10-17T04:06:39.000Z",
-      "updatedAt": "2026-10-17T04:06:39.000Z"
     },
     {
       "id": "376e3c4e-1f8f-48cb-9a21-b596baa18b26",
@@ -289293,107 +289243,6 @@
       "url": "https://trueinterview.io/jobs/eurofins-assistant-environmental-engineer-environmental-engineer-c5ae11d88d0a",
       "postedAt": "2026-10-06T02:47:10.000Z",
       "updatedAt": "2026-10-06T02:47:10.000Z"
-    },
-    {
-      "id": "d7396a48-ad18-4972-860e-0d79b608fef0",
-      "company": "Vulcan Elements",
-      "title": "Mechanical Systems Engineer",
-      "locations": [
-        "Benson, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/vulcanelements/jobs/5437129008",
-      "url": "https://trueinterview.io/jobs/vulcan-elements-mechanical-systems-engineer-d7396a48ad18",
-      "postedAt": "2026-10-06T02:11:25.000Z",
-      "updatedAt": "2026-10-06T02:11:25.000Z"
-    },
-    {
-      "id": "7f390140-8a29-4c69-acb6-8308280d1ae0",
-      "company": "Vulcan Elements",
-      "title": "Capital Projects Engineer",
-      "locations": [
-        "Benson, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/vulcanelements/jobs/5437140008",
-      "url": "https://trueinterview.io/jobs/vulcan-elements-capital-projects-engineer-7f3901408a29",
-      "postedAt": "2026-10-06T02:05:08.000Z",
-      "updatedAt": "2026-10-06T02:05:08.000Z"
-    },
-    {
-      "id": "59a6c6a9-0e83-41dd-a7b0-7f6d44e5d14c",
-      "company": "SGS",
-      "title": "Electromagnetic Compatibility (EMC) Engineer",
-      "locations": [
-        "Senai, Non United States Or Canada, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SGS/744000153652789-electromagnetic-compatibility-emc-engineer",
-      "url": "https://trueinterview.io/jobs/sgs-electromagnetic-compatibility-emc-engineer-59a6c6a90e83",
-      "postedAt": "2026-10-06T01:42:27.000Z",
-      "updatedAt": "2026-10-06T01:42:27.000Z"
-    },
-    {
-      "id": "25a00c86-42d0-48ce-9923-8dc4acc466be",
-      "company": "Renesas",
-      "title": "Semiconductor Layout & Tape-Out Engineer",
-      "locations": [
-        "Kodaira, Japan"
-      ],
-      "cities": [],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/RenesasElectronics/744000153650109-semiconductor-layout-tape-out-engineer",
-      "url": "https://trueinterview.io/jobs/renesas-semiconductor-layout-and-tape-out-engineer-25a00c8642d0",
-      "postedAt": "2026-10-06T01:30:40.000Z",
-      "updatedAt": "2026-10-06T01:30:40.000Z"
     }
   ]
 }
