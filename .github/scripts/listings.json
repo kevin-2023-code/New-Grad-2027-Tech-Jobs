@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T17:07:09.294Z",
-  "count": 11164,
+  "listingsChangedAt": "2026-12-05T18:09:25.439Z",
+  "count": 11163,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287793,33 +287793,6 @@
       "url": "https://trueinterview.io/jobs/motive-ai-engineer-deab8e12526e",
       "postedAt": "2026-10-06T18:16:38.000Z",
       "updatedAt": "2026-10-06T18:16:38.000Z"
-    },
-    {
-      "id": "311f192f-5614-4254-8277-f6447fb95bf8",
-      "company": "Veltech",
-      "title": "Data Analyst",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://iris-venture.careers.ats.bizneo.cloud/jobs/data-analyst-4428219b-56b3-4f65-a34c-86dbfd3fc1fe",
-      "url": "https://trueinterview.io/jobs/veltech-data-analyst-311f192f5614",
-      "postedAt": "2026-10-06T17:39:48.000Z",
-      "updatedAt": "2026-10-06T17:39:48.000Z"
     }
   ]
 }
