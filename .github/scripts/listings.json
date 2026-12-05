@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T12:11:20.300Z",
-  "count": 11183,
+  "listingsChangedAt": "2026-12-05T13:08:04.889Z",
+  "count": 11179,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -288221,117 +288221,6 @@
       "url": "https://trueinterview.io/jobs/lely-data-engineer-28ad4c4b4c48",
       "postedAt": "2026-10-06T13:10:00.000Z",
       "updatedAt": "2026-10-06T13:10:00.000Z"
-    },
-    {
-      "id": "34633526-f83c-4bcc-bda9-94eae9434d97",
-      "company": "Mistral AI",
-      "title": "Research Engineer, Inference Foundation",
-      "locations": [
-        "Munich",
-        "Warsaw",
-        "London"
-      ],
-      "cities": [
-        "Munich",
-        "Warsaw",
-        "London"
-      ],
-      "countries": [
-        "Germany",
-        "Poland",
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/mistral.ai/162e8d27-8a88-403e-9f35-2bf541b387d7",
-      "url": "https://trueinterview.io/jobs/mistral-ai-research-engineer-inference-foundation-34633526f83c",
-      "postedAt": "2026-10-06T13:03:50.000Z",
-      "updatedAt": "2026-10-06T13:03:50.000Z"
-    },
-    {
-      "id": "80854a39-288c-4500-b86d-09325d9f0339",
-      "company": "Vtex",
-      "title": "Analytics Engineer - Campaign Intelligence [Ads]",
-      "locations": [
-        "Brazil"
-      ],
-      "cities": [],
-      "countries": [
-        "Brazil"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/vtex/jobs/6218060004",
-      "url": "https://trueinterview.io/jobs/vtex-analytics-engineer-campaign-intelligence-ads-80854a39288c",
-      "postedAt": "2026-10-06T12:59:45.000Z",
-      "updatedAt": "2026-10-06T12:59:45.000Z"
-    },
-    {
-      "id": "64acd6c6-4491-4406-94f7-a0b7c3c3776d",
-      "company": "Inter Carreiras",
-      "title": "PRODUCT DESIGNER SPECIALIST",
-      "locations": [
-        "Belo Horizonte, MG",
-        "São Paulo, SP"
-      ],
-      "cities": [
-        "São Paulo"
-      ],
-      "countries": [
-        "Brazil"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/inter/jobs/4738863005?gh_jid=4738863005",
-      "url": "https://trueinterview.io/jobs/inter-carreiras-product-designer-specialist-64acd6c64491",
-      "postedAt": "2026-10-06T12:28:24.000Z",
-      "updatedAt": "2026-10-06T12:28:24.000Z"
-    },
-    {
-      "id": "5a58bd79-6f36-4ba0-a6fc-739c855dee09",
-      "company": "Mobileye",
-      "title": "ATE & Manufacturing Engineer",
-      "locations": [
-        "Petah Tikva, Israel"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.eu.lever.co/mobileye/b2d82205-1d0a-4fbd-be32-1e77efa22c76",
-      "url": "https://trueinterview.io/jobs/mobileye-ate-and-manufacturing-engineer-5a58bd796f36",
-      "postedAt": "2026-10-06T12:20:00.000Z",
-      "updatedAt": "2026-10-06T12:20:00.000Z"
     }
   ]
 }
