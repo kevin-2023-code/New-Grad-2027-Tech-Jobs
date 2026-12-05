@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T19:06:54.278Z",
-  "count": 11161,
+  "listingsChangedAt": "2026-12-05T20:08:14.775Z",
+  "count": 11159,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287696,53 +287696,6 @@
       "url": "https://trueinterview.io/jobs/mach-industries-project-engineer-d9546a35227e",
       "postedAt": "2026-10-06T20:11:22.000Z",
       "updatedAt": "2026-10-06T20:11:22.000Z"
-    },
-    {
-      "id": "03503331-a1b5-4e52-a99f-c7491ce5693a",
-      "company": "Critical Loop",
-      "title": "Mechanical Engineer",
-      "locations": [
-        "Long Beach (On-site)",
-        "Torrance (On-Site)"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/criticalloop/23a0e3ae-3294-4391-b5de-65161a3a1e48",
-      "url": "https://trueinterview.io/jobs/critical-loop-mechanical-engineer-03503331a1b5",
-      "postedAt": "2026-10-06T20:06:49.000Z",
-      "updatedAt": "2026-10-06T20:06:49.000Z"
-    },
-    {
-      "id": "dec5d85c-2361-4399-917a-179e848228ab",
-      "company": "Guidepoint Security",
-      "title": "Application Security Engineer - Southeast region",
-      "locations": [
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/guidepointsecurity/jobs/6218520004?gh_jid=6218520004",
-      "url": "https://trueinterview.io/jobs/guidepoint-security-application-security-engineer-southeast-region-dec5d85c2361",
-      "postedAt": "2026-10-06T19:09:17.000Z",
-      "updatedAt": "2026-10-06T19:09:17.000Z"
     }
   ]
 }
