@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T15:08:09.353Z",
-  "count": 11171,
+  "listingsChangedAt": "2026-12-05T16:08:38.355Z",
+  "count": 11166,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287876,138 +287876,6 @@
       "url": "https://trueinterview.io/jobs/pure-storage-software-engineer-grad-3a81ca16c214",
       "postedAt": "2026-10-06T16:14:27.000Z",
       "updatedAt": "2026-10-06T16:14:27.000Z"
-    },
-    {
-      "id": "6e3d82bb-387a-41c1-a51f-08919972fb36",
-      "company": "sibill-srl",
-      "title": "AI Engineer",
-      "locations": [
-        "Italy - Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/sibill/e6fd50ec-8163-4a32-8fda-27e65b7b2888",
-      "url": "https://trueinterview.io/jobs/sibill-srl-ai-engineer-6e3d82bb387a",
-      "postedAt": "2026-10-06T15:59:34.000Z",
-      "updatedAt": "2026-10-06T15:59:34.000Z"
-    },
-    {
-      "id": "03b83fcf-696a-4965-9484-c7cc813f1547",
-      "company": "Oklo",
-      "title": "Strike Engineer",
-      "locations": [
-        "Santa Clara, CA or Remote"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/oklo/jobs/6214349004",
-      "url": "https://trueinterview.io/jobs/oklo-strike-engineer-03b83fcf696a",
-      "postedAt": "2026-10-06T15:58:57.000Z",
-      "updatedAt": "2026-10-06T15:58:57.000Z"
-    },
-    {
-      "id": "010ff5a9-4ac8-4116-bb9d-56f1c352306e",
-      "company": "sibill-srl",
-      "title": "Software Engineer",
-      "locations": [
-        "Italy - Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/sibill/fb0bd868-8733-4ff9-bd72-9c2d389558ef",
-      "url": "https://trueinterview.io/jobs/sibill-srl-software-engineer-010ff5a94ac8",
-      "postedAt": "2026-10-06T15:53:36.000Z",
-      "updatedAt": "2026-10-06T15:53:36.000Z"
-    },
-    {
-      "id": "9d89e092-44a5-46be-9380-234b169898c5",
-      "company": "Olsson",
-      "title": "Entry-Level Civil Engineer - Water Resources",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/olsson/jobs/5445167008",
-      "url": "https://trueinterview.io/jobs/olsson-entry-level-civil-engineer-water-resources-9d89e09244a5",
-      "postedAt": "2026-10-06T15:32:09.000Z",
-      "updatedAt": "2026-10-06T15:32:09.000Z"
-    },
-    {
-      "id": "a17e8db8-f490-474e-94d6-b6967102f954",
-      "company": "Founders Factory",
-      "title": "AI software Engineer - Project Tricorder",
-      "locations": [
-        "Bristol/London/UK",
-        "London",
-        "Bristol"
-      ],
-      "cities": [
-        "London",
-        "Bristol"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/founders-factory/a0fd9952-003e-494e-b88e-d91bf05e8c6b",
-      "url": "https://trueinterview.io/jobs/founders-factory-ai-software-engineer-project-tricorder-a17e8db8f490",
-      "postedAt": "2026-10-06T15:14:14.000Z",
-      "updatedAt": "2026-10-06T15:14:14.000Z"
     }
   ]
 }
