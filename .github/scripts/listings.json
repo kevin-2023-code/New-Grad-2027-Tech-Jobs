@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-04T23:09:36.482Z",
-  "count": 11228,
+  "listingsChangedAt": "2026-12-05T00:21:57.072Z",
+  "count": 11224,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -164417,34 +164417,6 @@
       "updatedAt": "2026-10-28T18:18:00.000Z"
     },
     {
-      "id": "e3dabb97-ba26-4972-a2d9-60fc6de61441",
-      "company": "The Exploration Company",
-      "title": "Software Engineer – Mission Control Software",
-      "locations": [
-        "Munich, Bavaria, Germany",
-        "Munich, Germany"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.ashbyhq.com/the-exploration-company/ea754862-55ec-4677-bd8c-fdc3e9e9b3ea",
-      "url": "https://trueinterview.io/jobs/the-exploration-company-software-engineer-mission-control-software-e3dabb97ba26",
-      "postedAt": "2026-10-28T18:18:00.000Z",
-      "updatedAt": "2026-10-28T18:18:00.000Z"
-    },
-    {
       "id": "c8568547-ce09-40ba-aff7-d1277564fe14",
       "company": "The Lee Company",
       "title": "IT Programmer Analyst (IBM i / RPG)",
@@ -289422,93 +289394,6 @@
       "url": "https://trueinterview.io/jobs/renesas-semiconductor-layout-and-tape-out-engineer-25a00c8642d0",
       "postedAt": "2026-10-06T01:30:40.000Z",
       "updatedAt": "2026-10-06T01:30:40.000Z"
-    },
-    {
-      "id": "c3a03311-0442-4809-a875-d574252bceae",
-      "company": "Emerson",
-      "title": "Application Support Engineer (Fluid and Motion Control Systems)",
-      "locations": [
-        "Escazú, San José, Costa Rica"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010842",
-      "url": "https://trueinterview.io/jobs/emerson-application-support-engineer-fluid-and-motion-control-c3a033110442",
-      "postedAt": "2026-10-06T00:00:00.000Z",
-      "updatedAt": "2026-10-06T00:00:00.000Z"
-    },
-    {
-      "id": "bd615290-3180-45e4-8bc2-db7e7b741cb9",
-      "company": "Ford Motor Company",
-      "title": "Robotics Research Engineer",
-      "locations": [
-        "Dearborn, MI, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72145",
-      "url": "https://trueinterview.io/jobs/ford-motor-company-robotics-research-engineer-bd6152903180",
-      "postedAt": "2026-10-06T00:00:00.000Z",
-      "updatedAt": "2026-10-06T00:00:00.000Z"
-    },
-    {
-      "id": "cd3d1abb-4c58-4ad6-88fb-c8f3124a0b3f",
-      "company": "Gdh",
-      "title": "Waste Management Engineering Graduate",
-      "locations": [
-        "Waterloo, ON, Canada",
-        "Mississauga, ON, Canada",
-        "Toronto, ON, Canada",
-        "Ottawa, ON, Canada",
-        "Edmonton, AB, Canada",
-        "Calgary, AB, Canada",
-        "Vancouver, BC, Canada"
-      ],
-      "cities": [
-        "Waterloo, ON",
-        "Toronto, ON",
-        "Ottawa, ON",
-        "Calgary, AB",
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "experienced",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28931",
-      "url": "https://trueinterview.io/jobs/gdh-waste-management-engineering-graduate-cd3d1abb4c58",
-      "postedAt": "2026-10-06T00:00:00.000Z",
-      "updatedAt": "2026-10-06T00:00:00.000Z"
     }
   ]
 }
