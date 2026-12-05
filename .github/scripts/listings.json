@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T14:08:19.975Z",
-  "count": 11175,
+  "listingsChangedAt": "2026-12-05T15:08:09.353Z",
+  "count": 11171,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -288008,109 +288008,6 @@
       "url": "https://trueinterview.io/jobs/founders-factory-ai-software-engineer-project-tricorder-a17e8db8f490",
       "postedAt": "2026-10-06T15:14:14.000Z",
       "updatedAt": "2026-10-06T15:14:14.000Z"
-    },
-    {
-      "id": "8d763e6c-e4b2-4c12-80c2-658fc5c0dc89",
-      "company": "Nexxen",
-      "title": "IT Systems Engineer",
-      "locations": [
-        "Tel Aviv, Israel"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/nexxen/a91bdc55-e8ae-4b3d-8e5e-bca90ce7ba56",
-      "url": "https://trueinterview.io/jobs/nexxen-it-systems-engineer-8d763e6ce4b2",
-      "postedAt": "2026-10-06T14:51:32.000Z",
-      "updatedAt": "2026-10-06T14:51:32.000Z"
-    },
-    {
-      "id": "1ebb54fa-6126-4aa9-86f8-14d6fe0bd5f2",
-      "company": "T1 Energy",
-      "title": "Equipment Engineer, Deposition",
-      "locations": [
-        "Rockdale, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/t1energy/24e9b9dd-3eeb-4af8-9c70-b39020fecda3",
-      "url": "https://trueinterview.io/jobs/t1-energy-equipment-engineer-deposition-1ebb54fa6126",
-      "postedAt": "2026-10-06T14:45:19.000Z",
-      "updatedAt": "2026-10-06T14:45:19.000Z"
-    },
-    {
-      "id": "1803108f-6aa4-45f2-a757-360b5b0659fa",
-      "company": "Wizeline",
-      "title": "React Software Engineer - Barcelona - (Hybrid)",
-      "locations": [
-        "Barcelona"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://www.wizeline.ai/careers/job?gh_jid=8258758",
-      "url": "https://trueinterview.io/jobs/wizeline-react-software-engineer-barcelona-hybrid-1803108f6aa4",
-      "postedAt": "2026-10-06T14:27:17.000Z",
-      "updatedAt": "2026-10-06T14:27:17.000Z"
-    },
-    {
-      "id": "feb715e3-abf9-4cad-81be-338d11661078",
-      "company": "Olsson",
-      "title": "Civil Designer - Site Design",
-      "locations": [
-        "Fayetteville, AR",
-        "Springfield, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/olsson/jobs/5444986008",
-      "url": "https://trueinterview.io/jobs/olsson-civil-designer-site-design-feb715e3abf9",
-      "postedAt": "2026-10-06T14:22:06.000Z",
-      "updatedAt": "2026-10-06T14:22:06.000Z"
     }
   ]
 }
