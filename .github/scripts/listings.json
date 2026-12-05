@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T11:07:33.038Z",
-  "count": 11185,
+  "listingsChangedAt": "2026-12-05T12:11:20.300Z",
+  "count": 11183,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -10371,33 +10371,6 @@
       "url": "https://trueinterview.io/jobs/novacruitix-junior-java-developer-entry-level-2025-2026-graduates-79890755e4fb",
       "postedAt": "2026-11-26T22:51:00.000Z",
       "updatedAt": "2026-11-26T22:51:00.000Z"
-    },
-    {
-      "id": "87684d79-b0be-46ee-9457-1508380ec094",
-      "company": "Orion Innovation",
-      "title": "206755 - JR WEB developer",
-      "locations": [
-        "Mexico City, Mexico City, Mexico"
-      ],
-      "cities": [
-        "Mexico City"
-      ],
-      "countries": [
-        "Mexico"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://www.orioninc.com/careers/job/?gh_jid=4730620006",
-      "url": "https://trueinterview.io/jobs/orion-innovation-206755-jr-web-developer-87684d79b0be",
-      "postedAt": "2026-11-26T22:29:31.000Z",
-      "updatedAt": "2026-11-26T22:29:31.000Z"
     },
     {
       "id": "b03b76d6-b310-4968-9cd6-ecbcd7eea792",
@@ -198464,6 +198437,32 @@
       "updatedAt": "2026-10-28T13:36:00.000Z"
     },
     {
+      "id": "0ec730a3-ff0a-41ef-8865-adbb6f7e73ed",
+      "company": "Orion Innovation",
+      "title": "Data Engineer",
+      "locations": [
+        "Lawrence, NJ",
+        "Lawrence Township, New Jersey, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.orioninc.com/careers/job/?gh_jid=4719159006",
+      "url": "https://trueinterview.io/jobs/orion-innovation-data-engineer-0ec730a3ff0a",
+      "postedAt": "2026-10-28T13:36:00.000Z",
+      "updatedAt": "2026-10-28T13:36:00.000Z"
+    },
+    {
       "id": "e90aa139-59d5-40a0-b95d-299fd6f77889",
       "company": "Q1 Technologies, Inc.",
       "title": "Frontend Developer",
@@ -288333,56 +288332,6 @@
       "url": "https://trueinterview.io/jobs/mobileye-ate-and-manufacturing-engineer-5a58bd796f36",
       "postedAt": "2026-10-06T12:20:00.000Z",
       "updatedAt": "2026-10-06T12:20:00.000Z"
-    },
-    {
-      "id": "a881fce4-1f14-4760-a357-79f72dd25b88",
-      "company": "PLAYTECH",
-      "title": "System & AI Security Engineer",
-      "locations": [
-        "Kyiv, Ukraine"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Playtech/744000153736706-system-ai-security-engineer",
-      "url": "https://trueinterview.io/jobs/playtech-system-and-ai-security-engineer-a881fce41f14",
-      "postedAt": "2026-10-06T11:39:40.000Z",
-      "updatedAt": "2026-10-06T11:39:40.000Z"
-    },
-    {
-      "id": "22d56e04-aae6-4f6d-aab3-fae29e08ccc4",
-      "company": "City of New York",
-      "title": "Application Security Engineer",
-      "locations": [
-        "New York City, New York, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990015911176-application-security-engineer",
-      "url": "https://trueinterview.io/jobs/city-of-new-york-application-security-engineer-22d56e04aae6",
-      "postedAt": "2026-10-06T11:14:02.000Z",
-      "updatedAt": "2026-10-06T11:14:02.000Z"
     }
   ]
 }
