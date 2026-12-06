@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T06:12:56.250Z",
-  "count": 11136,
+  "listingsChangedAt": "2026-12-06T07:08:47.799Z",
+  "count": 11134,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287033,58 +287033,6 @@
       "url": "https://trueinterview.io/jobs/devoteam-devops-engineer-788cfc4b6e7e",
       "postedAt": "2026-10-07T07:10:36.000Z",
       "updatedAt": "2026-10-07T07:10:36.000Z"
-    },
-    {
-      "id": "7d80a517-8bd9-4baf-b135-1d87479a0b16",
-      "company": "NCS",
-      "title": "#EG AI Product Engineer",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/NCS3/6000000001469268--eg-ai-product-engineer",
-      "url": "https://trueinterview.io/jobs/ncs-eg-ai-product-engineer-7d80a5178bd9",
-      "postedAt": "2026-10-07T06:50:39.000Z",
-      "updatedAt": "2026-10-07T06:50:39.000Z"
-    },
-    {
-      "id": "7929a227-1545-402b-b02d-780d624bc083",
-      "company": "Western Digital",
-      "title": "生産技術開発エンジニア（DX担当）Manufacturing Engineering",
-      "locations": [
-        "Fujisawa, Kanagawa, Japan"
-      ],
-      "cities": [],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/WesternDigital/744000154017099--dx-manufacturing-engineering",
-      "url": "https://trueinterview.io/jobs/western-digital-dx-manufacturing-engineering-7929a2271545",
-      "postedAt": "2026-10-07T06:44:52.000Z",
-      "updatedAt": "2026-10-07T06:44:52.000Z"
     }
   ]
 }
