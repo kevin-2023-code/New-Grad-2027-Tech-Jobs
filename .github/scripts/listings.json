@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T01:08:20.647Z",
-  "count": 11149,
+  "listingsChangedAt": "2026-12-06T02:11:43.109Z",
+  "count": 11148,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287404,33 +287404,6 @@
       "url": "https://trueinterview.io/jobs/avery-dennison-assistant-automation-developer-64a76aadfb1d",
       "postedAt": "2026-10-07T03:00:00.000Z",
       "updatedAt": "2026-10-07T03:00:00.000Z"
-    },
-    {
-      "id": "24418bde-fbb7-4b31-8bc6-1cf3f4992efb",
-      "company": "MaxInsights",
-      "title": "Embodied AI / VLA Research Engineer",
-      "locations": [
-        "Santa Clara"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/maxinsights/79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
-      "url": "https://trueinterview.io/jobs/maxinsights-embodied-ai-vla-research-engineer-24418bdefbb7",
-      "postedAt": "2026-10-07T01:31:43.000Z",
-      "updatedAt": "2026-10-07T01:31:43.000Z"
     }
   ]
 }
