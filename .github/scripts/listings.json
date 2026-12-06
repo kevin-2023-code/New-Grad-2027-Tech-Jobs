@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T02:11:43.109Z",
-  "count": 11148,
+  "listingsChangedAt": "2026-12-06T03:10:57.121Z",
+  "count": 11147,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287379,31 +287379,6 @@
       "url": "https://trueinterview.io/jobs/emesent-full-stack-developer-07f9131d577e",
       "postedAt": "2026-10-07T04:32:24.000Z",
       "updatedAt": "2026-10-07T04:32:24.000Z"
-    },
-    {
-      "id": "64a76aad-fb1d-4461-8661-9102fecab128",
-      "company": "Avery Dennison",
-      "title": "Assistant Automation Developer",
-      "locations": [
-        "Guangzhou, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/AveryDennison/744000153965614-assistant-automation-developer",
-      "url": "https://trueinterview.io/jobs/avery-dennison-assistant-automation-developer-64a76aadfb1d",
-      "postedAt": "2026-10-07T03:00:00.000Z",
-      "updatedAt": "2026-10-07T03:00:00.000Z"
     }
   ]
 }
