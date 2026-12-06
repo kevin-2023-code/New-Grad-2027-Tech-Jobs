@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T05:08:26.400Z",
-  "count": 11137,
+  "listingsChangedAt": "2026-12-06T06:12:56.250Z",
+  "count": 11136,
   "listings": [
     {
       "id": "3b4ad185-9f65-4fe5-87fd-7b011059f98e",
@@ -287085,34 +287085,6 @@
       "url": "https://trueinterview.io/jobs/western-digital-dx-manufacturing-engineering-7929a2271545",
       "postedAt": "2026-10-07T06:44:52.000Z",
       "updatedAt": "2026-10-07T06:44:52.000Z"
-    },
-    {
-      "id": "92fc9a68-82bd-41ed-b2ec-5b7a39ed6c40",
-      "company": "Qube Research & Technologies",
-      "title": "Linux Production Engineer",
-      "locations": [
-        "Hong Kong",
-        "Sydney"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8816129002",
-      "url": "https://trueinterview.io/jobs/qube-research-and-technologies-linux-production-engineer-92fc9a6882bd",
-      "postedAt": "2026-10-07T06:03:26.000Z",
-      "updatedAt": "2026-10-07T06:03:26.000Z"
     }
   ]
 }
