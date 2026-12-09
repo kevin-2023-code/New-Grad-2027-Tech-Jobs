@@ -6,9 +6,65 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T01:08:37.268Z",
-  "count": 3668,
+  "listingsChangedAt": "2026-12-09T02:11:36.740Z",
+  "count": 3657,
   "listings": [
+    {
+      "id": "868f4a27-b93c-490d-b0b7-4075b9502faf",
+      "company": "Lenovo",
+      "title": "AI Engineering Ecosystem & Systems Administrator",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "IT & Support",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499071665/",
+      "url": "https://trueinterview.io/jobs/lenovo-ai-engineering-ecosystem-and-systems-administrator-868f4a27b93c",
+      "postedAt": "2026-12-09T01:09:00.000Z",
+      "updatedAt": "2026-12-09T01:09:00.000Z"
+    },
+    {
+      "id": "c03f5a6a-76da-4c87-a047-e097213d1ffb",
+      "company": "Cisco",
+      "title": "Software Quality Assurance Engineer I (Full-Time) - United States",
+      "locations": [
+        "Durham, NC",
+        "Richardson, TX",
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499065429/",
+      "url": "https://trueinterview.io/jobs/cisco-software-quality-assurance-engineer-i-full-time-united-states-c03f5a6a76da",
+      "postedAt": "2026-12-08T23:37:00.000Z",
+      "updatedAt": "2026-12-09T00:22:00.000Z"
+    },
     {
       "id": "86211f76-43c7-40eb-950f-d99a98c7959d",
       "company": "Fisica, Inc.",
@@ -114,31 +170,6 @@
       "url": "https://trueinterview.io/jobs/rockwell-automation-associate-software-engineer-product-security-9ee7f66eb310",
       "postedAt": "2026-12-08T23:59:00.000Z",
       "updatedAt": "2026-12-08T23:59:00.000Z"
-    },
-    {
-      "id": "c03f5a6a-76da-4c87-a047-e097213d1ffb",
-      "company": "Cisco",
-      "title": "Software Quality Assurance Engineer I (Full-Time) - United States",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499065429/",
-      "url": "https://trueinterview.io/jobs/cisco-software-quality-assurance-engineer-i-full-time-united-states-c03f5a6a76da",
-      "postedAt": "2026-12-08T23:37:00.000Z",
-      "updatedAt": "2026-12-08T23:37:00.000Z"
     },
     {
       "id": "e0747c95-6050-4b73-9526-607afd6abaad",
@@ -1225,6 +1256,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.umich.edu/job_detail/286593/technical-support-analyst-associate",
       "url": "https://trueinterview.io/jobs/the-university-of-michigan-technical-support-analyst-associate-6cd6e54ee3b0",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "3acc0b77-a72e-40c6-a9b5-0465ab700173",
+      "company": "University of Nevada, Reno",
+      "title": "Student Worker - Junior Web Developer",
+      "locations": [
+        "Reno, NV"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://nshe.wd1.myworkdayjobs.com/en-US/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512",
+      "url": "https://trueinterview.io/jobs/university-of-nevada-reno-student-worker-junior-web-developer-3acc0b77a72e",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -4179,6 +4235,31 @@
       "url": "https://trueinterview.io/jobs/joby-aviation-data-scientist-1f5870d60438",
       "postedAt": "2026-12-05T06:57:00.000Z",
       "updatedAt": "2026-12-05T06:57:00.000Z"
+    },
+    {
+      "id": "a72ad066-b172-45c5-a6f7-169d7548fa18",
+      "company": "AUREX",
+      "title": "Software Engineer I — Game UI and Backend Development",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/aurex?jobId=f40f9034-6cc3-4653-952c-a2c3adef4777",
+      "url": "https://trueinterview.io/jobs/aurex-software-engineer-i-game-ui-and-backend-development-a72ad066b172",
+      "postedAt": "2026-12-05T06:00:00.000Z",
+      "updatedAt": "2026-12-05T06:00:00.000Z"
     },
     {
       "id": "bde4810b-571e-4020-8f83-78a3507c7167",
@@ -40889,33 +40970,6 @@
       "updatedAt": "2026-11-16T04:34:00.000Z"
     },
     {
-      "id": "4ec847f7-e66a-446e-9c8b-ca7fe31bbfd8",
-      "company": "HiredBuddy",
-      "title": "PHP Developer",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490254335/",
-      "url": "https://trueinterview.io/jobs/hiredbuddy-php-developer-4ec847f7e66a",
-      "postedAt": "2026-11-16T02:58:00.000Z",
-      "updatedAt": "2026-11-16T02:58:00.000Z"
-    },
-    {
       "id": "bac1dfa9-9e01-4348-aafe-5def949d1129",
       "company": "Tesla",
       "title": "Software Engineer, Maps & Navigation Validation, Vehicle Software",
@@ -42915,33 +42969,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-backend-applied-machine-learning-engineer-graduate-aml-5933ea89e92a",
       "postedAt": "2026-11-14T12:59:00.000Z",
       "updatedAt": "2026-11-14T12:59:00.000Z"
-    },
-    {
-      "id": "fa6e1908-afcb-4737-b56c-88473eaa8342",
-      "company": "ByteDance",
-      "title": "AI Full-Stack Engineer Graduate (Corporate Service System - Frontend) - 2027 Start",
-      "locations": [
-        "Dubai, Dubai, United Arab Emirates"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474557154/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-full-stack-engineer-graduate-corporate-service-system-fa6e1908afcb",
-      "postedAt": "2026-11-14T12:54:00.000Z",
-      "updatedAt": "2026-11-14T12:54:00.000Z"
     },
     {
       "id": "69e6f654-792b-43ec-b4c0-f908dc295b99",
@@ -80047,31 +80074,6 @@
       "updatedAt": "2026-10-31T09:24:00.000Z"
     },
     {
-      "id": "19de8030-9f10-41fb-8bbc-8b5bf3777f69",
-      "company": "PointClickCare",
-      "title": "Marketing Data Analytics Engineer (US)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476801737/",
-      "url": "https://trueinterview.io/jobs/pointclickcare-marketing-data-analytics-engineer-us-19de80309f10",
-      "postedAt": "2026-10-31T09:12:00.000Z",
-      "updatedAt": "2026-10-31T09:12:00.000Z"
-    },
-    {
       "id": "6b2f4e77-5a8c-4dbe-9713-07377df91d15",
       "company": "Arm",
       "title": "Graduate Software Engineer – System Test Graphics",
@@ -80146,81 +80148,6 @@
       "url": "https://trueinterview.io/jobs/dell-technologies-graphic-designer-experience-design-group-84da420bdce8",
       "postedAt": "2026-10-31T08:31:00.000Z",
       "updatedAt": "2026-10-31T08:31:00.000Z"
-    },
-    {
-      "id": "54830d5d-353c-4722-9303-102bb0e6649b",
-      "company": "Avid Technology Professionals",
-      "title": "Software Engineer 0 with Security Clearance",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483945044/",
-      "url": "https://trueinterview.io/jobs/avid-technology-professionals-software-engineer-0-with-security-54830d5d353c",
-      "postedAt": "2026-10-31T08:17:00.000Z",
-      "updatedAt": "2026-10-31T08:17:00.000Z"
-    },
-    {
-      "id": "b23bb600-0e96-40e8-b27c-1c9f6dfd57e3",
-      "company": "Akima Infrastructure Services",
-      "title": "Manufacturing Engineer with Security Clearance",
-      "locations": [
-        "North Charleston, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483923952/",
-      "url": "https://trueinterview.io/jobs/akima-infrastructure-services-manufacturing-engineer-with-security-b23bb6000e96",
-      "postedAt": "2026-10-31T08:16:00.000Z",
-      "updatedAt": "2026-10-31T08:16:00.000Z"
-    },
-    {
-      "id": "34dd3bcc-5c9b-4211-b3a2-d93e04a2e3ee",
-      "company": "Pixelcarve Inc.",
-      "title": "WORDPRESS/FULL STACK WEB DEVELOPER",
-      "locations": [
-        "Indiana, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483917788/",
-      "url": "https://trueinterview.io/jobs/pixelcarve-inc-wordpress-full-stack-web-developer-34dd3bcc5c9b",
-      "postedAt": "2026-10-31T05:36:00.000Z",
-      "updatedAt": "2026-10-31T05:36:00.000Z"
     },
     {
       "id": "975498b0-db68-4d57-8ad3-e6760f9fa222",
@@ -80935,57 +80862,6 @@
       "updatedAt": "2026-10-30T14:36:24.000Z"
     },
     {
-      "id": "9a56e8bb-c6e9-4480-9897-1ca083b181f8",
-      "company": "Yaskawa America, Inc",
-      "title": "Mechanical Engineer",
-      "locations": [
-        "Miamisburg, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/YAS1000YAAMI/JobBoard/79c5e373-83ab-4894-be19-ed78fff999d4/OpportunityDetail?opportunityId=34169ce2-4eb0-425e-a01d-0c33d6da7d64&postingId=7de22808-d075-4a09-95f5-ddf67b08bb92",
-      "url": "https://trueinterview.io/jobs/yaskawa-america-inc-mechanical-engineer-9a56e8bbc6e9",
-      "postedAt": "2026-10-30T14:15:38.000Z",
-      "updatedAt": "2026-10-30T14:15:38.000Z"
-    },
-    {
-      "id": "8ce54fd8-d718-4d96-b2b2-d81b6af897fa",
-      "company": "Waldemar S. Nelson",
-      "title": "Electrical Engineer",
-      "locations": [
-        "New Orleans, LA",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/95469EAEC2",
-      "url": "https://trueinterview.io/jobs/waldemar-s-nelson-electrical-engineer-8ce54fd8d718",
-      "postedAt": "2026-10-30T14:11:51.000Z",
-      "updatedAt": "2026-10-30T14:11:51.000Z"
-    },
-    {
       "id": "a9c7152a-4411-453f-8cb9-b4d1b2def5a4",
       "company": "Jensen Hughes",
       "title": "Graduate Fire Engineer 2027 Start - Dublin",
@@ -81065,31 +80941,6 @@
       "url": "https://trueinterview.io/jobs/jensen-hughes-graduate-fire-engineer-2027-start-belfast-2a8d382cc878",
       "postedAt": "2026-10-30T10:03:00.000Z",
       "updatedAt": "2026-10-30T10:03:00.000Z"
-    },
-    {
-      "id": "fe201f3f-d68f-4a9e-b2d3-efa95cbe3ede",
-      "company": "Custom Control Mfr",
-      "title": "Electrical Engineer",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://customcontrolmfr.isolvedhire.com/jobs/1895158-272318.html",
-      "url": "https://trueinterview.io/jobs/custom-control-mfr-electrical-engineer-fe201f3fd68f",
-      "postedAt": "2026-10-30T06:00:00.000Z",
-      "updatedAt": "2026-10-30T06:00:00.000Z"
     },
     {
       "id": "146855e8-9696-4c44-8446-150437a0290d",
@@ -85319,31 +85170,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "ce2e3c2b-a18d-401c-b437-20e8a9d741f2",
-      "company": "Lockheed Martin",
-      "title": "RF Calibration Test Engineer",
-      "locations": [
-        "Grand Prairie, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477619008?domain=lockheedmartin.com",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-rf-calibration-test-engineer-ce2e3c2ba18d",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "b468e68d-a782-44bb-8824-bf6c9949c50c",
       "company": "Lockheed Martin",
       "title": "Systems Integration/Test Engineer Associate - Entry Level",
@@ -85910,31 +85736,6 @@
       "url": "https://trueinterview.io/jobs/aecom-entry-level-water-wastewater-engineer-1c826e15795e",
       "postedAt": "2026-10-27T20:33:19.000Z",
       "updatedAt": "2026-10-27T20:33:19.000Z"
-    },
-    {
-      "id": "09e25907-08d9-433b-87de-b134c1d6723b",
-      "company": "Apple",
-      "title": "RFIC System Engineer",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200691818",
-      "url": "https://trueinterview.io/jobs/apple-rfic-system-engineer-09e2590708d9",
-      "postedAt": "2026-10-27T18:05:52.000Z",
-      "updatedAt": "2026-10-27T18:05:52.000Z"
     },
     {
       "id": "29510fd5-0c8c-4042-bb23-f146107b58c2",
@@ -87184,33 +86985,6 @@
       "updatedAt": "2026-10-26T05:00:00.000Z"
     },
     {
-      "id": "9402605f-da85-4fd4-8a03-106d1682f654",
-      "company": "Apple",
-      "title": "Circuit Design Engineer - Library/Process Monitor",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200692081-3760/circuit-design-engineer-library-process-monitor?board_id=JB001&team=HRDWR",
-      "url": "https://trueinterview.io/jobs/apple-circuit-design-engineer-library-process-monitor-9402605fda85",
-      "postedAt": "2026-10-26T05:00:00.000Z",
-      "updatedAt": "2026-10-26T05:00:00.000Z"
-    },
-    {
       "id": "d6471d42-d09c-44db-b51e-005f0c114bb2",
       "company": "Apple",
       "title": "DevOps / Infrastructure Engineer — Firmware Validation",
@@ -88140,33 +87914,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10608292/formal-verification-engineer-annapurna-labs?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-web-services-formal-verification-engineer-annapurna-labs-a29eea1b6716",
-      "postedAt": "2026-10-23T05:00:00.000Z",
-      "updatedAt": "2026-10-23T05:00:00.000Z"
-    },
-    {
-      "id": "b0885269-8ab7-4213-9f62-961e66532220",
-      "company": "Amazon Web Services",
-      "title": "Software Dev Engineer, AWS DevOps Agent",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10593684/software-dev-engineer-aws-devops-agent-?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-software-dev-engineer-aws-devops-agent-b08852698ab7",
       "postedAt": "2026-10-23T05:00:00.000Z",
       "updatedAt": "2026-10-23T05:00:00.000Z"
     },
@@ -89275,31 +89022,6 @@
       "source": "indeed",
       "applyUrl": "https://jobdetails.nestle.com/job/York-Product-Developer-Placement-YN-YO91-1XY/1450260533/?feedId=392933",
       "url": "https://trueinterview.io/jobs/nestle-product-developer-placement-ea8c14ccd21d",
-      "postedAt": "2026-10-22T05:00:00.000Z",
-      "updatedAt": "2026-10-22T05:00:00.000Z"
-    },
-    {
-      "id": "b2b7330c-34c8-40af-8087-95ee7b1eb6a4",
-      "company": "New York University",
-      "title": "Contract Faculty, Department of Computer Science & Engineering",
-      "locations": [
-        "Brooklyn, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.interfolio.com/196221",
-      "url": "https://trueinterview.io/jobs/new-york-university-contract-faculty-department-of-computer-science-b2b7330c34c8",
       "postedAt": "2026-10-22T05:00:00.000Z",
       "updatedAt": "2026-10-22T05:00:00.000Z"
     },
