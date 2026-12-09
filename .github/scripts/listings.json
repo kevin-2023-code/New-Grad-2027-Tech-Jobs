@@ -6,9 +6,231 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T04:11:36.399Z",
-  "count": 3619,
+  "listingsChangedAt": "2026-12-09T05:10:13.507Z",
+  "count": 3570,
   "listings": [
+    {
+      "id": "abc46d7d-a6ce-41c0-ae27-6ada61a67cac",
+      "company": "SpaceX",
+      "title": "Manufacturing Engineer - V5 Assembly (Starlink)",
+      "locations": [
+        "Bastrop, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499090779/",
+      "url": "https://trueinterview.io/jobs/spacex-manufacturing-engineer-v5-assembly-starlink-abc46d7da6ce",
+      "postedAt": "2026-12-09T04:47:00.000Z",
+      "updatedAt": "2026-12-09T04:47:00.000Z"
+    },
+    {
+      "id": "ab4e96d5-dc72-45dc-8e48-32ac4f6683a5",
+      "company": "SpaceX Super Intelligence",
+      "title": "Developer Experience Engineer",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499305280/",
+      "url": "https://trueinterview.io/jobs/spacex-super-intelligence-developer-experience-engineer-ab4e96d5dc72",
+      "postedAt": "2026-12-09T04:47:00.000Z",
+      "updatedAt": "2026-12-09T04:47:00.000Z"
+    },
+    {
+      "id": "094f97b9-7277-430d-956d-62bdd5e0fe8b",
+      "company": "Anthropic",
+      "title": "Integrations Engineer, GTM Systems",
+      "locations": [
+        "New York, NY",
+        "Seattle, WA",
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "New York, NY",
+        "Seattle, WA",
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499095511/",
+      "url": "https://trueinterview.io/jobs/anthropic-integrations-engineer-gtm-systems-094f97b97277",
+      "postedAt": "2026-12-09T04:41:00.000Z",
+      "updatedAt": "2026-12-09T04:41:00.000Z"
+    },
+    {
+      "id": "488b69cb-5308-4b5b-8323-bd2d5224bb7f",
+      "company": "Anthropic",
+      "title": "Research Engineer / Scientist, Pretraining Alignment",
+      "locations": [
+        "New York, NY",
+        "Seattle, WA",
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "New York, NY",
+        "Seattle, WA",
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499096516/",
+      "url": "https://trueinterview.io/jobs/anthropic-research-engineer-scientist-pretraining-alignment-488b69cb5308",
+      "postedAt": "2026-12-09T04:41:00.000Z",
+      "updatedAt": "2026-12-09T04:41:00.000Z"
+    },
+    {
+      "id": "28b27da8-98a9-4aa9-963a-5d0804dc1b0a",
+      "company": "Anthropic",
+      "title": "Hardware Systems Engineer, Signal Integrity",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499304133/",
+      "url": "https://trueinterview.io/jobs/anthropic-hardware-systems-engineer-signal-integrity-28b27da898a9",
+      "postedAt": "2026-12-09T04:40:00.000Z",
+      "updatedAt": "2026-12-09T04:40:00.000Z"
+    },
+    {
+      "id": "2fb48e5e-72bb-4810-b4f6-bd6f5b000432",
+      "company": "Anthropic",
+      "title": "Web Designer",
+      "locations": [
+        "San Francisco, CA",
+        "New York, NY"
+      ],
+      "cities": [
+        "San Francisco, CA",
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499099421/",
+      "url": "https://trueinterview.io/jobs/anthropic-web-designer-2fb48e5e72bb",
+      "postedAt": "2026-12-09T04:40:00.000Z",
+      "updatedAt": "2026-12-09T04:40:00.000Z"
+    },
+    {
+      "id": "48c443d5-d6b0-432a-b012-77c9eb6b90af",
+      "company": "Mistral",
+      "title": "AI Scientist, Safety - Paris/London",
+      "locations": [
+        "Paris, Île-de-France, France"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500215710/",
+      "url": "https://trueinterview.io/jobs/mistral-ai-scientist-safety-paris-london-48c443d5d6b0",
+      "postedAt": "2026-12-09T04:33:00.000Z",
+      "updatedAt": "2026-12-09T04:33:00.000Z"
+    },
+    {
+      "id": "e8a9c0b4-5780-4918-981d-05de1870f2aa",
+      "company": "The Aerospace Corporation",
+      "title": "2027 Space Systems Cybersecurity and Assessments Engineer",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500214452/",
+      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-space-systems-cybersecurity-e8a9c0b45780",
+      "postedAt": "2026-12-09T04:12:00.000Z",
+      "updatedAt": "2026-12-09T04:12:00.000Z"
+    },
     {
       "id": "43cbacf4-20db-4565-a429-814c02e88dd2",
       "company": "Arm",
@@ -56,7 +278,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499071665/",
+      "applyUrl": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Engineering-Ecosystem-Systems-Administrator/84803",
       "url": "https://trueinterview.io/jobs/lenovo-ai-engineering-ecosystem-and-systems-administrator-868f4a27b93c",
       "postedAt": "2026-12-09T01:09:00.000Z",
       "updatedAt": "2026-12-09T01:09:00.000Z"
@@ -4312,8 +4534,8 @@
       "updatedAt": "2026-12-05T06:00:00.000Z"
     },
     {
-      "id": "22c1ea34-6c0c-4e8d-ac9a-0aa7f9f8b8bd",
-      "company": "Amazon Web Services (AWS)",
+      "id": "c6c00c06-2736-40ea-9eec-de1aa65691e2",
+      "company": "Amazon.com",
       "title": "Software Development Engineer, AWS Neuron Graph Compiler",
       "locations": [
         "Cupertino, CA"
@@ -4326,16 +4548,16 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498838570/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-software-development-engineer-aws-neuron-22c1ea346c0c",
-      "postedAt": "2026-12-05T00:26:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-aws-neuron-graph-compiler-c6c00c062736",
+      "postedAt": "2026-12-04T06:00:00.000Z",
       "updatedAt": "2026-12-05T00:26:00.000Z"
     },
     {
@@ -5237,33 +5459,6 @@
       "source": "indeed",
       "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Illescas/PET-Illescas-Stress-Engineer--Temp-Agency-_JR10463641",
       "url": "https://trueinterview.io/jobs/airbus-pet-illescas-stress-engineer-temp-agency-64e24be30c78",
-      "postedAt": "2026-12-04T06:00:00.000Z",
-      "updatedAt": "2026-12-04T06:00:00.000Z"
-    },
-    {
-      "id": "c6c00c06-2736-40ea-9eec-de1aa65691e2",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
-      "locations": [
-        "Cupertino, CA"
-      ],
-      "cities": [
-        "Cupertino, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-aws-neuron-graph-compiler-c6c00c062736",
       "postedAt": "2026-12-04T06:00:00.000Z",
       "updatedAt": "2026-12-04T06:00:00.000Z"
     },
@@ -47252,31 +47447,6 @@
       "updatedAt": "2026-11-12T19:09:00.000Z"
     },
     {
-      "id": "3175e617-ad57-4609-b952-a056e4f28a80",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Applied Scientist, OpenSearch Shanghai",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490392945/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-applied-scientist-opensearch-shanghai-3175e617ad57",
-      "postedAt": "2026-11-12T19:06:00.000Z",
-      "updatedAt": "2026-11-12T19:06:00.000Z"
-    },
-    {
       "id": "3316c1cc-0fcd-41bc-930e-1b7567750b5c",
       "company": "Visionary Innovative Technology Solutions LLC",
       "title": "Full Time Only: Gen AI Developer",
@@ -78709,34 +78879,6 @@
       "updatedAt": "2026-11-01T12:54:00.000Z"
     },
     {
-      "id": "22f1209a-a10c-41ee-81f7-f84b58ab01a5",
-      "company": "Cisco",
-      "title": "ASIC Design Verification Engineer II Full Time - United States",
-      "locations": [
-        "San Jose, CA",
-        "Triangle, NC"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4469250390/",
-      "url": "https://trueinterview.io/jobs/cisco-asic-design-verification-engineer-ii-full-time-united-states-22f1209aa10c",
-      "postedAt": "2026-10-31T14:00:00.000Z",
-      "updatedAt": "2026-11-01T12:09:00.000Z"
-    },
-    {
       "id": "3b444839-c042-4426-b9d2-4beffd856e45",
       "company": "Nextpower",
       "title": "Forward Deployed Engineer (AI)",
@@ -79559,60 +79701,6 @@
       "updatedAt": "2026-10-31T15:57:00.000Z"
     },
     {
-      "id": "a145118d-3d57-4500-8cb6-06cbdf098fda",
-      "company": "Bitdeer (NASDAQ: BTDR)",
-      "title": "2027 US AI Engineering – New College Graduate",
-      "locations": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475606908/",
-      "url": "https://trueinterview.io/jobs/bitdeer-nasdaq-btdr-2027-us-ai-engineering-new-college-graduate-a145118d3d57",
-      "postedAt": "2026-10-31T15:14:00.000Z",
-      "updatedAt": "2026-10-31T15:16:45.000Z"
-    },
-    {
-      "id": "94ee7396-d895-42a3-b7fd-316dc24ae7f7",
-      "company": "Calcium+Company",
-      "title": "AI Art Specialist",
-      "locations": [
-        "Philadelphia, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485165382/",
-      "url": "https://trueinterview.io/jobs/calcium-company-ai-art-specialist-94ee7396d895",
-      "postedAt": "2026-10-31T14:51:00.000Z",
-      "updatedAt": "2026-10-31T14:51:00.000Z"
-    },
-    {
       "id": "8e13b25c-b1bd-4ae7-bc52-dc8dae459897",
       "company": "Horizontal Talent",
       "title": "Program Tooling & Analytics Developer",
@@ -79638,29 +79726,6 @@
       "updatedAt": "2026-10-31T14:40:00.000Z"
     },
     {
-      "id": "2c887e08-e643-40f8-b01b-146268a4ba07",
-      "company": "Signet Jewelers",
-      "title": "Associate Data Analyst, Central Merchandise Operations",
-      "locations": [
-        "Greater Cleveland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466640308/",
-      "url": "https://trueinterview.io/jobs/signet-jewelers-associate-data-analyst-central-merchandise-2c887e08e643",
-      "postedAt": "2026-10-31T14:24:00.000Z",
-      "updatedAt": "2026-10-31T14:24:00.000Z"
-    },
-    {
       "id": "98da02a7-3d96-42a0-a066-8d10ae1187b2",
       "company": "Linkdein Technologies",
       "title": "QA Automation Engineer (USC or GC only)",
@@ -79684,133 +79749,6 @@
       "url": "https://trueinterview.io/jobs/linkdein-technologies-qa-automation-engineer-usc-or-gc-only-98da02a73d96",
       "postedAt": "2026-10-31T14:20:00.000Z",
       "updatedAt": "2026-10-31T14:20:00.000Z"
-    },
-    {
-      "id": "8f4d19cc-000f-47a3-95ac-847707d49843",
-      "company": "HRCap, Inc.",
-      "title": "Junior Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483941624/",
-      "url": "https://trueinterview.io/jobs/hrcap-inc-junior-data-analyst-8f4d19cc000f",
-      "postedAt": "2026-10-31T14:16:00.000Z",
-      "updatedAt": "2026-10-31T14:16:00.000Z"
-    },
-    {
-      "id": "8b2894a8-86d0-4e9a-bc21-7aad16d7b8e2",
-      "company": "Idaho Forest Group",
-      "title": "AI Analyst (Coeur d'Alene)",
-      "locations": [
-        "Coeur d'Alene, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476897353/",
-      "url": "https://trueinterview.io/jobs/idaho-forest-group-ai-analyst-coeur-d-alene-8b2894a886d0",
-      "postedAt": "2026-10-31T14:16:00.000Z",
-      "updatedAt": "2026-10-31T14:16:00.000Z"
-    },
-    {
-      "id": "1aead2cc-125f-41fb-830f-05c337466b77",
-      "company": "ByteDance",
-      "title": "Red Team Engineer Graduate (Security Assurance) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477824953/",
-      "url": "https://trueinterview.io/jobs/bytedance-red-team-engineer-graduate-security-assurance-2027-start-1aead2cc125f",
-      "postedAt": "2026-10-31T12:52:00.000Z",
-      "updatedAt": "2026-10-31T12:52:00.000Z"
-    },
-    {
-      "id": "e47903ee-bffa-4d64-bd2c-5a8e8fe158a7",
-      "company": "Varsity Brands",
-      "title": "Data Engineer I",
-      "locations": [
-        "Farmers Branch, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4449987663/",
-      "url": "https://trueinterview.io/jobs/varsity-brands-data-engineer-i-e47903eebffa",
-      "postedAt": "2026-10-31T12:43:00.000Z",
-      "updatedAt": "2026-10-31T12:43:00.000Z"
-    },
-    {
-      "id": "a915bb3b-daea-42bf-ba33-c77e7cc84026",
-      "company": "Three Saints Bay, LLC",
-      "title": "Engineer I (6326) with Security Clearance",
-      "locations": [
-        "Newport, RI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483949111/",
-      "url": "https://trueinterview.io/jobs/three-saints-bay-llc-engineer-i-6326-with-security-clearance-a915bb3bdaea",
-      "postedAt": "2026-10-31T12:17:00.000Z",
-      "updatedAt": "2026-10-31T12:17:00.000Z"
     },
     {
       "id": "975498b0-db68-4d57-8ad3-e6760f9fa222",
@@ -80629,33 +80567,6 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
-      "id": "d5f97d86-45e6-4d21-8585-e4dccdf1ac07",
-      "company": "Cherenkov Telescope Array Observatory(CTAO)",
-      "title": "Software Engineer (ICE-CSIC)",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.ctao.org/career/software-engineer-ice-csic/",
-      "url": "https://trueinterview.io/jobs/cherenkov-telescope-array-observatory-ctao-software-engineer-ice-d5f97d8645e6",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
       "id": "a96d6e1d-1fff-4df1-a3a6-1d510a1c7c80",
       "company": "DICETEK LLC",
       "title": "DevOps Engineer",
@@ -80704,31 +80615,6 @@
       "source": "indeed",
       "applyUrl": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer_R0073884-1",
       "url": "https://trueinterview.io/jobs/global-payments-software-engineer-cpp-c4cd3852db1b",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "fe12f24b-5dc1-4b14-afc3-8c93d24c8b74",
-      "company": "Groupe SII",
-      "title": "Ingénieur IA & Automatisation",
-      "locations": [
-        "Rennes, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://sii-group.com/fr-FR/offers/ingenieur-ia-automatisation",
-      "url": "https://trueinterview.io/jobs/groupe-sii-ingenieur-ia-and-automatisation-fe12f24b5dc1",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -80909,56 +80795,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/nexuse-group/c342ab0c-e36c-4bae-b659-8af1ce7ead72",
       "url": "https://trueinterview.io/jobs/nexus-engineering-group-project-analyst-52919f161744",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "a7b3e542-0c5f-4eb4-b369-7dfb9b262608",
-      "company": "PAC Seating Systems",
-      "title": "Certification Engineer I",
-      "locations": [
-        "Palm City, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/42F67200776CB6BBD080E1623A631F95/jobs/109797",
-      "url": "https://trueinterview.io/jobs/pac-seating-systems-certification-engineer-i-a7b3e5420c5f",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "536f8cef-d31b-45d1-a323-1fb4aa151236",
-      "company": "Pfizer",
-      "title": "Graduate Data Scientist (Pfizer Ringaskiddy)",
-      "locations": [
-        "Ringaskiddy, Ireland"
-      ],
-      "cities": [],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Ireland---Cork---Ringaskiddy/Graduate-Data-Scientist--Pfizer-Ringaskiddy-_4966660",
-      "url": "https://trueinterview.io/jobs/pfizer-graduate-data-scientist-pfizer-ringaskiddy-536f8cefd31b",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -81685,60 +81521,6 @@
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
-      "id": "f6f7592c-7e57-45ae-baab-68faea928ada",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Customer Experience and Business Trends",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10601961/software-development-engineer-customer-experience-and-business-trends?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-customer-experience-f6f7592c7e57",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "9152a41b-91ba-4247-aa17-2c16fb1d515a",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, WW Stores FinTech",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10595040/software-development-engineer-ww-stores-fintech?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-ww-stores-fintech-9152a41b91ba",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "d3717ecd-3e26-43f5-b098-69dc7f8ae80a",
       "company": "Amazon.com",
       "title": "SSL Production Lab Engineer, Space Simulation Lab",
@@ -82088,33 +81870,6 @@
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
-      "id": "347da268-f79d-4a79-9707-7d34e64426c8",
-      "company": "CrowdFarming",
-      "title": "Software Development Engineer (Regenerative Agriculture)",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workwithus.crowdfarming.com/jobs/8637591-software-development-engineer-regenerative-agriculture",
-      "url": "https://trueinterview.io/jobs/crowdfarming-software-development-engineer-regenerative-agriculture-347da268f79d",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "3db58fc3-34d9-402d-88c4-a40315b2b1ff",
       "company": "D-EDGE",
       "title": "Platform Engineer (M/F/NB)",
@@ -82188,37 +81943,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.google.com/jobs/results/79768134398943942-research-engineer/",
       "url": "https://trueinterview.io/jobs/deepmind-research-engineer-gemini-personalization-research-deepmind-9f9d5344e9fe",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "d0365b67-fe98-49c7-8c6e-e5f6c2a1569c",
-      "company": "Deloitte",
-      "title": "Consultant Forward Deployed Engineering (m/w/d)",
-      "locations": [
-        "Mannheim, Deutschland",
-        "Düsseldorf, Deutschland",
-        "Hamburg, Deutschland",
-        "Berlin, Deutschland"
-      ],
-      "cities": [
-        "Hamburg",
-        "Berlin"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://job.deloitte.com/job-consultant-forward-deployed-engineering-mwd-_50552",
-      "url": "https://trueinterview.io/jobs/deloitte-consultant-forward-deployed-engineering-m-w-d-d0365b67fe98",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
@@ -82322,31 +82046,6 @@
       "source": "indeed",
       "applyUrl": "https://forvis.avature.net/experiencedcareers/JobDetail/Analytical-Data-Engineer/15762",
       "url": "https://trueinterview.io/jobs/forvis-mazars-llp-analytical-data-engineer-724894422f54",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "81210185-da46-4a54-9ccc-1c9c36e14eba",
-      "company": "Getinge",
-      "title": "Engineer I, Production",
-      "locations": [
-        "Wayne, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.getinge.com/job/Wayne-Engineer-I%2C-Production-NJ/1452709833/",
-      "url": "https://trueinterview.io/jobs/getinge-engineer-i-production-81210185da46",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
@@ -82497,58 +82196,6 @@
       "source": "indeed",
       "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Yavne-Israel/Optical-Practical-Engineer_2641244-2",
       "url": "https://trueinterview.io/jobs/kla-optical-practical-engineer-80bc44afccf1",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "9f29176f-9c2f-46eb-a873-0d95567b058f",
-      "company": "knowmad mood",
-      "title": "Data Engineer - Microsoft BI Specialist",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://knowmadmood.teamtailor.com/jobs/8638263-data-engineer-microsoft-bi-specialist",
-      "url": "https://trueinterview.io/jobs/knowmad-mood-data-engineer-microsoft-bi-specialist-9f29176f9c2f",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "78681cc2-2607-4242-8a2f-12c2b11bcd62",
-      "company": "Kongsberg",
-      "title": "DevOps Engineer",
-      "locations": [
-        "Villajoyosa, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.kongsberg.com/careers/vacancies/devops-engineer/",
-      "url": "https://trueinterview.io/jobs/kongsberg-devops-engineer-78681cc22607",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
@@ -82988,56 +82635,6 @@
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
-      "id": "8c375c3d-7a23-4abe-9f7c-cda99d15d578",
-      "company": "Sener",
-      "title": "AOCS/GNC Engineer",
-      "locations": [
-        "Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.engineering-jobs.sener/jobs/8637539-aocs-gnc-engineer",
-      "url": "https://trueinterview.io/jobs/sener-aocs-gnc-engineer-8c375c3d7a23",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "fd8ef2b7-9967-45a7-b20b-26257c823de5",
-      "company": "Société Générale",
-      "title": "Data Visualization Analyst",
-      "locations": [
-        "Fontenay-sous-Bois, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.societegenerale.com/offres-d-emploi/data-visualization-analyst-26000MAS-fr",
-      "url": "https://trueinterview.io/jobs/societe-generale-data-visualization-analyst-fd8ef2b79967",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "71152f5b-d053-4f67-b61f-6aaa40faef35",
       "company": "Société Générale",
       "title": "Fixed Income Front Office Software Engineer (Contract)",
@@ -83232,60 +82829,6 @@
       "source": "indeed",
       "applyUrl": "https://www.governmentjobs.com/careers/washington/jobs/5534094/design-quality-support-engineer-te2-in-training",
       "url": "https://trueinterview.io/jobs/state-of-washington-design-and-quality-support-engineer-te2-ae90c6165004",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "e5cc7216-ada7-4300-a7b9-f61267167ad0",
-      "company": "Tecdata Engineering",
-      "title": "DATA ENGINEER / ETL ESPECIALIZADO EN MICROSOFT FABRIC",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://job.tecdata.es/jobs/8636103-data-engineer-etl-especializado-en-microsoft-fabric",
-      "url": "https://trueinterview.io/jobs/tecdata-engineering-data-engineer-etl-especializado-en-microsoft-e5cc7216ada7",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "fe4a31b3-2187-433b-bccf-b858a96ba501",
-      "company": "Tesla",
-      "title": "Field Quality Engineer",
-      "locations": [
-        "Valencia, Spain"
-      ],
-      "cities": [
-        "Valencia"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.tesla.com/careers/search/job/288249",
-      "url": "https://trueinterview.io/jobs/tesla-field-quality-engineer-fe4a31b32187",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
@@ -83573,31 +83116,6 @@
       "updatedAt": "2026-10-28T20:11:42.000Z"
     },
     {
-      "id": "b31066be-a8ab-49b7-b940-587ceb0e98fe",
-      "company": "Coghlin Companies",
-      "title": "CT- 5282 Manufacturing Engineer",
-      "locations": [
-        "Westborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/COL1040COLE/JobBoard/dbb519be-a096-4c70-b36f-437d4757b8e2/OpportunityDetail?opportunityId=0e2cd4a4-c193-41de-857e-525c99299d0f&postingId=f9f7b8e8-53cf-40ec-ab55-d9370a2479cb",
-      "url": "https://trueinterview.io/jobs/coghlin-companies-ct-5282-manufacturing-engineer-b31066bea8ab",
-      "postedAt": "2026-10-28T18:49:37.000Z",
-      "updatedAt": "2026-10-28T18:49:37.000Z"
-    },
-    {
       "id": "e7b7b956-4ed3-4145-bbde-849a1bbbfe0e",
       "company": "AECOM",
       "title": "Entry-Level Structural Engineer - Hiring Event with AECOM - Arlington, VA",
@@ -83833,58 +83351,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "d3bb0e41-e01c-4262-bf4c-ba36f670cd3a",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Infrastructure Security",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10594846/software-development-engineer-infrastructure-security?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-infrastructure-security-d3bb0e41e01c",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "528934a3-0bcd-4a2e-88ba-fc88767751a6",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Kinesis Data Streams",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-kinesis-data-streams-528934a30bcd",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "a5289f6c-230b-4897-b68e-861bc480ff58",
       "company": "Apple",
       "title": "Applied Research Engineer/Scientist, Siri Labs",
@@ -83939,31 +83405,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "bb9b52d5-81b2-408c-9c5e-6658b0d084e4",
-      "company": "Atosa USA",
-      "title": "Product R&D Engineer",
-      "locations": [
-        "Rockwall, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622041/Atosa-ALL/Product-RD-Engineer",
-      "url": "https://trueinterview.io/jobs/atosa-usa-product-r-and-d-engineer-bb9b52d581b2",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "f08b0897-ad51-4f57-972a-da9e30a3a5ff",
       "company": "AVISTO",
       "title": "Ingénieur Data Analyst - Qlik Sense (F/H)",
@@ -83985,31 +83426,6 @@
       "source": "indeed",
       "applyUrl": "https://emploi.avisto.com/offers/149824/Ingenieur-Data-Analyst-Qlik-Sense-F-H",
       "url": "https://trueinterview.io/jobs/avisto-ingenieur-data-analyst-qlik-sense-f-h-f08b0897ad51",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "587731f2-d488-43fe-bf0d-06b9a10767af",
-      "company": "Barry Wehmiller Companies Inc",
-      "title": "Controls Engineer",
-      "locations": [
-        "Greenville, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://barrywehmiller.wd1.myworkdayjobs.com/en-US/BWCareers/job/Greenville-SC/Controls-Engineer_R023323",
-      "url": "https://trueinterview.io/jobs/barry-wehmiller-companies-inc-controls-engineer-587731f2d488",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
@@ -84041,56 +83457,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "73789400-e3b8-4d70-aeaf-6c9e980bcf20",
-      "company": "Bow Wave LLC",
-      "title": "Automation Tester - TS required to apply - Arlington VA",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bowwavellc.jobs.agile-ats.com/jobs/details/371",
-      "url": "https://trueinterview.io/jobs/bow-wave-llc-automation-tester-ts-required-to-apply-arlington-va-73789400e3b8",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "b89de543-763e-4964-b0b2-209a94b57e8f",
-      "company": "Dematic",
-      "title": "MU Controls Engineer",
-      "locations": [
-        "Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://kiongroup.wd3.myworkdayjobs.com/de-DE/KIONGroup/job/Coslada-Spain/MU-Controls-Engineer_JR-0088391-1",
-      "url": "https://trueinterview.io/jobs/dematic-mu-controls-engineer-b89de543763e",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "bc06454f-7d41-4769-b04a-d4740d607086",
       "company": "ELSYS DESIGN",
       "title": "STAGE- Framework de Vérification FPGA Industriel basé sur VUnit F/H",
@@ -84112,31 +83478,6 @@
       "source": "indeed",
       "applyUrl": "https://emploi.elsys-design.com/offers/149794/STAGE-Framework-Verification-FPGA-Industriel-base-VUnit-F-H",
       "url": "https://trueinterview.io/jobs/elsys-design-stage-framework-de-verification-fpga-industriel-base-bc06454f7d41",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "52c51774-422f-4871-a146-2cec105a5c24",
-      "company": "Firefly Aerospace",
-      "title": "Composite M&P Engineer I",
-      "locations": [
-        "Bertram, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Composite-M-P-Engineer-I_JR100183",
-      "url": "https://trueinterview.io/jobs/firefly-aerospace-composite-m-and-p-engineer-i-52c51774422f",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
@@ -84241,110 +83582,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "17798f26-23b3-4238-a979-b3c8eb8626f8",
-      "company": "Hana Technologies, Inc.",
-      "title": "Electrical Engineer",
-      "locations": [
-        "Solon, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://hanarfid.com/careers/?gnk=job&gni=8a78839ea150ae2901a17f5d9af0162d&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/hana-technologies-inc-electrical-engineer-17798f2623b3",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "cebf19e5-3573-4798-990e-0d0665ae586e",
-      "company": "knowmad mood",
-      "title": "Software Engineer | Java + JSP/Thymeleaf | Remoto",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://knowmadmood.teamtailor.com/jobs/8631450-software-engineer-java-jsp-thymeleaf-remoto",
-      "url": "https://trueinterview.io/jobs/knowmad-mood-software-engineer-java-jsp-thymeleaf-remoto-cebf19e53573",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "c767c7ea-a2e2-48c5-b3c5-9d6f1157e91a",
-      "company": "knowmad mood",
-      "title": "Software Engineer Full Stack (Java + Angular) | Híbrido",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://knowmadmood.teamtailor.com/jobs/8632434-software-engineer-full-stack-java-angular-hibrido",
-      "url": "https://trueinterview.io/jobs/knowmad-mood-software-engineer-full-stack-java-angular-hibrido-c767c7eaa2e2",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "014ed148-a81e-49fe-8250-23229d1056ce",
-      "company": "Linacast",
-      "title": "Manufacturing Engineer",
-      "locations": [
-        "Alma, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4620925/Linacast-Inc/Manufacturing-Engineer",
-      "url": "https://trueinterview.io/jobs/linacast-manufacturing-engineer-014ed148a81e",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "b468e68d-a782-44bb-8824-bf6c9949c50c",
       "company": "Lockheed Martin",
       "title": "Systems Integration/Test Engineer Associate - Entry Level",
@@ -84366,31 +83603,6 @@
       "source": "indeed",
       "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477644525?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-systems-integration-test-engineer-associate-entry-b468e68da782",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "4081d126-1f42-432e-b52b-376a8174aa50",
-      "company": "LX Hausys America, Inc.",
-      "title": "HIMACS Development Engineer (English & Korean Bilingual)",
-      "locations": [
-        "Adairsville, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2574595/LG-HAUSYS-AMERICA-INC/HIMACS-Development-Engineer-English-Korean-Bilingual",
-      "url": "https://trueinterview.io/jobs/lx-hausys-america-inc-himacs-development-engineer-english-4081d1261f42",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
@@ -84596,58 +83808,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623416/Select-Sires-Inc/Help-Desk-Technician-I",
       "url": "https://trueinterview.io/jobs/select-sires-inc-help-desk-technician-i-48d2fc547f8d",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "450a98ae-a38f-4cd8-a037-8d99e78a4ccd",
-      "company": "SOUTHLAND STEEL FABRICATORS",
-      "title": "Process Engineer",
-      "locations": [
-        "Amite, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://secure7.saashr.com/ta/6215176.careers?ShowJob=638057233",
-      "url": "https://trueinterview.io/jobs/southland-steel-fabricators-process-engineer-450a98aea38f",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "b83ef1fd-ad2e-482a-be72-d6c59a000ec1",
-      "company": "Tecdata Engineering",
-      "title": "QA Automation Engineer JavaScript/TypeScript",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://job.tecdata.es/jobs/8632589-qa-automation-engineer-javascript-typescript",
-      "url": "https://trueinterview.io/jobs/tecdata-engineering-qa-automation-engineer-javascript-typescript-b83ef1fdad2e",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
@@ -85200,33 +84360,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "37026125-cf8d-4817-b858-4cf67d6543b1",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Privacy, Amazon Privacy",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10592397/software-development-engineer-privacy-amazon-privacy?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-privacy-amazon-privacy-37026125cf8d",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "c29b891c-919c-4a50-8796-63c9fa8604e5",
       "company": "Amazon.com",
       "title": "Software Development Engineer, Sports Data Platform - Prime Video Sports",
@@ -85631,33 +84764,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "4b1650a7-8154-440e-b411-165c25e19d88",
-      "company": "Oxigent Technologies",
-      "title": "Project Engineer (WMS)",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://oxigent.io/jobs/project-engineer-wms/",
-      "url": "https://trueinterview.io/jobs/oxigent-technologies-project-engineer-wms-4b1650a78154",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "6b92afe3-619f-4235-bed0-8f81b9013a50",
       "company": "Tensordyne",
       "title": "Working Student - ML Compiler",
@@ -85948,59 +85054,6 @@
       "updatedAt": "2026-10-26T05:00:00.000Z"
     },
     {
-      "id": "b310c48f-5a47-417b-9fb2-c799409c6817",
-      "company": "Amazon Web Services",
-      "title": "Software Development Engineer, AWS Experience Analytics",
-      "locations": [
-        "Seattle, WA",
-        "East Palo Alto, CA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10596654/software-development-engineer-aws-experience-analytics?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-software-development-engineer-aws-experience-b310c48f5a47",
-      "postedAt": "2026-10-26T05:00:00.000Z",
-      "updatedAt": "2026-10-26T05:00:00.000Z"
-    },
-    {
-      "id": "54f362fd-b395-469f-81f9-8d61f3ef588a",
-      "company": "Amazon.com",
-      "title": "Embedded Software Engineer, Merlin Platform",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10600836/embedded-software-engineer-merlin-platform?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-embedded-software-engineer-merlin-platform-54f362fdb395",
-      "postedAt": "2026-10-26T05:00:00.000Z",
-      "updatedAt": "2026-10-26T05:00:00.000Z"
-    },
-    {
       "id": "b5409747-184f-4322-ac76-aed65cf17e9f",
       "company": "Amazon.com",
       "title": "IT Application Engineer I, Amazon Leo, ALM365, Amazon Leo",
@@ -86049,34 +85102,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10595195/prod-compliance-associatesr-ml-global-solutions-risk-and-compliance-gsrc?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-com-prod-compliance-associatesr-ml-global-solutions-risk-dc4347d4dc44",
-      "postedAt": "2026-10-26T05:00:00.000Z",
-      "updatedAt": "2026-10-26T05:00:00.000Z"
-    },
-    {
-      "id": "bd918928-6bc4-4bf6-af4f-be4628e69144",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Autonomous Fleet Services",
-      "locations": [
-        "North Reading, MA",
-        "Bellevue, WA"
-      ],
-      "cities": [
-        "Bellevue, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10594481/software-development-engineer-autonomous-fleet-services?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-autonomous-fleet-services-bd9189286bc4",
       "postedAt": "2026-10-26T05:00:00.000Z",
       "updatedAt": "2026-10-26T05:00:00.000Z"
     },
@@ -87163,31 +86188,6 @@
       "updatedAt": "2026-10-23T05:00:00.000Z"
     },
     {
-      "id": "c3962047-a2d2-413d-ad3d-6d5a516669b8",
-      "company": "Summit Interconnect, Inc.",
-      "title": "Process Engineer",
-      "locations": [
-        "Anaheim, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://secure7.saashr.com/ta/6217790.careers?ShowJob=638051480",
-      "url": "https://trueinterview.io/jobs/summit-interconnect-inc-process-engineer-c3962047a2d2",
-      "postedAt": "2026-10-23T05:00:00.000Z",
-      "updatedAt": "2026-10-23T05:00:00.000Z"
-    },
-    {
       "id": "12446d0c-4ec2-433e-936c-8158f3533019",
       "company": "Volvo Group",
       "title": "Stage ou Alternance : Data Analyst F/H",
@@ -88070,31 +87070,6 @@
       "updatedAt": "2026-10-22T05:00:00.000Z"
     },
     {
-      "id": "10d39368-fd86-4d8f-84da-b870f2676ac3",
-      "company": "Oxigent Technologies",
-      "title": "FW ENGINEER",
-      "locations": [
-        "Tarragona, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://oxigent.io/jobs/fw-engineer/",
-      "url": "https://trueinterview.io/jobs/oxigent-technologies-fw-engineer-10d39368fd86",
-      "postedAt": "2026-10-22T05:00:00.000Z",
-      "updatedAt": "2026-10-22T05:00:00.000Z"
-    },
-    {
       "id": "2e2d86bf-3a30-492a-8074-02d2c953575b",
       "company": "Purse",
       "title": "SRE - Site Reliability Engineer F/H",
@@ -88550,87 +87525,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10609710/software-development-engineer-amazon-fulfillment-technologies?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-amazon-fulfillment-626e73b82bb0",
-      "postedAt": "2026-10-21T05:00:00.000Z",
-      "updatedAt": "2026-10-21T05:00:00.000Z"
-    },
-    {
-      "id": "a032c833-92e2-4e64-b1e9-285d65e0f824",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, AWS Inspector",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10594466/software-development-engineer-aws-inspector?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-aws-inspector-a032c83392e2",
-      "postedAt": "2026-10-21T05:00:00.000Z",
-      "updatedAt": "2026-10-21T05:00:00.000Z"
-    },
-    {
-      "id": "fec9ebab-49d2-4f0f-a75d-070d32fa999f",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Last Mile Delivery Prdct&Tech (Level 5), CORTEX - Monitoring & Projections",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "cities": [
-        "Bellevue, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10589094/software-development-engineer-last-mile-delivery-prdcttech-level--cortex--monitoring--projections?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-last-mile-delivery-prdct-fec9ebab49d2",
-      "postedAt": "2026-10-21T05:00:00.000Z",
-      "updatedAt": "2026-10-21T05:00:00.000Z"
-    },
-    {
-      "id": "3c16c1c2-b4a8-4de0-8766-0c8e2875d3ee",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Promotions Calculations Lifecycle (PCL)",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10595008/software-development-engineer-promotions-calculations-lifecycle-pcl?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-promotions-calculations-3c16c1c2b4a8",
       "postedAt": "2026-10-21T05:00:00.000Z",
       "updatedAt": "2026-10-21T05:00:00.000Z"
     },
@@ -89171,60 +88065,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10594643/software-development-engineer-data-center-life-cycle-dclc?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-web-services-software-development-engineer-data-center-life-f5741f4a7bf5",
-      "postedAt": "2026-10-20T05:00:00.000Z",
-      "updatedAt": "2026-10-20T05:00:00.000Z"
-    },
-    {
-      "id": "a9d0c0ad-9cfd-49ee-827b-fdcfee616ea8",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Alexa Sensitive Content Intelligence (ASCI)",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "cities": [
-        "Bellevue, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10594618/software-development-engineer-alexa-sensitive-content-intelligence-asci?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-alexa-sensitive-content-a9d0c0ad9cfd",
-      "postedAt": "2026-10-20T05:00:00.000Z",
-      "updatedAt": "2026-10-20T05:00:00.000Z"
-    },
-    {
-      "id": "4dece784-1386-414f-87aa-d6dca3e57235",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Permissions CX",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10595523/software-development-engineer-permissions-cx?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-permissions-cx-4dece7841386",
       "postedAt": "2026-10-20T05:00:00.000Z",
       "updatedAt": "2026-10-20T05:00:00.000Z"
     },
@@ -90756,60 +89596,6 @@
       "url": "https://trueinterview.io/jobs/pa-consulting-2027-graduate-electronic-engineer-cambridge-798a6edc4c0f",
       "postedAt": "2026-10-15T07:37:13.000Z",
       "updatedAt": "2026-10-15T07:37:13.000Z"
-    },
-    {
-      "id": "b9dd29d9-4852-4e6b-9a9c-97cd41aa3c5d",
-      "company": "Amazon.com",
-      "title": "Software Dev Engineer - II, AWS EC2 Ultraservers",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10594590/software-dev-engineer--ii-aws-ec-ultraservers?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-dev-engineer-ii-aws-ec2-ultraservers-b9dd29d94852",
-      "postedAt": "2026-10-15T05:00:00.000Z",
-      "updatedAt": "2026-10-15T05:00:00.000Z"
-    },
-    {
-      "id": "9bd3df7c-f7bf-4282-aa9b-27d0968c232c",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Amazon Elastic VMware Service(EVS)",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10587925/software-development-engineer-amazon-elastic-vmware-serviceevs?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-amazon-elastic-vmware-9bd3df7cf7bf",
-      "postedAt": "2026-10-15T05:00:00.000Z",
-      "updatedAt": "2026-10-15T05:00:00.000Z"
     },
     {
       "id": "4e7c6c6c-35b4-4c37-a493-06e0cf4917e4",
@@ -92421,31 +91207,6 @@
       "updatedAt": "2026-10-12T05:00:00.000Z"
     },
     {
-      "id": "855dd7a4-cfdd-40ea-bfa3-2f9ce274a24b",
-      "company": "Amazon.com",
-      "title": "Hardware Support Engineer, RDPI Global Engineering Hardware Development",
-      "locations": [
-        "Westborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10589223/hardware-support-engineer-rdpi-global-engineering-hardware-development?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-hardware-support-engineer-rdpi-global-engineering-855dd7a4cfdd",
-      "postedAt": "2026-10-12T05:00:00.000Z",
-      "updatedAt": "2026-10-12T05:00:00.000Z"
-    },
-    {
       "id": "ab8501a9-40b1-434c-b4a5-ae814175f01b",
       "company": "Apple",
       "title": "Product Design Lab Engineer",
@@ -92888,31 +91649,6 @@
       "url": "https://trueinterview.io/jobs/y-12-national-security-complex-identity-and-access-management-32e233f99701",
       "postedAt": "2026-10-11T05:00:00.000Z",
       "updatedAt": "2026-10-11T05:00:00.000Z"
-    },
-    {
-      "id": "e2529c7c-5a89-4305-89f0-ac2f6cdb1b2d",
-      "company": "IMRI Technology & Engineering Solutions",
-      "title": "Network Engineer – Cisco & Zero Trust Architecture",
-      "locations": [
-        "Ashburn, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://imri.acquiretm.com/job_details_clean.aspx?ID=2464",
-      "url": "https://trueinterview.io/jobs/imri-technology-and-engineering-solutions-network-engineer-cisco-e2529c7c5a89",
-      "postedAt": "2026-10-10T05:00:00.000Z",
-      "updatedAt": "2026-10-10T05:00:00.000Z"
     }
   ]
 }
