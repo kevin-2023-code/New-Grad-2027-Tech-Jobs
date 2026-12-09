@@ -6,9 +6,109 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T12:13:46.359Z",
-  "count": 3398,
+  "listingsChangedAt": "2026-12-09T13:10:09.592Z",
+  "count": 3400,
   "listings": [
+    {
+      "id": "618841e7-5810-4525-b570-e6abe5ace0c0",
+      "company": "AgileGrid Solutions",
+      "title": "Full Stack Python Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500266823/",
+      "url": "https://trueinterview.io/jobs/agilegrid-solutions-full-stack-python-engineer-618841e75810",
+      "postedAt": "2026-12-09T12:41:00.000Z",
+      "updatedAt": "2026-12-09T12:41:00.000Z"
+    },
+    {
+      "id": "35bfe46b-0e12-4074-8005-de9de868d1b1",
+      "company": "Intuit",
+      "title": "Software Engineer 1, Distributed Tracing Platform",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=7c7a85082be930a3",
+      "url": "https://trueinterview.io/jobs/intuit-software-engineer-1-distributed-tracing-platform-35bfe46b0e12",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T12:21:00.000Z"
+    },
+    {
+      "id": "10418a52-55c1-4875-90ec-4d7a1f9380e8",
+      "company": "NyproMold Inc.",
+      "title": "CMM Programmer",
+      "locations": [
+        "Gurnee, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499349420/",
+      "url": "https://trueinterview.io/jobs/nypromold-inc-cmm-programmer-10418a5255c1",
+      "postedAt": "2026-12-09T12:21:00.000Z",
+      "updatedAt": "2026-12-09T12:21:00.000Z"
+    },
+    {
+      "id": "305e0dcc-0ffe-4ba1-bd9d-336867d996fc",
+      "company": "Ecclesiastes Inc",
+      "title": "POSITION TITLE: Software Engineer",
+      "locations": [
+        "Newark, DE"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497976033/",
+      "url": "https://trueinterview.io/jobs/ecclesiastes-inc-position-title-software-engineer-305e0dcc0ffe",
+      "postedAt": "2026-12-09T12:11:00.000Z",
+      "updatedAt": "2026-12-09T12:11:00.000Z"
+    },
     {
       "id": "893d2469-2eb6-45a4-a4fd-302a7196314e",
       "company": "Unissant",
@@ -33,31 +133,6 @@
       "url": "https://trueinterview.io/jobs/unissant-full-stack-software-developer-backend-focused-893d24692eb6",
       "postedAt": "2026-12-09T11:19:00.000Z",
       "updatedAt": "2026-12-09T11:19:00.000Z"
-    },
-    {
-      "id": "16d76a93-ae17-439c-ba2b-6ef4bf182790",
-      "company": "Fusion Global Solutions",
-      "title": "Business Analyst / Product Owner",
-      "locations": [
-        "Rutherford, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497928935/",
-      "url": "https://trueinterview.io/jobs/fusion-global-solutions-business-analyst-product-owner-16d76a93ae17",
-      "postedAt": "2026-12-09T09:46:00.000Z",
-      "updatedAt": "2026-12-09T09:46:00.000Z"
     },
     {
       "id": "ee73c125-3413-4d3c-ab11-0d97c1d6ea60",
@@ -142,9 +217,13 @@
       "company": "Snowflake",
       "title": "Analytics Engineer",
       "locations": [
-        "Dublin, CA"
+        "Dublin, CA",
+        "Menlo Park, CA",
+        "Remote"
       ],
-      "cities": [],
+      "cities": [
+        "Menlo Park, CA"
+      ],
       "countries": [
         "United States"
       ],
@@ -157,7 +236,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500236328/",
+      "applyUrl": "https://careers.snowflake.com/us/en/job/SNCOUS36D4A57105CC4B6E99858F01AA3A708BEXTERNALENUS4869759FE75D408BB747A81FD48BD898",
       "url": "https://trueinterview.io/jobs/snowflake-analytics-engineer-2b96b27e292d",
       "postedAt": "2026-12-09T06:20:00.000Z",
       "updatedAt": "2026-12-09T06:20:00.000Z"
@@ -190,6 +269,33 @@
       "updatedAt": "2026-12-09T06:11:00.000Z"
     },
     {
+      "id": "9d0e985f-c37e-4660-8818-a3fde28114a0",
+      "company": "AMD",
+      "title": "Silicon Photonics Validation and Characterization Test Engineer",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.amd.com/jobs/108633/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/amd-silicon-photonics-validation-and-characterization-test-engineer-9d0e985fc37e",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T06:00:00.000Z"
+    },
+    {
       "id": "c9a210b8-a4d0-41fb-aeb4-d464710a3069",
       "company": "EMCOR",
       "title": "Mechanical Engineer I",
@@ -211,31 +317,6 @@
       "source": "indeed",
       "applyUrl": "https://careers-emcorgroup.icims.com/jobs/58877/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/emcor-mechanical-engineer-i-c9a210b8a4d0",
-      "postedAt": "2026-12-09T06:00:00.000Z",
-      "updatedAt": "2026-12-09T06:00:00.000Z"
-    },
-    {
-      "id": "35bfe46b-0e12-4074-8005-de9de868d1b1",
-      "company": "Intuit",
-      "title": "Software Engineer 1, Distributed Tracing Platform",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=7c7a85082be930a3",
-      "url": "https://trueinterview.io/jobs/intuit-software-engineer-1-distributed-tracing-platform-35bfe46b0e12",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -711,6 +792,32 @@
       "updatedAt": "2026-12-08T20:49:43.000Z"
     },
     {
+      "id": "95399aca-3393-4432-bec7-9a9740c96f9a",
+      "company": "AECOM",
+      "title": "Roadway Design Engineer I",
+      "locations": [
+        "Tampa, FL",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000166063648-roadway-design-engineer-i",
+      "url": "https://trueinterview.io/jobs/aecom-roadway-design-engineer-i-95399aca3393",
+      "postedAt": "2026-12-08T20:37:57.000Z",
+      "updatedAt": "2026-12-08T20:37:57.000Z"
+    },
+    {
       "id": "16ad67e9-ef72-4603-be72-fdb06860e08e",
       "company": "Sira Consulting, an Inc 5000 company",
       "title": "Infrastructure Automation Engineer",
@@ -784,6 +891,31 @@
       "url": "https://trueinterview.io/jobs/netrolynx-ai-backend-software-engineer-74992498cb6f",
       "postedAt": "2026-12-08T19:20:00.000Z",
       "updatedAt": "2026-12-08T19:20:00.000Z"
+    },
+    {
+      "id": "75ddae09-f1d4-4578-a557-e932ae373bb3",
+      "company": "Air Distribution Technologies, Inc",
+      "title": "Product Engineer I",
+      "locations": [
+        "Plano, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://airdistribution.rec.pro.ukg.net/AIR1501ADTI/JobBoard/e0c92f4e-2f94-474d-95c7-2d0f178ae3e6/OpportunityDetail?opportunityId=db6d5718-230a-4b68-8b64-14e90f272365&postingId=4d175cd1-b5bd-492a-90fe-2a9ea711a13b",
+      "url": "https://trueinterview.io/jobs/air-distribution-technologies-inc-product-engineer-i-75ddae09f1d4",
+      "postedAt": "2026-12-08T19:11:08.000Z",
+      "updatedAt": "2026-12-08T19:11:08.000Z"
     },
     {
       "id": "101261da-e471-46a2-afff-1a1a35887b7e",
@@ -934,6 +1066,32 @@
       "url": "https://trueinterview.io/jobs/horace-mann-software-engineer-i-bdfd30e3c595",
       "postedAt": "2026-12-08T17:07:00.000Z",
       "updatedAt": "2026-12-08T17:07:00.000Z"
+    },
+    {
+      "id": "1d48e64f-8c5d-434b-8ce0-d298290286fc",
+      "company": "PSI",
+      "title": "Manufacturing Engineer - Entry Level",
+      "locations": [
+        "Columbus, OH",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.workable.com/j/22DFD20D00",
+      "url": "https://trueinterview.io/jobs/psi-manufacturing-engineer-entry-level-1d48e64f8c5d",
+      "postedAt": "2026-12-08T17:06:16.000Z",
+      "updatedAt": "2026-12-08T17:06:16.000Z"
     },
     {
       "id": "392da2a7-ea2f-4179-b7eb-a084505a9db1",
@@ -1340,6 +1498,56 @@
       "updatedAt": "2026-12-08T06:20:00.000Z"
     },
     {
+      "id": "0c504fa9-1d6b-4c5a-bed9-92505cf67f53",
+      "company": "Airbus",
+      "title": "Retrofit Solutions Engineer I",
+      "locations": [
+        "Mobile, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Mobile-Area-AL/Retrofit-Solutions-Engineer-I_JR10464213",
+      "url": "https://trueinterview.io/jobs/airbus-retrofit-solutions-engineer-i-0c504fa91d6b",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "cd411a7e-2d63-4c33-a382-539ffefc76d8",
+      "company": "BAE Systems USA",
+      "title": "Engineer I - Software Quality Assurance",
+      "locations": [
+        "Broomfield, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.baesystems.com/global/en/job/133796BR",
+      "url": "https://trueinterview.io/jobs/bae-systems-usa-engineer-i-software-quality-assurance-cd411a7e2d63",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
       "id": "eb97cc93-dd28-4adc-8d9f-1c3179cc0b30",
       "company": "Booz Allen Hamilton",
       "title": "University, Systems Engineer",
@@ -1438,6 +1646,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41",
       "url": "https://trueinterview.io/jobs/ion-group-software-developer-2027-leadership-development-program-51629b4d92f6",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "24e709df-8111-40fd-a2f3-984117b7ea4b",
+      "company": "Leidos",
+      "title": "Entry Level Avionics Engineer - Hypersonics",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.leidos.com/jobs/18555986-entry-level-avionics-engineer-hypersonics?tm_job=R-00196783&tm_event=view&tm_company=2502",
+      "url": "https://trueinterview.io/jobs/leidos-entry-level-avionics-engineer-hypersonics-24e709df8111",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -2878,6 +3111,33 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717179/Amber-Integrated-Services-USA-Corp/Assistant-Engineer",
       "url": "https://trueinterview.io/jobs/amber-integrated-services-usa-assistant-engineer-7562f9066a34",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "df9d2a81-9112-4547-9b9c-1f4616eed68f",
+      "company": "Apple",
+      "title": "Camera and Photos - QA Engineer",
+      "locations": [
+        "Cupertino, CA"
+      ],
+      "cities": [
+        "Cupertino, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200698347-0836?board_id=JB001",
+      "url": "https://trueinterview.io/jobs/apple-camera-and-photos-qa-engineer-df9d2a819112",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
@@ -75485,31 +75745,6 @@
       "updatedAt": "2026-11-02T16:23:00.000Z"
     },
     {
-      "id": "3b5e0370-aa4c-42db-9c50-30c40023f15b",
-      "company": "Brooksource",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "Columbus, Ohio Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465777495/",
-      "url": "https://trueinterview.io/jobs/brooksource-junior-software-engineer-3b5e0370aa4c",
-      "postedAt": "2026-11-02T15:30:00.000Z",
-      "updatedAt": "2026-11-02T15:30:00.000Z"
-    },
-    {
       "id": "d64cc9a2-307d-438a-913b-56f6525c391d",
       "company": "Centraprise",
       "title": "LLM Engineer",
@@ -75559,110 +75794,6 @@
       "url": "https://trueinterview.io/jobs/bosch-graduate-ai-and-automation-engineer-8946380e4a49",
       "postedAt": "2026-11-02T15:23:51.000Z",
       "updatedAt": "2026-11-02T15:23:51.000Z"
-    },
-    {
-      "id": "47d35578-676c-439f-b605-1ddf53c47a1f",
-      "company": "Hearst",
-      "title": "Enterprise AI and Productivity Engineer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485737350/",
-      "url": "https://trueinterview.io/jobs/hearst-enterprise-ai-and-productivity-engineer-47d35578676c",
-      "postedAt": "2026-11-02T15:21:00.000Z",
-      "updatedAt": "2026-11-02T15:21:00.000Z"
-    },
-    {
-      "id": "59177e81-3e79-475f-a8a9-40aa0e2971c2",
-      "company": "Hearst",
-      "title": "Product Data Analyst - Digital Analytics",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485734403/",
-      "url": "https://trueinterview.io/jobs/hearst-product-data-analyst-digital-analytics-59177e813e79",
-      "postedAt": "2026-11-02T15:21:00.000Z",
-      "updatedAt": "2026-11-02T15:21:00.000Z"
-    },
-    {
-      "id": "d2ef1467-8577-46e4-a347-e90f2f6cbd88",
-      "company": "Hearst",
-      "title": "ServiceNow Developer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485743212/",
-      "url": "https://trueinterview.io/jobs/hearst-servicenow-developer-d2ef14678577",
-      "postedAt": "2026-11-02T15:20:00.000Z",
-      "updatedAt": "2026-11-02T15:20:00.000Z"
-    },
-    {
-      "id": "37405567-7f35-4a2e-a745-7cbb93dab812",
-      "company": "Centraprise",
-      "title": "DevOps Engineer",
-      "locations": [
-        "Columbus, Ohio Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485741209/",
-      "url": "https://trueinterview.io/jobs/centraprise-devops-engineer-374055677f35",
-      "postedAt": "2026-11-02T15:17:00.000Z",
-      "updatedAt": "2026-11-02T15:17:00.000Z"
     },
     {
       "id": "7a73f3ab-7b95-4c13-b65c-74f816610e04",
@@ -75717,32 +75848,6 @@
       "url": "https://trueinterview.io/jobs/trace3-devops-49df642de83f",
       "postedAt": "2026-11-02T15:06:00.000Z",
       "updatedAt": "2026-11-02T15:06:00.000Z"
-    },
-    {
-      "id": "69f6f425-397a-4dff-92fc-350c312a38a2",
-      "company": "Ericsson",
-      "title": "Graduate AI/ML and Data Engineer (m/f/d)",
-      "locations": [
-        "Aachen, North Rhine-Westphalia, Germany",
-        "Deutschland"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.ericsson.com/careers/job/563121777546816?domain=ericsson.com",
-      "url": "https://trueinterview.io/jobs/ericsson-graduate-ai-ml-and-data-engineer-m-f-d-69f6f425397a",
-      "postedAt": "2026-11-02T15:01:00.000Z",
-      "updatedAt": "2026-11-02T15:01:00.000Z"
     },
     {
       "id": "04950a96-a0ac-490e-b944-6b7b7371436f",
@@ -77227,33 +77332,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "62323476-d2db-4e6f-851f-e5fdf025fab1",
-      "company": "OSTTRA",
-      "title": "Data Analyst (Early Careers)",
-      "locations": [
-        "Stockholm, Sweden"
-      ],
-      "cities": [
-        "Stockholm"
-      ],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/osttrahcm/CANDIDATEPORTAL/jobs/1292",
-      "url": "https://trueinterview.io/jobs/osttra-data-analyst-early-careers-62323476d2db",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "f885fa28-c110-42e9-bbcc-5e5f94f43159",
       "company": "Pratt & Whitney",
       "title": "Thermo-Fluids Engineer I (Onsite)",
@@ -77325,31 +77403,6 @@
       "source": "indeed",
       "applyUrl": "https://quartus.recruiterbox.com/jobs/fk0z2b7?fjb_hash=ezLpq610",
       "url": "https://trueinterview.io/jobs/quartus-engineering-optical-engineer-early-career-069qe-7b08b201ba44",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "829ea022-9484-4a45-9eeb-97f7cc8bf895",
-      "company": "Quest Global",
-      "title": "FileMaker Engineer",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124237EXTERNALENGLOBAL/FileMaker-Engineer",
-      "url": "https://trueinterview.io/jobs/quest-global-filemaker-engineer-829ea0229484",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
