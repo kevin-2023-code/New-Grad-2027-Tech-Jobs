@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T02:11:36.740Z",
-  "count": 3657,
+  "listingsChangedAt": "2026-12-09T03:12:18.245Z",
+  "count": 3648,
   "listings": [
+    {
+      "id": "43cbacf4-20db-4565-a429-814c02e88dd2",
+      "company": "Arm",
+      "title": "Graduate Software Applications Engineer",
+      "locations": [
+        "Taipei, Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499087054/",
+      "url": "https://trueinterview.io/jobs/arm-graduate-software-applications-engineer-43cbacf420db",
+      "postedAt": "2026-12-09T01:18:00.000Z",
+      "updatedAt": "2026-12-09T01:18:00.000Z"
+    },
     {
       "id": "868f4a27-b93c-490d-b0b7-4075b9502faf",
       "company": "Lenovo",
@@ -43,7 +68,8 @@
       "locations": [
         "Durham, NC",
         "Richardson, TX",
-        "San Jose, CA"
+        "San Jose, CA",
+        "Research Triangle Park, NC"
       ],
       "cities": [
         "San Jose, CA"
@@ -60,7 +86,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499065429/",
+      "applyUrl": "https://careers.cisco.com/global/en/job/2029616",
       "url": "https://trueinterview.io/jobs/cisco-software-quality-assurance-engineer-i-full-time-united-states-c03f5a6a76da",
       "postedAt": "2026-12-08T23:37:00.000Z",
       "updatedAt": "2026-12-09T00:22:00.000Z"
@@ -85,7 +111,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500080806/",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a6717ebc-f6a8-4a51-856b-f7ebd573645e&ccId=19000101_000001&jobId=648130&lang=en_US",
       "url": "https://trueinterview.io/jobs/fisica-inc-associate-software-engineering-86211f7643c7",
       "postedAt": "2026-12-09T00:15:00.000Z",
       "updatedAt": "2026-12-09T00:15:00.000Z"
@@ -115,7 +141,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499068329/",
+      "applyUrl": "https://careers.cisco.com/global/en/job/2024526",
       "url": "https://trueinterview.io/jobs/cisco-software-engineer-data-and-ai-i-full-time-united-states-68a2d2b249ea",
       "postedAt": "2026-12-08T23:41:00.000Z",
       "updatedAt": "2026-12-09T00:13:00.000Z"
@@ -293,7 +319,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500074693/",
+      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668",
       "url": "https://trueinterview.io/jobs/motorola-solutions-entry-level-software-engineer-f2f72143ebf8",
       "postedAt": "2026-12-08T22:40:00.000Z",
       "updatedAt": "2026-12-08T22:40:00.000Z"
@@ -418,7 +444,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499023788/",
+      "applyUrl": "https://www.careers.peraton.com/jobs/software-engineering-associate-herndon-va-herndon-virginia-182597-jobs--information-technology--",
       "url": "https://trueinterview.io/jobs/peraton-software-engineering-associate-herndon-va-5cc418547931",
       "postedAt": "2026-12-08T19:29:00.000Z",
       "updatedAt": "2026-12-08T19:29:00.000Z"
@@ -1055,31 +1081,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.pageuppeople.com/434/caw/en/job/1006685/2027-graduate-mechanical-engineer",
       "url": "https://trueinterview.io/jobs/cpb-contractors-2027-graduate-mechanical-engineer-bdc5f008615c",
-      "postedAt": "2026-12-08T06:00:00.000Z",
-      "updatedAt": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "id": "4368053c-def5-46b7-bc0b-4312bb290281",
-      "company": "Creative Modular Construction",
-      "title": "Entry-Level Helpdesk Technician",
-      "locations": [
-        "Springfield, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=14291&lang=en_US",
-      "url": "https://trueinterview.io/jobs/creative-modular-construction-entry-level-helpdesk-technician-4368053cdef5",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -8795,31 +8796,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-associate-software-developer-01198969e5a3",
       "postedAt": "2026-12-02T16:02:00.000Z",
       "updatedAt": "2026-12-02T16:02:00.000Z"
-    },
-    {
-      "id": "74838c12-6be3-4ec9-8c2f-e4e8100d4a82",
-      "company": "Analog Devices",
-      "title": "Associate Engineer, Test Engineering - Product Development",
-      "locations": [
-        "Cavite, Calabarzon, Philippines"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462543177/",
-      "url": "https://trueinterview.io/jobs/analog-devices-associate-engineer-test-engineering-product-74838c126be3",
-      "postedAt": "2026-12-02T15:54:00.000Z",
-      "updatedAt": "2026-12-02T15:54:00.000Z"
     },
     {
       "id": "a72778bc-6fbc-428c-bc35-d7701beb92c9",
@@ -79992,33 +79968,6 @@
       "updatedAt": "2026-10-31T10:15:00.000Z"
     },
     {
-      "id": "d42b5fa5-229a-4b37-9757-100f2bca1391",
-      "company": "JPMorganChase",
-      "title": "2027 Data & AI Program - Full Time - Analyst - United States",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458042829/",
-      "url": "https://trueinterview.io/jobs/jpmorganchase-2027-data-and-ai-program-full-time-analyst-united-d42b5fa5229a",
-      "postedAt": "2026-10-31T10:03:00.000Z",
-      "updatedAt": "2026-10-31T10:03:00.000Z"
-    },
-    {
       "id": "6993d938-445b-4c42-9eae-3cc45219e4cc",
       "company": "Susquehanna International Group",
       "title": "Quantitative Trader - Graduate: 2027",
@@ -80049,57 +79998,6 @@
       "updatedAt": "2026-10-31T09:31:00.000Z"
     },
     {
-      "id": "372a12c8-6f1b-47cf-840a-6589152a7afb",
-      "company": "Stryker",
-      "title": "Software Engineering, R&D Engineering Development Program",
-      "locations": [
-        "Fort Lauderdale, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476888706/",
-      "url": "https://trueinterview.io/jobs/stryker-software-engineering-r-and-d-engineering-development-372a12c86f1b",
-      "postedAt": "2026-10-31T09:24:00.000Z",
-      "updatedAt": "2026-10-31T09:24:00.000Z"
-    },
-    {
-      "id": "6b2f4e77-5a8c-4dbe-9713-07377df91d15",
-      "company": "Arm",
-      "title": "Graduate Software Engineer – System Test Graphics",
-      "locations": [
-        "Lund, Skåne County, Sweden"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada",
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484899338/",
-      "url": "https://trueinterview.io/jobs/arm-graduate-software-engineer-system-test-graphics-6b2f4e775a8c",
-      "postedAt": "2026-10-31T08:53:00.000Z",
-      "updatedAt": "2026-10-31T08:53:00.000Z"
-    },
-    {
       "id": "ddc01d73-fe2f-466f-b678-365fe4578186",
       "company": "National Laboratory of the Rockies",
       "title": "Postdoctoral Researcher – Vision Machine Learning",
@@ -80123,31 +80021,6 @@
       "url": "https://trueinterview.io/jobs/national-laboratory-of-the-rockies-postdoctoral-researcher-vision-ddc01d73fe2f",
       "postedAt": "2026-10-31T08:32:00.000Z",
       "updatedAt": "2026-10-31T08:32:00.000Z"
-    },
-    {
-      "id": "84da420b-dce8-4a2a-a96f-25d048c1c951",
-      "company": "Dell Technologies",
-      "title": "Graphic Designer - Experience Design Group",
-      "locations": [
-        "Round Rock, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485127896/",
-      "url": "https://trueinterview.io/jobs/dell-technologies-graphic-designer-experience-design-group-84da420bdce8",
-      "postedAt": "2026-10-31T08:31:00.000Z",
-      "updatedAt": "2026-10-31T08:31:00.000Z"
     },
     {
       "id": "975498b0-db68-4d57-8ad3-e6760f9fa222",
@@ -80379,31 +80252,6 @@
       "url": "https://trueinterview.io/jobs/wilmar-distribution-pte-ltd-solutions-engineer-ai-and-automation-dee1ef49948d",
       "postedAt": "2026-10-31T05:00:00.000Z",
       "updatedAt": "2026-10-31T05:00:00.000Z"
-    },
-    {
-      "id": "6486be62-e70c-42e6-b574-ce85eb534aba",
-      "company": "Core Home",
-      "title": "Junior Product Development Manager- Kitchen Electrics",
-      "locations": [
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484897899/",
-      "url": "https://trueinterview.io/jobs/core-home-junior-product-development-manager-kitchen-electrics-6486be62e70c",
-      "postedAt": "2026-10-31T03:22:00.000Z",
-      "updatedAt": "2026-10-31T03:22:00.000Z"
     },
     {
       "id": "413e1968-d87a-428b-9287-4a3cd84ef8a1",
@@ -80707,31 +80555,6 @@
       "url": "https://trueinterview.io/jobs/waggoner-engineering-civil-analyst-i-4a8061ac5f86",
       "postedAt": "2026-10-30T17:44:12.000Z",
       "updatedAt": "2026-10-30T17:44:12.000Z"
-    },
-    {
-      "id": "63789392-5489-45c9-9cc2-94403e433377",
-      "company": "MediaTek",
-      "title": "Engineering Data Analysis Engineer",
-      "locations": [
-        "Hsinchu, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4424345610/",
-      "url": "https://trueinterview.io/jobs/mediatek-engineering-data-analysis-engineer-637893925489",
-      "postedAt": "2026-10-30T16:20:00.000Z",
-      "updatedAt": "2026-10-30T16:20:00.000Z"
     },
     {
       "id": "75234c43-1fc1-4f21-a434-cec19a68cb6a",
@@ -81298,33 +81121,6 @@
       "source": "indeed",
       "applyUrl": "https://www.mchire.com/co/McDonalds1278/Job?job_id=PDX_MC_9A311EBE-76BE-45FD-AC56-037C81F846DF_105753&posting_type=1",
       "url": "https://trueinterview.io/jobs/mcdonald-s-franchise-it-support-technician-dbd2bf48ed76",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "aa6509ad-b2dc-48db-acaf-2cde3db4c80b",
-      "company": "Mitel",
-      "title": "Junior Full Stack Web Developer",
-      "locations": [
-        "Ottawa, Canada"
-      ],
-      "cities": [
-        "Ottawa, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://mitel.wd3.myworkdayjobs.com/en-US/mitelcareers/job/Ottawa/Junior-Full-Stack-Web-Developer_R013211",
-      "url": "https://trueinterview.io/jobs/mitel-junior-full-stack-web-developer-aa6509adb2dc",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -84679,33 +84475,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10597835/software-development-engineer-kinesis-data-streams?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-kinesis-data-streams-528934a30bcd",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "cca7b9bb-77c2-4552-8efc-795a25f5d8c1",
-      "company": "American Express",
-      "title": "Campus Graduate Full-Time Engineer - 2027 AI Engineering, Enterprise Technology Services- Toronto, Ontario, CN",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.americanexpress.com/en/sites/CX_1/jobs/preview/26015465/?intlink=us-amex-career-en-us-search",
-      "url": "https://trueinterview.io/jobs/american-express-campus-graduate-full-time-engineer-2027-ai-cca7b9bb77c2",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
