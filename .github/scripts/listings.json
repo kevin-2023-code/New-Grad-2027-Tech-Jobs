@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T15:10:05.546Z",
-  "count": 3344,
+  "listingsChangedAt": "2026-12-09T16:10:40.497Z",
+  "count": 3321,
   "listings": [
-    {
-      "id": "1d615642-0138-4a2a-98fe-a333cc95d094",
-      "company": "Crewlia",
-      "title": "Post-Training Research Engineer (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500286957/",
-      "url": "https://trueinterview.io/jobs/crewlia-post-training-research-engineer-remote-1d6156420138",
-      "postedAt": "2026-12-09T14:55:54.000Z",
-      "updatedAt": "2026-12-09T14:55:54.000Z"
-    },
     {
       "id": "d3b4fddc-0fd2-45bf-8294-a8490918a077",
       "company": "Selva Infosys LLC",
@@ -13957,33 +13932,6 @@
       "url": "https://trueinterview.io/jobs/laing-o-rourke-2027-ai-engineering-graduate-d485c97dde6a",
       "postedAt": "2026-11-30T13:39:38.000Z",
       "updatedAt": "2026-11-30T13:39:38.000Z"
-    },
-    {
-      "id": "874584f7-66bf-4322-8378-045e4bc1e8ff",
-      "company": "BeaconFire Inc.",
-      "title": "Fulltime Java Software Engineer",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494533544/",
-      "url": "https://trueinterview.io/jobs/beaconfire-inc-fulltime-java-software-engineer-874584f766bf",
-      "postedAt": "2026-11-30T12:26:00.000Z",
-      "updatedAt": "2026-11-30T12:26:00.000Z"
     },
     {
       "id": "ef94d1ea-342e-44ff-9ecf-82799584fb1f",
@@ -34353,33 +34301,6 @@
       "url": "https://trueinterview.io/jobs/stryker-software-developer-in-test-e1787411c786",
       "postedAt": "2026-11-18T17:27:28.000Z",
       "updatedAt": "2026-11-18T17:27:28.000Z"
-    },
-    {
-      "id": "23840c03-8451-4476-9c08-26df302faeb5",
-      "company": "C3 AI",
-      "title": "Platform Full-Stack Engineer, New Grad 2027",
-      "locations": [
-        "Redwood City, CA"
-      ],
-      "cities": [
-        "Redwood City, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465226718/",
-      "url": "https://trueinterview.io/jobs/c3-ai-platform-full-stack-engineer-new-grad-2027-23840c038451",
-      "postedAt": "2026-11-18T17:27:00.000Z",
-      "updatedAt": "2026-11-18T17:27:00.000Z"
     },
     {
       "id": "8a699b16-4d30-4d09-9b0f-ed844f3e35e1",
@@ -73921,85 +73842,6 @@
       "updatedAt": "2026-11-03T00:56:00.000Z"
     },
     {
-      "id": "0af8ed14-90ee-4b32-a01e-cb7ad62b989a",
-      "company": "ASML",
-      "title": "Optical Fabrication Technician CWW - Backend Nights(6:00PM-6:00AM)",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486493317/",
-      "url": "https://trueinterview.io/jobs/asml-optical-fabrication-technician-cww-backend-nights-6-00pm-6-0af8ed1490ee",
-      "postedAt": "2026-11-03T00:41:00.000Z",
-      "updatedAt": "2026-11-03T00:41:00.000Z"
-    },
-    {
-      "id": "36d3390c-0c7e-49dd-be67-800c3e5db5a3",
-      "company": "Nexora Group Tech",
-      "title": "Cybersecurity Analyst F-1 OPT / STEM OPT",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483997692/",
-      "url": "https://trueinterview.io/jobs/nexora-group-tech-cybersecurity-analyst-f-1-opt-stem-opt-36d3390c0c7e",
-      "postedAt": "2026-11-03T00:38:00.000Z",
-      "updatedAt": "2026-11-03T00:38:00.000Z"
-    },
-    {
-      "id": "2c34b59b-8183-49a1-aec8-e2e545b27e5e",
-      "company": "RosaicLabs Inc",
-      "title": "CPU RTL Microarchitecture/Design Engineer - Full Time",
-      "locations": [
-        "Santa Clara, CA",
-        "Austin, TX"
-      ],
-      "cities": [
-        "Santa Clara, CA",
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486480704/",
-      "url": "https://trueinterview.io/jobs/rosaiclabs-inc-cpu-rtl-microarchitecture-design-engineer-full-time-2c34b59b8183",
-      "postedAt": "2026-11-03T00:29:00.000Z",
-      "updatedAt": "2026-11-03T00:29:00.000Z"
-    },
-    {
       "id": "201a79ef-bc1b-4d13-9562-949e28885e6b",
       "company": "Verkada",
       "title": "Backend Software Engineer - University Graduate 2027",
@@ -74027,31 +73869,6 @@
       "url": "https://trueinterview.io/jobs/verkada-backend-software-engineer-university-graduate-2027-201a79efbc1b",
       "postedAt": "2026-11-02T18:47:29.000Z",
       "updatedAt": "2026-11-03T00:27:00.000Z"
-    },
-    {
-      "id": "9eca9398-84a8-4b34-a075-b8bf5e8497e3",
-      "company": "Databricks",
-      "title": "Software Engineer - New Grad (2027 Start) - Belgrade",
-      "locations": [
-        "Belgrade, Serbia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484394706/",
-      "url": "https://trueinterview.io/jobs/databricks-software-engineer-new-grad-2027-start-belgrade-9eca939884a8",
-      "postedAt": "2026-11-03T00:25:00.000Z",
-      "updatedAt": "2026-11-03T00:25:00.000Z"
     },
     {
       "id": "29efd562-f17f-41eb-9b7b-b3582c547e8c",
@@ -74084,31 +73901,6 @@
       "source": "linkedin",
       "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008",
       "url": "https://trueinterview.io/jobs/anthropic-fellows-program-ml-systems-and-reinforcement-learning-29efd562f17f",
-      "postedAt": "2026-11-03T00:09:00.000Z",
-      "updatedAt": "2026-11-03T00:09:00.000Z"
-    },
-    {
-      "id": "12208e6c-03e2-478c-a322-c2ce564b8fe5",
-      "company": "Virtue America",
-      "title": "Data Scientist",
-      "locations": [
-        "New Jersey, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486463266/",
-      "url": "https://trueinterview.io/jobs/virtue-america-data-scientist-12208e6c03e2",
       "postedAt": "2026-11-03T00:09:00.000Z",
       "updatedAt": "2026-11-03T00:09:00.000Z"
     },
@@ -74166,83 +73958,6 @@
       "updatedAt": "2026-11-03T00:00:00.000Z"
     },
     {
-      "id": "cb8801a2-3978-405c-8bde-adc8173567d6",
-      "company": "AMD",
-      "title": "Silicon Design Engineer - Core Debug",
-      "locations": [
-        "Iaşi, Iaşi, Romania"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4452850496/",
-      "url": "https://trueinterview.io/jobs/amd-silicon-design-engineer-core-debug-cb8801a23978",
-      "postedAt": "2026-11-02T23:54:00.000Z",
-      "updatedAt": "2026-11-02T23:54:00.000Z"
-    },
-    {
-      "id": "d12995ae-c413-402a-9f37-ab557dddb779",
-      "company": "Apple",
-      "title": "Silicon Photonics Process Integration Engineer",
-      "locations": [
-        "Cupertino, California, United States"
-      ],
-      "cities": [
-        "Cupertino, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200693031",
-      "url": "https://trueinterview.io/jobs/apple-silicon-photonics-process-integration-engineer-d12995aec413",
-      "postedAt": "2026-11-02T23:31:47.000Z",
-      "updatedAt": "2026-11-02T23:31:47.000Z"
-    },
-    {
-      "id": "32aefb35-279b-4d7e-ac6d-d5c49dc5eb1d",
-      "company": "Aurora",
-      "title": "Developer Support Engineer I",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486477090/",
-      "url": "https://trueinterview.io/jobs/aurora-developer-support-engineer-i-32aefb35279b",
-      "postedAt": "2026-11-02T23:29:00.000Z",
-      "updatedAt": "2026-11-02T23:29:00.000Z"
-    },
-    {
       "id": "fcadb76d-3867-4202-a808-6097bad9d37e",
       "company": "Tools for Humanity",
       "title": "TFH Engineering Fellowship",
@@ -74294,31 +74009,6 @@
       "url": "https://trueinterview.io/jobs/teleflora-eflorist-technician-564ee9310e1e",
       "postedAt": "2026-11-02T22:29:35.000Z",
       "updatedAt": "2026-11-02T22:29:35.000Z"
-    },
-    {
-      "id": "07a9a557-5ca3-4a5a-ad2b-3e870bba68a7",
-      "company": "Stripe",
-      "title": "Data Engineer",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484385998/",
-      "url": "https://trueinterview.io/jobs/stripe-data-engineer-07a9a5575ca3",
-      "postedAt": "2026-11-02T22:20:00.000Z",
-      "updatedAt": "2026-11-02T22:20:00.000Z"
     },
     {
       "id": "8ec72c2b-4bef-41ac-b493-5e6f056c0278",
@@ -74395,31 +74085,6 @@
       "url": "https://trueinterview.io/jobs/aecom-water-process-engineering-graduate-49a5c32a0be2",
       "postedAt": "2026-11-02T19:38:22.000Z",
       "updatedAt": "2026-11-02T19:38:22.000Z"
-    },
-    {
-      "id": "db324776-4498-4f74-bcfd-729e8f88e7c4",
-      "company": "Toshiba America Business Solutions, Inc.",
-      "title": "Associate Software Engineer I - Hybrid in Lake Forest, CA",
-      "locations": [
-        "Lake Forest, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/TOS1002TABS/JobBoard/4e00f0f0-e066-43c0-9b38-8d30cafa7582/OpportunityDetail?opportunityId=bd48620b-3e48-4344-a219-23a3f9eee0bc&postingId=0c099bfd-778c-4bd4-adc7-4e74d4157cfb",
-      "url": "https://trueinterview.io/jobs/toshiba-america-business-solutions-inc-associate-software-engineer-db3247764498",
-      "postedAt": "2026-11-02T19:23:59.000Z",
-      "updatedAt": "2026-11-02T19:23:59.000Z"
     },
     {
       "id": "9bc60b2e-0cd2-4832-a3b4-706f1aeb0ae7",
@@ -74576,34 +74241,6 @@
       "url": "https://trueinterview.io/jobs/bosch-graduate-ai-and-automation-engineer-8946380e4a49",
       "postedAt": "2026-11-02T15:23:51.000Z",
       "updatedAt": "2026-11-02T15:23:51.000Z"
-    },
-    {
-      "id": "7a73f3ab-7b95-4c13-b65c-74f816610e04",
-      "company": "Jensen Hughes",
-      "title": "Associate Fire Protection Engineer - DOE",
-      "locations": [
-        "Allen, TX",
-        "Denver, Colorado, United States"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://job-boards.greenhouse.io/jensenhughes/jobs/5465862008",
-      "url": "https://trueinterview.io/jobs/jensen-hughes-associate-fire-protection-engineer-doe-7a73f3ab7b95",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T15:15:17.000Z"
     },
     {
       "id": "49df642d-e83f-4a98-9b7c-57287020dcff",
@@ -75509,31 +75146,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "52dbe9cd-9ca8-467c-aa43-817451099310",
-      "company": "HCSS",
-      "title": "Software Developer I",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.gem.com/heavy-construction-systems-specialists-llc/am9icG9zdDqao-MBoCNPnH2jR7uNNFpL",
-      "url": "https://trueinterview.io/jobs/hcss-software-developer-i-52dbe9cd9ca8",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "a189b889-81c2-4de6-8570-aa0779e6c083",
       "company": "HDR",
       "title": "Control Systems Coordinator/EIT",
@@ -76162,39 +75774,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "0e0aaa6c-2284-455b-948e-8b1ec831c1fd",
-      "company": "SOLV Energy",
-      "title": "Construction Engineer I",
-      "locations": [
-        "Phoenix, AZ",
-        "Remote",
-        "Denver, CO",
-        "Hartford, CT",
-        "Atlanta, GA",
-        "Tallahassee, FL"
-      ],
-      "cities": [
-        "Denver, CO",
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://solvenergy.wd1.myworkdayjobs.com/SOLV_External_Career/job/Remote---CA/Construction-Engineer-I_J13235",
-      "url": "https://trueinterview.io/jobs/solv-energy-construction-engineer-i-0e0aaa6c2284",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "fbf7eadd-0203-4504-b191-b6af5b14a50a",
       "company": "Spirit AeroSystems",
       "title": "Entry-level Structural Analysis Engineer",
@@ -76496,31 +76075,6 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
-      "id": "05ecb5ee-f7bf-4242-b71b-79c0351392cb",
-      "company": "Griffith City Council",
-      "title": "Graduate Traffic & Design Engineer",
-      "locations": [
-        "Griffith, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.ezisuite.net/eziJob/Griffith/HRRegistry/default.cfm?act=viewVacancy&type=W&vid=286847",
-      "url": "https://trueinterview.io/jobs/griffith-city-council-graduate-traffic-and-design-engineer-05ecb5eef7bf",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
-    },
-    {
       "id": "0fc74cac-c772-4e6e-a600-2bd0cacc6b4c",
       "company": "Gulfstream Aerospace",
       "title": "Stress Analyst Engineer I - Appleton, WI",
@@ -76642,34 +76196,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075113867?code=JB-17946&domain=ngc.com",
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-systems-engineer-san-diego-ca-6e8522a987f8",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
-    },
-    {
-      "id": "53a11335-aad0-49f3-a236-9f6cb5b7453c",
-      "company": "PRI Consultants",
-      "title": "Junior Software Developer",
-      "locations": [
-        "Mississauga, Canada",
-        "Calgary, Canada"
-      ],
-      "cities": [
-        "Calgary, AB"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://pri.breezy.hr/p/33981ce8ff64-junior-software-developer",
-      "url": "https://trueinterview.io/jobs/pri-consultants-junior-software-developer-53a11335aad0",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
@@ -77447,33 +76973,6 @@
       "updatedAt": "2026-10-29T07:00:00.000Z"
     },
     {
-      "id": "095295fd-5c0e-4349-bced-612f7b29ee40",
-      "company": "AGL Energy",
-      "title": "Cyber Security Engineer",
-      "locations": [
-        "Melbourne, Australia"
-      ],
-      "cities": [
-        "Melbourne"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Melbourne-Corporate/Cyber-Security-Engineer_R-0023906",
-      "url": "https://trueinterview.io/jobs/agl-energy-cyber-security-engineer-095295fd5c0e",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "2d9955f2-61a9-4d9e-b90c-53f22d365e05",
       "company": "Amazon.com",
       "title": "Controls Engineer, North Asia, APAC Controls Deployment & Service",
@@ -78115,31 +77614,6 @@
       "url": "https://trueinterview.io/jobs/avion-solutions-inc-missile-flight-test-engineer-06cfdac82e6c",
       "postedAt": "2026-10-28T06:00:00.000Z",
       "updatedAt": "2026-10-28T06:00:00.000Z"
-    },
-    {
-      "id": "5d9b3616-0238-42b2-8eda-71f1774c65dd",
-      "company": "AGL Energy",
-      "title": "Electrical Engineer - BESS",
-      "locations": [
-        "Tomago, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Newcastle-Gas-Storage-Facility/Electrical-Engineer---BESS_R-0024129",
-      "url": "https://trueinterview.io/jobs/agl-energy-electrical-engineer-bess-5d9b36160238",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
       "id": "0423f3e5-8d0f-4c3c-a262-1a9b52826391",
@@ -78817,58 +78291,6 @@
       "url": "https://trueinterview.io/jobs/veolia-it-software-developer-facf11ad919e",
       "postedAt": "2026-10-27T06:23:01.000Z",
       "updatedAt": "2026-10-27T06:23:01.000Z"
-    },
-    {
-      "id": "a4d3b810-f653-423a-9a23-89f222e749ab",
-      "company": "AGL Energy",
-      "title": "Asset Performance Engineer",
-      "locations": [
-        "Sydney, Australia"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Sydney-Corporate/Asset-Performance-Engineer_R-0023834",
-      "url": "https://trueinterview.io/jobs/agl-energy-asset-performance-engineer-a4d3b810f653",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "d68b91ff-e4dd-422d-8f57-1d9dc672445b",
-      "company": "AGL Energy",
-      "title": "Data & Reporting Analyst",
-      "locations": [
-        "Docklands, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Melbourne-Corporate/Data---Reporting-Analyst_R-0024226",
-      "url": "https://trueinterview.io/jobs/agl-energy-data-and-reporting-analyst-d68b91ffe4dd",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
       "id": "efe8c8a2-2614-46b1-9847-8430fb47a08c",
@@ -83421,31 +82843,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.lululemon.com/en_US/careers/JobDetail/Assistant-Technical-Developer/65166",
       "url": "https://trueinterview.io/jobs/lululemon-assistant-technical-developer-eb1abc2bcfc8",
-      "postedAt": "2026-10-16T05:00:00.000Z",
-      "updatedAt": "2026-10-16T05:00:00.000Z"
-    },
-    {
-      "id": "29ec91f4-8a91-4801-a504-57c6cad33fb9",
-      "company": "Microsoft",
-      "title": "Mechanical Engineering",
-      "locations": [
-        "Quincy, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557042095?domain=microsoft.com",
-      "url": "https://trueinterview.io/jobs/microsoft-mechanical-engineering-29ec91f48a91",
       "postedAt": "2026-10-16T05:00:00.000Z",
       "updatedAt": "2026-10-16T05:00:00.000Z"
     },
