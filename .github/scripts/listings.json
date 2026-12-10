@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T09:11:18.879Z",
-  "count": 2905,
+  "listingsChangedAt": "2026-12-10T10:10:10.255Z",
+  "count": 2890,
   "listings": [
     {
       "id": "80d8e76b-ee27-4980-9f99-a0ccc81c8b5f",
@@ -60,6 +60,31 @@
       "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
       "postedAt": "2026-12-10T07:07:00.000Z",
       "updatedAt": "2026-12-10T07:07:00.000Z"
+    },
+    {
+      "id": "1be3bff8-3005-4bd6-85c8-e2b3c841367d",
+      "company": "Intel",
+      "title": "ECC Infrastructure and DevOps Engineer",
+      "locations": [
+        "San Jose, Costa Rica"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500648034/",
+      "url": "https://trueinterview.io/jobs/intel-ecc-infrastructure-and-devops-engineer-1be3bff83005",
+      "postedAt": "2026-12-10T05:21:00.000Z",
+      "updatedAt": "2026-12-10T05:21:00.000Z"
     },
     {
       "id": "e16d8548-bdda-48c0-8d5b-1945fc70621c",
@@ -64242,40 +64267,6 @@
       "updatedAt": "2026-11-05T19:59:00.000Z"
     },
     {
-      "id": "669ffdad-3573-4900-9e25-fdeb49861103",
-      "company": "Booz Allen Hamilton",
-      "title": "University, Software Developer",
-      "locations": [
-        "Honolulu, HI",
-        "Huntsville, AL",
-        "Atlanta, GA",
-        "Colorado Springs, CO",
-        "El Segundo, CA",
-        "Annapolis Junction, MD",
-        "Charleston, SC",
-        "McLean, VA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/University--Software-Developer_R0249796",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-software-developer-669ffdad3573",
-      "postedAt": "2026-11-05T16:39:00.000Z",
-      "updatedAt": "2026-11-05T19:40:00.000Z"
-    },
-    {
       "id": "8d39565a-26b6-4a6e-8f42-ca7643efee61",
       "company": "SpaceX",
       "title": "New Graduate Engineer, Mechanical - Satellites (Starlink)",
@@ -64584,162 +64575,6 @@
       "updatedAt": "2026-11-05T17:21:00.000Z"
     },
     {
-      "id": "839ee4b4-e4c3-4aee-84b2-acd5857d69e6",
-      "company": "Cisive",
-      "title": "Associate Software Developer",
-      "locations": [
-        "Baltimore, Maryland, United States",
-        "Remote",
-        "Headquarters, KY",
-        "Easton, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://cisive.wd108.myworkdayjobs.com/Cisive/job/Headquarters-MD/Associate-Software-Developer_JR100449-1",
-      "url": "https://trueinterview.io/jobs/cisive-associate-software-developer-839ee4b4e4c3",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T17:13:00.000Z"
-    },
-    {
-      "id": "7c4be735-f5a5-432f-8e20-379cfc8bc878",
-      "company": "KGS Technology Group, Inc",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486765930/",
-      "url": "https://trueinterview.io/jobs/kgs-technology-group-inc-junior-software-engineer-7c4be735f5a5",
-      "postedAt": "2026-11-05T17:12:00.000Z",
-      "updatedAt": "2026-11-05T17:12:00.000Z"
-    },
-    {
-      "id": "fc086f7d-b944-4d41-ab7b-0b3f5751e606",
-      "company": "TikTok",
-      "title": "PhD Graduate Machine Learning Engineer Graduate, Trust and Safety Engineering - 2026 Start",
-      "locations": [
-        "Sydney, New South Wales, Australia"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486776605/",
-      "url": "https://trueinterview.io/jobs/tiktok-phd-graduate-machine-learning-engineer-graduate-trust-fc086f7db944",
-      "postedAt": "2026-11-05T17:01:00.000Z",
-      "updatedAt": "2026-11-05T17:01:00.000Z"
-    },
-    {
-      "id": "68a831dd-b4c0-4570-abc7-3ec7283964af",
-      "company": "Medtronic",
-      "title": "Software Test Engineer I",
-      "locations": [
-        "Mounds View, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/Software-Test-Engineer-I_R80875-1",
-      "url": "https://trueinterview.io/jobs/medtronic-software-test-engineer-i-68a831ddb4c0",
-      "postedAt": "2026-11-05T17:00:00.000Z",
-      "updatedAt": "2026-11-05T17:00:00.000Z"
-    },
-    {
-      "id": "a0b45eee-4b19-4cc8-9b47-6a897140247b",
-      "company": "HCLTech",
-      "title": "Data Analyst - Machine Learning, Python",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485835764/",
-      "url": "https://trueinterview.io/jobs/hcltech-data-analyst-machine-learning-python-a0b45eee4b19",
-      "postedAt": "2026-11-05T16:52:00.000Z",
-      "updatedAt": "2026-11-05T16:52:00.000Z"
-    },
-    {
-      "id": "d832a431-88a9-434f-b577-6e56b975fe5d",
-      "company": "Collabera",
-      "title": "Entry Level Data Analyst",
-      "locations": [
-        "Orlando, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486764900/",
-      "url": "https://trueinterview.io/jobs/collabera-entry-level-data-analyst-d832a43188a9",
-      "postedAt": "2026-11-05T16:47:00.000Z",
-      "updatedAt": "2026-11-05T16:47:00.000Z"
-    },
-    {
       "id": "a0669c2f-633c-44e2-814d-80ee02198af4",
       "company": "MediaTek",
       "title": "CPU subsystem IC designer",
@@ -64763,187 +64598,6 @@
       "url": "https://trueinterview.io/jobs/mediatek-cpu-subsystem-ic-designer-a0669c2f633c",
       "postedAt": "2026-11-05T16:25:00.000Z",
       "updatedAt": "2026-11-05T16:25:00.000Z"
-    },
-    {
-      "id": "93d5f6f8-e230-4891-95c5-2d673fbc1205",
-      "company": "AppLab Systems, Inc",
-      "title": "Java Backend Developer with Strong Coding (W2 Only) -F2F interview Location : Austin, TX- Onsite",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486765650/",
-      "url": "https://trueinterview.io/jobs/applab-systems-inc-java-backend-developer-with-strong-coding-w2-93d5f6f8e230",
-      "postedAt": "2026-11-05T16:17:00.000Z",
-      "updatedAt": "2026-11-05T16:17:00.000Z"
-    },
-    {
-      "id": "2c927e4b-4167-460c-b386-91590f2e75b7",
-      "company": "Dexian",
-      "title": "AI Application Engineer",
-      "locations": [
-        "Campbell, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485823955/",
-      "url": "https://trueinterview.io/jobs/dexian-ai-application-engineer-2c927e4b4167",
-      "postedAt": "2026-11-05T16:16:00.000Z",
-      "updatedAt": "2026-11-05T16:16:00.000Z"
-    },
-    {
-      "id": "b86d03cb-8a82-410a-a37c-62b6bd538cce",
-      "company": "Q Investments",
-      "title": "AI Enablement & Agentic Automation Specialist",
-      "locations": [
-        "Tempe, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475117772/",
-      "url": "https://trueinterview.io/jobs/q-investments-ai-enablement-and-agentic-automation-specialist-b86d03cb8a82",
-      "postedAt": "2026-11-05T16:10:00.000Z",
-      "updatedAt": "2026-11-05T16:10:00.000Z"
-    },
-    {
-      "id": "1c4eda93-68fe-45c8-bd79-78b35a68eb4b",
-      "company": "Raas Infotek",
-      "title": "Full Stack Developer (.NET)- Fresher",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487785156/",
-      "url": "https://trueinterview.io/jobs/raas-infotek-full-stack-developer-net-fresher-1c4eda9368fe",
-      "postedAt": "2026-11-05T16:06:00.000Z",
-      "updatedAt": "2026-11-05T16:06:00.000Z"
-    },
-    {
-      "id": "e13d4b1f-8a77-4791-8e7c-481e210453ed",
-      "company": "Trilyon, Inc.",
-      "title": "AI Research & Development Engineer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487765963/",
-      "url": "https://trueinterview.io/jobs/trilyon-inc-ai-research-and-development-engineer-e13d4b1f8a77",
-      "postedAt": "2026-11-05T16:04:00.000Z",
-      "updatedAt": "2026-11-05T16:04:00.000Z"
-    },
-    {
-      "id": "3691be8c-8f35-4749-aaad-cb8d69681992",
-      "company": "Rangam",
-      "title": "RCI-GILD-17393 Bioinformatics Software Engineer (Backend-Focused/ Computational Biology) - Foster City, CA (HYBRID)",
-      "locations": [
-        "San Mateo, CA"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487759975/",
-      "url": "https://trueinterview.io/jobs/rangam-rci-gild-17393-bioinformatics-software-engineer-backend-3691be8c8f35",
-      "postedAt": "2026-11-05T15:53:00.000Z",
-      "updatedAt": "2026-11-05T15:53:00.000Z"
-    },
-    {
-      "id": "3ee9647b-6930-4f3b-bdd5-9356f793d087",
-      "company": "Sira Consulting, an Inc 5000 company",
-      "title": "\"Java Developer\"",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485835457/",
-      "url": "https://trueinterview.io/jobs/sira-consulting-an-inc-5000-company-java-developer-3ee9647b6930",
-      "postedAt": "2026-11-05T15:47:00.000Z",
-      "updatedAt": "2026-11-05T15:47:00.000Z"
     },
     {
       "id": "002fab5f-6bd1-4d06-b658-903bf336f5f2",
@@ -64971,31 +64625,6 @@
       "updatedAt": "2026-11-05T15:39:53.000Z"
     },
     {
-      "id": "a81e67a0-9956-4ea5-9a11-741e464e5d04",
-      "company": "Envision Technology Solutions",
-      "title": "AI Developer (AWS Native QA Agents)",
-      "locations": [
-        "Plano, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486766399/",
-      "url": "https://trueinterview.io/jobs/envision-technology-solutions-ai-developer-aws-native-qa-agents-a81e67a09956",
-      "postedAt": "2026-11-05T15:18:00.000Z",
-      "updatedAt": "2026-11-05T15:18:00.000Z"
-    },
-    {
       "id": "cdc36afb-d7ef-456a-8b30-d1b11044e66f",
       "company": "Meridian Systematics",
       "title": "Junior Data Engineer",
@@ -65019,33 +64648,6 @@
       "url": "https://trueinterview.io/jobs/meridian-systematics-junior-data-engineer-cdc36afbd7ef",
       "postedAt": "2026-11-05T14:48:12.000Z",
       "updatedAt": "2026-11-05T14:48:12.000Z"
-    },
-    {
-      "id": "81da563b-08c2-4344-914d-6690d8eb3773",
-      "company": "Apple",
-      "title": "Accountant",
-      "locations": [
-        "Austin, Texas, United States"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200691690",
-      "url": "https://trueinterview.io/jobs/apple-accountant-81da563b08c2",
-      "postedAt": "2026-11-05T14:44:24.000Z",
-      "updatedAt": "2026-11-05T14:44:24.000Z"
     },
     {
       "id": "522dda27-3886-4683-86c6-cbe9341005e4",
