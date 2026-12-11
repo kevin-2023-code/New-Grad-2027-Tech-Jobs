@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T19:08:44.997Z",
-  "count": 2328,
+  "listingsChangedAt": "2026-12-11T20:09:34.027Z",
+  "count": 2322,
   "listings": [
+    {
+      "id": "5e1f0bd9-fdf4-4dc4-b498-40e99f88af6d",
+      "company": "Bloom",
+      "title": "Software Engineer (New Grad) - Imbue",
+      "locations": [
+        "San Francisco Bay Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500177790/",
+      "url": "https://trueinterview.io/jobs/bloom-software-engineer-new-grad-imbue-5e1f0bd9fdf4",
+      "postedAt": "2026-12-11T19:09:00.000Z",
+      "updatedAt": "2026-12-11T19:09:00.000Z"
+    },
     {
       "id": "68af3cb1-52be-488a-a2ad-0a11969d781e",
       "company": "NXP Semiconductors",
@@ -137,9 +162,12 @@
       "company": "Space Kinetic Corp.",
       "title": "Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire)",
       "locations": [
-        "El Segundo, CA"
+        "El Segundo, CA",
+        "Los Angeles, CA"
       ],
-      "cities": [],
+      "cities": [
+        "Los Angeles, CA"
+      ],
       "countries": [
         "United States"
       ],
@@ -152,7 +180,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501361973/",
+      "applyUrl": "https://grnh.se/nou09gvz8us",
       "url": "https://trueinterview.io/jobs/space-kinetic-corp-summer-2027-software-firmware-engineering-bbbfe28f1592",
       "postedAt": "2026-12-11T16:04:00.000Z",
       "updatedAt": "2026-12-11T16:04:00.000Z"
@@ -44766,31 +44794,6 @@
       "updatedAt": "2026-11-15T10:16:00.000Z"
     },
     {
-      "id": "f6bf7959-c7ed-49e5-81b3-2612c61fc1d8",
-      "company": "Susquehanna International Group",
-      "title": "Associate Linux/Window Engineer | Platform Services | Experienced Hire",
-      "locations": [
-        "Bala-Cynwyd, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4409221256/",
-      "url": "https://trueinterview.io/jobs/susquehanna-international-group-associate-linux-window-engineer-f6bf7959c7ed",
-      "postedAt": "2026-11-15T10:16:00.000Z",
-      "updatedAt": "2026-11-15T10:16:00.000Z"
-    },
-    {
       "id": "4b7ba86e-e475-46d9-9407-c341556c029c",
       "company": "ByteDance",
       "title": "Research Scientist - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
@@ -52660,133 +52663,6 @@
       "updatedAt": "2026-11-11T19:39:38.000Z"
     },
     {
-      "id": "840c80f8-859e-4710-a56f-eb3b5cc38c85",
-      "company": "Diverse Lynx",
-      "title": "Agentic AI Engineer",
-      "locations": [
-        "Chandler, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489037230/",
-      "url": "https://trueinterview.io/jobs/diverse-lynx-agentic-ai-engineer-840c80f8859e",
-      "postedAt": "2026-11-11T19:36:00.000Z",
-      "updatedAt": "2026-11-11T19:36:00.000Z"
-    },
-    {
-      "id": "bee66712-8e87-4ea3-843e-0f750fced493",
-      "company": "MSC Industrial Supply Co.",
-      "title": "Software Developer, Master Data Management",
-      "locations": [
-        "Davidson, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://mscdirect-jobs.dzconnex.com/job-details/software-developer-master-data-management-in-digitalit-jobs-1796107",
-      "url": "https://trueinterview.io/jobs/msc-industrial-supply-co-software-developer-master-data-management-bee667128e87",
-      "postedAt": "2026-11-11T19:22:00.000Z",
-      "updatedAt": "2026-11-11T19:22:00.000Z"
-    },
-    {
-      "id": "596a86b9-fc33-42a7-92ed-215f856d6af8",
-      "company": "MITRE",
-      "title": "Associate Software Engineer",
-      "locations": [
-        "Bridgeport, WV",
-        "McLean, VA",
-        "Bedford, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.mitre.org/us/en/job/MITRUSR118003EXTERNALENUS/Associate-Software-Engineer",
-      "url": "https://trueinterview.io/jobs/mitre-associate-software-engineer-596a86b9fc33",
-      "postedAt": "2026-11-10T19:08:00.000Z",
-      "updatedAt": "2026-11-11T19:05:00.000Z"
-    },
-    {
-      "id": "a25207f5-bb18-4f02-a8fa-7771d696c016",
-      "company": "Park Place Technologies",
-      "title": "Analytics Engineer",
-      "locations": [
-        "Grand Rapids, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/PAR1035PPTL/JobBoard/e104637a-c3c6-4682-96d2-d7cc2662dc13/OpportunityDetail?opportunityId=7cf64f17-8bc1-46ca-a86e-bdac7e699a06&postingId=0fbf55a8-fa74-4f1a-a14e-014b2e7dbe28",
-      "url": "https://trueinterview.io/jobs/park-place-technologies-analytics-engineer-a25207f5bb18",
-      "postedAt": "2026-11-11T18:52:51.000Z",
-      "updatedAt": "2026-11-11T18:52:51.000Z"
-    },
-    {
-      "id": "1b2b6168-23eb-4c86-8296-0c99fef80fc3",
-      "company": "Aneka Talent Solutions",
-      "title": "AI Engineer",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489974891/",
-      "url": "https://trueinterview.io/jobs/aneka-talent-solutions-ai-engineer-1b2b616823eb",
-      "postedAt": "2026-11-11T18:47:00.000Z",
-      "updatedAt": "2026-11-11T18:47:00.000Z"
-    },
-    {
       "id": "5f3d6510-bf8b-47a0-89dc-0c3ab1c0bc03",
       "company": "Acumatica",
       "title": "Software Engineer",
@@ -58567,31 +58443,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12828",
       "url": "https://trueinterview.io/jobs/j-d-irving-limited-engineer-in-training-combat-systems-d4ce8a8f7938",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "b1abade8-82ce-4738-8d50-3295fa41a6ee",
-      "company": "KLA",
-      "title": "Semiconductor Field Service Engineer - New College Grad",
-      "locations": [
-        "Hillsboro, OR, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Hillsboro-OR/Semiconductor-Field-Service-Engineer---New-College-Grad_2642813-1",
-      "url": "https://trueinterview.io/jobs/kla-semiconductor-field-service-engineer-new-college-grad-b1abade882ce",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
