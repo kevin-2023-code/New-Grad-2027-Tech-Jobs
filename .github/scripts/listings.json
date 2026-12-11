@@ -6,9 +6,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T17:09:02.512Z",
-  "count": 2336,
+  "listingsChangedAt": "2026-12-11T18:11:33.730Z",
+  "count": 2332,
   "listings": [
+    {
+      "id": "565ccfcb-9071-4c9c-aafb-c2a2fa5f40da",
+      "company": "GE Vernova",
+      "title": "Global Delivery IMS Reliability Engineer - High Priority Reliability Team",
+      "locations": [
+        "Marion County, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500169758/",
+      "url": "https://trueinterview.io/jobs/ge-vernova-global-delivery-ims-reliability-engineer-high-priority-565ccfcb9071",
+      "postedAt": "2026-12-11T17:47:00.000Z",
+      "updatedAt": "2026-12-11T17:47:00.000Z"
+    },
+    {
+      "id": "2531a9a9-e5a8-420a-bc5b-583a8189a660",
+      "company": "Sony India Software Centre",
+      "title": "SDET",
+      "locations": [
+        "Bengaluru, Karnataka, India"
+      ],
+      "cities": [
+        "Bengaluru"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501334995/",
+      "url": "https://trueinterview.io/jobs/sony-india-software-centre-sdet-2531a9a9e5a8",
+      "postedAt": "2026-12-11T17:14:00.000Z",
+      "updatedAt": "2026-12-11T17:14:00.000Z"
+    },
     {
       "id": "9ba937d2-9848-4073-8277-639cb64fa051",
       "company": "PCS Global Tech",
@@ -35,6 +87,81 @@
       "updatedAt": "2026-12-11T16:17:00.000Z"
     },
     {
+      "id": "1188938e-6cbb-43bb-a9b1-6800b4e1fa62",
+      "company": "Lockheed Martin",
+      "title": "Database Engineer Asc - Early Career",
+      "locations": [
+        "King, AR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499168552/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-database-engineer-asc-early-career-1188938e6cbb",
+      "postedAt": "2026-12-11T16:11:00.000Z",
+      "updatedAt": "2026-12-11T16:11:00.000Z"
+    },
+    {
+      "id": "bf15ecb2-1c65-489a-a7dc-004b673d986c",
+      "company": "Lockheed Martin",
+      "title": "Component Engineer Asc - Early Career",
+      "locations": [
+        "Englewood, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499175345/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-component-engineer-asc-early-career-bf15ecb21c65",
+      "postedAt": "2026-12-11T16:10:00.000Z",
+      "updatedAt": "2026-12-11T16:10:00.000Z"
+    },
+    {
+      "id": "f2914dfc-5e12-4803-8679-95d4177bf605",
+      "company": "Lockheed Martin",
+      "title": "System Engineer (Loads) - Early Career",
+      "locations": [
+        "Edwards, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499175346/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-system-engineer-loads-early-career-f2914dfc5e12",
+      "postedAt": "2026-12-11T16:07:00.000Z",
+      "updatedAt": "2026-12-11T16:07:00.000Z"
+    },
+    {
       "id": "bbbfe28f-1592-46ae-8b3c-34bba4612e49",
       "company": "Space Kinetic Corp.",
       "title": "Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire)",
@@ -58,6 +185,31 @@
       "url": "https://trueinterview.io/jobs/space-kinetic-corp-summer-2027-software-firmware-engineering-bbbfe28f1592",
       "postedAt": "2026-12-11T16:04:00.000Z",
       "updatedAt": "2026-12-11T16:04:00.000Z"
+    },
+    {
+      "id": "8de4b2ab-0412-47b0-90b2-58dc0abe3cd7",
+      "company": "Lockheed Martin",
+      "title": "LRASM - Electrical Engineer- Level 2 - Orlando, FL",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499167632/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-lrasm-electrical-engineer-level-2-orlando-fl-8de4b2ab0412",
+      "postedAt": "2026-12-11T16:02:00.000Z",
+      "updatedAt": "2026-12-11T16:02:00.000Z"
     },
     {
       "id": "a384f292-b94a-4825-af3a-750bdce47def",
@@ -52739,31 +52891,6 @@
       "updatedAt": "2026-11-11T18:16:00.000Z"
     },
     {
-      "id": "3ed11c3f-c2a6-4e41-b627-20b97b103c62",
-      "company": "Ciena",
-      "title": "Test Automation Engineer - New Grad",
-      "locations": [
-        "Petaluma, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489020590/",
-      "url": "https://trueinterview.io/jobs/ciena-test-automation-engineer-new-grad-3ed11c3fc2a6",
-      "postedAt": "2026-11-11T17:46:00.000Z",
-      "updatedAt": "2026-11-11T17:46:00.000Z"
-    },
-    {
       "id": "5f3d6510-bf8b-47a0-89dc-0c3ab1c0bc03",
       "company": "Acumatica",
       "title": "Software Engineer",
@@ -52814,242 +52941,6 @@
       "url": "https://trueinterview.io/jobs/eight-sleep-mechanical-engineer-new-grad-2027-3196f31aeba7",
       "postedAt": "2026-11-11T17:24:16.000Z",
       "updatedAt": "2026-11-11T17:24:16.000Z"
-    },
-    {
-      "id": "6ee714c1-1b48-4416-9f73-0a34c8ae0964",
-      "company": "EO Solutions",
-      "title": "Embedded Software Engineer",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476499353/",
-      "url": "https://trueinterview.io/jobs/eo-solutions-embedded-software-engineer-6ee714c11b48",
-      "postedAt": "2026-11-11T17:22:00.000Z",
-      "updatedAt": "2026-11-11T17:22:00.000Z"
-    },
-    {
-      "id": "18f13b1f-7105-4f43-9a45-01c016d02383",
-      "company": "All Options",
-      "title": "Graduate Quantitative Trader",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Trader",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488231727/",
-      "url": "https://trueinterview.io/jobs/all-options-graduate-quantitative-trader-18f13b1f7105",
-      "postedAt": "2026-11-11T17:01:00.000Z",
-      "updatedAt": "2026-11-11T17:01:00.000Z"
-    },
-    {
-      "id": "586dd694-cf13-4e49-906c-906d7c7c5a7b",
-      "company": "All Options",
-      "title": "Graduate Quantitative Researcher",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488231725/",
-      "url": "https://trueinterview.io/jobs/all-options-graduate-quantitative-researcher-586dd694cf13",
-      "postedAt": "2026-11-11T16:59:00.000Z",
-      "updatedAt": "2026-11-11T16:59:00.000Z"
-    },
-    {
-      "id": "defde595-a65f-4f7e-b83b-eb328393be76",
-      "company": "University of Mount Saint Vincent",
-      "title": "IT Support Technician",
-      "locations": [
-        "Bronx, NY",
-        "The Bronx, New York, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/52B2C6C07D",
-      "url": "https://trueinterview.io/jobs/university-of-mount-saint-vincent-it-support-technician-defde595a65f",
-      "postedAt": "2026-11-11T16:56:33.000Z",
-      "updatedAt": "2026-11-11T16:56:33.000Z"
-    },
-    {
-      "id": "860c29da-265b-446f-9cbc-ffca6fc93aef",
-      "company": "GlobalFoundries",
-      "title": "AI Processor Hardware/Software Integration Engineer (2027 New College Graduate)",
-      "locations": [
-        "Richardson, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.gf.com/careers/job/563980770505814",
-      "url": "https://trueinterview.io/jobs/globalfoundries-ai-processor-hardware-software-integration-engineer-860c29da265b",
-      "postedAt": "2026-11-11T16:49:00.000Z",
-      "updatedAt": "2026-11-11T16:49:00.000Z"
-    },
-    {
-      "id": "95f68ac2-6c97-4702-8d44-2a9e15cc595c",
-      "company": "Arkhya Tech Inc.",
-      "title": "Python software engineer with Machine Learning",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489958678/",
-      "url": "https://trueinterview.io/jobs/arkhya-tech-inc-python-software-engineer-with-machine-learning-95f68ac26c97",
-      "postedAt": "2026-11-11T16:48:00.000Z",
-      "updatedAt": "2026-11-11T16:48:00.000Z"
-    },
-    {
-      "id": "b2e252b3-37d8-4525-808a-7f6b1b7cea62",
-      "company": "Natuvion",
-      "title": "AI Developer (on-site)",
-      "locations": [
-        "Malvern, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478903457/",
-      "url": "https://trueinterview.io/jobs/natuvion-ai-developer-on-site-b2e252b337d8",
-      "postedAt": "2026-11-11T16:47:00.000Z",
-      "updatedAt": "2026-11-11T16:47:00.000Z"
-    },
-    {
-      "id": "347ca6ad-be27-449f-a246-4e27d6f3df6d",
-      "company": "Stealth Startup",
-      "title": "Fullstack / AI Engineer (New Grads)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488221725/",
-      "url": "https://trueinterview.io/jobs/stealth-startup-fullstack-ai-engineer-new-grads-347ca6adbe27",
-      "postedAt": "2026-11-11T14:59:00.000Z",
-      "updatedAt": "2026-11-11T16:45:00.000Z"
-    },
-    {
-      "id": "dc088b82-3e34-4611-ad5e-b1a05c785edd",
-      "company": "topGrads",
-      "title": "Entry Level ASIC Engineer",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488234509/",
-      "url": "https://trueinterview.io/jobs/topgrads-entry-level-asic-engineer-dc088b823e34",
-      "postedAt": "2026-11-11T16:45:00.000Z",
-      "updatedAt": "2026-11-11T16:45:00.000Z"
     },
     {
       "id": "287540cf-a289-41a4-a35f-70e23383dd0d",
