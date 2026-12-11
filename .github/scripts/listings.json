@@ -6,9 +6,213 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T13:09:40.934Z",
-  "count": 2335,
+  "listingsChangedAt": "2026-12-11T14:10:15.776Z",
+  "count": 2341,
   "listings": [
+    {
+      "id": "8353b804-32d5-4486-b66f-3be737cc07d1",
+      "company": "TalentHop",
+      "title": "Software Engineer, Product Security - Security Automation (Remote)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499160238/",
+      "url": "https://trueinterview.io/jobs/talenthop-software-engineer-product-security-security-automation-8353b80432d5",
+      "postedAt": "2026-12-11T13:37:00.000Z",
+      "updatedAt": "2026-12-11T13:37:00.000Z"
+    },
+    {
+      "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
+      "company": "Ericsson",
+      "title": "AI & Data Engineer | Early Career Program",
+      "locations": [
+        "Stockholm, Stockholm County, Sweden"
+      ],
+      "cities": [
+        "Stockholm"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500123952/",
+      "url": "https://trueinterview.io/jobs/ericsson-ai-and-data-engineer-early-career-program-a155fce4bb6d",
+      "postedAt": "2026-12-11T13:15:00.000Z",
+      "updatedAt": "2026-12-11T13:15:00.000Z"
+    },
+    {
+      "id": "8abf953c-dc27-4528-bb41-520ce29edf54",
+      "company": "Deca Talent",
+      "title": "Cloud DFIR Engineer, AI for Security",
+      "locations": [
+        "San Francisco Bay Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501360388/",
+      "url": "https://trueinterview.io/jobs/deca-talent-cloud-dfir-engineer-ai-for-security-8abf953cdc27",
+      "postedAt": "2026-12-11T13:01:00.000Z",
+      "updatedAt": "2026-12-11T13:01:00.000Z"
+    },
+    {
+      "id": "c3ca0c82-3992-40e6-8e91-2c797ad28af8",
+      "company": "Game Devs of Color Expo",
+      "title": "Data Security Engineer",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500155059/",
+      "url": "https://trueinterview.io/jobs/game-devs-of-color-expo-data-security-engineer-c3ca0c823992",
+      "postedAt": "2026-12-11T12:57:00.000Z",
+      "updatedAt": "2026-12-11T12:57:00.000Z"
+    },
+    {
+      "id": "670600e3-5d01-4a57-a2ab-0a41b8d78fa6",
+      "company": "Ramona",
+      "title": "Cloud Engineer",
+      "locations": [
+        "Durham, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501355404/",
+      "url": "https://trueinterview.io/jobs/ramona-cloud-engineer-670600e35d01",
+      "postedAt": "2026-12-11T12:57:00.000Z",
+      "updatedAt": "2026-12-11T12:57:00.000Z"
+    },
+    {
+      "id": "fc30e9a2-4cd8-440c-b134-2cebd0eca9ab",
+      "company": "RIIM",
+      "title": "Ansible QA Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501351764/",
+      "url": "https://trueinterview.io/jobs/riim-ansible-qa-engineer-fc30e9a24cd8",
+      "postedAt": "2026-12-11T12:57:00.000Z",
+      "updatedAt": "2026-12-11T12:57:00.000Z"
+    },
+    {
+      "id": "2de599ed-43d2-42f6-8ac6-69b9c9f6970c",
+      "company": "Ramona",
+      "title": "Data Scientist",
+      "locations": [
+        "Durham, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/ramona/jobs/43a3b932-72c3-4857-b454-82f7ad065acc?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/ramona-data-scientist-2de599ed43d2",
+      "postedAt": "2026-12-10T22:27:00.000Z",
+      "updatedAt": "2026-12-11T12:11:00.000Z"
+    },
+    {
+      "id": "d7a1557e-bce7-4aa7-9692-c8e86d77f9c9",
+      "company": "Costco Wholesale",
+      "title": "DevOps Engineer - Costco Travel",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467200806/",
+      "url": "https://trueinterview.io/jobs/costco-wholesale-devops-engineer-costco-travel-d7a1557ebce7",
+      "postedAt": "2026-12-11T11:57:00.000Z",
+      "updatedAt": "2026-12-11T11:57:00.000Z"
+    },
     {
       "id": "df7ec8e4-399b-4c2b-b3ec-8ac72ce0c08d",
       "company": "Synopsys Inc",
@@ -448,31 +652,6 @@
       "url": "https://trueinterview.io/jobs/finitetek-electrical-engineer-mep-73c94f624e66",
       "postedAt": "2026-12-10T22:32:56.000Z",
       "updatedAt": "2026-12-10T22:32:56.000Z"
-    },
-    {
-      "id": "2de599ed-43d2-42f6-8ac6-69b9c9f6970c",
-      "company": "Ramona Optics",
-      "title": "Data Scientist",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/ramona/jobs/43a3b932-72c3-4857-b454-82f7ad065acc?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/ramona-optics-data-scientist-2de599ed43d2",
-      "postedAt": "2026-12-10T22:27:00.000Z",
-      "updatedAt": "2026-12-10T22:27:00.000Z"
     },
     {
       "id": "bd49ca36-f794-49ed-a8e9-1b43df4a6d46",
@@ -1341,6 +1520,31 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "d598262d-5a25-4407-8868-977ca3be3383",
+      "company": "Wesley Medical Center",
+      "title": "Imaging System Administrator",
+      "locations": [
+        "Wichita, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.hcahealthcare.com/en/jobs/18569083-imaging-system-administrator?tm_job=1-INFOR-5196321&tm_event=view&tm_company=2537",
+      "url": "https://trueinterview.io/jobs/wesley-medical-center-imaging-system-administrator-d598262d5a25",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -58427,31 +58631,6 @@
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
-      "id": "a958235e-40fc-4b21-a8d7-3a1445375379",
-      "company": "Intel",
-      "title": "GPU Physical Design Engineer",
-      "locations": [
-        "Costa Rica, San Jose"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/GPU-Physical-Design-Engineer_JR0287988",
-      "url": "https://trueinterview.io/jobs/intel-gpu-physical-design-engineer-a958235e40fc",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
       "id": "76907f60-05b6-430f-ac92-90e767b5c0f9",
       "company": "Intel",
       "title": "Memory Signal Integrity Engineer",
@@ -59953,31 +60132,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-soc-software-engineer-new-college-grad-2027-34fff1c723fe",
       "postedAt": "2026-10-13T00:00:00.000Z",
       "updatedAt": "2026-10-13T00:00:00.000Z"
-    },
-    {
-      "id": "80f14e61-6502-43e1-869b-9877d4329091",
-      "company": "Alarm",
-      "title": "Quality Engineer",
-      "locations": [
-        "Tysons, Virginia"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/alarmcom/jobs/8870659002",
-      "url": "https://trueinterview.io/jobs/alarm-quality-engineer-80f14e616502",
-      "postedAt": "2026-10-12T14:05:53.000Z",
-      "updatedAt": "2026-10-12T14:05:53.000Z"
     }
   ]
 }
