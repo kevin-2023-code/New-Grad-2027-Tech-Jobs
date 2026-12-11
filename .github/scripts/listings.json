@@ -6,60 +6,31 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T18:11:33.730Z",
-  "count": 2332,
+  "listingsChangedAt": "2026-12-11T19:08:44.997Z",
+  "count": 2328,
   "listings": [
     {
-      "id": "565ccfcb-9071-4c9c-aafb-c2a2fa5f40da",
-      "company": "GE Vernova",
-      "title": "Global Delivery IMS Reliability Engineer - High Priority Reliability Team",
+      "id": "68af3cb1-52be-488a-a2ad-0a11969d781e",
+      "company": "NXP Semiconductors",
+      "title": "Entry Level Silicon Validation Engineer",
       "locations": [
-        "Marion County, IN"
+        "San Diego Metropolitan Area"
       ],
       "cities": [],
-      "countries": [
-        "United States"
-      ],
+      "countries": [],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500169758/",
-      "url": "https://trueinterview.io/jobs/ge-vernova-global-delivery-ims-reliability-engineer-high-priority-565ccfcb9071",
-      "postedAt": "2026-12-11T17:47:00.000Z",
-      "updatedAt": "2026-12-11T17:47:00.000Z"
-    },
-    {
-      "id": "2531a9a9-e5a8-420a-bc5b-583a8189a660",
-      "company": "Sony India Software Centre",
-      "title": "SDET",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "cities": [
-        "Bengaluru"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501334995/",
-      "url": "https://trueinterview.io/jobs/sony-india-software-centre-sdet-2531a9a9e5a8",
-      "postedAt": "2026-12-11T17:14:00.000Z",
-      "updatedAt": "2026-12-11T17:14:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492195805/",
+      "url": "https://trueinterview.io/jobs/nxp-semiconductors-entry-level-silicon-validation-engineer-68af3cb152be",
+      "postedAt": "2026-12-11T16:21:00.000Z",
+      "updatedAt": "2026-12-11T16:21:00.000Z"
     },
     {
       "id": "9ba937d2-9848-4073-8277-639cb64fa051",
@@ -52814,81 +52785,6 @@
       "url": "https://trueinterview.io/jobs/aneka-talent-solutions-ai-engineer-1b2b616823eb",
       "postedAt": "2026-11-11T18:47:00.000Z",
       "updatedAt": "2026-11-11T18:47:00.000Z"
-    },
-    {
-      "id": "6e39312f-bfa2-44ea-89c0-da25fd586add",
-      "company": "KPG99 INC",
-      "title": "Machine Learning Engineer- Only for Fulltime",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489977329/",
-      "url": "https://trueinterview.io/jobs/kpg99-inc-machine-learning-engineer-only-for-fulltime-6e39312fbfa2",
-      "postedAt": "2026-11-11T18:39:00.000Z",
-      "updatedAt": "2026-11-11T18:39:00.000Z"
-    },
-    {
-      "id": "f645827d-2023-48ed-b44d-909c6fa75bfb",
-      "company": "Calimontex Technologies LLC",
-      "title": "OPT graduates for Data Engineer",
-      "locations": [
-        "Dover, DE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484399459/",
-      "url": "https://trueinterview.io/jobs/calimontex-technologies-llc-opt-graduates-for-data-engineer-f645827d2023",
-      "postedAt": "2026-11-11T18:17:00.000Z",
-      "updatedAt": "2026-11-11T18:17:00.000Z"
-    },
-    {
-      "id": "16e8cff2-31cc-4c74-b4ea-893c80574915",
-      "company": "BAE Systems, Inc.",
-      "title": "Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)",
-      "locations": [
-        "Nashua, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471756484/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-entry-level-hardware-engineer-electrical-power-16e8cff231cc",
-      "postedAt": "2026-11-11T18:16:00.000Z",
-      "updatedAt": "2026-11-11T18:16:00.000Z"
     },
     {
       "id": "5f3d6510-bf8b-47a0-89dc-0c3ab1c0bc03",
