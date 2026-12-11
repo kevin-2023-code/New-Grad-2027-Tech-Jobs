@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T07:11:00.128Z",
-  "count": 2438,
+  "listingsChangedAt": "2026-12-11T08:12:13.771Z",
+  "count": 2413,
   "listings": [
     {
       "id": "6ab5f069-82a2-427d-9b90-25f20cf31fc8",
@@ -53191,85 +53191,6 @@
       "updatedAt": "2026-11-11T08:54:32.000Z"
     },
     {
-      "id": "bb59c9ca-f1bd-430d-b58e-2b8954270408",
-      "company": "Rolejob",
-      "title": "Android Engineer",
-      "locations": [
-        "Redwood City, CA"
-      ],
-      "cities": [
-        "Redwood City, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488665700/",
-      "url": "https://trueinterview.io/jobs/rolejob-android-engineer-bb59c9caf1bd",
-      "postedAt": "2026-11-11T07:35:00.000Z",
-      "updatedAt": "2026-11-11T07:35:00.000Z"
-    },
-    {
-      "id": "ffd233ab-1685-4d3e-bce8-027f5a2055e4",
-      "company": "Archer",
-      "title": "Software Engineer I, Elixir (New Grad)",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488667525/",
-      "url": "https://trueinterview.io/jobs/archer-software-engineer-i-elixir-new-grad-ffd233ab1685",
-      "postedAt": "2026-11-11T07:25:00.000Z",
-      "updatedAt": "2026-11-11T07:25:00.000Z"
-    },
-    {
-      "id": "3ca3d419-6e05-4f19-a1d9-577bedd5ed4a",
-      "company": "Southern Pine Electric",
-      "title": "Substation Engineer",
-      "locations": [
-        "Taylorsville, MS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.applicantpro.com/openings/southernpine/jobs/4273246-184948",
-      "url": "https://trueinterview.io/jobs/southern-pine-electric-substation-engineer-3ca3d4196e05",
-      "postedAt": "2026-11-11T07:00:00.000Z",
-      "updatedAt": "2026-11-11T07:00:00.000Z"
-    },
-    {
       "id": "c2da766f-3607-47ff-9647-8472d8272682",
       "company": "Agile Defense",
       "title": "Access Management Specialist",
@@ -53320,32 +53241,6 @@
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
-      "id": "73b6bc8e-cb53-4758-a917-1f2453c3e05b",
-      "company": "BST Global",
-      "title": "Solutions Engineer I",
-      "locations": [
-        "Tampa, FL",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bstglobal.com/career/solutions-engineer-1/",
-      "url": "https://trueinterview.io/jobs/bst-global-solutions-engineer-i-73b6bc8ecb53",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
       "id": "f18e5bf2-23d0-4880-9d89-535891e92465",
       "company": "Collins Aerospace",
       "title": "Systems Engineering I, ELDP, Largo, FL (Onsite)",
@@ -53371,31 +53266,6 @@
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
-      "id": "3323c6a9-db60-42a6-a72c-7b1e9d5dcb23",
-      "company": "Graf Brothers Flooring, Inc.",
-      "title": "IT Support Technician (Software)",
-      "locations": [
-        "South Shore, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grafbro.com/careers/?gnk=job&gni=8a7883aca184742f01a1cadfea382838&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/graf-brothers-flooring-inc-it-support-technician-software-3323c6a9db60",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
       "id": "4c39dda0-5301-4fb8-a1b0-ed2c180d5bad",
       "company": "Harris Group",
       "title": "Associate Process Engineer",
@@ -53417,31 +53287,6 @@
       "source": "indeed",
       "applyUrl": "https://harrisgroup.bamboohr.com/careers/405?postedDate=2026-11-11",
       "url": "https://trueinterview.io/jobs/harris-group-associate-process-engineer-4c39dda05301",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "a90f2c2d-f86e-4c38-b240-77c27a227a92",
-      "company": "IMEG",
-      "title": "Electrical Engineering New Graduate | Scottsdale, AZ",
-      "locations": [
-        "Phoenix, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Phoenix-AZ/Electrical-Engineering-New-Graduate---Scottsdale--AZ_R-16747",
-      "url": "https://trueinterview.io/jobs/imeg-electrical-engineering-new-graduate-scottsdale-az-a90f2c2df86e",
       "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
@@ -53500,208 +53345,6 @@
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
-      "id": "a9c581b4-556f-4007-b277-09018bde8b99",
-      "company": "Iridium Satellite, LLC",
-      "title": "Network Control Specialist I",
-      "locations": [
-        "Tempe, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-iridium.icims.com/jobs/5106/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/iridium-satellite-llc-network-control-specialist-i-a9c581b4556f",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "9c539835-d77d-451b-ade9-e421d407c31d",
-      "company": "Itility B.V.",
-      "title": "Software Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.itility.nl/l/en/o/software-engineer-114",
-      "url": "https://trueinterview.io/jobs/itility-b-v-software-engineer-9c539835d77d",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "4aab374e-7a4a-462f-9952-ce80e8cc1135",
-      "company": "Karman Space & Defense",
-      "title": "Systems Engineer I",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/fy86eafu9us",
-      "url": "https://trueinterview.io/jobs/karman-space-and-defense-systems-engineer-i-4aab374e7a4a",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "e879a966-84af-4cd6-bd6d-1681b3eccfd1",
-      "company": "Leonardo DRS",
-      "title": "Product Engineer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1449989700/",
-      "url": "https://trueinterview.io/jobs/leonardo-drs-product-engineer-e879a96684af",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "8dcbd00c-522b-45aa-9c6c-cb1b38bf160c",
-      "company": "Pacific Gas and Electric",
-      "title": "Associate Substation Project Engineer",
-      "locations": [
-        "Fresno, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.pge.com/job/-/-/29673/103139081920",
-      "url": "https://trueinterview.io/jobs/pacific-gas-and-electric-associate-substation-project-engineer-8dcbd00c522b",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "a4959d4f-c387-452e-8629-93e61b47ec17",
-      "company": "Raytheon",
-      "title": "Material Verification Engineer",
-      "locations": [
-        "Manchester, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01888126",
-      "url": "https://trueinterview.io/jobs/raytheon-material-verification-engineer-a4959d4fc387",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "e296d720-b906-47b6-8e6c-da583879b3c6",
-      "company": "Sirrus Software Services Inc",
-      "title": "QA Engineer",
-      "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.sirrussoft.com/qa-engineer.php",
-      "url": "https://trueinterview.io/jobs/sirrus-software-services-inc-qa-engineer-e296d720b906",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "068c5d41-4825-4793-90f7-18bfa1ad029f",
-      "company": "SkyWater Technology Foundry",
-      "title": "Defect Metrology Process Development Engineer",
-      "locations": [
-        "Kissimmee, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/skywater/CANDIDATEPORTAL/jobs/12927",
-      "url": "https://trueinterview.io/jobs/skywater-technology-foundry-defect-metrology-process-development-068c5d414825",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
       "id": "b607bd6b-5730-4724-8394-8ebb7832c10d",
       "company": "Smithfield Foods",
       "title": "Career Foundation Program Associate - IT Enterprise Project Manager",
@@ -53723,56 +53366,6 @@
       "source": "indeed",
       "applyUrl": "https://smithfieldfoods.wd1.myworkdayjobs.com/en-US/Careers/job/Smithfield-VA/Career-Foundation-Program-Associate---IT-Enterprise-Project-Manager_R-2026-14811",
       "url": "https://trueinterview.io/jobs/smithfield-foods-career-foundation-program-associate-it-enterprise-b607bd6b5730",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "21308338-fe71-42d0-a60a-e6d8d9030be0",
-      "company": "St Vrain Valley School District",
-      "title": "Information Security Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.applitrack.com/stvrain/onlineapp/default.aspx?all=1&AppliTrackJobId=18882",
-      "url": "https://trueinterview.io/jobs/st-vrain-valley-school-district-information-security-analyst-21308338fe71",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "0f51245c-0f27-4a44-b7f5-e7219c0b13cc",
-      "company": "The Broadmoor Hotel",
-      "title": "Information Systems - Help Desk Technician",
-      "locations": [
-        "Colorado Springs, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/broadmoor/CANDIDATEPORTAL/jobs/19443",
-      "url": "https://trueinterview.io/jobs/the-broadmoor-hotel-information-systems-help-desk-technician-0f51245c0f27",
       "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
@@ -54085,32 +53678,6 @@
       "updatedAt": "2026-11-10T07:55:42.000Z"
     },
     {
-      "id": "011b2219-7565-469b-b696-86438beb1a5c",
-      "company": "Confluent Health",
-      "title": "IT Coordinator",
-      "locations": [
-        "Louisville, KY",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.goconfluent.com/jobs/45958/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/confluent-health-it-coordinator-011b22197565",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
       "id": "4e4a2cef-e115-4e03-8018-f03ae3a3a8fb",
       "company": "General Dynamics Mission Systems",
       "title": "Quality Engineer - Entry Level",
@@ -54211,31 +53778,6 @@
       "updatedAt": "2026-11-10T06:00:00.000Z"
     },
     {
-      "id": "ba04fed3-5759-4ea4-bc8c-265f919366fd",
-      "company": "One Source Communications",
-      "title": "Network Operations Specialist",
-      "locations": [
-        "Greenville, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-ostcm.icims.com/jobs/1818/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/one-source-communications-network-operations-specialist-ba04fed35759",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
       "id": "a2bcccbe-f956-406d-a8b2-93b79ec277f9",
       "company": "SAIC",
       "title": "Electronics Test Engineer",
@@ -54257,81 +53799,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.saic.com/jobs/18468190-electronics-test-engineer?bid=336&tm_company=2520&tm_event=view&tm_job=2619012",
       "url": "https://trueinterview.io/jobs/saic-electronics-test-engineer-a2bcccbef956",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "ecc564bd-f62a-4962-87d6-0990bce98be5",
-      "company": "Schneider Electric",
-      "title": "Project Engineer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.se.com/jobs/139433/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/schneider-electric-project-engineer-ecc564bdf62a",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "1365f4e8-13c6-4ed6-980d-bcbfb9a67aa0",
-      "company": "Security Engineers, Inc",
-      "title": "Entry Level IT Technician",
-      "locations": [
-        "Birmingham, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://joblinkapply.com/joblink/6429/Job/Index/878976",
-      "url": "https://trueinterview.io/jobs/security-engineers-inc-entry-level-it-technician-1365f4e813c6",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "0765b0a6-d1a6-47de-9a90-10b0549768e8",
-      "company": "Terex Corporation",
-      "title": "Engineer I Mechanical",
-      "locations": [
-        "Ocala, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-FL-Ocala-1CH/Engineer-I-Mechanical_REQ-15206",
-      "url": "https://trueinterview.io/jobs/terex-corporation-engineer-i-mechanical-0765b0a6d1a6",
       "postedAt": "2026-11-10T06:00:00.000Z",
       "updatedAt": "2026-11-10T06:00:00.000Z"
     },
@@ -54745,31 +54212,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.rtx.com/global/en/job/01887783",
       "url": "https://trueinterview.io/jobs/collins-aerospace-manufacturing-engineer-i-onsite-puerto-rico-585c81d17997",
-      "postedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z"
-    },
-    {
-      "id": "805279ac-80ce-4dfe-be4b-75e2d38d6e1b",
-      "company": "Northrop Grumman",
-      "title": "2026 Associate Computer Systems Analyst - Linux - Pathways Program - Melbourne FL",
-      "locations": [
-        "Melbourne, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075257832?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2026-associate-computer-systems-analyst-linux-805279ac80ce",
       "postedAt": "2026-11-09T06:00:00.000Z",
       "updatedAt": "2026-11-09T06:00:00.000Z"
     },
@@ -55695,31 +55137,6 @@
       "url": "https://trueinterview.io/jobs/infineon-technologies-graduate-applications-engineer-28848dbe385f",
       "postedAt": "2026-11-05T06:00:00.000Z",
       "updatedAt": "2026-11-05T06:00:00.000Z"
-    },
-    {
-      "id": "bcd92891-77b3-459e-8faf-470c55d5d8f0",
-      "company": "NFI Industries",
-      "title": "Application Support Specialist I",
-      "locations": [
-        "Camden, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-nfiindustries.icims.com/jobs/39255/job",
-      "url": "https://trueinterview.io/jobs/nfi-industries-application-support-specialist-i-bcd9289177b3",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
     },
     {
       "id": "57b341b7-3fb1-4da8-9617-b7a1e87801c8",
@@ -58963,29 +58380,6 @@
       "url": "https://trueinterview.io/jobs/leaf-home-data-scientist-i-186fec53f47e",
       "postedAt": "2026-10-25T05:00:00.000Z",
       "updatedAt": "2026-10-25T05:00:00.000Z"
-    },
-    {
-      "id": "a18b2400-87eb-4988-963e-a3f58dca9b22",
-      "company": "PwC",
-      "title": "ETIC, Full stack Developer - Graduate Program",
-      "locations": [
-        "Cairo - ETIC"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Cairo---ETIC/ETIC--Full-stack-Developer----Graduate-Program_754567WD",
-      "url": "https://trueinterview.io/jobs/pwc-etic-full-stack-developer-graduate-program-a18b240087eb",
-      "postedAt": "2026-10-25T00:00:00.000Z",
-      "updatedAt": "2026-10-25T00:00:00.000Z"
     },
     {
       "id": "2c394370-d0f6-4cae-babe-04201d127dfb",
@@ -62577,31 +61971,6 @@
       "url": "https://trueinterview.io/jobs/affirm-software-engineer-i-early-career-london-8ed2cc2a572e",
       "postedAt": "2026-10-12T08:43:12.000Z",
       "updatedAt": "2026-10-12T08:43:12.000Z"
-    },
-    {
-      "id": "a7db21d2-af40-4b36-8279-8dee54f9d23d",
-      "company": "Data Intellect",
-      "title": "Graduate STEM Developer (Summer 2027)",
-      "locations": [
-        "Belfast, Northern Ireland, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/DataIntellect/744000154938759-graduate-stem-developer-summer-2027-",
-      "url": "https://trueinterview.io/jobs/data-intellect-graduate-stem-developer-summer-2027-a7db21d2af40",
-      "postedAt": "2026-10-12T07:30:56.000Z",
-      "updatedAt": "2026-10-12T07:30:56.000Z"
     }
   ]
 }
