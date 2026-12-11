@@ -6,84 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T22:09:33.361Z",
-  "count": 2327,
+  "listingsChangedAt": "2026-12-11T23:09:45.589Z",
+  "count": 2321,
   "listings": [
-    {
-      "id": "3f73c6a3-97d9-4e0f-8668-37e0824f763a",
-      "company": "Retail Success Co",
-      "title": "Software Engineer, Full Stack",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500516107/",
-      "url": "https://trueinterview.io/jobs/retail-success-co-software-engineer-full-stack-3f73c6a397d9",
-      "postedAt": "2026-12-11T21:45:00.000Z",
-      "updatedAt": "2026-12-11T21:45:00.000Z"
-    },
-    {
-      "id": "8e143968-9efc-4eeb-90e7-b1a707637239",
-      "company": "TRIUMPH Mexicali",
-      "title": "Title CNC Programmer",
-      "locations": [
-        "Yakima, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500506656/",
-      "url": "https://trueinterview.io/jobs/triumph-mexicali-title-cnc-programmer-8e1439689efc",
-      "postedAt": "2026-12-11T21:34:00.000Z",
-      "updatedAt": "2026-12-11T21:34:00.000Z"
-    },
-    {
-      "id": "338aa72e-eef2-4a73-811e-1a1ce349b073",
-      "company": "Textron Aviation",
-      "title": "NC Programmer",
-      "locations": [
-        "Wichita, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500515171/",
-      "url": "https://trueinterview.io/jobs/textron-aviation-nc-programmer-338aa72eeef2",
-      "postedAt": "2026-12-11T21:32:00.000Z",
-      "updatedAt": "2026-12-11T21:32:00.000Z"
-    },
     {
       "id": "1efe17c7-29c2-4be4-b4ce-a01c3069bbe3",
       "company": "SAP",
@@ -210,6 +135,31 @@
       "url": "https://trueinterview.io/jobs/bloom-software-engineer-new-grad-imbue-5e1f0bd9fdf4",
       "postedAt": "2026-12-11T19:09:00.000Z",
       "updatedAt": "2026-12-11T19:09:00.000Z"
+    },
+    {
+      "id": "7499c88f-b9d8-4137-adba-7723a3317300",
+      "company": "1st Security Bank",
+      "title": "IT Help Desk Specialist I",
+      "locations": [
+        "Aberdeen, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fsbwa.rec.pro.ukg.net/STS1500SBWA/JobBoard/e8ec1d6c-e76f-4a75-9ee5-38f924d45a67/OpportunityDetail?opportunityId=e9446f00-55c8-4f3d-9dd9-511bba701b1d&postingId=bd3bfa8a-769a-4239-afa2-ddc0decfda2a",
+      "url": "https://trueinterview.io/jobs/1st-security-bank-it-help-desk-specialist-i-7499c88fb9d8",
+      "postedAt": "2026-12-11T19:00:04.000Z",
+      "updatedAt": "2026-12-11T19:00:04.000Z"
     },
     {
       "id": "0117bf06-4e3e-465e-b51a-3fc14f473d1b",
@@ -636,6 +586,31 @@
       "url": "https://trueinterview.io/jobs/pro-integrate-media-programmer-66d05d2f9905",
       "postedAt": "2026-12-11T06:20:00.000Z",
       "updatedAt": "2026-12-11T06:20:00.000Z"
+    },
+    {
+      "id": "e118905a-7a06-4b92-b96c-c9bce4deedee",
+      "company": "Buffalo Public Schools",
+      "title": "Help Desk Support Specialist - IT Department - Provisional RB# 26-015a",
+      "locations": [
+        "Buffalo, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://buffaloschools.applicantstack.com/x/detail/a2gaqkzeavvg/aaaf",
+      "url": "https://trueinterview.io/jobs/buffalo-public-schools-help-desk-support-specialist-it-department-e118905a7a06",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
       "id": "6ab5f069-82a2-427d-9b90-25f20cf31fc8",
@@ -52611,133 +52586,6 @@
       "url": "https://trueinterview.io/jobs/shield-ai-engineer-i-software-perception-new-grad-6135-82cb85a5ae3c",
       "postedAt": "2026-11-11T23:23:44.000Z",
       "updatedAt": "2026-11-11T23:23:44.000Z"
-    },
-    {
-      "id": "3d4a8605-0ebf-4cb3-b59c-a019d0c04fa9",
-      "company": "F&B Business News",
-      "title": "ENTRY LEVEL SOFTWARE DEVELOPE",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488268002/",
-      "url": "https://trueinterview.io/jobs/f-and-b-business-news-entry-level-software-develope-3d4a86050ebf",
-      "postedAt": "2026-11-11T22:44:00.000Z",
-      "updatedAt": "2026-11-11T22:44:00.000Z"
-    },
-    {
-      "id": "1439999d-ed9b-4a0a-9c38-2ae5dcc6498b",
-      "company": "GeoControl Systems",
-      "title": "Early Career Spaceflight Hardware Propulsion Engineer",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://geocontrol.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=awV8S94.jkAvnO2CLtcqnnGAUnkE7bVo.a85bxdBEmQ-&jobid=460115000023624040&widgetid=460115000000072311&embedsource=CareerSite",
-      "url": "https://trueinterview.io/jobs/geocontrol-systems-early-career-spaceflight-hardware-propulsion-1439999ded9b",
-      "postedAt": "2026-11-11T22:37:00.000Z",
-      "updatedAt": "2026-11-11T22:37:00.000Z"
-    },
-    {
-      "id": "c04b7819-a9c2-414d-a39b-7470569b8971",
-      "company": "ValueMomentum",
-      "title": "Guidewire developer",
-      "locations": [
-        "Iowa, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489033676/",
-      "url": "https://trueinterview.io/jobs/valuemomentum-guidewire-developer-c04b7819a9c2",
-      "postedAt": "2026-11-11T22:37:00.000Z",
-      "updatedAt": "2026-11-11T22:37:00.000Z"
-    },
-    {
-      "id": "3a31d9fa-345e-4894-b730-76a17f17c8d8",
-      "company": "Fluor Corporation",
-      "title": "Infrastructure Construction Engineer- New Grad",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490039436/",
-      "url": "https://trueinterview.io/jobs/fluor-corporation-infrastructure-construction-engineer-new-grad-3a31d9fa345e",
-      "postedAt": "2026-11-11T22:33:00.000Z",
-      "updatedAt": "2026-11-11T22:33:00.000Z"
-    },
-    {
-      "id": "0fee2180-bbaf-43ea-ae7d-1e8e2fd3acab",
-      "company": "Digipulse Technologies Inc.",
-      "title": "Data Analyst",
-      "locations": [
-        "North Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488266024/",
-      "url": "https://trueinterview.io/jobs/digipulse-technologies-inc-data-analyst-0fee2180bbaf",
-      "postedAt": "2026-11-11T22:00:00.000Z",
-      "updatedAt": "2026-11-11T22:00:00.000Z"
     },
     {
       "id": "64da212e-2e33-4973-a26e-8e5d6c946823",
