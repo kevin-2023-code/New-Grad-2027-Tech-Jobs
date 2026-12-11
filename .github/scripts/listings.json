@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T21:08:58.180Z",
-  "count": 2339,
+  "listingsChangedAt": "2026-12-11T22:09:33.361Z",
+  "count": 2327,
   "listings": [
     {
-      "id": "6f2b2e51-0a1d-47dd-9eaf-c9b920032c03",
-      "company": "Altumatim",
-      "title": "Python Developer",
+      "id": "3f73c6a3-97d9-4e0f-8668-37e0824f763a",
+      "company": "Retail Success Co",
+      "title": "Software Engineer, Full Stack",
       "locations": [
-        "Michigan, United States"
+        "Overland Park, KS"
       ],
       "cities": [],
       "countries": [
@@ -29,65 +29,117 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500197771/",
-      "url": "https://trueinterview.io/jobs/altumatim-python-developer-6f2b2e510a1d",
-      "postedAt": "2026-12-11T20:53:00.000Z",
-      "updatedAt": "2026-12-11T20:53:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500516107/",
+      "url": "https://trueinterview.io/jobs/retail-success-co-software-engineer-full-stack-3f73c6a397d9",
+      "postedAt": "2026-12-11T21:45:00.000Z",
+      "updatedAt": "2026-12-11T21:45:00.000Z"
     },
     {
-      "id": "62243101-21f7-4b49-8a82-bb69de97fd12",
-      "company": "Fundstrat Global Advisors",
-      "title": "Quantitative Analyst — Portfolio Strategy & Quantitative Research",
+      "id": "8e143968-9efc-4eeb-90e7-b1a707637239",
+      "company": "TRIUMPH Mexicali",
+      "title": "Title CNC Programmer",
       "locations": [
-        "Manhattan, NY"
+        "Yakima, WA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500175467/",
-      "url": "https://trueinterview.io/jobs/fundstrat-global-advisors-quantitative-analyst-portfolio-strategy-6224310121f7",
-      "postedAt": "2026-12-11T20:48:00.000Z",
-      "updatedAt": "2026-12-11T20:48:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500506656/",
+      "url": "https://trueinterview.io/jobs/triumph-mexicali-title-cnc-programmer-8e1439689efc",
+      "postedAt": "2026-12-11T21:34:00.000Z",
+      "updatedAt": "2026-12-11T21:34:00.000Z"
     },
     {
-      "id": "96a2b05b-7c30-4cd9-8eb9-c3f38d2ff977",
-      "company": "Security State Bank & Trust",
-      "title": "Data Engineer",
+      "id": "338aa72e-eef2-4a73-811e-1a1ce349b073",
+      "company": "Textron Aviation",
+      "title": "NC Programmer",
       "locations": [
-        "Fredericksburg, TX"
+        "Wichita, KS"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501522542/",
-      "url": "https://trueinterview.io/jobs/security-state-bank-and-trust-data-engineer-96a2b05b7c30",
-      "postedAt": "2026-12-11T20:37:00.000Z",
-      "updatedAt": "2026-12-11T20:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500515171/",
+      "url": "https://trueinterview.io/jobs/textron-aviation-nc-programmer-338aa72eeef2",
+      "postedAt": "2026-12-11T21:32:00.000Z",
+      "updatedAt": "2026-12-11T21:32:00.000Z"
     },
     {
-      "id": "3a419878-489b-4317-bc59-2dbf1ae04973",
-      "company": "Revel IT",
-      "title": "ML Data Scientist - remote",
+      "id": "1efe17c7-29c2-4be4-b4ce-a01c3069bbe3",
+      "company": "SAP",
+      "title": "Junior Software Developer for Identity and Access Governance team",
+      "locations": [
+        "Brno, South Moravia, Czechia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499185209/",
+      "url": "https://trueinterview.io/jobs/sap-junior-software-developer-for-identity-and-access-governance-1efe17c729c2",
+      "postedAt": "2026-12-11T21:17:00.000Z",
+      "updatedAt": "2026-12-11T21:17:00.000Z"
+    },
+    {
+      "id": "c8fb2774-7b7d-4892-ac1d-c1c5be3269ef",
+      "company": "Ericsson",
+      "title": "Junior Developer - Packet Core",
+      "locations": [
+        "Gothenburg, Västra Götaland County, Sweden"
+      ],
+      "cities": [
+        "Gothenburg"
+      ],
+      "countries": [
+        "Sweden"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500189075/",
+      "url": "https://trueinterview.io/jobs/ericsson-junior-developer-packet-core-c8fb27747b7d",
+      "postedAt": "2026-12-11T21:13:00.000Z",
+      "updatedAt": "2026-12-11T21:13:00.000Z"
+    },
+    {
+      "id": "5a7356bf-2954-48e7-91ee-3a456969f572",
+      "company": "Qualis1 Inc.",
+      "title": "Azure Developer",
       "locations": [
         "United States"
       ],
@@ -96,106 +148,6 @@
         "United States"
       ],
       "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500508443/",
-      "url": "https://trueinterview.io/jobs/revel-it-ml-data-scientist-remote-3a419878489b",
-      "postedAt": "2026-12-11T20:34:00.000Z",
-      "updatedAt": "2026-12-11T20:34:00.000Z"
-    },
-    {
-      "id": "657bbcf0-8853-487b-ae91-3766fee4ab33",
-      "company": "SHR Consulting Group",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500191922/",
-      "url": "https://trueinterview.io/jobs/shr-consulting-group-data-analyst-657bbcf08853",
-      "postedAt": "2026-12-11T20:29:00.000Z",
-      "updatedAt": "2026-12-11T20:29:00.000Z"
-    },
-    {
-      "id": "23add6a3-7879-4242-a844-ef845c104bd6",
-      "company": "Innovation Incubator Holding",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499181953/",
-      "url": "https://trueinterview.io/jobs/innovation-incubator-holding-data-analyst-23add6a37879",
-      "postedAt": "2026-12-11T20:25:00.000Z",
-      "updatedAt": "2026-12-11T20:25:00.000Z"
-    },
-    {
-      "id": "ce8f413c-0613-4317-bde7-3e09b8eace6e",
-      "company": "Anduril Industries",
-      "title": "Deployed Site Reliability Engineer",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501384638/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-deployed-site-reliability-engineer-ce8f413c0613",
-      "postedAt": "2026-12-11T20:17:00.000Z",
-      "updatedAt": "2026-12-11T20:17:00.000Z"
-    },
-    {
-      "id": "c6824589-c382-43d9-86eb-50acd988382a",
-      "company": "LastPatient",
-      "title": "Telehealth Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -204,118 +156,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500508351/",
-      "url": "https://trueinterview.io/jobs/lastpatient-telehealth-software-engineer-c6824589c382",
-      "postedAt": "2026-12-11T20:15:00.000Z",
-      "updatedAt": "2026-12-11T20:15:00.000Z"
-    },
-    {
-      "id": "2461a5fb-afe3-4fa1-a0ff-3fe84eedda8a",
-      "company": "LastPatient",
-      "title": "Causal Data Scientist",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500500545/",
-      "url": "https://trueinterview.io/jobs/lastpatient-causal-data-scientist-2461a5fbafe3",
-      "postedAt": "2026-12-11T20:08:00.000Z",
-      "updatedAt": "2026-12-11T20:08:00.000Z"
-    },
-    {
-      "id": "aa0b52e3-6d64-4927-8880-a4b0e927acea",
-      "company": "Amazon",
-      "title": "Applied Scientist Amazon, Amazon",
-      "locations": [
-        "Seattle, WA",
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501504948/",
-      "url": "https://trueinterview.io/jobs/amazon-applied-scientist-amazon-amazon-aa0b52e36d64",
-      "postedAt": "2026-12-11T19:57:00.000Z",
-      "updatedAt": "2026-12-11T19:57:00.000Z"
-    },
-    {
-      "id": "7eadc98f-aa65-4d3a-9301-34029ff28705",
-      "company": "TekWissen India",
-      "title": "Computer Vision Researcher",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501527145/",
-      "url": "https://trueinterview.io/jobs/tekwissen-india-computer-vision-researcher-7eadc98faa65",
-      "postedAt": "2026-12-11T19:57:00.000Z",
-      "updatedAt": "2026-12-11T19:57:00.000Z"
-    },
-    {
-      "id": "9bb58c0c-a5e6-46b3-9001-f90b3aa79aab",
-      "company": "TekWissen India",
-      "title": "Machine Learning Researcher",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501527135/",
-      "url": "https://trueinterview.io/jobs/tekwissen-india-machine-learning-researcher-9bb58c0ca5e6",
-      "postedAt": "2026-12-11T19:57:00.000Z",
-      "updatedAt": "2026-12-11T19:57:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500199799/",
+      "url": "https://trueinterview.io/jobs/qualis1-inc-azure-developer-5a7356bf2954",
+      "postedAt": "2026-12-11T20:55:00.000Z",
+      "updatedAt": "2026-12-11T20:55:00.000Z"
     },
     {
       "id": "b51b26cc-60b7-45e4-9995-5f9665719219",
@@ -368,31 +212,6 @@
       "updatedAt": "2026-12-11T19:09:00.000Z"
     },
     {
-      "id": "a4656463-6f5a-4b14-a296-26678af09477",
-      "company": "Stabile Search",
-      "title": "AI Researcher ($100M Finance Startup)",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500171867/",
-      "url": "https://trueinterview.io/jobs/stabile-search-ai-researcher-100m-finance-startup-a46564636f5a",
-      "postedAt": "2026-12-11T18:57:00.000Z",
-      "updatedAt": "2026-12-11T18:57:00.000Z"
-    },
-    {
       "id": "0117bf06-4e3e-465e-b51a-3fc14f473d1b",
       "company": "Talent Groups",
       "title": "Quality Engineer – SDET",
@@ -416,33 +235,6 @@
       "url": "https://trueinterview.io/jobs/talent-groups-quality-engineer-sdet-0117bf064e3e",
       "postedAt": "2026-12-11T18:22:00.000Z",
       "updatedAt": "2026-12-11T18:22:00.000Z"
-    },
-    {
-      "id": "585fd9fa-aa35-4dd0-a4b2-db8b2b0b28ef",
-      "company": "Anthropic",
-      "title": "Enterprise Account Executive, Cybersecurity",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "cities": [
-        "Bengaluru"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500176035/",
-      "url": "https://trueinterview.io/jobs/anthropic-enterprise-account-executive-cybersecurity-585fd9faaa35",
-      "postedAt": "2026-12-11T16:52:00.000Z",
-      "updatedAt": "2026-12-11T16:52:00.000Z"
     },
     {
       "id": "68af3cb1-52be-488a-a2ad-0a11969d781e",
@@ -1034,31 +826,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4499347848/",
       "url": "https://trueinterview.io/jobs/inventure-founding-engineer-early-career-kleiner-perkins-backed-e8e67011bec5",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "id": "8a3f1a66-ebaf-4134-bcad-3cf7894412a6",
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Machine Learning (ML) Bioengineer",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492780647/",
-      "url": "https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-ml-8a3f1a66ebaf",
       "postedAt": "2026-12-11T00:00:00.000Z",
       "updatedAt": "2026-12-11T00:00:00.000Z"
     },
@@ -52996,81 +52763,6 @@
       "url": "https://trueinterview.io/jobs/apex-companies-land-development-engineer-64da212e2e33",
       "postedAt": "2026-11-11T21:58:33.000Z",
       "updatedAt": "2026-11-11T21:58:33.000Z"
-    },
-    {
-      "id": "80b53aad-e415-4a41-9e25-3a6e5d27d244",
-      "company": "Arkhya Tech Inc.",
-      "title": "Servicenow Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490010477/",
-      "url": "https://trueinterview.io/jobs/arkhya-tech-inc-servicenow-developer-80b53aade415",
-      "postedAt": "2026-11-11T21:37:00.000Z",
-      "updatedAt": "2026-11-11T21:37:00.000Z"
-    },
-    {
-      "id": "2fde5010-b64a-4364-8afb-051ee662f6bc",
-      "company": "Global Connect Technologies",
-      "title": "NET/MAUI Developer – Embedded UI",
-      "locations": [
-        "Fond Du Lac County, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490018302/",
-      "url": "https://trueinterview.io/jobs/global-connect-technologies-net-maui-developer-embedded-ui-2fde5010b64a",
-      "postedAt": "2026-11-11T21:37:00.000Z",
-      "updatedAt": "2026-11-11T21:37:00.000Z"
-    },
-    {
-      "id": "4d335adc-8c85-4675-81de-beaeb9d705de",
-      "company": "Tekgence Inc",
-      "title": "Azure AI Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489037316/",
-      "url": "https://trueinterview.io/jobs/tekgence-inc-azure-ai-engineer-4d335adc8c85",
-      "postedAt": "2026-11-11T21:00:00.000Z",
-      "updatedAt": "2026-11-11T21:00:00.000Z"
     },
     {
       "id": "edf1330e-6c19-415b-bd53-2c792c57000d",
