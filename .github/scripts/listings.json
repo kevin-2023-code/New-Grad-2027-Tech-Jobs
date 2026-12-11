@@ -6,7 +6,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T14:10:15.776Z",
+  "listingsChangedAt": "2026-12-11T15:09:20.870Z",
   "count": 2341,
   "listings": [
     {
@@ -1424,6 +1424,31 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "1d1926b6-9eec-489d-81d2-427b24d8f216",
+      "company": "Micron Technology",
+      "title": "New College Grad - Night Shift Process Engineer - Thin Films",
+      "locations": [
+        "Manassas, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/46000853",
+      "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-night-shift-process-engineer-1d1926b69eec",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "5063f411-d6ef-4d8b-8734-74149566a70c",
       "company": "Raytheon",
       "title": "Production Test Engineer (Onsite)",
@@ -1520,31 +1545,6 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "d598262d-5a25-4407-8868-977ca3be3383",
-      "company": "Wesley Medical Center",
-      "title": "Imaging System Administrator",
-      "locations": [
-        "Wichita, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hcahealthcare.com/en/jobs/18569083-imaging-system-administrator?tm_job=1-INFOR-5196321&tm_event=view&tm_company=2537",
-      "url": "https://trueinterview.io/jobs/wesley-medical-center-imaging-system-administrator-d598262d5a25",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -2718,6 +2718,31 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/26B6A7EB0E34A8B010C2D6F3B2C31C88/jobs/514663",
       "url": "https://trueinterview.io/jobs/hussey-seating-company-mechanical-engineer-i-applications-chairs-ce920e1c28dd",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "id": "7c9440ea-7d1e-49a0-bef2-f27a1bd89cbc",
+      "company": "Keysight Technologies",
+      "title": "NPI Engineer – Hardware & SW Test",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.keysight.com/jobs/61591/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/keysight-technologies-npi-engineer-hardware-and-sw-test-7c9440ea7d1e",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -53179,31 +53204,6 @@
       "url": "https://trueinterview.io/jobs/complete-staffing-solutions-ai-automation-developer-8e826abce268",
       "postedAt": "2026-11-11T14:50:00.000Z",
       "updatedAt": "2026-11-11T14:50:00.000Z"
-    },
-    {
-      "id": "423adc2f-b586-486e-81f0-694a2eb223dd",
-      "company": "Shiro Technologies LLC",
-      "title": "Data Specialist (Gen AI, LLM, NLP)",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488224046/",
-      "url": "https://trueinterview.io/jobs/shiro-technologies-llc-data-specialist-gen-ai-llm-nlp-423adc2fb586",
-      "postedAt": "2026-11-11T14:30:00.000Z",
-      "updatedAt": "2026-11-11T14:30:00.000Z"
     },
     {
       "id": "8b1090da-4b73-4cb5-9295-27d85b98660a",
