@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T12:13:30.850Z",
-  "count": 2337,
+  "listingsChangedAt": "2026-12-11T13:09:40.934Z",
+  "count": 2335,
   "listings": [
-    {
-      "id": "ea9dda33-be37-4499-b190-ce2d3125017e",
-      "company": "Intuit",
-      "title": "Software Developer 1, TurboTax Canada",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501339780/",
-      "url": "https://trueinterview.io/jobs/intuit-software-developer-1-turbotax-canada-ea9dda33be37",
-      "postedAt": "2026-12-11T11:55:00.000Z",
-      "updatedAt": "2026-12-11T11:55:00.000Z"
-    },
     {
       "id": "df7ec8e4-399b-4c2b-b3ec-8ac72ce0c08d",
       "company": "Synopsys Inc",
@@ -47,7 +20,7 @@
       "countries": [],
       "remote": "onsite",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -58,6 +31,31 @@
       "url": "https://trueinterview.io/jobs/synopsys-inc-analog-layout-designer-df7ec8e4399b",
       "postedAt": "2026-12-11T11:45:00.000Z",
       "updatedAt": "2026-12-11T11:45:00.000Z"
+    },
+    {
+      "id": "c6d5aeda-a1e9-486a-8e10-3e88d8f24e67",
+      "company": "HTD Resources, LLC",
+      "title": "Java Software Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499147284/",
+      "url": "https://trueinterview.io/jobs/htd-resources-llc-java-software-engineer-c6d5aedaa1e9",
+      "postedAt": "2026-12-11T11:26:00.000Z",
+      "updatedAt": "2026-12-11T11:26:00.000Z"
     },
     {
       "id": "c9242409-f11d-45fe-8289-78974bb35237",
@@ -183,7 +181,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501300576/",
+      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Associate-Software-Test-Engineer_R71590",
       "url": "https://trueinterview.io/jobs/motorola-solutions-associate-software-test-engineer-af8e99f163f8",
       "postedAt": "2026-12-11T04:23:00.000Z",
       "updatedAt": "2026-12-11T04:23:00.000Z"
@@ -1343,6 +1341,31 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "118d0943-3b70-4b58-aa64-2dadc84892ae",
+      "company": "Wipro",
+      "title": "Databrick Engineer",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.wipro.com/job/Databrick-Engineer/226204-en_US",
+      "url": "https://trueinterview.io/jobs/wipro-databrick-engineer-118d09433b70",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -52977,83 +53000,6 @@
       "url": "https://trueinterview.io/jobs/shiro-technologies-llc-data-specialist-gen-ai-llm-nlp-423adc2fb586",
       "postedAt": "2026-11-11T14:30:00.000Z",
       "updatedAt": "2026-11-11T14:30:00.000Z"
-    },
-    {
-      "id": "35bd5059-9270-4604-8be8-5092ce44695d",
-      "company": "Google",
-      "title": "Silicon Engineer, PhD, University Graduate, 2027 Start",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471518340/",
-      "url": "https://trueinterview.io/jobs/google-silicon-engineer-phd-university-graduate-2027-start-35bd50599270",
-      "postedAt": "2026-11-11T12:23:00.000Z",
-      "updatedAt": "2026-11-11T12:23:00.000Z"
-    },
-    {
-      "id": "93889b60-4a6f-4a4d-a229-9161fc209f42",
-      "company": "ECS",
-      "title": "Scientific Applications Programmer",
-      "locations": [
-        "Center, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472781739/",
-      "url": "https://trueinterview.io/jobs/ecs-scientific-applications-programmer-93889b604a6f",
-      "postedAt": "2026-11-11T12:10:00.000Z",
-      "updatedAt": "2026-11-11T12:10:00.000Z"
-    },
-    {
-      "id": "86868d6f-cae3-4e93-b057-6a206ee1a35b",
-      "company": "Shiro Technologies LLC",
-      "title": "Java Full Stack Developer",
-      "locations": [
-        "Plano, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488213498/",
-      "url": "https://trueinterview.io/jobs/shiro-technologies-llc-java-full-stack-developer-86868d6fcae3",
-      "postedAt": "2026-11-11T11:57:00.000Z",
-      "updatedAt": "2026-11-11T11:57:00.000Z"
     },
     {
       "id": "8b1090da-4b73-4cb5-9295-27d85b98660a",
