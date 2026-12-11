@@ -6,110 +6,58 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T16:11:03.838Z",
-  "count": 2343,
+  "listingsChangedAt": "2026-12-11T17:09:02.512Z",
+  "count": 2336,
   "listings": [
     {
-      "id": "d84beadb-8631-4f0c-b757-d24f3ef5f016",
-      "company": "ConductorAI",
-      "title": "Full Stack Software Engineer",
+      "id": "9ba937d2-9848-4073-8277-639cb64fa051",
+      "company": "PCS Global Tech",
+      "title": "Data & AI Analyst / SQL Developer",
       "locations": [
-        "New York, NY"
+        "Texas, United States"
       ],
-      "cities": [
-        "New York, NY"
+      "cities": [],
+      "countries": [
+        "United States"
       ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501385046/",
+      "url": "https://trueinterview.io/jobs/pcs-global-tech-data-and-ai-analyst-sql-developer-9ba937d29848",
+      "postedAt": "2026-12-11T16:17:00.000Z",
+      "updatedAt": "2026-12-11T16:17:00.000Z"
+    },
+    {
+      "id": "bbbfe28f-1592-46ae-8b3c-34bba4612e49",
+      "company": "Space Kinetic Corp.",
+      "title": "Summer 2027 Software (Firmware) Engineering Development Program (3 Months - Path to Hire)",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4417166407/",
-      "url": "https://trueinterview.io/jobs/conductorai-full-stack-software-engineer-d84beadb8631",
-      "postedAt": "2026-12-11T15:54:00.000Z",
-      "updatedAt": "2026-12-11T15:54:00.000Z"
-    },
-    {
-      "id": "043e724b-76e5-4e6b-988b-b7dcc9ddc252",
-      "company": "VisioStack Inc.",
-      "title": "Product Engineer",
-      "locations": [
-        "Greenville-Spartanburg-Anderson, South Carolina Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501369698/",
-      "url": "https://trueinterview.io/jobs/visiostack-inc-product-engineer-043e724b76e5",
-      "postedAt": "2026-12-11T15:36:00.000Z",
-      "updatedAt": "2026-12-11T15:36:00.000Z"
-    },
-    {
-      "id": "ae296585-d29a-4760-a5f4-dbd438df8c5e",
-      "company": "Torentify",
-      "title": "UI/UX Designer - Freelance",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501376118/",
-      "url": "https://trueinterview.io/jobs/torentify-ui-ux-designer-freelance-ae296585d29a",
-      "postedAt": "2026-12-11T15:19:00.000Z",
-      "updatedAt": "2026-12-11T15:19:00.000Z"
-    },
-    {
-      "id": "a31408ce-bf1d-4000-ab67-0be4a22ba5ff",
-      "company": "RPM",
-      "title": "Product Owner: Customer-Facing Digital Products",
-      "locations": [
-        "Birmingham, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501371526/",
-      "url": "https://trueinterview.io/jobs/rpm-product-owner-customer-facing-digital-products-a31408cebf1d",
-      "postedAt": "2026-12-11T15:16:00.000Z",
-      "updatedAt": "2026-12-11T15:16:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501361973/",
+      "url": "https://trueinterview.io/jobs/space-kinetic-corp-summer-2027-software-firmware-engineering-bbbfe28f1592",
+      "postedAt": "2026-12-11T16:04:00.000Z",
+      "updatedAt": "2026-12-11T16:04:00.000Z"
     },
     {
       "id": "a384f292-b94a-4825-af3a-750bdce47def",
@@ -135,31 +83,6 @@
       "url": "https://trueinterview.io/jobs/east-kentucky-power-cooperative-reliability-and-technical-support-a384f292b94a",
       "postedAt": "2026-12-11T14:55:00.000Z",
       "updatedAt": "2026-12-11T14:55:00.000Z"
-    },
-    {
-      "id": "e8a2e021-ae24-41ef-bbd6-58e75afaee5e",
-      "company": "Creative Cove Inc.",
-      "title": "Product Developer",
-      "locations": [
-        "Greater Boston"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500146610/",
-      "url": "https://trueinterview.io/jobs/creative-cove-inc-product-developer-e8a2e021ae24",
-      "postedAt": "2026-12-11T14:53:00.000Z",
-      "updatedAt": "2026-12-11T14:53:00.000Z"
     },
     {
       "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
@@ -310,31 +233,6 @@
       "url": "https://trueinterview.io/jobs/apziva-fellowship-data-scientist-in-residence-c9242409f11d",
       "postedAt": "2026-12-11T10:28:00.000Z",
       "updatedAt": "2026-12-11T10:28:00.000Z"
-    },
-    {
-      "id": "5287516b-1b39-4b74-8cef-a9acd6bc4497",
-      "company": "Smart IT Frame LLC",
-      "title": "Business Analyst/Product Owner- ACI-MTS",
-      "locations": [
-        "New Jersey, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499749730/",
-      "url": "https://trueinterview.io/jobs/smart-it-frame-llc-business-analyst-product-owner-aci-mts-5287516b1b39",
-      "postedAt": "2026-12-11T08:53:00.000Z",
-      "updatedAt": "2026-12-11T08:53:00.000Z"
     },
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
@@ -1444,31 +1342,6 @@
       "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
       "postedAt": "2026-12-10T07:07:00.000Z",
       "updatedAt": "2026-12-10T07:07:00.000Z"
-    },
-    {
-      "id": "9f681b5e-5e4b-408c-a15c-fcd8ceec95c0",
-      "company": "BNH",
-      "title": "Additive Manufacturing Engineer",
-      "locations": [
-        "Arnold AFB, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-bnh.icims.com/jobs/26701/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/bnh-additive-manufacturing-engineer-9f681b5e5e4b",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
       "id": "3b849481-cfe1-471b-a3d5-5de77ca2c0b5",
@@ -29511,31 +29384,6 @@
       "updatedAt": "2026-11-20T16:04:00.000Z"
     },
     {
-      "id": "8ab49ccf-271f-4e57-82fb-ddb13637d718",
-      "company": "Freedom Technology Solutions Group, LLC",
-      "title": "Junior Software Engineer 744",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492941444/",
-      "url": "https://trueinterview.io/jobs/freedom-technology-solutions-group-llc-junior-software-engineer-744-8ab49ccf271f",
-      "postedAt": "2026-11-20T15:34:00.000Z",
-      "updatedAt": "2026-11-20T15:34:00.000Z"
-    },
-    {
       "id": "bdaab6e7-2012-4a14-9c81-9a2a572cf15c",
       "company": "Digital.ai",
       "title": "Associate Software Engineer",
@@ -53202,31 +53050,6 @@
       "url": "https://trueinterview.io/jobs/topgrads-entry-level-asic-engineer-dc088b823e34",
       "postedAt": "2026-11-11T16:45:00.000Z",
       "updatedAt": "2026-11-11T16:45:00.000Z"
-    },
-    {
-      "id": "7d7d362d-e920-4465-8fd6-f0835b7d9b87",
-      "company": "Sira Consulting, an Inc 5000 company",
-      "title": "Java Fullstack with DevOps and React/ Angular",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489957935/",
-      "url": "https://trueinterview.io/jobs/sira-consulting-an-inc-5000-company-java-fullstack-with-devops-7d7d362de920",
-      "postedAt": "2026-11-11T16:25:00.000Z",
-      "updatedAt": "2026-11-11T16:25:00.000Z"
     },
     {
       "id": "287540cf-a289-41a4-a35f-70e23383dd0d",
