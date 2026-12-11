@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T09:10:53.158Z",
-  "count": 2400,
+  "listingsChangedAt": "2026-12-11T10:09:37.074Z",
+  "count": 2384,
   "listings": [
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
@@ -53137,211 +53137,6 @@
       "updatedAt": "2026-11-11T09:52:48.000Z"
     },
     {
-      "id": "fe144d49-8b9b-42d2-a6f4-6fcb460aac76",
-      "company": "Susquehanna International Group",
-      "title": "Quantitative Sports Researcher – Graduate Hire",
-      "locations": [
-        "Bala-Cynwyd, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4406719390/",
-      "url": "https://trueinterview.io/jobs/susquehanna-international-group-quantitative-sports-researcher-fe144d498b9b",
-      "postedAt": "2026-11-11T09:15:00.000Z",
-      "updatedAt": "2026-11-11T09:15:00.000Z"
-    },
-    {
-      "id": "9929c366-8a35-4b72-baed-84a1c84bc04b",
-      "company": "3M Vietnam",
-      "title": "Research Engineer",
-      "locations": [
-        "Woodbury, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489916643/",
-      "url": "https://trueinterview.io/jobs/3m-vietnam-research-engineer-9929c3668a35",
-      "postedAt": "2026-11-11T09:11:00.000Z",
-      "updatedAt": "2026-11-11T09:11:00.000Z"
-    },
-    {
-      "id": "e58abee7-2d23-4ddd-ad9b-0dec106c3c35",
-      "company": "Tester Work",
-      "title": "App Testers wanted in Oklahoma, USA!",
-      "locations": [
-        "Oklahoma City, Oklahoma, United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://testerwork.recruitee.com/o/app-testers-wanted-in-oklahoma-usa",
-      "url": "https://trueinterview.io/jobs/tester-work-app-testers-wanted-in-oklahoma-usa-e58abee72d23",
-      "postedAt": "2026-11-11T08:54:32.000Z",
-      "updatedAt": "2026-11-11T08:54:32.000Z"
-    },
-    {
-      "id": "c2da766f-3607-47ff-9647-8472d8272682",
-      "company": "Agile Defense",
-      "title": "Access Management Specialist",
-      "locations": [
-        "Fort Huachuca, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/agile-defense/67da15d2-29e5-4ad3-8bd8-2fc92e4599ef",
-      "url": "https://trueinterview.io/jobs/agile-defense-access-management-specialist-c2da766f3607",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "4c39dda0-5301-4fb8-a1b0-ed2c180d5bad",
-      "company": "Harris Group",
-      "title": "Associate Process Engineer",
-      "locations": [
-        "Newbury Park, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://harrisgroup.bamboohr.com/careers/405?postedDate=2026-11-11",
-      "url": "https://trueinterview.io/jobs/harris-group-associate-process-engineer-4c39dda05301",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "9a29799b-9d64-48f5-ba70-e80a1aecf973",
-      "company": "Infineon Technologies",
-      "title": "Graduate- Engineer Digital Design",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.infineon.com/careers/job/563808972366947?domain=infineon.com",
-      "url": "https://trueinterview.io/jobs/infineon-technologies-graduate-engineer-digital-design-9a29799b9d64",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "96a60fe3-970a-4f71-93d2-d830810fe9ec",
-      "company": "Infineon Technologies",
-      "title": "Graduate- Senior Engineer Digital Design",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.infineon.com/careers/job/563808972366951?domain=infineon.com",
-      "url": "https://trueinterview.io/jobs/infineon-technologies-graduate-senior-engineer-digital-design-96a60fe3970a",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "b607bd6b-5730-4724-8394-8ebb7832c10d",
-      "company": "Smithfield Foods",
-      "title": "Career Foundation Program Associate - IT Enterprise Project Manager",
-      "locations": [
-        "Smithfield, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://smithfieldfoods.wd1.myworkdayjobs.com/en-US/Careers/job/Smithfield-VA/Career-Foundation-Program-Associate---IT-Enterprise-Project-Manager_R-2026-14811",
-      "url": "https://trueinterview.io/jobs/smithfield-foods-career-foundation-program-associate-it-enterprise-b607bd6b5730",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
       "id": "8bd6ce35-f2fc-4dca-ac42-b35113540af2",
       "company": "Mirantis",
       "title": "Software Development Engineer",
@@ -53623,31 +53418,6 @@
       "url": "https://trueinterview.io/jobs/renesas-graduate-silicon-power-mosfet-application-engineer-d3895f914223",
       "postedAt": "2026-11-10T07:55:42.000Z",
       "updatedAt": "2026-11-10T07:55:42.000Z"
-    },
-    {
-      "id": "4e4a2cef-e115-4e03-8018-f03ae3a3a8fb",
-      "company": "General Dynamics Mission Systems",
-      "title": "Quality Engineer - Entry Level",
-      "locations": [
-        "Pittsfield, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-gdms.icims.com/jobs/75765/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/general-dynamics-mission-systems-quality-engineer-entry-level-4e4a2cefe115",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
     },
     {
       "id": "34f73f2b-617e-430c-86d3-5d670d9c3297",
@@ -57474,31 +57244,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "92d9a22d-a457-4d17-9651-5b9e42b5b211",
-      "company": "dsm-firmenich",
-      "title": "Project Engineer - Princeton, NJ",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dsm-firmenich.com/careers/job/562949978913644?hl=en_US&domain=dsm.com",
-      "url": "https://trueinterview.io/jobs/dsm-firmenich-project-engineer-princeton-nj-92d9a22da457",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "bf3610f9-3785-4d0d-a380-b669fa6ec77b",
       "company": "HII",
       "title": "MODEL BASED SYSTEMS ENGINEER",
@@ -57520,31 +57265,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.huntingtoningalls.com/job/Newport-News-MODEL-BASED-SYSTEMS-ENGINEER-ENTRY-LEVEL-Virg/1444056400/",
       "url": "https://trueinterview.io/jobs/hii-model-based-systems-engineer-bf3610f93785",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "b1c6d53b-0b9c-4e79-b4c6-150aea295771",
-      "company": "L&T Technology Services Ltd.",
-      "title": "Devops Engineer",
-      "locations": [
-        "Englewood, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ltts.sensehq.com/careers/iframe/jobs/41320",
-      "url": "https://trueinterview.io/jobs/l-and-t-technology-services-ltd-devops-engineer-b1c6d53b0b9c",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -58416,31 +58136,6 @@
       "updatedAt": "2026-10-23T05:00:00.000Z"
     },
     {
-      "id": "764c00f4-1cee-4cdd-97b8-1f612ee772ce",
-      "company": "L&T Technology Services Ltd.",
-      "title": "Electrical Engineer - Sustaining",
-      "locations": [
-        "Anaheim, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ltts.sensehq.com/careers/iframe/jobs/41223",
-      "url": "https://trueinterview.io/jobs/l-and-t-technology-services-ltd-electrical-engineer-sustaining-764c00f41cee",
-      "postedAt": "2026-10-23T05:00:00.000Z",
-      "updatedAt": "2026-10-23T05:00:00.000Z"
-    },
-    {
       "id": "12446d0c-4ec2-433e-936c-8158f3533019",
       "company": "Volvo Group",
       "title": "Stage ou Alternance : Data Analyst F/H",
@@ -59036,31 +58731,6 @@
       "updatedAt": "2026-10-22T05:00:00.000Z"
     },
     {
-      "id": "f1cf84ac-68b0-433c-8a61-21fcac900a10",
-      "company": "L&T Technology Services Ltd.",
-      "title": "Quality Engineer",
-      "locations": [
-        "Stone Mountain, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ltts.sensehq.com/careers/iframe/jobs/41178",
-      "url": "https://trueinterview.io/jobs/l-and-t-technology-services-ltd-quality-engineer-f1cf84ac68b0",
-      "postedAt": "2026-10-22T05:00:00.000Z",
-      "updatedAt": "2026-10-22T05:00:00.000Z"
-    },
-    {
       "id": "f6f9a3f3-1bbf-483f-8c67-d1ef8c4ef26b",
       "company": "Lockheed Martin",
       "title": "Mechanical Components Engineer - E2",
@@ -59365,33 +59035,6 @@
       "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-test-and-quality-engineer-b7a57aea059c",
       "postedAt": "2026-10-21T13:45:21.000Z",
       "updatedAt": "2026-10-21T13:45:21.000Z"
-    },
-    {
-      "id": "626e73b8-2bb0-4779-9667-09c8e4c38fab",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Amazon Fulfillment Technologies",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "cities": [
-        "Bellevue, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10609710/software-development-engineer-amazon-fulfillment-technologies?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-amazon-fulfillment-626e73b82bb0",
-      "postedAt": "2026-10-21T05:00:00.000Z",
-      "updatedAt": "2026-10-21T05:00:00.000Z"
     },
     {
       "id": "dd2ab05a-cdfa-4aa5-b717-ffc6344e0a52",
@@ -60187,32 +59830,6 @@
       "updatedAt": "2026-10-18T00:00:00.000Z"
     },
     {
-      "id": "76aac5e7-2e2c-4a59-938e-88abea69ee4e",
-      "company": "Amazon.com",
-      "title": "Business Intelligence Engineer, NA RME Strategy",
-      "locations": [
-        "Pittsburgh, PA",
-        "Irving, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10587819/business-intelligence-engineer-na-rme-strategy?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-business-intelligence-engineer-na-rme-strategy-76aac5e72e2c",
-      "postedAt": "2026-10-17T05:00:00.000Z",
-      "updatedAt": "2026-10-17T05:00:00.000Z"
-    },
-    {
       "id": "376e3c4e-1f8f-48cb-9a21-b596baa18b26",
       "company": "egis-group",
       "title": "Entry Roadway Engineer",
@@ -60754,31 +60371,6 @@
       "source": "indeed",
       "applyUrl": "https://www.amazon.jobs/jobs/10607165/software-development-engineer-measurement-adtech-and-data-science-mads--performance-measurement?cmpid=DA_INAD200785B",
       "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-measurement-adtech-4e7c6c6c35b4",
-      "postedAt": "2026-10-15T05:00:00.000Z",
-      "updatedAt": "2026-10-15T05:00:00.000Z"
-    },
-    {
-      "id": "7da48ebe-d9cc-4678-896f-923156a4e7ab",
-      "company": "John Deere",
-      "title": "Material Flow Engineer",
-      "locations": [
-        "Dubuque, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.deere.com/careers/job/137483949692?domain=johndeere.com",
-      "url": "https://trueinterview.io/jobs/john-deere-material-flow-engineer-7da48ebed9cc",
       "postedAt": "2026-10-15T05:00:00.000Z",
       "updatedAt": "2026-10-15T05:00:00.000Z"
     },
