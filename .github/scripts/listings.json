@@ -6,9 +6,198 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T03:12:01.292Z",
-  "count": 2500,
+  "listingsChangedAt": "2026-12-11T04:12:02.283Z",
+  "count": 2506,
   "listings": [
+    {
+      "id": "cac0ad0a-9d33-4e73-8300-0557eae70d32",
+      "company": "Mindgrub",
+      "title": "Quality Assurance Manual Tester (contract)",
+      "locations": [
+        "Baltimore, MD",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/1c825gf13us",
+      "url": "https://trueinterview.io/jobs/mindgrub-quality-assurance-manual-tester-contract-cac0ad0a9d33",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "d0bff281-770c-428a-a7d0-6a0caf3f5a49",
+      "company": "MeeBoss",
+      "title": "Software Developer at Amazon Web Services (AWS) - Professional Services",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498518271/",
+      "url": "https://trueinterview.io/jobs/meeboss-software-developer-at-amazon-web-services-aws-professional-d0bff281770c",
+      "postedAt": "2026-12-11T03:41:00.000Z",
+      "updatedAt": "2026-12-11T03:41:00.000Z"
+    },
+    {
+      "id": "a22d7334-174f-41b0-8534-9cb73d85f341",
+      "company": "MeeBoss",
+      "title": "Machine Learning Engineer at Kuddo Health",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498249366/",
+      "url": "https://trueinterview.io/jobs/meeboss-machine-learning-engineer-at-kuddo-health-a22d7334174f",
+      "postedAt": "2026-12-11T03:40:00.000Z",
+      "updatedAt": "2026-12-11T03:40:00.000Z"
+    },
+    {
+      "id": "774386f7-48e4-4d62-8f44-c8c9314c332b",
+      "company": "Blockchain.com",
+      "title": "Low latency Back-End Engineer, Trading Execution",
+      "locations": [
+        "Singapore",
+        "London Area, United Kingdom",
+        "Paris, Île-de-France, France"
+      ],
+      "cities": [
+        "Singapore",
+        "Paris"
+      ],
+      "countries": [
+        "Singapore",
+        "United Kingdom",
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501072081/",
+      "url": "https://trueinterview.io/jobs/blockchain-com-low-latency-back-end-engineer-trading-execution-774386f748e4",
+      "postedAt": "2026-12-10T23:42:00.000Z",
+      "updatedAt": "2026-12-11T03:39:00.000Z"
+    },
+    {
+      "id": "703b5cd3-5629-4a17-8cf0-42db3269e185",
+      "company": "Precognition Labs",
+      "title": "AI Researcher (PhD)",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499779919/",
+      "url": "https://trueinterview.io/jobs/precognition-labs-ai-researcher-phd-703b5cd35629",
+      "postedAt": "2026-12-11T03:29:00.000Z",
+      "updatedAt": "2026-12-11T03:29:00.000Z"
+    },
+    {
+      "id": "2603b3f0-5e50-4a7c-b609-d44dc5d0a105",
+      "company": "Timely Tech PC LLC",
+      "title": "Helpdesk Support Technician",
+      "locations": [
+        "Fredericksburg, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=c43cf281e8fd951f",
+      "url": "https://trueinterview.io/jobs/timely-tech-pc-llc-helpdesk-support-technician-2603b3f05e50",
+      "postedAt": "2026-12-11T03:27:54.000Z",
+      "updatedAt": "2026-12-11T03:27:54.000Z"
+    },
+    {
+      "id": "03f61f4e-c2c1-44fb-b80b-8dd7b7e0fec2",
+      "company": "Snowflake",
+      "title": "Internal Audit Data Analyst",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "cities": [
+        "Menlo Park, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500868940/",
+      "url": "https://trueinterview.io/jobs/snowflake-internal-audit-data-analyst-03f61f4ec2c1",
+      "postedAt": "2026-12-11T02:56:00.000Z",
+      "updatedAt": "2026-12-11T02:56:00.000Z"
+    },
     {
       "id": "88a24386-2bc6-4102-bcc9-69f67eed517c",
       "company": "NXP Semiconductors",
@@ -892,6 +1081,31 @@
       "updatedAt": "2026-12-10T07:07:00.000Z"
     },
     {
+      "id": "1ca6e0a5-f51b-4c6f-8651-36486b629f32",
+      "company": "Terrestrial Energy",
+      "title": "IT Support Engineer",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://terrestrialenergy.bamboohr.com/careers/315?postedDate=2026-12-10",
+      "url": "https://trueinterview.io/jobs/terrestrial-energy-it-support-engineer-1ca6e0a5f51b",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "182ff6f5-e73d-42a0-ae9a-df80b11a3e96",
       "company": "The Church of Jesus Christ of Latter-day Saints",
       "title": "MTC IT Service Desk Support Specialist I (Part-time)",
@@ -913,6 +1127,56 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "b889b308-eafc-4bed-ae5e-d3d17991b4b0",
+      "company": "Unisys",
+      "title": "UX Designer - Design Systems & Accessibility - Federal Civilian",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Remote-PA-United-States-of-America/UX-Designer---Design-Systems---Accessibility---Federal-Civilian_REQ577586-1",
+      "url": "https://trueinterview.io/jobs/unisys-ux-designer-design-systems-and-accessibility-federal-b889b308eafc",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "72ab6d57-57de-41c2-b705-77b27fbd9071",
+      "company": "Wyetech",
+      "title": "SWE3/SWE4- Software Engineer",
+      "locations": [
+        "Annapolis Junction, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://wyetech.applytojob.com/apply/vBjbs4YuF2/SWE3SWE4-Software-Engineer?%7E=",
+      "url": "https://trueinterview.io/jobs/wyetech-swe3-swe4-software-engineer-72ab6d5757de",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -1149,33 +1413,6 @@
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-software-systems-engineer-software-55ff98929ea1",
       "postedAt": "2026-12-09T23:59:00.000Z",
       "updatedAt": "2026-12-09T23:59:00.000Z"
-    },
-    {
-      "id": "aaca363b-72dc-4625-a24e-64008f5fb609",
-      "company": "Fairway IT Solutions",
-      "title": "Help Desk (Level 1) - Customer Success Technician",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=65a1f96e5ab64890",
-      "url": "https://trueinterview.io/jobs/fairway-it-solutions-help-desk-level-1-customer-success-technician-aaca363b72dc",
-      "postedAt": "2026-12-09T23:49:42.000Z",
-      "updatedAt": "2026-12-09T23:49:42.000Z"
     },
     {
       "id": "3faaec8c-1e9f-466e-a484-69014d658f39",
@@ -5545,6 +5782,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.fluor.com/careers/job/1099557441792",
       "url": "https://trueinterview.io/jobs/fluor-corp-associate-design-engineer-i-control-systems-f302493ab8c1",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "916e8cd7-ad74-458e-905f-99873fc93433",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "title": "Cloud Engineer Graduate",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1218395EXTERNALENUS/Cloud-Engineer-Graduate",
+      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-cloud-engineer-graduate-916e8cd7ad74",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
@@ -54700,31 +54964,6 @@
       "updatedAt": "2026-11-10T16:01:21.000Z"
     },
     {
-      "id": "c603385c-4f17-454e-91c4-5626e3c724b3",
-      "company": "Nextech Hypergroup Solution",
-      "title": "Junior Cybersecurity Analyst F-1 OPT / STEM OPT Candidates",
-      "locations": [
-        "Atlanta, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487160862/",
-      "url": "https://trueinterview.io/jobs/nextech-hypergroup-solution-junior-cybersecurity-analyst-f-1-opt-c603385c4f17",
-      "postedAt": "2026-11-10T15:26:00.000Z",
-      "updatedAt": "2026-11-10T15:26:00.000Z"
-    },
-    {
       "id": "45981b3b-5278-44d8-abcf-ccee025af562",
       "company": "SAP IT Business Systeme",
       "title": "Werkstudent (w/m/d) - Technical Support",
@@ -56077,56 +56316,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.rtx.com/global/en/job/01887783",
       "url": "https://trueinterview.io/jobs/collins-aerospace-manufacturing-engineer-i-onsite-puerto-rico-585c81d17997",
-      "postedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z"
-    },
-    {
-      "id": "43e1d9bb-596d-4d4a-bbdc-cf2a2331b00c",
-      "company": "Engineering Operations",
-      "title": "Structural Inspection Engineer-in-Training (EIT)",
-      "locations": [
-        "Littleton, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://engineeringoperationsco.com/careers/",
-      "url": "https://trueinterview.io/jobs/engineering-operations-structural-inspection-engineer-in-training-43e1d9bb596d",
-      "postedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z"
-    },
-    {
-      "id": "1b8d7e96-07ca-4c24-ba53-4fd67af6f255",
-      "company": "Micron Technology",
-      "title": "New College Grad: Materials Incoming Quality Control (IQC) Engineer",
-      "locations": [
-        "Boise, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.micron.com/careers/job/45427223",
-      "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-materials-incoming-quality-1b8d7e9607ca",
       "postedAt": "2026-11-09T06:00:00.000Z",
       "updatedAt": "2026-11-09T06:00:00.000Z"
     },
@@ -59005,33 +59194,6 @@
       "source": "indeed",
       "applyUrl": "https://galvestoncountytx.wd503.myworkdayjobs.com/en-US/CountyofGalvestonCareers/job/722-Moody-Courthouse-Annex/Security-Platform-Engineer_JR401",
       "url": "https://trueinterview.io/jobs/county-of-galveston-security-platform-engineer-dff0ef439d89",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "c74d3faf-c062-4f6f-916b-b2657b7bc5ea",
-      "company": "Tesla",
-      "title": "Manufacturing Quality Engineer",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.tesla.com/careers/search/job/288090",
-      "url": "https://trueinterview.io/jobs/tesla-manufacturing-quality-engineer-c74d3fafc062",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
