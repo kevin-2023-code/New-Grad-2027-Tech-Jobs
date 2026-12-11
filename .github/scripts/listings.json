@@ -6,13 +6,65 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T15:09:20.870Z",
-  "count": 2341,
+  "listingsChangedAt": "2026-12-11T16:11:03.838Z",
+  "count": 2343,
   "listings": [
     {
-      "id": "8353b804-32d5-4486-b66f-3be737cc07d1",
-      "company": "TalentHop",
-      "title": "Software Engineer, Product Security - Security Automation (Remote)",
+      "id": "d84beadb-8631-4f0c-b757-d24f3ef5f016",
+      "company": "ConductorAI",
+      "title": "Full Stack Software Engineer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4417166407/",
+      "url": "https://trueinterview.io/jobs/conductorai-full-stack-software-engineer-d84beadb8631",
+      "postedAt": "2026-12-11T15:54:00.000Z",
+      "updatedAt": "2026-12-11T15:54:00.000Z"
+    },
+    {
+      "id": "043e724b-76e5-4e6b-988b-b7dcc9ddc252",
+      "company": "VisioStack Inc.",
+      "title": "Product Engineer",
+      "locations": [
+        "Greenville-Spartanburg-Anderson, South Carolina Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501369698/",
+      "url": "https://trueinterview.io/jobs/visiostack-inc-product-engineer-043e724b76e5",
+      "postedAt": "2026-12-11T15:36:00.000Z",
+      "updatedAt": "2026-12-11T15:36:00.000Z"
+    },
+    {
+      "id": "ae296585-d29a-4760-a5f4-dbd438df8c5e",
+      "company": "Torentify",
+      "title": "UI/UX Designer - Freelance",
       "locations": [
         "United States"
       ],
@@ -20,7 +72,82 @@
       "countries": [
         "United States"
       ],
-      "remote": "remote",
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501376118/",
+      "url": "https://trueinterview.io/jobs/torentify-ui-ux-designer-freelance-ae296585d29a",
+      "postedAt": "2026-12-11T15:19:00.000Z",
+      "updatedAt": "2026-12-11T15:19:00.000Z"
+    },
+    {
+      "id": "a31408ce-bf1d-4000-ab67-0be4a22ba5ff",
+      "company": "RPM",
+      "title": "Product Owner: Customer-Facing Digital Products",
+      "locations": [
+        "Birmingham, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501371526/",
+      "url": "https://trueinterview.io/jobs/rpm-product-owner-customer-facing-digital-products-a31408cebf1d",
+      "postedAt": "2026-12-11T15:16:00.000Z",
+      "updatedAt": "2026-12-11T15:16:00.000Z"
+    },
+    {
+      "id": "a384f292-b94a-4825-af3a-750bdce47def",
+      "company": "East Kentucky Power Cooperative",
+      "title": "Reliability & Technical Support Engineer - Winchester, KY (open until filled)",
+      "locations": [
+        "Winchester, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501381113/",
+      "url": "https://trueinterview.io/jobs/east-kentucky-power-cooperative-reliability-and-technical-support-a384f292b94a",
+      "postedAt": "2026-12-11T14:55:00.000Z",
+      "updatedAt": "2026-12-11T14:55:00.000Z"
+    },
+    {
+      "id": "e8a2e021-ae24-41ef-bbd6-58e75afaee5e",
+      "company": "Creative Cove Inc.",
+      "title": "Product Developer",
+      "locations": [
+        "Greater Boston"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -29,10 +156,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499160238/",
-      "url": "https://trueinterview.io/jobs/talenthop-software-engineer-product-security-security-automation-8353b80432d5",
-      "postedAt": "2026-12-11T13:37:00.000Z",
-      "updatedAt": "2026-12-11T13:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500146610/",
+      "url": "https://trueinterview.io/jobs/creative-cove-inc-product-developer-e8a2e021ae24",
+      "postedAt": "2026-12-11T14:53:00.000Z",
+      "updatedAt": "2026-12-11T14:53:00.000Z"
     },
     {
       "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
@@ -62,81 +189,6 @@
       "updatedAt": "2026-12-11T13:15:00.000Z"
     },
     {
-      "id": "8abf953c-dc27-4528-bb41-520ce29edf54",
-      "company": "Deca Talent",
-      "title": "Cloud DFIR Engineer, AI for Security",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501360388/",
-      "url": "https://trueinterview.io/jobs/deca-talent-cloud-dfir-engineer-ai-for-security-8abf953cdc27",
-      "postedAt": "2026-12-11T13:01:00.000Z",
-      "updatedAt": "2026-12-11T13:01:00.000Z"
-    },
-    {
-      "id": "c3ca0c82-3992-40e6-8e91-2c797ad28af8",
-      "company": "Game Devs of Color Expo",
-      "title": "Data Security Engineer",
-      "locations": [
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500155059/",
-      "url": "https://trueinterview.io/jobs/game-devs-of-color-expo-data-security-engineer-c3ca0c823992",
-      "postedAt": "2026-12-11T12:57:00.000Z",
-      "updatedAt": "2026-12-11T12:57:00.000Z"
-    },
-    {
-      "id": "670600e3-5d01-4a57-a2ab-0a41b8d78fa6",
-      "company": "Ramona",
-      "title": "Cloud Engineer",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501355404/",
-      "url": "https://trueinterview.io/jobs/ramona-cloud-engineer-670600e35d01",
-      "postedAt": "2026-12-11T12:57:00.000Z",
-      "updatedAt": "2026-12-11T12:57:00.000Z"
-    },
-    {
       "id": "fc30e9a2-4cd8-440c-b134-2cebd0eca9ab",
       "company": "RIIM",
       "title": "Ansible QA Engineer",
@@ -150,7 +202,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "QA Engineer",
+      "role": "DevOps Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
@@ -185,33 +237,6 @@
       "url": "https://trueinterview.io/jobs/ramona-data-scientist-2de599ed43d2",
       "postedAt": "2026-12-10T22:27:00.000Z",
       "updatedAt": "2026-12-11T12:11:00.000Z"
-    },
-    {
-      "id": "d7a1557e-bce7-4aa7-9692-c8e86d77f9c9",
-      "company": "Costco Wholesale",
-      "title": "DevOps Engineer - Costco Travel",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467200806/",
-      "url": "https://trueinterview.io/jobs/costco-wholesale-devops-engineer-costco-travel-d7a1557ebce7",
-      "postedAt": "2026-12-11T11:57:00.000Z",
-      "updatedAt": "2026-12-11T11:57:00.000Z"
     },
     {
       "id": "df7ec8e4-399b-4c2b-b3ec-8ac72ce0c08d",
@@ -285,6 +310,31 @@
       "url": "https://trueinterview.io/jobs/apziva-fellowship-data-scientist-in-residence-c9242409f11d",
       "postedAt": "2026-12-11T10:28:00.000Z",
       "updatedAt": "2026-12-11T10:28:00.000Z"
+    },
+    {
+      "id": "5287516b-1b39-4b74-8cef-a9acd6bc4497",
+      "company": "Smart IT Frame LLC",
+      "title": "Business Analyst/Product Owner- ACI-MTS",
+      "locations": [
+        "New Jersey, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499749730/",
+      "url": "https://trueinterview.io/jobs/smart-it-frame-llc-business-analyst-product-owner-aci-mts-5287516b1b39",
+      "postedAt": "2026-12-11T08:53:00.000Z",
+      "updatedAt": "2026-12-11T08:53:00.000Z"
     },
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
@@ -729,6 +779,31 @@
       "updatedAt": "2026-12-10T20:05:00.000Z"
     },
     {
+      "id": "ebdafd36-040f-4de3-b667-9816427587a5",
+      "company": "DeNOVO Solutions",
+      "title": "Secure Call Center / Helpdesk Operator (TS/SCI with Poly Required)",
+      "locations": [
+        "Aurora, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66b53d8a2016b5745e19f020d&id=8a78839ea2397fdc01a26179e85332aa&lang=en",
+      "url": "https://trueinterview.io/jobs/denovo-solutions-secure-call-center-helpdesk-operator-ts-sci-ebdafd36040f",
+      "postedAt": "2026-12-10T19:45:04.000Z",
+      "updatedAt": "2026-12-10T19:45:04.000Z"
+    },
+    {
       "id": "86b328b4-c856-48fd-8545-712643ecd581",
       "company": "Amazon",
       "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
@@ -911,6 +986,31 @@
       "updatedAt": "2026-12-10T16:17:00.000Z"
     },
     {
+      "id": "8f54c7c3-e3f0-461f-8684-04aae47748b2",
+      "company": "Perdue Farms",
+      "title": "Engineering Management Trainee",
+      "locations": [
+        "Concord, NC, US, 28025"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=PerdueFarms&rcm_site_locale=en_US&career_job_req_id=81436",
+      "url": "https://trueinterview.io/jobs/perdue-farms-engineering-management-trainee-8f54c7c3e3f0",
+      "postedAt": "2026-12-10T16:09:02.000Z",
+      "updatedAt": "2026-12-10T16:09:02.000Z"
+    },
+    {
       "id": "90c50fd8-89b1-4ea2-a0c2-f7db57a59af6",
       "company": "HRCap, Inc.",
       "title": "iOS Developer",
@@ -1090,6 +1190,29 @@
       "url": "https://trueinterview.io/jobs/briscent-global-llc-junior-java-developer-b50dcf4f83c1",
       "postedAt": "2026-12-10T15:20:00.000Z",
       "updatedAt": "2026-12-10T15:20:00.000Z"
+    },
+    {
+      "id": "de03a22b-cc25-4715-9188-08d0d08338bc",
+      "company": "University of Oklahoma",
+      "title": "Student IT Technician (Spring)",
+      "locations": [
+        "Norman"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.pageuppeople.com/1219/cw/en-us/job/494664/student-it-technician-spring",
+      "url": "https://trueinterview.io/jobs/university-of-oklahoma-student-it-technician-spring-de03a22bcc25",
+      "postedAt": "2026-12-10T15:00:00.000Z",
+      "updatedAt": "2026-12-10T15:00:00.000Z"
     },
     {
       "id": "21036b61-a419-4846-8108-7a58d985c920",
@@ -1323,6 +1446,31 @@
       "updatedAt": "2026-12-10T07:07:00.000Z"
     },
     {
+      "id": "9f681b5e-5e4b-408c-a15c-fcd8ceec95c0",
+      "company": "BNH",
+      "title": "Additive Manufacturing Engineer",
+      "locations": [
+        "Arnold AFB, TN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-bnh.icims.com/jobs/26701/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/bnh-additive-manufacturing-engineer-9f681b5e5e4b",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "3b849481-cfe1-471b-a3d5-5de77ca2c0b5",
       "company": "GE Vernova",
       "title": "GE Vernova Controls Engineer - Generator",
@@ -1369,31 +1517,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hii-tsd.com/job/Newport-News%2C-VA-Steam-and-Electric-Plant-Engineer-%28Engineer-Test-Operations-1%29-31460-Virg/1457809400/",
       "url": "https://trueinterview.io/jobs/hii-steam-and-electric-plant-engineer-engineer-test-operations-1-42fe091bccff",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "a0861a65-6715-4cde-8618-77ef6594eb3a",
-      "company": "KCC Companies",
-      "title": "Electrical Engineer - Controls Development",
-      "locations": [
-        "Simpsonville, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78859ea2397f1201a261966bea5821",
-      "url": "https://trueinterview.io/jobs/kcc-companies-electrical-engineer-controls-development-a0861a656715",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -1495,31 +1618,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.jobvite.com/src-inc/job/oXK7Afw8",
       "url": "https://trueinterview.io/jobs/src-inc-machine-intelligence-and-autonomy-engineer-entry-level-ff003f622b83",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "ec316be9-7b06-4fe0-830b-b01a696d4bf1",
-      "company": "Tenaris",
-      "title": "Global Trainee Program - Design Engineering Analyst (Electrical) - Bay City, TX",
-      "locations": [
-        "Bay City, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=Tenaris&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=131876",
-      "url": "https://trueinterview.io/jobs/tenaris-global-trainee-program-design-engineering-analyst-ec316be97b06",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -53154,56 +53252,6 @@
       "url": "https://trueinterview.io/jobs/aecom-civil-engineering-apprentice-water-level-6-cardiff-summer-287540cfa289",
       "postedAt": "2026-11-11T15:52:28.000Z",
       "updatedAt": "2026-11-11T15:52:28.000Z"
-    },
-    {
-      "id": "a1b800af-1b14-4c66-9179-81760dd9be6c",
-      "company": "Lorven Technologies Inc.",
-      "title": "AI Engineer with GCP",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489008207/",
-      "url": "https://trueinterview.io/jobs/lorven-technologies-inc-ai-engineer-with-gcp-a1b800af1b14",
-      "postedAt": "2026-11-11T15:21:00.000Z",
-      "updatedAt": "2026-11-11T15:21:00.000Z"
-    },
-    {
-      "id": "8e826abc-e268-43a7-a47f-9df2ce17b2f6",
-      "company": "Complete Staffing Solutions",
-      "title": "AI Automation Developer",
-      "locations": [
-        "Rhode Island, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489963233/",
-      "url": "https://trueinterview.io/jobs/complete-staffing-solutions-ai-automation-developer-8e826abce268",
-      "postedAt": "2026-11-11T14:50:00.000Z",
-      "updatedAt": "2026-11-11T14:50:00.000Z"
     },
     {
       "id": "8b1090da-4b73-4cb5-9295-27d85b98660a",
