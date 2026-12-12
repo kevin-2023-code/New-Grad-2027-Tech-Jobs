@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T02:12:58.051Z",
-  "count": 2311,
+  "listingsChangedAt": "2026-12-12T03:11:14.251Z",
+  "count": 2310,
   "listings": [
-    {
-      "id": "d43dc689-6128-4ec4-b566-430f5e959a30",
-      "company": "Lyft",
-      "title": "Data Scientist, Causal Inference - Offerings",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501566230/",
-      "url": "https://trueinterview.io/jobs/lyft-data-scientist-causal-inference-offerings-d43dc6896128",
-      "postedAt": "2026-12-12T00:51:00.000Z",
-      "updatedAt": "2026-12-12T00:51:00.000Z"
-    },
     {
       "id": "790ec2a4-7048-46fa-88b7-ac1e7305ece3",
       "company": "Trinzic",
