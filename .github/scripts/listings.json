@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T19:08:26.791Z",
-  "count": 2261,
+  "listingsChangedAt": "2026-12-12T20:08:59.379Z",
+  "count": 2257,
   "listings": [
     {
       "id": "f8004faa-94d4-47d0-bd0a-2a1904767efa",
@@ -33,31 +33,6 @@
       "url": "https://trueinterview.io/jobs/chemanager-international-post-bachelors-research-associate-embedded-f8004faa94d4",
       "postedAt": "2026-12-12T17:37:00.000Z",
       "updatedAt": "2026-12-12T17:37:00.000Z"
-    },
-    {
-      "id": "418e64d6-2db1-4fe4-bc55-b5ce159f3732",
-      "company": "Atlassian Williams F1 Team",
-      "title": "Performance Optimisation Engineer",
-      "locations": [
-        "Grove, England, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492909225/",
-      "url": "https://trueinterview.io/jobs/atlassian-williams-f1-team-performance-optimisation-engineer-418e64d62db1",
-      "postedAt": "2026-12-12T12:47:00.000Z",
-      "updatedAt": "2026-12-12T12:47:00.000Z"
     },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
@@ -1502,31 +1477,6 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Hardware-Security-Engineer_R017232",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-hardware-security-engineer-0f5b7f8a18b1",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "d7b53cc3-41d8-49ce-9f00-2e41d8b76113",
-      "company": "World View",
-      "title": "Software Engineer I (Entry Level)",
-      "locations": [
-        "Tucson, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8",
-      "url": "https://trueinterview.io/jobs/world-view-software-engineer-i-entry-level-d7b53cc341d8",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -51010,57 +50960,6 @@
       "url": "https://trueinterview.io/jobs/cisco-software-engineer-splunk-product-sizing-and-packaging-86915e438d39",
       "postedAt": "2026-11-12T20:06:00.000Z",
       "updatedAt": "2026-11-12T20:06:00.000Z"
-    },
-    {
-      "id": "2b05e01c-d3dc-4d43-97c5-624365f54305",
-      "company": "Lockwood, Andrews & Newnam, Inc. (LAN)",
-      "title": "Engineer in Training, Water Infrastructure (Summer 2027)",
-      "locations": [
-        "Fort Worth, TX",
-        "Waco, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463000227/",
-      "url": "https://trueinterview.io/jobs/lockwood-andrews-and-newnam-inc-lan-engineer-in-training-water-2b05e01cd3dc",
-      "postedAt": "2026-11-12T19:12:00.000Z",
-      "updatedAt": "2026-11-12T19:12:00.000Z"
-    },
-    {
-      "id": "5f568474-11f2-4f58-8d2a-4245f5fa3661",
-      "company": "RemoteHunter",
-      "title": "Associate Data Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489276986/",
-      "url": "https://trueinterview.io/jobs/remotehunter-associate-data-engineer-5f56847411f2",
-      "postedAt": "2026-11-12T19:09:00.000Z",
-      "updatedAt": "2026-11-12T19:09:00.000Z"
     },
     {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
