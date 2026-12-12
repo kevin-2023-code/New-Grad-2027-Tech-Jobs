@@ -6,87 +6,85 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T09:09:35.243Z",
-  "count": 2291,
+  "listingsChangedAt": "2026-12-12T10:08:53.223Z",
+  "count": 2289,
   "listings": [
     {
-      "id": "4cc6e524-1fe6-4ebd-ada8-c2e91b238f82",
-      "company": "Effant",
-      "title": "Data Analyst",
+      "id": "5c233e44-02f5-44e3-b129-2537c9cd37ef",
+      "company": "Granted",
+      "title": "Product Designer",
       "locations": [
         "New York, NY"
       ],
       "cities": [
         "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500148543/",
-      "url": "https://trueinterview.io/jobs/effant-data-analyst-4cc6e5241fe6",
-      "postedAt": "2026-12-12T08:51:00.000Z",
-      "updatedAt": "2026-12-12T08:51:00.000Z"
-    },
-    {
-      "id": "506ca175-6423-4dc8-abe7-bc2d8b4dfce8",
-      "company": "Dyna Robotics",
-      "title": "Forward Deployed Engineer, Robotics Software",
-      "locations": [
-        "Redwood City, CA"
-      ],
-      "cities": [
-        "Redwood City, CA"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Product & Design",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501595656/",
-      "url": "https://trueinterview.io/jobs/dyna-robotics-forward-deployed-engineer-robotics-software-506ca1756423",
-      "postedAt": "2026-12-12T08:43:00.000Z",
-      "updatedAt": "2026-12-12T08:43:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501565033/",
+      "url": "https://trueinterview.io/jobs/granted-product-designer-5c233e4402f5",
+      "postedAt": "2026-12-12T08:59:00.000Z",
+      "updatedAt": "2026-12-12T08:59:00.000Z"
     },
     {
-      "id": "0f394da9-db23-47a8-96eb-3145ccc00957",
-      "company": "nbound",
-      "title": "Applied AI & Data Engineer",
+      "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
+      "company": "HiJob.work",
+      "title": "Backend Developer",
       "locations": [
-        "Atlanta, IN"
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499537953/",
+      "url": "https://trueinterview.io/jobs/hijob-work-backend-developer-ea1edb0b7f4e",
+      "postedAt": "2026-12-12T08:52:00.000Z",
+      "updatedAt": "2026-12-12T08:52:00.000Z"
+    },
+    {
+      "id": "b21a24d2-3c27-47e8-a0de-ccacb1463e5a",
+      "company": "BMW Group",
+      "title": "Risk & Finance Product Owner",
+      "locations": [
+        "Columbus, OH"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501596505/",
-      "url": "https://trueinterview.io/jobs/nbound-applied-ai-and-data-engineer-0f394da9db23",
-      "postedAt": "2026-12-12T08:34:00.000Z",
-      "updatedAt": "2026-12-12T08:34:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501588302/",
+      "url": "https://trueinterview.io/jobs/bmw-group-risk-and-finance-product-owner-b21a24d23c27",
+      "postedAt": "2026-12-12T06:59:00.000Z",
+      "updatedAt": "2026-12-12T06:59:00.000Z"
     },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
@@ -139,6 +137,56 @@
       "updatedAt": "2026-12-12T06:46:00.000Z"
     },
     {
+      "id": "621ea69d-2bda-4a46-b9c1-82669c963729",
+      "company": "RSM US LLP",
+      "title": "Product Owner - SAFe",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500547173/",
+      "url": "https://trueinterview.io/jobs/rsm-us-llp-product-owner-safe-621ea69d2bda",
+      "postedAt": "2026-12-12T05:59:00.000Z",
+      "updatedAt": "2026-12-12T05:59:00.000Z"
+    },
+    {
+      "id": "1cb12c88-d230-4c88-91a3-fefb723a410b",
+      "company": "Defense Information Systems Agency",
+      "title": "SUPV IT CYBERSECURITY SPECIALIST (SYSADMIN/INFOSEC)",
+      "locations": [
+        "Fort George G. Meade, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499795617/",
+      "url": "https://trueinterview.io/jobs/defense-information-systems-agency-supv-it-cybersecurity-specialist-1cb12c88d230",
+      "postedAt": "2026-12-12T05:41:00.000Z",
+      "updatedAt": "2026-12-12T05:41:00.000Z"
+    },
+    {
       "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
       "company": "Lennar",
       "title": "Future Builder - Software Engineer",
@@ -162,6 +210,33 @@
       "url": "https://trueinterview.io/jobs/lennar-future-builder-software-engineer-0db0d018a656",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-12T05:09:00.000Z"
+    },
+    {
+      "id": "12bfe4ae-ef3a-4c82-b565-ba0da9a37870",
+      "company": "WorkOS",
+      "title": "Product Designer - Agent Auth",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501596060/",
+      "url": "https://trueinterview.io/jobs/workos-product-designer-agent-auth-12bfe4aeef3a",
+      "postedAt": "2026-12-12T04:59:00.000Z",
+      "updatedAt": "2026-12-12T04:59:00.000Z"
     },
     {
       "id": "cf24d9a8-dc5b-473d-a30c-cd9f92bdb7c4",
@@ -1177,6 +1252,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "6c19ab46-01de-42e5-a892-875bd90beb58",
+      "company": "HII",
+      "title": "Jr. Anti Tamper Evaluation Engineer *",
+      "locations": [
+        "Wright-Patterson AFB, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB%2C-O-Jr_-Anti-Tamper-Evaluation-Engineer-Ohio/1457957900/",
+      "url": "https://trueinterview.io/jobs/hii-jr-anti-tamper-evaluation-engineer-6c19ab4601de",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "a9b34f53-cd34-4d1a-9cfe-395052426567",
       "company": "Intel Corporation",
       "title": "Physical Design Engineer",
@@ -1266,7 +1366,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -29765,32 +29865,6 @@
       "updatedAt": "2026-11-20T20:28:14.000Z"
     },
     {
-      "id": "3930be88-4fc9-4c43-a8ef-1d477db980ad",
-      "company": "Oracle",
-      "title": "Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
-      "locations": [
-        "Nashville, TN, United States",
-        "Nashville, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350824",
-      "url": "https://trueinterview.io/jobs/oracle-spring-2027-start-undergrad-software-engineer-oracle-cloud-3930be884fc9",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T20:18:13.000Z"
-    },
-    {
       "id": "12d747b8-cb27-423b-83e9-baca2a3762aa",
       "company": "Dev10",
       "title": "Entry Level Software Developer",
@@ -51236,33 +51310,6 @@
       "updatedAt": "2026-11-12T16:19:00.000Z"
     },
     {
-      "id": "e8422c4c-aca9-43dd-a83e-b6115e73e76e",
-      "company": "AMD",
-      "title": "Compiler Engineer - DPU",
-      "locations": [
-        "Santa Clara, California"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.amd.com/careers-home/jobs/87571",
-      "url": "https://trueinterview.io/jobs/amd-compiler-engineer-dpu-e8422c4caca9",
-      "postedAt": "2026-11-12T16:01:00.000Z",
-      "updatedAt": "2026-11-12T16:01:00.000Z"
-    },
-    {
       "id": "060bf115-5e48-4e86-aaff-1e453e2abbb6",
       "company": "SkillStorm",
       "title": "Developer (Entry Level)",
@@ -51762,110 +51809,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-graduate-global-e-commerce-0cb47d9e92e4",
       "postedAt": "2026-11-12T09:52:00.000Z",
       "updatedAt": "2026-11-12T10:08:00.000Z"
-    },
-    {
-      "id": "f991279c-8884-4d93-b91c-d1c916aa221f",
-      "company": "ByteDance",
-      "title": "3D Graphics Innovation Engineer Graduate (PICO Foundation-Developer Technology) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448871212/",
-      "url": "https://trueinterview.io/jobs/bytedance-3d-graphics-innovation-engineer-graduate-pico-foundation-f991279c8884",
-      "postedAt": "2026-11-12T09:37:00.000Z",
-      "updatedAt": "2026-11-12T09:37:00.000Z"
-    },
-    {
-      "id": "4d75af80-5426-451a-81a7-fd24a502ff61",
-      "company": "NCR Voyix",
-      "title": "Software Engineer – NCR Voyix for Department and Specialty Retail",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479450558/",
-      "url": "https://trueinterview.io/jobs/ncr-voyix-software-engineer-ncr-voyix-for-department-and-specialty-4d75af805426",
-      "postedAt": "2026-11-12T09:26:09.000Z",
-      "updatedAt": "2026-11-12T09:26:09.000Z"
-    },
-    {
-      "id": "45dd4823-b4d8-42c1-ade9-887c9dbdca30",
-      "company": "Xtalks",
-      "title": "Software Developer I",
-      "locations": [
-        "St Paul, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489082918/",
-      "url": "https://trueinterview.io/jobs/xtalks-software-developer-i-45dd4823b4d8",
-      "postedAt": "2026-11-12T09:15:00.000Z",
-      "updatedAt": "2026-11-12T09:15:00.000Z"
-    },
-    {
-      "id": "639e11bc-14a2-4b17-bf63-c1582211b969",
-      "company": "FTI Defense - Frontier Technology Inc.",
-      "title": "Early Career Associate Data Scientist",
-      "locations": [
-        "Norfolk, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473927544/",
-      "url": "https://trueinterview.io/jobs/fti-defense-frontier-technology-inc-early-career-associate-data-639e11bc14a2",
-      "postedAt": "2026-11-12T09:13:00.000Z",
-      "updatedAt": "2026-11-12T09:13:00.000Z"
     },
     {
       "id": "788a1cb9-adb0-4325-93ef-4e4b0d1fcfc0",
