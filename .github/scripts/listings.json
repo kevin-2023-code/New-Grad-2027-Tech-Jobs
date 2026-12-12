@@ -6,61 +6,85 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T17:08:11.200Z",
-  "count": 2268,
+  "listingsChangedAt": "2026-12-12T18:10:52.308Z",
+  "count": 2264,
   "listings": [
     {
-      "id": "664d1678-6c02-4e73-8ecc-9d0d6c28c64e",
-      "company": "Lockheed Martin",
-      "title": "Component Engineer - E2",
+      "id": "18c1c25f-57d8-41b7-9572-99efebc5c70f",
+      "company": "Boeing",
+      "title": "Ground Software Engineer (Mid Career) - Millennium Space Systems",
       "locations": [
-        "Littleton, CO"
+        "Chantilly, VA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499563590/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-component-engineer-e2-664d16786c02",
-      "postedAt": "2026-12-12T16:06:00.000Z",
-      "updatedAt": "2026-12-12T16:06:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4474073478/",
+      "url": "https://trueinterview.io/jobs/boeing-ground-software-engineer-mid-career-millennium-space-systems-18c1c25f57d8",
+      "postedAt": "2026-12-12T17:46:11.000Z",
+      "updatedAt": "2026-12-12T17:46:11.000Z"
     },
     {
-      "id": "176d86d3-2dc1-47b8-8aed-0c009c8b99cd",
-      "company": "Anduril Industries",
-      "title": "Field Test Engineer",
+      "id": "88cca034-ebb8-44bb-8d50-b28388beb3ee",
+      "company": "Virtual Service Operations",
+      "title": "Cleared AWS Platform and Infrastructure Automation Engineer",
       "locations": [
-        "Sydney, New South Wales, Australia"
+        "Seattle, WA"
       ],
       "cities": [
-        "Sydney"
+        "Seattle, WA"
       ],
       "countries": [
-        "United Kingdom",
-        "Australia"
+        "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Platform Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4373548377/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-field-test-engineer-176d86d32dc1",
-      "postedAt": "2026-12-12T13:57:00.000Z",
-      "updatedAt": "2026-12-12T13:57:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501716965/",
+      "url": "https://trueinterview.io/jobs/virtual-service-operations-cleared-aws-platform-and-infrastructure-88cca034ebb8",
+      "postedAt": "2026-12-12T17:44:00.000Z",
+      "updatedAt": "2026-12-12T17:44:00.000Z"
+    },
+    {
+      "id": "f8004faa-94d4-47d0-bd0a-2a1904767efa",
+      "company": "CHEManager International",
+      "title": "Post Bachelors Research Associate - Embedded Systems Engineer",
+      "locations": [
+        "Richland, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500585490/",
+      "url": "https://trueinterview.io/jobs/chemanager-international-post-bachelors-research-associate-embedded-f8004faa94d4",
+      "postedAt": "2026-12-12T17:37:00.000Z",
+      "updatedAt": "2026-12-12T17:37:00.000Z"
     },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
@@ -51114,133 +51138,6 @@
       "url": "https://trueinterview.io/jobs/nexacode-cyber-security-engineer-ca46e713a57c",
       "postedAt": "2026-11-12T17:55:00.000Z",
       "updatedAt": "2026-11-12T17:55:00.000Z"
-    },
-    {
-      "id": "7d148a9a-634e-44e2-80d2-639ccf6237b1",
-      "company": "TikTok",
-      "title": "Fullstack Engineer (Data Application & AI Agent) - TikTok Live - Singapore",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489261986/",
-      "url": "https://trueinterview.io/jobs/tiktok-fullstack-engineer-data-application-and-ai-agent-tiktok-live-7d148a9a634e",
-      "postedAt": "2026-11-12T17:50:00.000Z",
-      "updatedAt": "2026-11-12T17:50:00.000Z"
-    },
-    {
-      "id": "a8533d9b-f569-43f6-a53c-6ef956e88a08",
-      "company": "L3Harris Technologies",
-      "title": "Associate, Application Development",
-      "locations": [
-        "USA-FL-Melbourne-W NASA Blvd"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US&career_job_req_id=43301",
-      "url": "https://trueinterview.io/jobs/l3harris-technologies-associate-application-development-a8533d9bf569",
-      "postedAt": "2026-11-12T17:12:32.000Z",
-      "updatedAt": "2026-11-12T17:12:32.000Z"
-    },
-    {
-      "id": "5d9d0327-4d69-4dba-b9c3-7a91f7e8710c",
-      "company": "Iron Clave",
-      "title": "Quantitative Risk Analyst",
-      "locations": [
-        "Tysons Corner, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490367025/",
-      "url": "https://trueinterview.io/jobs/iron-clave-quantitative-risk-analyst-5d9d03274d69",
-      "postedAt": "2026-11-12T17:11:00.000Z",
-      "updatedAt": "2026-11-12T17:11:00.000Z"
-    },
-    {
-      "id": "1c55d193-b44d-4ee4-a167-d195a1b78d7c",
-      "company": "Microsoft",
-      "title": "Data Scientist, CoreAI",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557027390?domain=microsoft.com",
-      "url": "https://trueinterview.io/jobs/microsoft-data-scientist-coreai-1c55d193b44d",
-      "postedAt": "2026-11-12T17:11:00.000Z",
-      "updatedAt": "2026-11-12T17:11:00.000Z"
-    },
-    {
-      "id": "aae31569-1ad0-4d49-b87d-54bb272d1593",
-      "company": "SetupBoxs",
-      "title": "Cloud Security Engineer & Ai Engineer",
-      "locations": [
-        "St Louis, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489265538/",
-      "url": "https://trueinterview.io/jobs/setupboxs-cloud-security-engineer-and-ai-engineer-aae315691ad0",
-      "postedAt": "2026-11-12T16:48:00.000Z",
-      "updatedAt": "2026-11-12T16:48:00.000Z"
     },
     {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
