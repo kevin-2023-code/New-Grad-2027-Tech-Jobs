@@ -6,9 +6,190 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T04:10:42.504Z",
+  "listingsChangedAt": "2026-12-12T05:09:50.071Z",
   "count": 2316,
   "listings": [
+    {
+      "id": "61aa06dc-65e0-4627-a49e-84f64344f493",
+      "company": "SpaceX",
+      "title": "DSP Engineer (Starshield)",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501585368/",
+      "url": "https://trueinterview.io/jobs/spacex-dsp-engineer-starshield-61aa06dc65e0",
+      "postedAt": "2026-12-12T04:42:00.000Z",
+      "updatedAt": "2026-12-12T04:42:00.000Z"
+    },
+    {
+      "id": "a75a13ec-7544-4781-a262-0fee892eaa58",
+      "company": "SpaceX",
+      "title": "New Graduate Software Engineer (Starshield)",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501574969/",
+      "url": "https://trueinterview.io/jobs/spacex-new-graduate-software-engineer-starshield-a75a13ec7544",
+      "postedAt": "2026-12-12T04:42:00.000Z",
+      "updatedAt": "2026-12-12T04:42:00.000Z"
+    },
+    {
+      "id": "d52129a4-c965-46fb-aa6d-f7a2f1b92bbe",
+      "company": "Bechtel Corporation",
+      "title": "AI Engineer",
+      "locations": [
+        "Reston, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501588263/",
+      "url": "https://trueinterview.io/jobs/bechtel-corporation-ai-engineer-d52129a4c965",
+      "postedAt": "2026-12-12T04:40:00.000Z",
+      "updatedAt": "2026-12-12T04:40:00.000Z"
+    },
+    {
+      "id": "027c98f3-58a8-4fed-a09c-fc999535b6f1",
+      "company": "Yobi AI",
+      "title": "Data Engineer - Platform",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501582457/",
+      "url": "https://trueinterview.io/jobs/yobi-ai-data-engineer-platform-027c98f358a8",
+      "postedAt": "2026-12-12T04:36:00.000Z",
+      "updatedAt": "2026-12-12T04:36:00.000Z"
+    },
+    {
+      "id": "780b5a95-656c-44f8-ad4c-da7efe5c2f47",
+      "company": "Actalent",
+      "title": "Autonomous Software Engineer",
+      "locations": [
+        "Marion, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501548208/",
+      "url": "https://trueinterview.io/jobs/actalent-autonomous-software-engineer-780b5a95656c",
+      "postedAt": "2026-12-12T04:31:00.000Z",
+      "updatedAt": "2026-12-12T04:31:00.000Z"
+    },
+    {
+      "id": "42c8686f-a59f-43e0-8a65-d4e940e8eaed",
+      "company": "Salesforce",
+      "title": "Research Scientist - Salesforce AI Research",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501577693/",
+      "url": "https://trueinterview.io/jobs/salesforce-research-scientist-salesforce-ai-research-42c8686fa59f",
+      "postedAt": "2026-12-12T04:18:00.000Z",
+      "updatedAt": "2026-12-12T04:18:00.000Z"
+    },
+    {
+      "id": "896c66ad-0c1f-4893-af9d-e72bf9daa8fd",
+      "company": "VeriiPro",
+      "title": "Data engineer",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499514987/",
+      "url": "https://trueinterview.io/jobs/veriipro-data-engineer-896c66ad0c1f",
+      "postedAt": "2026-12-12T04:13:00.000Z",
+      "updatedAt": "2026-12-12T04:13:00.000Z"
+    },
     {
       "id": "790ec2a4-7048-46fa-88b7-ac1e7305ece3",
       "company": "Trinzic",
@@ -740,31 +921,6 @@
       "updatedAt": "2026-12-11T06:20:00.000Z"
     },
     {
-      "id": "5a84e7ea-760a-410a-a067-4f8ae440744d",
-      "company": "Bering-Alaka`ina Holdings, LLC",
-      "title": "Desktop Support Specialist",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://phg.tbe.taleo.net/phg04/ats/careers/v2/viewRequisition?org=AKIMEKATECH&cws=43&rid=14701",
-      "url": "https://trueinterview.io/jobs/bering-alaka-ina-holdings-llc-desktop-support-specialist-5a84e7ea760a",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "e118905a-7a06-4b92-b96c-c9bce4deedee",
       "company": "Buffalo Public Schools",
       "title": "Help Desk Support Specialist - IT Department - Provisional RB# 26-015a",
@@ -786,81 +942,6 @@
       "source": "indeed",
       "applyUrl": "https://buffaloschools.applicantstack.com/x/detail/a2gaqkzeavvg/aaaf",
       "url": "https://trueinterview.io/jobs/buffalo-public-schools-help-desk-support-specialist-it-department-e118905a7a06",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "a3a1c620-2187-4763-9817-f90acfffbe58",
-      "company": "City of Burbank, CA",
-      "title": "TECHNICAL SUPPORT ANALYST I",
-      "locations": [
-        "Burbank, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/burbankca/jobs/5573185/technical-support-analyst-i",
-      "url": "https://trueinterview.io/jobs/city-of-burbank-ca-technical-support-analyst-i-a3a1c6202187",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "8c1be915-e542-4539-a368-3c652f899af2",
-      "company": "HealthTexas Medical Group",
-      "title": "Desktop Support Technician",
-      "locations": [
-        "San Antonio, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://healthtexas.org/careers/?gnk=job&gni=8a7887a1a2397e2501a266c7ce1168f7&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/healthtexas-medical-group-desktop-support-technician-8c1be915e542",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "6ea92dc6-bf6c-4ed9-95f3-d31893e12bd6",
-      "company": "Jacksonville Jaguars",
-      "title": "Technical Support Analyst",
-      "locations": [
-        "Jacksonville, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.teamworkonline.com/football-jobs/footballjobs/jacksonville-jaguars/technical-support-analyst-2203366",
-      "url": "https://trueinterview.io/jobs/jacksonville-jaguars-technical-support-analyst-6ea92dc6bf6c",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -890,31 +971,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "29b43490-8744-4ff4-aa4d-a5430c1ad32e",
-      "company": "Professional Case Management",
-      "title": "Service Desk Technician Tier I",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply-v3.jobsync.io/indeed/r-app/e2e1ea88297664327cdd60423b96127339862187f8dce7f60e987c4e/",
-      "url": "https://trueinterview.io/jobs/professional-case-management-service-desk-technician-tier-i-29b434908744",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "940252fd-81fd-41f9-b875-136b3b301635",
       "company": "Southwest Research Institute",
       "title": "ENGINEER - RESEARCH ENGINEER - RF Antenna Design",
@@ -936,31 +992,6 @@
       "source": "indeed",
       "applyUrl": "https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01582&JOB_TITLE=ENGINEER%20-%20RESEARCH%20ENGINEER%20-%20RF%20Antenna%20Design",
       "url": "https://trueinterview.io/jobs/southwest-research-institute-engineer-research-engineer-rf-antenna-940252fd81fd",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "6b12344f-dd35-4d0e-abf1-a8ec779fc858",
-      "company": "State of Montana",
-      "title": "Mobile App Engineer",
-      "locations": [
-        "Helena, MT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26143070&tz=GMT-06%3A00&tzname=America%2FChicago",
-      "url": "https://trueinterview.io/jobs/state-of-montana-mobile-app-engineer-6b12344fdd35",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2223,31 +2254,6 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "3b069ff9-936d-43cc-8650-7b7d4a7b79e1",
-      "company": "University of Massachusetts Amherst",
-      "title": "Temporary Departmental Professional (Desktop Support)",
-      "locations": [
-        "Amherst, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.umass.edu/jobs/temporary-departmental-professional-desktop-support-amherst-massachusetts-united-states",
-      "url": "https://trueinterview.io/jobs/university-of-massachusetts-amherst-temporary-departmental-3b069ff9936d",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -15546,30 +15552,6 @@
       "updatedAt": "2026-12-01T06:00:00.000Z"
     },
     {
-      "id": "6947c4f4-18de-4fd2-817d-7fef120dadb3",
-      "company": "Darkhorse Tech",
-      "title": "Tier 1 Help Desk Technician (Hawaii Standard Time Shift)",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://darkhorse-tech.breezy.hr/p/53d2d2ec962a-tier-1-help-desk-technician-hawaii-standard-time-shift",
-      "url": "https://trueinterview.io/jobs/darkhorse-tech-tier-1-help-desk-technician-hawaii-standard-time-6947c4f418de",
-      "postedAt": "2026-12-01T06:00:00.000Z",
-      "updatedAt": "2026-12-01T06:00:00.000Z"
-    },
-    {
       "id": "d2a16a7d-3cb1-4d0a-b9f6-2ac787069444",
       "company": "Demand Side Analytics",
       "title": "Energy Engineer",
@@ -27308,6 +27290,31 @@
       "url": "https://trueinterview.io/jobs/phonepe-platform-engineer-1-b4e2c7e19d43",
       "postedAt": "2026-11-23T08:25:49.000Z",
       "updatedAt": "2026-11-23T08:25:49.000Z"
+    },
+    {
+      "id": "111d33d8-eb71-4875-9a01-2b30a9a857bd",
+      "company": "ALLETE",
+      "title": "Business Intelligence Analyst I",
+      "locations": [
+        "Duluth, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phg.tbe.taleo.net/phg04/ats/careers/v2/viewRequisition?org=ALLETE&cws=43&rid=6107",
+      "url": "https://trueinterview.io/jobs/allete-business-intelligence-analyst-i-111d33d8eb71",
+      "postedAt": "2026-11-23T06:00:00.000Z",
+      "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
       "id": "1a62289b-bcf4-4355-9358-5ebca8c97065",
