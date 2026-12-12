@@ -6,9 +6,211 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T20:08:59.379Z",
-  "count": 2257,
+  "listingsChangedAt": "2026-12-12T21:08:18.597Z",
+  "count": 2265,
   "listings": [
+    {
+      "id": "79184970-abfb-423d-9d0f-04bfd52a6ce3",
+      "company": "International Information Technology Team Inc.",
+      "title": "Full Stack AI Engineer",
+      "locations": [
+        "Jersey City, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500598066/",
+      "url": "https://trueinterview.io/jobs/international-information-technology-team-inc-full-stack-ai-79184970abfb",
+      "postedAt": "2026-12-12T20:41:00.000Z",
+      "updatedAt": "2026-12-12T20:41:00.000Z"
+    },
+    {
+      "id": "e5e7b3c6-e0e7-4675-9972-62c59603c81d",
+      "company": "Logisoft Technologies Inc",
+      "title": "iOS Mobile Developer",
+      "locations": [
+        "Westlake, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Mobile Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500900046/",
+      "url": "https://trueinterview.io/jobs/logisoft-technologies-inc-ios-mobile-developer-e5e7b3c6e0e7",
+      "postedAt": "2026-12-12T20:40:00.000Z",
+      "updatedAt": "2026-12-12T20:40:00.000Z"
+    },
+    {
+      "id": "3654ac5f-17b0-4386-aa5c-7a4ff392f50f",
+      "company": "GSPANN Technologies, Inc",
+      "title": "Forward Deployed Engineer (Palantir Foundry Engineer/Ontology)",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500599063/",
+      "url": "https://trueinterview.io/jobs/gspann-technologies-inc-forward-deployed-engineer-palantir-foundry-3654ac5f17b0",
+      "postedAt": "2026-12-12T20:37:00.000Z",
+      "updatedAt": "2026-12-12T20:37:00.000Z"
+    },
+    {
+      "id": "cd9e809b-c2b0-4058-b771-ad485f10e992",
+      "company": "Gov Services Hub",
+      "title": "IBM DB2 DBA/Developer",
+      "locations": [
+        "Arizona, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500900041/",
+      "url": "https://trueinterview.io/jobs/gov-services-hub-ibm-db2-dba-developer-cd9e809bc2b0",
+      "postedAt": "2026-12-12T20:16:00.000Z",
+      "updatedAt": "2026-12-12T20:16:00.000Z"
+    },
+    {
+      "id": "0a63a3e3-aee9-463a-b406-192978e6460b",
+      "company": "Greycell Labs Inc",
+      "title": "Salesforce Developer - HBITS-08-15156",
+      "locations": [
+        "Albany, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500586647/",
+      "url": "https://trueinterview.io/jobs/greycell-labs-inc-salesforce-developer-hbits-08-15156-0a63a3e3aee9",
+      "postedAt": "2026-12-12T20:15:00.000Z",
+      "updatedAt": "2026-12-12T20:15:00.000Z"
+    },
+    {
+      "id": "6a9d0416-4540-4c25-b5b0-64abddd3c312",
+      "company": "Innovative Information Technologies, Inc.",
+      "title": "AWS Devops Engineer (AWS / Kubernetes / Snowflake)",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500900043/",
+      "url": "https://trueinterview.io/jobs/innovative-information-technologies-inc-aws-devops-engineer-aws-6a9d04164540",
+      "postedAt": "2026-12-12T20:15:00.000Z",
+      "updatedAt": "2026-12-12T20:15:00.000Z"
+    },
+    {
+      "id": "2b2a8ab0-728b-438b-992d-69175c4c6bed",
+      "company": "Logisoft Technologies Inc",
+      "title": "Android Developer",
+      "locations": [
+        "Westlake, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Mobile Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500596154/",
+      "url": "https://trueinterview.io/jobs/logisoft-technologies-inc-android-developer-2b2a8ab0728b",
+      "postedAt": "2026-12-12T20:15:00.000Z",
+      "updatedAt": "2026-12-12T20:15:00.000Z"
+    },
+    {
+      "id": "1bcc0a44-00ea-4344-9f3e-6ccfce7c3bf5",
+      "company": "Innovation Incubator Holding",
+      "title": "SalesForce Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499566727/",
+      "url": "https://trueinterview.io/jobs/innovation-incubator-holding-salesforce-developer-1bcc0a4400ea",
+      "postedAt": "2026-12-12T19:44:00.000Z",
+      "updatedAt": "2026-12-12T19:44:00.000Z"
+    },
     {
       "id": "f8004faa-94d4-47d0-bd0a-2a1904767efa",
       "company": "CHEManager International",
@@ -1051,6 +1253,33 @@
       "updatedAt": "2026-12-11T06:20:00.000Z"
     },
     {
+      "id": "ff65989c-de7e-49d4-acc2-65ce1bc6e5fc",
+      "company": "Amazon Web Services",
+      "title": "Systems Development Engineer, Early Career – 2027 (US)",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10627336/systems-development-engineer-early-career---us?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-web-services-systems-development-engineer-early-career-2027-ff65989cde7e",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "163d8a54-2436-4244-9ec7-01ac320655c6",
       "company": "Bow Wave LLC",
       "title": "Data Engineer 2 - TS required - Washington DC area",
@@ -1300,6 +1529,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB%2C-O-Jr_-Anti-Tamper-Evaluation-Engineer-Ohio/1457957900/",
       "url": "https://trueinterview.io/jobs/hii-jr-anti-tamper-evaluation-engineer-6c19ab4601de",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "69968712-0f58-469a-87ae-81c8a7f30e99",
+      "company": "Inmar",
+      "title": "Software Engineer",
+      "locations": [
+        "Winston-Salem, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://inmar.wd1.myworkdayjobs.com/en-US/inmarcareers/job/Headquarters-Winston-Salem-NC/Software-Engineer_JY2627807",
+      "url": "https://trueinterview.io/jobs/inmar-software-engineer-699687120f58",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -10675,33 +10929,6 @@
       "url": "https://trueinterview.io/jobs/salas-o-brien-entry-level-plumbing-and-fire-protection-engineer-2e9eb71574de",
       "postedAt": "2026-12-03T21:57:54.000Z",
       "updatedAt": "2026-12-03T21:57:54.000Z"
-    },
-    {
-      "id": "43d0bd2a-7afb-4777-b793-d11d0eb5e376",
-      "company": "Pinwheel",
-      "title": "Engineer, Integrations",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/pinwheelapi/jobs/8223512003",
-      "url": "https://trueinterview.io/jobs/pinwheel-engineer-integrations-43d0bd2a7afb",
-      "postedAt": "2026-12-03T20:25:52.000Z",
-      "updatedAt": "2026-12-03T20:25:52.000Z"
     },
     {
       "id": "561939a0-b740-48e4-91d2-10aeff6421a9",
@@ -50934,32 +51161,6 @@
       "url": "https://trueinterview.io/jobs/rokt-junior-application-security-engineer-rokt-residency-2462bf49cc47",
       "postedAt": "2026-11-12T21:06:00.000Z",
       "updatedAt": "2026-11-12T21:06:00.000Z"
-    },
-    {
-      "id": "86915e43-8d39-4b12-97b8-bd2186bad2b1",
-      "company": "Cisco",
-      "title": "Software Engineer, Splunk - Product Sizing and Packaging - Australia",
-      "locations": [
-        "North Sydney, New South Wales, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom",
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463593653/",
-      "url": "https://trueinterview.io/jobs/cisco-software-engineer-splunk-product-sizing-and-packaging-86915e438d39",
-      "postedAt": "2026-11-12T20:06:00.000Z",
-      "updatedAt": "2026-11-12T20:06:00.000Z"
     },
     {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
