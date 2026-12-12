@@ -6,61 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T18:10:52.308Z",
-  "count": 2264,
+  "listingsChangedAt": "2026-12-12T19:08:26.791Z",
+  "count": 2261,
   "listings": [
-    {
-      "id": "18c1c25f-57d8-41b7-9572-99efebc5c70f",
-      "company": "Boeing",
-      "title": "Ground Software Engineer (Mid Career) - Millennium Space Systems",
-      "locations": [
-        "Chantilly, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474073478/",
-      "url": "https://trueinterview.io/jobs/boeing-ground-software-engineer-mid-career-millennium-space-systems-18c1c25f57d8",
-      "postedAt": "2026-12-12T17:46:11.000Z",
-      "updatedAt": "2026-12-12T17:46:11.000Z"
-    },
-    {
-      "id": "88cca034-ebb8-44bb-8d50-b28388beb3ee",
-      "company": "Virtual Service Operations",
-      "title": "Cleared AWS Platform and Infrastructure Automation Engineer",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501716965/",
-      "url": "https://trueinterview.io/jobs/virtual-service-operations-cleared-aws-platform-and-infrastructure-88cca034ebb8",
-      "postedAt": "2026-12-12T17:44:00.000Z",
-      "updatedAt": "2026-12-12T17:44:00.000Z"
-    },
     {
       "id": "f8004faa-94d4-47d0-bd0a-2a1904767efa",
       "company": "CHEManager International",
@@ -85,6 +33,31 @@
       "url": "https://trueinterview.io/jobs/chemanager-international-post-bachelors-research-associate-embedded-f8004faa94d4",
       "postedAt": "2026-12-12T17:37:00.000Z",
       "updatedAt": "2026-12-12T17:37:00.000Z"
+    },
+    {
+      "id": "418e64d6-2db1-4fe4-bc55-b5ce159f3732",
+      "company": "Atlassian Williams F1 Team",
+      "title": "Performance Optimisation Engineer",
+      "locations": [
+        "Grove, England, United Kingdom"
+      ],
+      "cities": [],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492909225/",
+      "url": "https://trueinterview.io/jobs/atlassian-williams-f1-team-performance-optimisation-engineer-418e64d62db1",
+      "postedAt": "2026-12-12T12:47:00.000Z",
+      "updatedAt": "2026-12-12T12:47:00.000Z"
     },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
@@ -51088,56 +51061,6 @@
       "url": "https://trueinterview.io/jobs/remotehunter-associate-data-engineer-5f56847411f2",
       "postedAt": "2026-11-12T19:09:00.000Z",
       "updatedAt": "2026-11-12T19:09:00.000Z"
-    },
-    {
-      "id": "3316c1cc-0fcd-41bc-930e-1b7567750b5c",
-      "company": "Visionary Innovative Technology Solutions LLC",
-      "title": "Full Time Only: Gen AI Developer",
-      "locations": [
-        "Irving, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488523771/",
-      "url": "https://trueinterview.io/jobs/visionary-innovative-technology-solutions-llc-full-time-only-gen-ai-3316c1cc0fcd",
-      "postedAt": "2026-11-12T18:04:00.000Z",
-      "updatedAt": "2026-11-12T18:04:00.000Z"
-    },
-    {
-      "id": "ca46e713-a57c-4bde-bfbd-7a7a90c29f09",
-      "company": "nexacode",
-      "title": "Cyber Security Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489263820/",
-      "url": "https://trueinterview.io/jobs/nexacode-cyber-security-engineer-ca46e713a57c",
-      "postedAt": "2026-11-12T17:55:00.000Z",
-      "updatedAt": "2026-11-12T17:55:00.000Z"
     },
     {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
