@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T10:08:53.223Z",
-  "count": 2289,
+  "listingsChangedAt": "2026-12-12T11:08:47.694Z",
+  "count": 2284,
   "listings": [
-    {
-      "id": "5c233e44-02f5-44e3-b129-2537c9cd37ef",
-      "company": "Granted",
-      "title": "Product Designer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501565033/",
-      "url": "https://trueinterview.io/jobs/granted-product-designer-5c233e4402f5",
-      "postedAt": "2026-12-12T08:59:00.000Z",
-      "updatedAt": "2026-12-12T08:59:00.000Z"
-    },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
       "company": "HiJob.work",
@@ -60,31 +33,6 @@
       "url": "https://trueinterview.io/jobs/hijob-work-backend-developer-ea1edb0b7f4e",
       "postedAt": "2026-12-12T08:52:00.000Z",
       "updatedAt": "2026-12-12T08:52:00.000Z"
-    },
-    {
-      "id": "b21a24d2-3c27-47e8-a0de-ccacb1463e5a",
-      "company": "BMW Group",
-      "title": "Risk & Finance Product Owner",
-      "locations": [
-        "Columbus, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501588302/",
-      "url": "https://trueinterview.io/jobs/bmw-group-risk-and-finance-product-owner-b21a24d23c27",
-      "postedAt": "2026-12-12T06:59:00.000Z",
-      "updatedAt": "2026-12-12T06:59:00.000Z"
     },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
@@ -137,56 +85,6 @@
       "updatedAt": "2026-12-12T06:46:00.000Z"
     },
     {
-      "id": "621ea69d-2bda-4a46-b9c1-82669c963729",
-      "company": "RSM US LLP",
-      "title": "Product Owner - SAFe",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500547173/",
-      "url": "https://trueinterview.io/jobs/rsm-us-llp-product-owner-safe-621ea69d2bda",
-      "postedAt": "2026-12-12T05:59:00.000Z",
-      "updatedAt": "2026-12-12T05:59:00.000Z"
-    },
-    {
-      "id": "1cb12c88-d230-4c88-91a3-fefb723a410b",
-      "company": "Defense Information Systems Agency",
-      "title": "SUPV IT CYBERSECURITY SPECIALIST (SYSADMIN/INFOSEC)",
-      "locations": [
-        "Fort George G. Meade, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499795617/",
-      "url": "https://trueinterview.io/jobs/defense-information-systems-agency-supv-it-cybersecurity-specialist-1cb12c88d230",
-      "postedAt": "2026-12-12T05:41:00.000Z",
-      "updatedAt": "2026-12-12T05:41:00.000Z"
-    },
-    {
       "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
       "company": "Lennar",
       "title": "Future Builder - Software Engineer",
@@ -210,33 +108,6 @@
       "url": "https://trueinterview.io/jobs/lennar-future-builder-software-engineer-0db0d018a656",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-12T05:09:00.000Z"
-    },
-    {
-      "id": "12bfe4ae-ef3a-4c82-b565-ba0da9a37870",
-      "company": "WorkOS",
-      "title": "Product Designer - Agent Auth",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501596060/",
-      "url": "https://trueinterview.io/jobs/workos-product-designer-agent-auth-12bfe4aeef3a",
-      "postedAt": "2026-12-12T04:59:00.000Z",
-      "updatedAt": "2026-12-12T04:59:00.000Z"
     },
     {
       "id": "cf24d9a8-dc5b-473d-a30c-cd9f92bdb7c4",
@@ -414,7 +285,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501532569/",
+      "applyUrl": "https://hennypenny.wd1.myworkdayjobs.com/en-US/hennypenny/job/Eaton-OH-Headquarters/Product-Security-Engineer-I_R-101931-1",
       "url": "https://trueinterview.io/jobs/henny-penny-product-security-engineer-i-9402b9352553",
       "postedAt": "2026-12-11T23:18:00.000Z",
       "updatedAt": "2026-12-11T23:18:00.000Z"
@@ -874,6 +745,31 @@
       "updatedAt": "2026-12-11T14:55:00.000Z"
     },
     {
+      "id": "5486248a-8146-4d58-b9aa-4850aec98cf9",
+      "company": "Langley Federal Credit Union",
+      "title": "Credit Quality Assurance Representative",
+      "locations": [
+        "Newport News, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=6f3a62b2-cf65-4ef1-84db-83d572855a2e&postingId=2a60ee18-e712-4591-991c-6eea5e2d4788",
+      "url": "https://trueinterview.io/jobs/langley-federal-credit-union-credit-quality-assurance-5486248a8146",
+      "postedAt": "2026-12-11T14:46:46.000Z",
+      "updatedAt": "2026-12-11T14:46:46.000Z"
+    },
+    {
       "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
       "company": "Ericsson",
       "title": "AI & Data Engineer | Early Career Program",
@@ -1325,6 +1221,31 @@
       "source": "indeed",
       "applyUrl": "https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01582&JOB_TITLE=ENGINEER%20-%20RESEARCH%20ENGINEER%20-%20RF%20Antenna%20Design",
       "url": "https://trueinterview.io/jobs/southwest-research-institute-engineer-research-engineer-rf-antenna-940252fd81fd",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "01e62a2e-8642-428d-8362-10e7e5670282",
+      "company": "Symbotic",
+      "title": "New Grad- Field Services Engineer",
+      "locations": [
+        "Wilmington, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad--Field-Services-Engineer_R8762",
+      "url": "https://trueinterview.io/jobs/symbotic-new-grad-field-services-engineer-01e62a2e8642",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -51782,35 +51703,6 @@
       "updatedAt": "2026-11-12T11:18:00.000Z"
     },
     {
-      "id": "0cb47d9e-92e4-47cd-acb8-4d9dfa950258",
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Graduate - Global E-commerce Recommendation/Search - 2026 Start (PhD)",
-      "locations": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4299905975/",
-      "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-graduate-global-e-commerce-0cb47d9e92e4",
-      "postedAt": "2026-11-12T09:52:00.000Z",
-      "updatedAt": "2026-11-12T10:08:00.000Z"
-    },
-    {
       "id": "788a1cb9-adb0-4325-93ef-4e4b0d1fcfc0",
       "company": "SAP IT Business Systeme",
       "title": "Junior AI Developer - SAP Signavio Process.AI (limited contract)",
@@ -56479,32 +56371,6 @@
       "url": "https://trueinterview.io/jobs/kota-product-and-engineering-talent-pool-39688bb4f8f1",
       "postedAt": "2026-10-25T10:35:44.000Z",
       "updatedAt": "2026-10-25T10:35:44.000Z"
-    },
-    {
-      "id": "2c394370-d0f6-4cae-babe-04201d127dfb",
-      "company": "anduril",
-      "title": "2027 New Grad Low Observables Engineer",
-      "locations": [
-        "Costa Mesa, California, United States, Costa Mesa, CA (OC-00)",
-        "Costa Mesa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5269789007?gh_jid=5269789007",
-      "url": "https://trueinterview.io/jobs/anduril-2027-new-grad-low-observables-engineer-2c394370d0f6",
-      "postedAt": "2026-10-24T00:00:00.000Z",
-      "updatedAt": "2026-10-24T00:00:00.000Z"
     },
     {
       "id": "85bd9f5e-8938-4d2b-8d4a-e976ccbc261a",
