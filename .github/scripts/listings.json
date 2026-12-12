@@ -6,69 +6,17 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T21:08:18.597Z",
-  "count": 2265,
+  "listingsChangedAt": "2026-12-12T22:09:19.844Z",
+  "count": 2256,
   "listings": [
     {
-      "id": "79184970-abfb-423d-9d0f-04bfd52a6ce3",
-      "company": "International Information Technology Team Inc.",
-      "title": "Full Stack AI Engineer",
+      "id": "ac8b8456-838f-4fab-99a8-e59c7236dafb",
+      "company": "tour",
+      "title": "Forward Deployed Engineer",
       "locations": [
-        "Jersey City, NJ"
+        "Atlanta Metropolitan Area"
       ],
       "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500598066/",
-      "url": "https://trueinterview.io/jobs/international-information-technology-team-inc-full-stack-ai-79184970abfb",
-      "postedAt": "2026-12-12T20:41:00.000Z",
-      "updatedAt": "2026-12-12T20:41:00.000Z"
-    },
-    {
-      "id": "e5e7b3c6-e0e7-4675-9972-62c59603c81d",
-      "company": "Logisoft Technologies Inc",
-      "title": "iOS Mobile Developer",
-      "locations": [
-        "Westlake, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500900046/",
-      "url": "https://trueinterview.io/jobs/logisoft-technologies-inc-ios-mobile-developer-e5e7b3c6e0e7",
-      "postedAt": "2026-12-12T20:40:00.000Z",
-      "updatedAt": "2026-12-12T20:40:00.000Z"
-    },
-    {
-      "id": "3654ac5f-17b0-4386-aa5c-7a4ff392f50f",
-      "company": "GSPANN Technologies, Inc",
-      "title": "Forward Deployed Engineer (Palantir Foundry Engineer/Ontology)",
-      "locations": [
-        "Fremont, CA"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
       "countries": [
         "United States"
       ],
@@ -81,110 +29,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500599063/",
-      "url": "https://trueinterview.io/jobs/gspann-technologies-inc-forward-deployed-engineer-palantir-foundry-3654ac5f17b0",
-      "postedAt": "2026-12-12T20:37:00.000Z",
-      "updatedAt": "2026-12-12T20:37:00.000Z"
-    },
-    {
-      "id": "cd9e809b-c2b0-4058-b771-ad485f10e992",
-      "company": "Gov Services Hub",
-      "title": "IBM DB2 DBA/Developer",
-      "locations": [
-        "Arizona, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500900041/",
-      "url": "https://trueinterview.io/jobs/gov-services-hub-ibm-db2-dba-developer-cd9e809bc2b0",
-      "postedAt": "2026-12-12T20:16:00.000Z",
-      "updatedAt": "2026-12-12T20:16:00.000Z"
-    },
-    {
-      "id": "0a63a3e3-aee9-463a-b406-192978e6460b",
-      "company": "Greycell Labs Inc",
-      "title": "Salesforce Developer - HBITS-08-15156",
-      "locations": [
-        "Albany, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500586647/",
-      "url": "https://trueinterview.io/jobs/greycell-labs-inc-salesforce-developer-hbits-08-15156-0a63a3e3aee9",
-      "postedAt": "2026-12-12T20:15:00.000Z",
-      "updatedAt": "2026-12-12T20:15:00.000Z"
-    },
-    {
-      "id": "6a9d0416-4540-4c25-b5b0-64abddd3c312",
-      "company": "Innovative Information Technologies, Inc.",
-      "title": "AWS Devops Engineer (AWS / Kubernetes / Snowflake)",
-      "locations": [
-        "Orlando, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500900043/",
-      "url": "https://trueinterview.io/jobs/innovative-information-technologies-inc-aws-devops-engineer-aws-6a9d04164540",
-      "postedAt": "2026-12-12T20:15:00.000Z",
-      "updatedAt": "2026-12-12T20:15:00.000Z"
-    },
-    {
-      "id": "2b2a8ab0-728b-438b-992d-69175c4c6bed",
-      "company": "Logisoft Technologies Inc",
-      "title": "Android Developer",
-      "locations": [
-        "Westlake, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500596154/",
-      "url": "https://trueinterview.io/jobs/logisoft-technologies-inc-android-developer-2b2a8ab0728b",
-      "postedAt": "2026-12-12T20:15:00.000Z",
-      "updatedAt": "2026-12-12T20:15:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500591390/",
+      "url": "https://trueinterview.io/jobs/tour-forward-deployed-engineer-ac8b8456838f",
+      "postedAt": "2026-12-12T21:37:00.000Z",
+      "updatedAt": "2026-12-12T21:37:00.000Z"
     },
     {
       "id": "1bcc0a44-00ea-4344-9f3e-6ccfce7c3bf5",
@@ -51081,86 +50929,6 @@
       "url": "https://trueinterview.io/jobs/renesas-digitial-design-engineer-443528de063a",
       "postedAt": "2026-11-12T21:22:08.000Z",
       "updatedAt": "2026-11-12T21:22:08.000Z"
-    },
-    {
-      "id": "0c20cdad-c8e8-4e78-aadc-620ac8cb4997",
-      "company": "Bask Health",
-      "title": "Associate Product Designer, New Grad",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/A9BD345698",
-      "url": "https://trueinterview.io/jobs/bask-health-associate-product-designer-new-grad-0c20cdadc8e8",
-      "postedAt": "2026-11-12T21:20:46.000Z",
-      "updatedAt": "2026-11-12T21:20:46.000Z"
-    },
-    {
-      "id": "3e844b49-f21a-43ca-8c5c-016a24f655ae",
-      "company": "Rokt",
-      "title": "Junior Data Platform Engineer - Rokt Residency",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489501171/",
-      "url": "https://trueinterview.io/jobs/rokt-junior-data-platform-engineer-rokt-residency-3e844b49f21a",
-      "postedAt": "2026-11-12T21:10:00.000Z",
-      "updatedAt": "2026-11-12T21:10:00.000Z"
-    },
-    {
-      "id": "2462bf49-cc47-46a7-8212-3df12bcadb4e",
-      "company": "Rokt",
-      "title": "Junior Application Security Engineer - Rokt Residency",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489291531/",
-      "url": "https://trueinterview.io/jobs/rokt-junior-application-security-engineer-rokt-residency-2462bf49cc47",
-      "postedAt": "2026-11-12T21:06:00.000Z",
-      "updatedAt": "2026-11-12T21:06:00.000Z"
     },
     {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
