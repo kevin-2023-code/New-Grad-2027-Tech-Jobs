@@ -6,86 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T14:08:57.600Z",
-  "count": 2278,
+  "listingsChangedAt": "2026-12-12T15:08:31.859Z",
+  "count": 2272,
   "listings": [
-    {
-      "id": "23918d32-79bf-4210-8a29-5e887b9ed75c",
-      "company": "Gong",
-      "title": "Talent Engineer",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468680042/",
-      "url": "https://trueinterview.io/jobs/gong-talent-engineer-23918d3279bf",
-      "postedAt": "2026-12-12T13:24:00.000Z",
-      "updatedAt": "2026-12-12T13:24:00.000Z"
-    },
-    {
-      "id": "d954b0a9-dee5-40e2-b120-edd84de92e6b",
-      "company": "AgileGrid Solutions",
-      "title": "DevOps Engineer -AWS",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501723104/",
-      "url": "https://trueinterview.io/jobs/agilegrid-solutions-devops-engineer-aws-d954b0a9dee5",
-      "postedAt": "2026-12-12T12:42:00.000Z",
-      "updatedAt": "2026-12-12T12:42:00.000Z"
-    },
-    {
-      "id": "37caeec5-edb2-4619-944c-4758ba8e5e3d",
-      "company": "NovaCruitix",
-      "title": "Cloud Engineer (AWS/Azure)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499562273/",
-      "url": "https://trueinterview.io/jobs/novacruitix-cloud-engineer-aws-azure-37caeec5edb2",
-      "postedAt": "2026-12-12T12:42:00.000Z",
-      "updatedAt": "2026-12-12T12:42:00.000Z"
-    },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
       "company": "HiJob.work",
@@ -114,56 +37,6 @@
       "url": "https://trueinterview.io/jobs/hijob-work-backend-developer-ea1edb0b7f4e",
       "postedAt": "2026-12-12T08:52:00.000Z",
       "updatedAt": "2026-12-12T12:03:00.000Z"
-    },
-    {
-      "id": "ebb487b4-3163-4009-b53e-7c73b57e4ccf",
-      "company": "USEReady",
-      "title": "Infrastructure Engineer – Apache Solr & Immuta",
-      "locations": [
-        "Alpharetta, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499545989/",
-      "url": "https://trueinterview.io/jobs/useready-infrastructure-engineer-apache-solr-and-immuta-ebb487b43163",
-      "postedAt": "2026-12-12T11:42:00.000Z",
-      "updatedAt": "2026-12-12T11:42:00.000Z"
-    },
-    {
-      "id": "f2638d5b-435c-4f58-992c-677f3ecef017",
-      "company": "Mercury",
-      "title": "Civil Engineer",
-      "locations": [
-        "Zaragoza, Aragon, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4449471667/",
-      "url": "https://trueinterview.io/jobs/mercury-civil-engineer-f2638d5b435c",
-      "postedAt": "2026-12-12T10:54:00.000Z",
-      "updatedAt": "2026-12-12T10:54:00.000Z"
     },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
@@ -345,6 +218,31 @@
       "url": "https://trueinterview.io/jobs/trinzic-entry-level-software-engineer-flight-software-and-computer-790ec2a47048",
       "postedAt": "2026-12-12T00:35:00.000Z",
       "updatedAt": "2026-12-12T00:35:00.000Z"
+    },
+    {
+      "id": "f6b6afff-dace-4d71-9569-fc24eb2e9ac5",
+      "company": "Pacific Medical Specialty Group",
+      "title": "IT Support Technician - Entry Level",
+      "locations": [
+        "917 Pacific Ave, Tacoma, WA, 98402, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4666276?listingId=f19233cf-acd1-45a4-bd95-19c32b606c13",
+      "url": "https://trueinterview.io/jobs/pacific-medical-specialty-group-it-support-technician-entry-level-f6b6afffdace",
+      "postedAt": "2026-12-12T00:28:01.000Z",
+      "updatedAt": "2026-12-12T00:28:01.000Z"
     },
     {
       "id": "8b5631df-2458-4cf7-9c80-146bb4e8d209",
@@ -572,6 +470,30 @@
       "url": "https://trueinterview.io/jobs/yochana-qa-engineer-sdet-b51b26cc60b7",
       "postedAt": "2026-12-11T19:22:00.000Z",
       "updatedAt": "2026-12-11T19:22:00.000Z"
+    },
+    {
+      "id": "61b18857-ee2e-44f8-975c-37bb82ae14f8",
+      "company": "Pacific Gas And Electric Company",
+      "title": "Site Reliability Operations Analyst, Ass",
+      "locations": [
+        "Fairfield Computer Site",
+        "Fairfield"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=C0000161245P&rcm_site_locale=en_US&career_job_req_id=176047",
+      "url": "https://trueinterview.io/jobs/pacific-gas-and-electric-company-site-reliability-operations-61b18857ee2e",
+      "postedAt": "2026-12-11T19:18:23.000Z",
+      "updatedAt": "2026-12-11T19:18:23.000Z"
     },
     {
       "id": "9241415d-f14b-469c-ad69-529bf855a708",
@@ -1202,6 +1124,31 @@
       "source": "indeed",
       "applyUrl": "https://challengemfg.wd503.myworkdayjobs.com/challenge-mfg_careers/job/Holland-MI/Controls-Engineer_R1687",
       "url": "https://trueinterview.io/jobs/challenge-manufacturing-controls-engineer-cc47f9abee60",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "c2428b37-02cb-4d5b-96d6-497b3a58e815",
+      "company": "Continental",
+      "title": "PLT eXplore Tires Quality Engineer Graduate Trainee",
+      "locations": [
+        "Mount Vernon, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.continental.com/en/detail-page/job-detail/REF100600R-p-07b83f1a288d9579256ce46f8ac2b404/plt-explore-tires-quality-engineer-graduate-trainee/",
+      "url": "https://trueinterview.io/jobs/continental-plt-explore-tires-quality-engineer-graduate-trainee-c2428b3702cb",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2108,31 +2055,6 @@
       "url": "https://trueinterview.io/jobs/netjets-new-grad-software-engineer-interview-day-85c2182cfe5c",
       "postedAt": "2026-12-10T16:17:00.000Z",
       "updatedAt": "2026-12-10T16:17:00.000Z"
-    },
-    {
-      "id": "8f54c7c3-e3f0-461f-8684-04aae47748b2",
-      "company": "Perdue Farms",
-      "title": "Engineering Management Trainee",
-      "locations": [
-        "Concord, NC, US, 28025"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=PerdueFarms&rcm_site_locale=en_US&career_job_req_id=81436",
-      "url": "https://trueinterview.io/jobs/perdue-farms-engineering-management-trainee-8f54c7c3e3f0",
-      "postedAt": "2026-12-10T16:09:02.000Z",
-      "updatedAt": "2026-12-10T16:09:02.000Z"
     },
     {
       "id": "90c50fd8-89b1-4ea2-a0c2-f7db57a59af6",
@@ -51471,81 +51393,6 @@
       "url": "https://trueinterview.io/jobs/sgs-jr-security-evaluator-fault-injection-8e4bf6bf6a61",
       "postedAt": "2026-11-12T14:17:17.000Z",
       "updatedAt": "2026-11-12T14:17:17.000Z"
-    },
-    {
-      "id": "19401f95-26a6-4cba-8a42-46a6f0a60dd1",
-      "company": "Refocus LLC",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489242915/",
-      "url": "https://trueinterview.io/jobs/refocus-llc-data-analyst-19401f9526a6",
-      "postedAt": "2026-11-12T14:14:00.000Z",
-      "updatedAt": "2026-11-12T14:14:00.000Z"
-    },
-    {
-      "id": "bea26ef4-5cab-455a-9395-8b9b2e8ad8d4",
-      "company": "Collins Aerospace",
-      "title": "Software Engineer II- 01864082 Software Engineer II - Air Traffic Solutions (Onsite)",
-      "locations": [
-        "Marlborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465066802/",
-      "url": "https://trueinterview.io/jobs/collins-aerospace-software-engineer-ii-01864082-software-engineer-bea26ef45cab",
-      "postedAt": "2026-11-12T13:50:00.000Z",
-      "updatedAt": "2026-11-12T13:50:00.000Z"
-    },
-    {
-      "id": "a63aa482-1277-4638-ae49-aad4e40d31c4",
-      "company": "NAVER LABS Europe",
-      "title": "Research Scientist in AI for Robotics F/M",
-      "locations": [
-        "Meylan, Auvergne-Rhône-Alpes, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4419815256/",
-      "url": "https://trueinterview.io/jobs/naver-labs-europe-research-scientist-in-ai-for-robotics-f-m-a63aa4821277",
-      "postedAt": "2026-11-12T13:50:00.000Z",
-      "updatedAt": "2026-11-12T13:50:00.000Z"
     },
     {
       "id": "7359a93c-a11a-468a-a9d8-491671500222",
