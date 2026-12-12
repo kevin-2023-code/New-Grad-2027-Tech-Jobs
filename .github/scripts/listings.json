@@ -6,9 +6,88 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T08:11:40.769Z",
-  "count": 2287,
+  "listingsChangedAt": "2026-12-12T09:09:35.243Z",
+  "count": 2291,
   "listings": [
+    {
+      "id": "4cc6e524-1fe6-4ebd-ada8-c2e91b238f82",
+      "company": "Effant",
+      "title": "Data Analyst",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500148543/",
+      "url": "https://trueinterview.io/jobs/effant-data-analyst-4cc6e5241fe6",
+      "postedAt": "2026-12-12T08:51:00.000Z",
+      "updatedAt": "2026-12-12T08:51:00.000Z"
+    },
+    {
+      "id": "506ca175-6423-4dc8-abe7-bc2d8b4dfce8",
+      "company": "Dyna Robotics",
+      "title": "Forward Deployed Engineer, Robotics Software",
+      "locations": [
+        "Redwood City, CA"
+      ],
+      "cities": [
+        "Redwood City, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501595656/",
+      "url": "https://trueinterview.io/jobs/dyna-robotics-forward-deployed-engineer-robotics-software-506ca1756423",
+      "postedAt": "2026-12-12T08:43:00.000Z",
+      "updatedAt": "2026-12-12T08:43:00.000Z"
+    },
+    {
+      "id": "0f394da9-db23-47a8-96eb-3145ccc00957",
+      "company": "nbound",
+      "title": "Applied AI & Data Engineer",
+      "locations": [
+        "Atlanta, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501596505/",
+      "url": "https://trueinterview.io/jobs/nbound-applied-ai-and-data-engineer-0f394da9db23",
+      "postedAt": "2026-12-12T08:34:00.000Z",
+      "updatedAt": "2026-12-12T08:34:00.000Z"
+    },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
       "company": "Archer",
@@ -1171,6 +1250,31 @@
       "source": "indeed",
       "applyUrl": "https://talismanap.com/jobs/arc-flash-power-systems-engineer-7522/",
       "url": "https://trueinterview.io/jobs/talisman-advisory-partners-arc-flash-power-systems-engineer-8d1391199d8b",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "0f5b7f8a-18b1-4e88-99a6-b79acfcfaf49",
+      "company": "The Aerospace Corporation",
+      "title": "2027 Hardware Security Engineer",
+      "locations": [
+        "Chantilly, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Hardware-Security-Engineer_R017232",
+      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-hardware-security-engineer-0f5b7f8a18b1",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
