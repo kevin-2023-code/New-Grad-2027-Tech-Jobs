@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T05:09:50.071Z",
-  "count": 2316,
+  "listingsChangedAt": "2026-12-12T06:14:29.737Z",
+  "count": 2315,
   "listings": [
     {
-      "id": "61aa06dc-65e0-4627-a49e-84f64344f493",
-      "company": "SpaceX",
-      "title": "DSP Engineer (Starshield)",
+      "id": "1d52c169-290d-4c6d-9697-ca0e0d1c79b5",
+      "company": "Hadrian",
+      "title": "Automation Controls Engineer (F3)",
       "locations": [
-        "Hawthorne, CA"
+        "Mesa, AZ"
       ],
       "cities": [],
       "countries": [
@@ -29,10 +29,60 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501585368/",
-      "url": "https://trueinterview.io/jobs/spacex-dsp-engineer-starshield-61aa06dc65e0",
-      "postedAt": "2026-12-12T04:42:00.000Z",
-      "updatedAt": "2026-12-12T04:42:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499538085/",
+      "url": "https://trueinterview.io/jobs/hadrian-automation-controls-engineer-f3-1d52c169290d",
+      "postedAt": "2026-12-12T05:10:00.000Z",
+      "updatedAt": "2026-12-12T05:10:00.000Z"
+    },
+    {
+      "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
+      "company": "Lennar",
+      "title": "Future Builder - Software Engineer",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://lennar.wd1.myworkdayjobs.com/en-US/Lennar_Jobs/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1",
+      "url": "https://trueinterview.io/jobs/lennar-future-builder-software-engineer-0db0d018a656",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-12T05:09:00.000Z"
+    },
+    {
+      "id": "cf24d9a8-dc5b-473d-a30c-cd9f92bdb7c4",
+      "company": "EngRadar",
+      "title": "New Graduate Software Engineer (Starshield)",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501584511/",
+      "url": "https://trueinterview.io/jobs/engradar-new-graduate-software-engineer-starshield-cf24d9a8dc5b",
+      "postedAt": "2026-12-12T04:50:00.000Z",
+      "updatedAt": "2026-12-12T04:50:00.000Z"
     },
     {
       "id": "a75a13ec-7544-4781-a262-0fee892eaa58",
@@ -60,88 +110,12 @@
       "updatedAt": "2026-12-12T04:42:00.000Z"
     },
     {
-      "id": "d52129a4-c965-46fb-aa6d-f7a2f1b92bbe",
-      "company": "Bechtel Corporation",
-      "title": "AI Engineer",
-      "locations": [
-        "Reston, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501588263/",
-      "url": "https://trueinterview.io/jobs/bechtel-corporation-ai-engineer-d52129a4c965",
-      "postedAt": "2026-12-12T04:40:00.000Z",
-      "updatedAt": "2026-12-12T04:40:00.000Z"
-    },
-    {
-      "id": "027c98f3-58a8-4fed-a09c-fc999535b6f1",
-      "company": "Yobi AI",
-      "title": "Data Engineer - Platform",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501582457/",
-      "url": "https://trueinterview.io/jobs/yobi-ai-data-engineer-platform-027c98f358a8",
-      "postedAt": "2026-12-12T04:36:00.000Z",
-      "updatedAt": "2026-12-12T04:36:00.000Z"
-    },
-    {
-      "id": "780b5a95-656c-44f8-ad4c-da7efe5c2f47",
-      "company": "Actalent",
-      "title": "Autonomous Software Engineer",
-      "locations": [
-        "Marion, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501548208/",
-      "url": "https://trueinterview.io/jobs/actalent-autonomous-software-engineer-780b5a95656c",
-      "postedAt": "2026-12-12T04:31:00.000Z",
-      "updatedAt": "2026-12-12T04:31:00.000Z"
-    },
-    {
       "id": "42c8686f-a59f-43e0-8a65-d4e940e8eaed",
       "company": "Salesforce",
       "title": "Research Scientist - Salesforce AI Research",
       "locations": [
-        "Palo Alto, CA"
+        "Palo Alto, CA",
+        "San Francisco, CA"
       ],
       "cities": [
         "Palo Alto, CA"
@@ -161,41 +135,15 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4501577693/",
       "url": "https://trueinterview.io/jobs/salesforce-research-scientist-salesforce-ai-research-42c8686fa59f",
       "postedAt": "2026-12-12T04:18:00.000Z",
-      "updatedAt": "2026-12-12T04:18:00.000Z"
-    },
-    {
-      "id": "896c66ad-0c1f-4893-af9d-e72bf9daa8fd",
-      "company": "VeriiPro",
-      "title": "Data engineer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499514987/",
-      "url": "https://trueinterview.io/jobs/veriipro-data-engineer-896c66ad0c1f",
-      "postedAt": "2026-12-12T04:13:00.000Z",
-      "updatedAt": "2026-12-12T04:13:00.000Z"
+      "updatedAt": "2026-12-12T04:33:00.000Z"
     },
     {
       "id": "790ec2a4-7048-46fa-88b7-ac1e7305ece3",
       "company": "Trinzic",
       "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
       "locations": [
-        "Fremont, CA"
+        "Fremont, CA",
+        "Moffett Field, CA"
       ],
       "cities": [
         "Fremont, CA"
@@ -212,7 +160,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501563362/",
+      "applyUrl": "https://careers.trinzic.com/us/en/job/R3002155",
       "url": "https://trueinterview.io/jobs/trinzic-entry-level-software-engineer-flight-software-and-computer-790ec2a47048",
       "postedAt": "2026-12-12T00:35:00.000Z",
       "updatedAt": "2026-12-12T00:35:00.000Z"
@@ -622,7 +570,8 @@
       "company": "Lockheed Martin",
       "title": "System Engineer (Loads) - Early Career",
       "locations": [
-        "Edwards, CA"
+        "Edwards, CA",
+        "Edwards AFB, CA"
       ],
       "cities": [],
       "countries": [
@@ -637,7 +586,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499175346/",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477408956?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-system-engineer-loads-early-career-f2914dfc5e12",
       "postedAt": "2026-12-11T16:07:00.000Z",
       "updatedAt": "2026-12-11T16:07:00.000Z"
@@ -694,6 +643,31 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-lrasm-electrical-engineer-level-2-orlando-fl-8de4b2ab0412",
       "postedAt": "2026-12-11T16:02:00.000Z",
       "updatedAt": "2026-12-11T16:02:00.000Z"
+    },
+    {
+      "id": "49220855-d500-46bb-9886-0524d95e3c9b",
+      "company": "a.i. solutions",
+      "title": "GNC - Mission Design Engineer",
+      "locations": [
+        "Kennedy Space Center, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.ultipro.com/AIS1000AISI/JobBoard/b22b728d-47a6-4550-9005-01c83b9a527f/OpportunityDetail?opportunityId=575fe4f9-15b0-4bcf-925f-87ada0a4b037&postingId=40b02ca6-ad13-4b68-a71a-74b13257dbdf",
+      "url": "https://trueinterview.io/jobs/a-i-solutions-gnc-mission-design-engineer-49220855d500",
+      "postedAt": "2026-12-11T15:49:53.000Z",
+      "updatedAt": "2026-12-11T15:49:53.000Z"
     },
     {
       "id": "a384f292-b94a-4825-af3a-750bdce47def",
@@ -946,27 +920,79 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
-      "company": "Lennar",
-      "title": "Future Builder - Software Engineer",
+      "id": "07e43305-c50e-4d45-820f-a9cea680aae7",
+      "company": "Cadence Design Systems",
+      "title": "AI Engineer",
       "locations": [
-        "Miami, FL"
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/SAN-JOSE/AI-Engineer_R57457",
+      "url": "https://trueinterview.io/jobs/cadence-design-systems-ai-engineer-07e43305c50e",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "85354480-7d4c-4ab5-b541-4eba68b095f5",
+      "company": "Enchanted Rock",
+      "title": "System Controls Engineer",
+      "locations": [
+        "Cypress, TX"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://lennar.wd1.myworkdayjobs.com/en-US/Lennar_Jobs/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1",
-      "url": "https://trueinterview.io/jobs/lennar-future-builder-software-engineer-0db0d018a656",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729200/Enchanted-Rock-Management-LLC/System-Controls-Engineer",
+      "url": "https://trueinterview.io/jobs/enchanted-rock-system-controls-engineer-853544807d4c",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "21f29c26-08ae-41bd-8681-146cd835657f",
+      "company": "General Dynamics Electric Boat",
+      "title": "Entry Level Industrial Engineer - Spatial Planning & Production Flow (Quonset Point)",
+      "locations": [
+        "North Kingstown, RI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-gdeb.icims.com/jobs/30951/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/general-dynamics-electric-boat-entry-level-industrial-engineer-21f29c2608ae",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -992,6 +1018,31 @@
       "source": "indeed",
       "applyUrl": "https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01582&JOB_TITLE=ENGINEER%20-%20RESEARCH%20ENGINEER%20-%20RF%20Antenna%20Design",
       "url": "https://trueinterview.io/jobs/southwest-research-institute-engineer-research-engineer-rf-antenna-940252fd81fd",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "8d139119-9d8b-4e97-b89e-b9a8e2552f25",
+      "company": "Talisman Advisory Partners",
+      "title": "Arc Flash Power Systems Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://talismanap.com/jobs/arc-flash-power-systems-engineer-7522/",
+      "url": "https://trueinterview.io/jobs/talisman-advisory-partners-arc-flash-power-systems-engineer-8d1391199d8b",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2179,6 +2230,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/46000853",
       "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-night-shift-process-engineer-1d1926b69eec",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "6803ecb8-baa5-453e-8f38-e6be4d6fc742",
+      "company": "Raytheon",
+      "title": "Electro-Optics Systems Engineer I - (Onsite)",
+      "locations": [
+        "McKinney, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.rtx.com/global/en/job/01893896",
+      "url": "https://trueinterview.io/jobs/raytheon-electro-optics-systems-engineer-i-onsite-6803ecb8baa5",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -52373,108 +52449,6 @@
       "url": "https://trueinterview.io/jobs/quantumcommit-urgent-hiring-c-cpp-linux-embedded-engineer-usa-f606baf2d646",
       "postedAt": "2026-11-12T05:54:00.000Z",
       "updatedAt": "2026-11-12T05:54:00.000Z"
-    },
-    {
-      "id": "ef25ad71-65aa-4f70-a46a-9470082693bc",
-      "company": "Cortrucent Security",
-      "title": "AI Generalist (Entry Level)",
-      "locations": [
-        "Berlin, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.gusto.com/postings/cortrucent-security-ai-generalist-entry-level-48971303-29ee-4940-a7c3-b99ef5a0ffc4",
-      "url": "https://trueinterview.io/jobs/cortrucent-security-ai-generalist-entry-level-ef25ad7165aa",
-      "postedAt": "2026-11-12T05:50:23.000Z",
-      "updatedAt": "2026-11-12T05:50:23.000Z"
-    },
-    {
-      "id": "3604d601-7312-4c23-9948-fbe49d1ea86f",
-      "company": "GiaSpace inc",
-      "title": "Helpdesk Technician - Onsite GNV",
-      "locations": [
-        "Gainesville, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.gusto.com/postings/giaspace-inc-helpdesk-technician-onsite-gnv-eb5b3210-a42f-4c28-9a5a-59bc7a1b0811",
-      "url": "https://trueinterview.io/jobs/giaspace-inc-helpdesk-technician-onsite-gnv-3604d6017312",
-      "postedAt": "2026-11-12T05:50:15.000Z",
-      "updatedAt": "2026-11-12T05:50:15.000Z"
-    },
-    {
-      "id": "ab6c8cd0-fc29-4b84-9bcc-8c14b24b9117",
-      "company": "Applied Materials",
-      "title": "Service Product Line Manager",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Hardware & Engineering",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488290237/",
-      "url": "https://trueinterview.io/jobs/applied-materials-service-product-line-manager-ab6c8cd0fc29",
-      "postedAt": "2026-11-12T05:44:00.000Z",
-      "updatedAt": "2026-11-12T05:44:00.000Z"
-    },
-    {
-      "id": "ec10342c-d332-4b22-85a7-f411533f21c7",
-      "company": "GlobalFoundries",
-      "title": "Silicon Photonics Technology Development & Integration Engineer (2027 New College Graduate)",
-      "locations": [
-        "Malta, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489063920/",
-      "url": "https://trueinterview.io/jobs/globalfoundries-silicon-photonics-technology-development-ec10342cd332",
-      "postedAt": "2026-11-12T04:47:00.000Z",
-      "updatedAt": "2026-11-12T04:47:00.000Z"
     },
     {
       "id": "116f677e-0f76-4283-acd3-3380b0324c57",
