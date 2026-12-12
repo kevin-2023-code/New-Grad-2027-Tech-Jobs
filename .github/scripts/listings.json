@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T06:14:29.737Z",
-  "count": 2315,
+  "listingsChangedAt": "2026-12-12T07:09:36.274Z",
+  "count": 2295,
   "listings": [
-    {
-      "id": "1d52c169-290d-4c6d-9697-ca0e0d1c79b5",
-      "company": "Hadrian",
-      "title": "Automation Controls Engineer (F3)",
-      "locations": [
-        "Mesa, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499538085/",
-      "url": "https://trueinterview.io/jobs/hadrian-automation-controls-engineer-f3-1d52c169290d",
-      "postedAt": "2026-12-12T05:10:00.000Z",
-      "updatedAt": "2026-12-12T05:10:00.000Z"
-    },
     {
       "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
       "company": "Lennar",
@@ -560,7 +535,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499175345/",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477914457?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-component-engineer-asc-early-career-bf15ecb21c65",
       "postedAt": "2026-12-11T16:10:00.000Z",
       "updatedAt": "2026-12-11T16:10:00.000Z"
@@ -639,7 +614,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499167632/",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996478263162?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-lrasm-electrical-engineer-level-2-orlando-fl-8de4b2ab0412",
       "postedAt": "2026-12-11T16:02:00.000Z",
       "updatedAt": "2026-12-11T16:02:00.000Z"
@@ -895,6 +870,31 @@
       "updatedAt": "2026-12-11T06:20:00.000Z"
     },
     {
+      "id": "163d8a54-2436-4244-9ec7-01ac320655c6",
+      "company": "Bow Wave LLC",
+      "title": "Data Engineer 2 - TS required - Washington DC area",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://bowwavellc.jobs.agile-ats.com/jobs/details/393",
+      "url": "https://trueinterview.io/jobs/bow-wave-llc-data-engineer-2-ts-required-washington-dc-area-163d8a542436",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "e118905a-7a06-4b92-b96c-c9bce4deedee",
       "company": "Buffalo Public Schools",
       "title": "Help Desk Support Specialist - IT Department - Provisional RB# 26-015a",
@@ -947,6 +947,57 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "cc47f9ab-ee60-4a64-9208-82751d614dc3",
+      "company": "Challenge Manufacturing",
+      "title": "Controls Engineer",
+      "locations": [
+        "Holland, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://challengemfg.wd503.myworkdayjobs.com/challenge-mfg_careers/job/Holland-MI/Controls-Engineer_R1687",
+      "url": "https://trueinterview.io/jobs/challenge-manufacturing-controls-engineer-cc47f9abee60",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "51783981-a0f0-485e-84e6-05aec6dd9020",
+      "company": "East Kentucky Power Cooperative",
+      "title": "Reliability & Technical Support Engineer",
+      "locations": [
+        "Winchester, KY",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ekpc.coop/psc/HRAPPPRD/EMPLOYEE/JOBS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&JobOpeningId=5518&SiteId=1&PostingSeq=1",
+      "url": "https://trueinterview.io/jobs/east-kentucky-power-cooperative-reliability-and-technical-support-51783981a0f0",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "85354480-7d4c-4ab5-b541-4eba68b095f5",
       "company": "Enchanted Rock",
       "title": "System Controls Engineer",
@@ -993,6 +1044,33 @@
       "source": "indeed",
       "applyUrl": "https://careers-gdeb.icims.com/jobs/30951/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/general-dynamics-electric-boat-entry-level-industrial-engineer-21f29c2608ae",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "a9b34f53-cd34-4d1a-9cfe-395052426567",
+      "company": "Intel Corporation",
+      "title": "Physical Design Engineer",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948",
+      "url": "https://trueinterview.io/jobs/intel-corporation-physical-design-engineer-a9b34f53cd34",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -28053,31 +28131,6 @@
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
-      "id": "e1e3d242-5714-4367-8662-ce3de1c05c5f",
-      "company": "Tetra Tech",
-      "title": "Electrical Engineer - Entry Level (Casper, WY)",
-      "locations": [
-        "Casper, WY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tetratech.referrals.selectminds.com/jobs/electrical-engineer-entry-level-casper-wy-58150",
-      "url": "https://trueinterview.io/jobs/tetra-tech-electrical-engineer-entry-level-casper-wy-e1e3d2425714",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
       "id": "7de1ebd1-fb0f-422a-8745-7fcf66211e93",
       "company": "University of California Los Angeles",
       "title": "Researcher - Carbon Removal Economics, Policy and Markets",
@@ -51738,138 +51791,6 @@
       "updatedAt": "2026-11-12T07:22:00.000Z"
     },
     {
-      "id": "6c44fb38-ab4d-457c-b26a-3f9652ff36e4",
-      "company": "Archer",
-      "title": "Software Engineer I, QA (New Grad)",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489077804/",
-      "url": "https://trueinterview.io/jobs/archer-software-engineer-i-qa-new-grad-6c44fb38ab4d",
-      "postedAt": "2026-11-12T06:43:00.000Z",
-      "updatedAt": "2026-11-12T06:43:00.000Z"
-    },
-    {
-      "id": "257ef9b7-e67b-46be-8268-487dcc6219dd",
-      "company": "Alarm.com",
-      "title": "Support Operations Associate I",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/sa2r3xm82us",
-      "url": "https://trueinterview.io/jobs/alarm-com-support-operations-associate-i-257ef9b7e67b",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "b01dd14d-6e54-40e6-a777-a994eeb7c56d",
-      "company": "All IT Solutions LLC",
-      "title": "Digital Asset QA Engineer",
-      "locations": [
-        "New York, NY",
-        "Remote"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.allitsolutions.net/jobs/digital-asset-qa-engineer-2026-9a6946c6",
-      "url": "https://trueinterview.io/jobs/all-it-solutions-llc-digital-asset-qa-engineer-b01dd14d6e54",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "99681fed-7cfe-463a-8f9b-ee69edd971cb",
-      "company": "American Honda Motor",
-      "title": "Hybrid Powertrain Design Engineer",
-      "locations": [
-        "Raymond, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.honda.com/us/en/job/13332",
-      "url": "https://trueinterview.io/jobs/american-honda-motor-hybrid-powertrain-design-engineer-99681fed7cfe",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "36d42476-babb-4635-9ed4-ce2fdc81147b",
-      "company": "Astranis",
-      "title": "Manufacturing Engineer, Machining & Additive Associate (Winter 2027)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/r6onqdp76us",
-      "url": "https://trueinterview.io/jobs/astranis-manufacturing-engineer-machining-and-additive-associate-36d42476babb",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
       "id": "c5d2d36f-331c-4dec-a431-ef357131f640",
       "company": "Cargill",
       "title": "Electrical Engineer Full Time 2027 - Multiple U.S. Locations",
@@ -51892,33 +51813,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.cargill.com/en/job/-/-/23251/103184251072",
       "url": "https://trueinterview.io/jobs/cargill-electrical-engineer-full-time-2027-multiple-u-s-locations-c5d2d36f331c",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "c6b88002-4bf7-457b-8ac2-adc9f90f9e21",
-      "company": "CDK Global",
-      "title": "Associate Database Engineer",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cdk.wd1.myworkdayjobs.com/en-US/CDK/job/Austin-TX-USA/Associate-Database-Engineer_JR9386",
-      "url": "https://trueinterview.io/jobs/cdk-global-associate-database-engineer-c6b880024bf7",
       "postedAt": "2026-11-12T06:00:00.000Z",
       "updatedAt": "2026-11-12T06:00:00.000Z"
     },
@@ -51973,56 +51867,6 @@
       "updatedAt": "2026-11-12T06:00:00.000Z"
     },
     {
-      "id": "f73cd183-261e-4ba3-8927-24cac3820422",
-      "company": "Firefly Aerospace",
-      "title": "Launch Vehicle Integration Engineer I",
-      "locations": [
-        "Bertram, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Launch-Vehicle-Integration-Engineer-I_JR100335",
-      "url": "https://trueinterview.io/jobs/firefly-aerospace-launch-vehicle-integration-engineer-i-f73cd183261e",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "7de8d461-022c-4446-854e-3f3c58cbdf3a",
-      "company": "General Motors (GM)",
-      "title": "IT Operations Analyst",
-      "locations": [
-        "Warren, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/IT-Operations-Analyst_JR-202624026",
-      "url": "https://trueinterview.io/jobs/general-motors-gm-it-operations-analyst-7de8d461022c",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
       "id": "d77f6f53-5720-484c-a9ca-50c6ef9b7d5c",
       "company": "Gulfstream Aerospace",
       "title": "Entry-Level Engineer I - Service Engineering Stress",
@@ -52044,106 +51888,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.gulfstream.com/en/jobs/238012/entry-level-engineer-i-service-engineering-stress/",
       "url": "https://trueinterview.io/jobs/gulfstream-aerospace-entry-level-engineer-i-service-engineering-d77f6f535720",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "cd2442c1-04eb-4c00-8d77-87cc1e03cda9",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "Finance AI/ML Engineer - PhD",
-      "locations": [
-        "Spring, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1218794EXTERNALENUS/Finance-AI-ML-Engineer-PhD",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-finance-ai-ml-engineer-phd-cd2442c104eb",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "d816d193-5a08-442b-a770-db54c08e2a16",
-      "company": "IMEG",
-      "title": "Electrical Engineering New Grad | Rogers, AR",
-      "locations": [
-        "Rogers, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Rogers-AR/Electrical-Engineering-New-Grad---Rogers--AR_R-16501",
-      "url": "https://trueinterview.io/jobs/imeg-electrical-engineering-new-grad-rogers-ar-d816d1935a08",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "dc5fb7c3-b845-4e9c-a6f5-1241b35a3c03",
-      "company": "KeyBank",
-      "title": "2027 Analytics and Quantitative Modeling Rotational Analyst Program- Cleveland",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Data & AI",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Cleveland-OH/XMLNAME-2027-Analytics-and-Quantitative-Modeling-Rotational-Analyst-Program--Cleveland_R-41381-1",
-      "url": "https://trueinterview.io/jobs/keybank-2027-analytics-and-quantitative-modeling-rotational-analyst-dc5fb7c3b845",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "7bd8b7e8-1bc0-4a00-aecc-ac586c7ac64a",
-      "company": "L3Harris",
-      "title": "Associate, Instrumentation and Controls Test Integration Engineer",
-      "locations": [
-        "Orange, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/103163614656",
-      "url": "https://trueinterview.io/jobs/l3harris-associate-instrumentation-and-controls-test-integration-7bd8b7e81bc0",
       "postedAt": "2026-11-12T06:00:00.000Z",
       "updatedAt": "2026-11-12T06:00:00.000Z"
     },
@@ -52196,259 +51940,6 @@
       "url": "https://trueinterview.io/jobs/lane-county-or-information-technology-specialist-1-49e5410626fd",
       "postedAt": "2026-11-12T06:00:00.000Z",
       "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "0db65248-606c-44fc-a4b3-e22976c54563",
-      "company": "MicroAire Surgical Instruments",
-      "title": "Quality Assurance Engineer",
-      "locations": [
-        "Charlottesville, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Charlottesville-VA/Quality-Assurance-Engineer_JR0000047028-1",
-      "url": "https://trueinterview.io/jobs/microaire-surgical-instruments-quality-assurance-engineer-0db65248606c",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "a5ab857e-34a9-49b7-b2b1-fe7481def052",
-      "company": "Nor-Cal Controls ES, LLC",
-      "title": "Network Technician",
-      "locations": [
-        "El Dorado Hills, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://norcalcontrols.bamboohr.com/careers/222?postedDate=2026-11-12",
-      "url": "https://trueinterview.io/jobs/nor-cal-controls-es-llc-network-technician-a5ab857e34a9",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "a7276ff2-477d-41d9-8e01-fe1e0852791f",
-      "company": "Observable Space",
-      "title": "Mechanical Engineer - New Graduate 2027",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/observable-space/ee4060b8-7eeb-442a-9025-376d2ba10adb",
-      "url": "https://trueinterview.io/jobs/observable-space-mechanical-engineer-new-graduate-2027-a7276ff2477d",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "3b73365f-dc94-4136-921a-bb2474b31c70",
-      "company": "Pratt & Whitney",
-      "title": "Associate Software Engineer I – CDS / Engine System Software (Onsite)",
-      "locations": [
-        "East Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01884197",
-      "url": "https://trueinterview.io/jobs/pratt-and-whitney-associate-software-engineer-i-cds-engine-system-3b73365fdc94",
-      "postedAt": "2026-11-12T05:07:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "a1036c39-1392-4642-ac92-fba0a734f815",
-      "company": "PVM, Inc.",
-      "title": "DoW Skillbridge Fellowship - ACTIVE DUTY SERVICE MEMBERS ONLY",
-      "locations": [
-        "Colorado Springs, CO",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/j41owedn7us",
-      "url": "https://trueinterview.io/jobs/pvm-inc-dow-skillbridge-fellowship-active-duty-service-members-only-a1036c391392",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "ece32ad5-f670-482a-b084-3961d8c4dea0",
-      "company": "Raytheon",
-      "title": "Digital Design Engineer I - onsite",
-      "locations": [
-        "Tucson, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01888918",
-      "url": "https://trueinterview.io/jobs/raytheon-digital-design-engineer-i-onsite-ece32ad5f670",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "1a7db58f-3042-4760-9117-6a54a187d887",
-      "company": "Thales",
-      "title": "Associate FPGA Engineer (TVI)",
-      "locations": [
-        "Aurora, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.thalesdsi.com/job/AURORA-Associate-FPGA-Engineer-%28TVI%29-IL-60504/1450216600/",
-      "url": "https://trueinterview.io/jobs/thales-associate-fpga-engineer-tvi-1a7db58f3042",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "c0d5cf6c-0240-4231-b19a-05c2f9c2e0dc",
-      "company": "University of South Florida",
-      "title": "Walk Up Desk Student Technician - Nights",
-      "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/44747",
-      "url": "https://trueinterview.io/jobs/university-of-south-florida-walk-up-desk-student-technician-nights-c0d5cf6c0240",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "0165dbb0-077f-4b69-9622-b04c847a65c7",
-      "company": "Carnegiesoft",
-      "title": "Software Engineers",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490091590/",
-      "url": "https://trueinterview.io/jobs/carnegiesoft-software-engineers-0165dbb0077f",
-      "postedAt": "2026-11-12T05:54:00.000Z",
-      "updatedAt": "2026-11-12T05:54:00.000Z"
-    },
-    {
-      "id": "f606baf2-d646-4731-aceb-15e5b79c71c5",
-      "company": "QuantumCommit",
-      "title": "🚀 URGENT HIRING | C/C++ LINUX EMBEDDED ENGINEER | USA",
-      "locations": [
-        "North Reading, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489079443/",
-      "url": "https://trueinterview.io/jobs/quantumcommit-urgent-hiring-c-cpp-linux-embedded-engineer-usa-f606baf2d646",
-      "postedAt": "2026-11-12T05:54:00.000Z",
-      "updatedAt": "2026-11-12T05:54:00.000Z"
     },
     {
       "id": "116f677e-0f76-4283-acd3-3380b0324c57",
