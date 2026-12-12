@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T07:09:36.274Z",
-  "count": 2295,
+  "listingsChangedAt": "2026-12-12T08:11:40.769Z",
+  "count": 2287,
   "listings": [
+    {
+      "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
+      "company": "Archer",
+      "title": "Cloud LAUNCH Solution Engineer (COSE)",
+      "locations": [
+        "Nashville, TN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500563049/",
+      "url": "https://trueinterview.io/jobs/archer-cloud-launch-solution-engineer-cose-42e07108077f",
+      "postedAt": "2026-12-12T06:49:00.000Z",
+      "updatedAt": "2026-12-12T06:49:00.000Z"
+    },
+    {
+      "id": "f5e15aeb-c193-4334-92cb-05a5117aef23",
+      "company": "Archer",
+      "title": "Systems Security Engineer (Onsite)",
+      "locations": [
+        "Sterling, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500553502/",
+      "url": "https://trueinterview.io/jobs/archer-systems-security-engineer-onsite-f5e15aebc193",
+      "postedAt": "2026-12-12T06:46:00.000Z",
+      "updatedAt": "2026-12-12T06:46:00.000Z"
+    },
     {
       "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
       "company": "Lennar",
@@ -51739,209 +51789,6 @@
       "updatedAt": "2026-11-12T08:35:02.000Z"
     },
     {
-      "id": "969e6d6b-01fe-4d32-a63d-99f7cf4a7875",
-      "company": "Shimmy Signature Event Rentals LLC",
-      "title": "Data Analyst",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490315060/",
-      "url": "https://trueinterview.io/jobs/shimmy-signature-event-rentals-llc-data-analyst-969e6d6b01fe",
-      "postedAt": "2026-11-12T07:42:00.000Z",
-      "updatedAt": "2026-11-12T07:42:00.000Z"
-    },
-    {
-      "id": "85d571d1-d79c-4950-b6db-7cb0bbdefbc4",
-      "company": "Ekdanta Tech Consulting Inc",
-      "title": "AI Software Engineer / AWS",
-      "locations": [
-        "Florida, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489075978/",
-      "url": "https://trueinterview.io/jobs/ekdanta-tech-consulting-inc-ai-software-engineer-aws-85d571d1d79c",
-      "postedAt": "2026-11-12T07:22:00.000Z",
-      "updatedAt": "2026-11-12T07:22:00.000Z"
-    },
-    {
-      "id": "c5d2d36f-331c-4dec-a431-ef357131f640",
-      "company": "Cargill",
-      "title": "Electrical Engineer Full Time 2027 - Multiple U.S. Locations",
-      "locations": [
-        "Wahpeton, ND",
-        "Eddyville, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.cargill.com/en/job/-/-/23251/103184251072",
-      "url": "https://trueinterview.io/jobs/cargill-electrical-engineer-full-time-2027-multiple-u-s-locations-c5d2d36f331c",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "459dec14-bd4c-4d49-80a5-dfbf5f6e274f",
-      "company": "Celestica",
-      "title": "Engineer, Mechanical Design - Graduate Development Program",
-      "locations": [
-        "Richardson, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.celestica.com/job/Richardson-Engineer%2C-Mechanical-Design-Graduate-Development-Program-TX-75080/1457029133/",
-      "url": "https://trueinterview.io/jobs/celestica-engineer-mechanical-design-graduate-development-program-459dec14bd4c",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "aeeb98f3-da71-42e5-bc51-405236f869e1",
-      "company": "ElringKlinger",
-      "title": "Quality Engineer",
-      "locations": [
-        "Easley, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://elringklinger.de/en/career/job-openings/quality-engineer-6",
-      "url": "https://trueinterview.io/jobs/elringklinger-quality-engineer-aeeb98f3da71",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "d77f6f53-5720-484c-a9ca-50c6ef9b7d5c",
-      "company": "Gulfstream Aerospace",
-      "title": "Entry-Level Engineer I - Service Engineering Stress",
-      "locations": [
-        "Savannah, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gulfstream.com/en/jobs/238012/entry-level-engineer-i-service-engineering-stress/",
-      "url": "https://trueinterview.io/jobs/gulfstream-aerospace-entry-level-engineer-i-service-engineering-d77f6f535720",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "2b48b1fa-f352-469b-b9e3-a6000a53ab0a",
-      "company": "L3Harris",
-      "title": "Associate, Network and Telecom",
-      "locations": [
-        "Palm Bay, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/103214384368",
-      "url": "https://trueinterview.io/jobs/l3harris-associate-network-and-telecom-2b48b1faf352",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "49e54106-26fd-4d78-a0ad-0be98019bc45",
-      "company": "Lane County, OR",
-      "title": "Information Technology Specialist 1",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/lanecountyor/jobs/5523147/information-technology-specialist-1",
-      "url": "https://trueinterview.io/jobs/lane-county-or-information-technology-specialist-1-49e5410626fd",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
       "id": "116f677e-0f76-4283-acd3-3380b0324c57",
       "company": "Rubrik",
       "title": "Software Engineer - Virtual Platform",
@@ -58898,58 +58745,6 @@
       "url": "https://trueinterview.io/jobs/inficon-production-development-engineer-r-and-d-708ce395fb0a",
       "postedAt": "2026-10-13T16:15:10.000Z",
       "updatedAt": "2026-10-13T16:15:10.000Z"
-    },
-    {
-      "id": "86723e70-de7f-434b-b0ce-b634e27dbfbd",
-      "company": "Egis Group",
-      "title": "Graduate Engineer (UAE National)- Electrical or Mechanical",
-      "locations": [
-        "Dubai, Dubai, United Arab Emirates"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000155187714-graduate-engineer-uae-national-electrical-or-mechanical",
-      "url": "https://trueinterview.io/jobs/egis-group-graduate-engineer-uae-national-electrical-or-mechanical-86723e70de7f",
-      "postedAt": "2026-10-13T07:57:34.000Z",
-      "updatedAt": "2026-10-13T07:57:34.000Z"
-    },
-    {
-      "id": "e01b006c-20f5-4890-9e0a-745f89c64546",
-      "company": "Jensen Hughes",
-      "title": "Graduate Fire Engineer 2027 Start - Glasgow",
-      "locations": [
-        "Glasgow, Scotland, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/jensenhughes/jobs/5419186008",
-      "url": "https://trueinterview.io/jobs/jensen-hughes-graduate-fire-engineer-2027-start-glasgow-e01b006c20f5",
-      "postedAt": "2026-10-13T07:43:46.000Z",
-      "updatedAt": "2026-10-13T07:43:46.000Z"
     }
   ]
 }
