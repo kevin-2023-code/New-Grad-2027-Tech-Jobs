@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T11:08:47.694Z",
-  "count": 2284,
+  "listingsChangedAt": "2026-12-12T12:12:03.222Z",
+  "count": 2280,
   "listings": [
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
@@ -743,31 +743,6 @@
       "url": "https://trueinterview.io/jobs/east-kentucky-power-cooperative-reliability-and-technical-support-a384f292b94a",
       "postedAt": "2026-12-11T14:55:00.000Z",
       "updatedAt": "2026-12-11T14:55:00.000Z"
-    },
-    {
-      "id": "5486248a-8146-4d58-b9aa-4850aec98cf9",
-      "company": "Langley Federal Credit Union",
-      "title": "Credit Quality Assurance Representative",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/LAN1016LNG/JobBoard/12f70bc9-bbe9-4f42-a296-04a65ee6be60/OpportunityDetail?opportunityId=6f3a62b2-cf65-4ef1-84db-83d572855a2e&postingId=2a60ee18-e712-4591-991c-6eea5e2d4788",
-      "url": "https://trueinterview.io/jobs/langley-federal-credit-union-credit-quality-assurance-5486248a8146",
-      "postedAt": "2026-12-11T14:46:46.000Z",
-      "updatedAt": "2026-12-11T14:46:46.000Z"
     },
     {
       "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
@@ -25265,6 +25240,34 @@
       "updatedAt": "2026-11-25T00:00:00.000Z"
     },
     {
+      "id": "313ad967-4be4-442f-8522-88ded5e0bcbb",
+      "company": "SambaNova Systems",
+      "title": "Field Application Engineer: Model Bring-up and Inference",
+      "locations": [
+        "Austin, TX",
+        "Austin, Texas, United States"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6270341004",
+      "url": "https://trueinterview.io/jobs/sambanova-systems-field-application-engineer-model-bring-up-313ad9674be4",
+      "postedAt": "2026-11-24T06:00:00.000Z",
+      "updatedAt": "2026-11-24T21:31:04.000Z"
+    },
+    {
       "id": "8ee634a7-dbfd-4542-bef3-ef51a4615b93",
       "company": "AECOM",
       "title": "Graduate Environmental Engineer",
@@ -26669,33 +26672,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.saic.com/jobs/18513731-computer-programmer?bid=336&tm_company=2520&tm_event=view&tm_job=2619464",
       "url": "https://trueinterview.io/jobs/saic-computer-programmer-4701f6bdc888",
-      "postedAt": "2026-11-24T06:00:00.000Z",
-      "updatedAt": "2026-11-24T06:00:00.000Z"
-    },
-    {
-      "id": "313ad967-4be4-442f-8522-88ded5e0bcbb",
-      "company": "Sambanova",
-      "title": "Field Application Engineer: Model Bring-up and Inference",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/7yqhg6ot4us",
-      "url": "https://trueinterview.io/jobs/sambanova-field-application-engineer-model-bring-up-and-inference-313ad9674be4",
       "postedAt": "2026-11-24T06:00:00.000Z",
       "updatedAt": "2026-11-24T06:00:00.000Z"
     },
@@ -30550,31 +30526,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4491694346/",
       "url": "https://trueinterview.io/jobs/leidos-junior-test-automation-engineer-03285d056b5b",
-      "postedAt": "2026-11-20T13:21:00.000Z",
-      "updatedAt": "2026-11-20T13:21:00.000Z"
-    },
-    {
-      "id": "875d2eae-42dd-4f0f-8106-78bf97038594",
-      "company": "Northwood",
-      "title": "Software Engineer- Early Career (Platform)",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485218128/",
-      "url": "https://trueinterview.io/jobs/northwood-software-engineer-early-career-platform-875d2eae42dd",
       "postedAt": "2026-11-20T13:21:00.000Z",
       "updatedAt": "2026-11-20T13:21:00.000Z"
     },
@@ -51676,33 +51627,6 @@
       "updatedAt": "2026-11-12T12:06:00.000Z"
     },
     {
-      "id": "5732db8a-8aac-4847-bf72-e86ca20fc53a",
-      "company": "TikTok",
-      "title": "Multimodal Algo Researcher Graduate (AI Innovation Center) - 2026 (PhD)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4286508715/",
-      "url": "https://trueinterview.io/jobs/tiktok-multimodal-algo-researcher-graduate-ai-innovation-center-5732db8a8aac",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
       "id": "788a1cb9-adb0-4325-93ef-4e4b0d1fcfc0",
       "company": "SAP IT Business Systeme",
       "title": "Junior AI Developer - SAP Signavio Process.AI (limited contract)",
@@ -55334,38 +55258,6 @@
       "applyUrl": "https://jobs.lever.co/mendix/f3e656f5-cb47-4c35-9e7a-00bce29c6a2d",
       "url": "https://trueinterview.io/jobs/mendix-junior-front-end-developer-3f84eb1982ed",
       "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
-    },
-    {
-      "id": "dd46858c-6749-440b-9d61-723c5e16c4d3",
-      "company": "SambaNova",
-      "title": "ML Infrastructure Engineer - New Grad",
-      "locations": [
-        "Austin, Texas, United States",
-        "San Jose, California, United States, Austin, TX, San Jose, CA",
-        "San Jose, California, United States",
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004",
-      "url": "https://trueinterview.io/jobs/sambanova-ml-infrastructure-engineer-new-grad-dd46858c6749",
-      "postedAt": "2026-10-28T00:00:00.000Z",
       "updatedAt": "2026-10-29T00:00:00.000Z"
     },
     {
