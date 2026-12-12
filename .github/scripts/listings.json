@@ -6,9 +6,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T13:08:58.318Z",
-  "count": 2275,
+  "listingsChangedAt": "2026-12-12T14:08:57.600Z",
+  "count": 2278,
   "listings": [
+    {
+      "id": "23918d32-79bf-4210-8a29-5e887b9ed75c",
+      "company": "Gong",
+      "title": "Talent Engineer",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4468680042/",
+      "url": "https://trueinterview.io/jobs/gong-talent-engineer-23918d3279bf",
+      "postedAt": "2026-12-12T13:24:00.000Z",
+      "updatedAt": "2026-12-12T13:24:00.000Z"
+    },
+    {
+      "id": "d954b0a9-dee5-40e2-b120-edd84de92e6b",
+      "company": "AgileGrid Solutions",
+      "title": "DevOps Engineer -AWS",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501723104/",
+      "url": "https://trueinterview.io/jobs/agilegrid-solutions-devops-engineer-aws-d954b0a9dee5",
+      "postedAt": "2026-12-12T12:42:00.000Z",
+      "updatedAt": "2026-12-12T12:42:00.000Z"
+    },
+    {
+      "id": "37caeec5-edb2-4619-944c-4758ba8e5e3d",
+      "company": "NovaCruitix",
+      "title": "Cloud Engineer (AWS/Azure)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499562273/",
+      "url": "https://trueinterview.io/jobs/novacruitix-cloud-engineer-aws-azure-37caeec5edb2",
+      "postedAt": "2026-12-12T12:42:00.000Z",
+      "updatedAt": "2026-12-12T12:42:00.000Z"
+    },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
       "company": "HiJob.work",
@@ -39,11 +116,11 @@
       "updatedAt": "2026-12-12T12:03:00.000Z"
     },
     {
-      "id": "534d2e59-3b26-47df-a812-528cb6f28771",
-      "company": "SpaceX",
-      "title": "Materials Engineer, Welding (Starship)",
+      "id": "ebb487b4-3163-4009-b53e-7c73b57e4ccf",
+      "company": "USEReady",
+      "title": "Infrastructure Engineer – Apache Solr & Immuta",
       "locations": [
-        "Hawthorne, CA"
+        "Alpharetta, GA"
       ],
       "cities": [],
       "countries": [
@@ -58,10 +135,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501597909/",
-      "url": "https://trueinterview.io/jobs/spacex-materials-engineer-welding-starship-534d2e593b26",
-      "postedAt": "2026-12-12T10:52:00.000Z",
-      "updatedAt": "2026-12-12T10:52:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499545989/",
+      "url": "https://trueinterview.io/jobs/useready-infrastructure-engineer-apache-solr-and-immuta-ebb487b43163",
+      "postedAt": "2026-12-12T11:42:00.000Z",
+      "updatedAt": "2026-12-12T11:42:00.000Z"
+    },
+    {
+      "id": "f2638d5b-435c-4f58-992c-677f3ecef017",
+      "company": "Mercury",
+      "title": "Civil Engineer",
+      "locations": [
+        "Zaragoza, Aragon, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4449471667/",
+      "url": "https://trueinterview.io/jobs/mercury-civil-engineer-f2638d5b435c",
+      "postedAt": "2026-12-12T10:54:00.000Z",
+      "updatedAt": "2026-12-12T10:54:00.000Z"
     },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
@@ -470,6 +572,33 @@
       "url": "https://trueinterview.io/jobs/yochana-qa-engineer-sdet-b51b26cc60b7",
       "postedAt": "2026-12-11T19:22:00.000Z",
       "updatedAt": "2026-12-11T19:22:00.000Z"
+    },
+    {
+      "id": "9241415d-f14b-469c-ad69-529bf855a708",
+      "company": "Google",
+      "title": "Software Engineer, PhD, Google Compute Engine Node",
+      "locations": [
+        "Hyderabad, Telangana, India"
+      ],
+      "cities": [
+        "Hyderabad"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://www.google.com/about/careers/applications/jobs/results/109223381965906630-software-engineer-phd-google-compute-engine-node",
+      "url": "https://trueinterview.io/jobs/google-software-engineer-phd-google-compute-engine-node-9241415df14b",
+      "postedAt": "2026-12-11T19:09:21.000Z",
+      "updatedAt": "2026-12-11T19:09:21.000Z"
     },
     {
       "id": "5e1f0bd9-fdf4-4dc4-b498-40e99f88af6d",
@@ -1226,6 +1355,56 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948",
       "url": "https://trueinterview.io/jobs/intel-corporation-physical-design-engineer-a9b34f53cd34",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "3ba57b37-1ea6-4e1a-a8a4-0b1cba4b27d0",
+      "company": "L3Harris",
+      "title": "Associate, Mechanical Engineer",
+      "locations": [
+        "Canoga Park, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.harris.com/job/-/-/4832/104453075952",
+      "url": "https://trueinterview.io/jobs/l3harris-associate-mechanical-engineer-3ba57b371ea6",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "2ca61b9d-6dd4-4e40-9178-c577a42116a1",
+      "company": "SLB",
+      "title": "DrillOps Field Deployment Engineer",
+      "locations": [
+        "Midland, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.slb.com/jobdescription.aspx?id=EF23815-en_US%201",
+      "url": "https://trueinterview.io/jobs/slb-drillops-field-deployment-engineer-2ca61b9d6dd4",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -11310,6 +11489,56 @@
       "source": "indeed",
       "applyUrl": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522",
       "url": "https://trueinterview.io/jobs/aerovironment-junior-software-quality-engineer-e468320416ca",
+      "postedAt": "2026-12-03T06:00:00.000Z",
+      "updatedAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "9694d99f-a6a7-4229-a32a-7e56a3f7b905",
+      "company": "Anduril",
+      "title": "2027 Early Career Manufacturing Engineer",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/i20rezsr7us",
+      "url": "https://trueinterview.io/jobs/anduril-2027-early-career-manufacturing-engineer-9694d99fa6a7",
+      "postedAt": "2026-12-03T06:00:00.000Z",
+      "updatedAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "93d1d1d2-93a5-417e-ba32-b01afbabbd78",
+      "company": "Anduril",
+      "title": "2027 Early Career Mechanical Engineer",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/d2tu560r7us",
+      "url": "https://trueinterview.io/jobs/anduril-2027-early-career-mechanical-engineer-93d1d1d293a5",
       "postedAt": "2026-12-03T06:00:00.000Z",
       "updatedAt": "2026-12-03T06:00:00.000Z"
     },
@@ -51344,139 +51573,6 @@
       "updatedAt": "2026-11-12T13:41:18.000Z"
     },
     {
-      "id": "e5489bc3-7862-40ec-ac24-e68fbec61c5d",
-      "company": "ByteDance",
-      "title": "Fullstack Software Engineer Graduate (Global Payment) - 2027 Start - Graduate (Global Payment) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482048339/",
-      "url": "https://trueinterview.io/jobs/bytedance-fullstack-software-engineer-graduate-global-payment-2027-e5489bc37862",
-      "postedAt": "2026-11-12T13:05:00.000Z",
-      "updatedAt": "2026-11-12T13:05:00.000Z"
-    },
-    {
-      "id": "ba90f992-db9f-4980-957b-067538b94aeb",
-      "company": "TikTok",
-      "title": "Business Data Analyst Graduate (Account, Search, And Interaction Safety) - 2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481319293/",
-      "url": "https://trueinterview.io/jobs/tiktok-business-data-analyst-graduate-account-search-ba90f992db9f",
-      "postedAt": "2026-11-12T13:03:00.000Z",
-      "updatedAt": "2026-11-12T13:03:00.000Z"
-    },
-    {
-      "id": "720504f3-d048-4512-b78e-b4fd985cf77c",
-      "company": "Amazon",
-      "title": "Applied Scientist (2026-27 Campus, International Technology Team), Beijing",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455795075/",
-      "url": "https://trueinterview.io/jobs/amazon-applied-scientist-2026-27-campus-international-technology-720504f3d048",
-      "postedAt": "2026-11-12T12:50:00.000Z",
-      "updatedAt": "2026-11-12T12:50:00.000Z"
-    },
-    {
-      "id": "f6a45e59-8d1e-4053-8e90-1a1f4a6bf597",
-      "company": "TikTok",
-      "title": "AI Machine Learning Engineer Graduate (TikTok Search) - 2026 Start (PhD)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4323513879/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-machine-learning-engineer-graduate-tiktok-search-2026-f6a45e598d1e",
-      "postedAt": "2026-11-12T12:49:00.000Z",
-      "updatedAt": "2026-11-12T12:49:00.000Z"
-    },
-    {
-      "id": "68ec1e71-7ee1-4690-8637-2bc63e61e9de",
-      "company": "ByteDance",
-      "title": "Agent System Backend Engineer Graduate (AML Ark) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448877024/",
-      "url": "https://trueinterview.io/jobs/bytedance-agent-system-backend-engineer-graduate-aml-ark-2027-start-68ec1e717ee1",
-      "postedAt": "2026-11-12T12:45:00.000Z",
-      "updatedAt": "2026-11-12T12:45:00.000Z"
-    },
-    {
       "id": "98d3cfcd-dcb8-4a27-b3c2-4aa0ef79ef4e",
       "company": "QAD, Inc.",
       "title": "Apprentice - Engineer",
@@ -56028,33 +56124,6 @@
       "source": "trueinterview",
       "applyUrl": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/CALGARY-Alberta-Canada/Data-Engineer--RBC-Amplify-2027--Calgary_R-0000191201-2",
       "url": "https://trueinterview.io/jobs/rbc-data-engineer-rbc-amplify-2027-calgary-76896a4a0e92",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
-      "id": "c965d105-1119-4e11-9001-964b2217dafe",
-      "company": "RBC",
-      "title": "Developer, RBC Amplify 2027, Toronto",
-      "locations": [
-        "TORONTO, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/TORONTO-Ontario-Canada/Developer--RBC-Amplify-2027--Toronto_R-0000191193",
-      "url": "https://trueinterview.io/jobs/rbc-developer-rbc-amplify-2027-toronto-c965d1051119",
       "postedAt": "2026-10-26T00:00:00.000Z",
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
