@@ -6,17 +6,21 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T12:12:03.222Z",
-  "count": 2280,
+  "listingsChangedAt": "2026-12-12T13:08:58.318Z",
+  "count": 2275,
   "listings": [
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
       "company": "HiJob.work",
       "title": "Backend Developer",
       "locations": [
-        "United States"
+        "United States",
+        "California, United States",
+        "New York, United States"
       ],
-      "cities": [],
+      "cities": [
+        "New York, NY"
+      ],
       "countries": [
         "United States"
       ],
@@ -32,7 +36,32 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4499537953/",
       "url": "https://trueinterview.io/jobs/hijob-work-backend-developer-ea1edb0b7f4e",
       "postedAt": "2026-12-12T08:52:00.000Z",
-      "updatedAt": "2026-12-12T08:52:00.000Z"
+      "updatedAt": "2026-12-12T12:03:00.000Z"
+    },
+    {
+      "id": "534d2e59-3b26-47df-a812-528cb6f28771",
+      "company": "SpaceX",
+      "title": "Materials Engineer, Welding (Starship)",
+      "locations": [
+        "Hawthorne, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501597909/",
+      "url": "https://trueinterview.io/jobs/spacex-materials-engineer-welding-starship-534d2e593b26",
+      "postedAt": "2026-12-12T10:52:00.000Z",
+      "updatedAt": "2026-12-12T10:52:00.000Z"
     },
     {
       "id": "42e07108-077f-473a-87b5-0861df5ec6a8",
@@ -570,7 +599,8 @@
       "company": "Lockheed Martin",
       "title": "Database Engineer Asc - Early Career",
       "locations": [
-        "King, AR"
+        "King, AR",
+        "King of Prussia, PA"
       ],
       "cities": [],
       "countries": [
@@ -585,7 +615,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499168552/",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477157968?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-database-engineer-asc-early-career-1188938e6cbb",
       "postedAt": "2026-12-11T16:11:00.000Z",
       "updatedAt": "2026-12-11T16:11:00.000Z"
@@ -1119,6 +1149,31 @@
       "source": "indeed",
       "applyUrl": "https://careers-gdeb.icims.com/jobs/30951/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/general-dynamics-electric-boat-entry-level-industrial-engineer-21f29c2608ae",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "6bbb93db-ba13-40d1-bdc8-22bdb580ff35",
+      "company": "HBSE",
+      "title": "Analytics Engineer",
+      "locations": [
+        "Camden, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "http://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?bid=1&jid=929244&cid=8097&locvalue=1011",
+      "url": "https://trueinterview.io/jobs/hbse-analytics-engineer-6bbb93dbba13",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -11661,30 +11716,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707112/SCHUNK-Intec-Inc/Application-Engineer-Manufacturing-Automation",
       "url": "https://trueinterview.io/jobs/schunk-application-engineer-manufacturing-and-automation-ff4d8ad7998d",
-      "postedAt": "2026-12-03T06:00:00.000Z",
-      "updatedAt": "2026-12-03T06:00:00.000Z"
-    },
-    {
-      "id": "c10b6fb6-0979-4b4d-b221-ed19bc9113c4",
-      "company": "Spade",
-      "title": "Engineering",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://spade.com/careers/jobs/e8b20c19-e6c5-458f-a6a7-1d40878768cf/",
-      "url": "https://trueinterview.io/jobs/spade-engineering-c10b6fb60979",
       "postedAt": "2026-12-03T06:00:00.000Z",
       "updatedAt": "2026-12-03T06:00:00.000Z"
     },
@@ -24549,31 +24580,6 @@
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
     {
-      "id": "57117c6a-ab2e-4467-bd78-3b32a0d0cd1f",
-      "company": "Nammo",
-      "title": "Facilities Engineer",
-      "locations": [
-        "Perry, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "http://recruit.hirebridge.com/v3/careercenter/v2/details.aspx?jid=738036&cid=8284&locvalue=1016",
-      "url": "https://trueinterview.io/jobs/nammo-facilities-engineer-57117c6aab2e",
-      "postedAt": "2026-11-25T06:00:00.000Z",
-      "updatedAt": "2026-11-25T06:00:00.000Z"
-    },
-    {
       "id": "eb24ad86-0ae2-43f1-9acb-167a02dc76af",
       "company": "NETSEC DESIGN",
       "title": "Ingénieur Durcissement",
@@ -29874,81 +29880,6 @@
       "url": "https://trueinterview.io/jobs/ingles-focus-ym-bolivia-software-tester-qa-analyst-automation-0810f3e2f1b3",
       "postedAt": "2026-11-20T18:56:00.000Z",
       "updatedAt": "2026-11-20T18:56:00.000Z"
-    },
-    {
-      "id": "81f9e528-efb7-477b-b767-36acc7a548aa",
-      "company": "Further",
-      "title": "Graduate Program: Entry-Level AI/Data Engineer",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492990149/",
-      "url": "https://trueinterview.io/jobs/further-graduate-program-entry-level-ai-data-engineer-81f9e528efb7",
-      "postedAt": "2026-11-20T18:47:00.000Z",
-      "updatedAt": "2026-11-20T18:47:00.000Z"
-    },
-    {
-      "id": "5666ae27-2f07-4a3e-af8b-731a7c19b8a5",
-      "company": "Further",
-      "title": "Graduate Program: Entry Level Developer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492980295/",
-      "url": "https://trueinterview.io/jobs/further-graduate-program-entry-level-developer-5666ae272f07",
-      "postedAt": "2026-11-20T18:37:00.000Z",
-      "updatedAt": "2026-11-20T18:37:00.000Z"
-    },
-    {
-      "id": "aa035dea-7c2f-4a33-b275-5a53b00ca0ba",
-      "company": "Further",
-      "title": "Graduate Program: Entry Level Analytics Developer",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492992122/",
-      "url": "https://trueinterview.io/jobs/further-graduate-program-entry-level-analytics-developer-aa035dea7c2f",
-      "postedAt": "2026-11-20T18:34:00.000Z",
-      "updatedAt": "2026-11-20T18:34:00.000Z"
     },
     {
       "id": "6c164663-3604-4798-aaa9-fbf17d9cf6ab",
@@ -51546,33 +51477,6 @@
       "updatedAt": "2026-11-12T12:45:00.000Z"
     },
     {
-      "id": "df437b9c-4495-4e34-b18c-92e575b5dda8",
-      "company": "Fiery",
-      "title": "Software Engineer",
-      "locations": [
-        "Fremont, CA"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481192745/",
-      "url": "https://trueinterview.io/jobs/fiery-software-engineer-df437b9c4495",
-      "postedAt": "2026-11-12T12:15:00.000Z",
-      "updatedAt": "2026-11-12T12:15:00.000Z"
-    },
-    {
       "id": "98d3cfcd-dcb8-4a27-b3c2-4aa0ef79ef4e",
       "company": "QAD, Inc.",
       "title": "Apprentice - Engineer",
@@ -51598,33 +51502,6 @@
       "url": "https://trueinterview.io/jobs/qad-inc-apprentice-engineer-98d3cfcddcb8",
       "postedAt": "2026-11-12T12:08:22.000Z",
       "updatedAt": "2026-11-12T12:08:22.000Z"
-    },
-    {
-      "id": "209893b5-1c81-432f-8755-346cf6b53e4c",
-      "company": "Salesforce",
-      "title": "AI Builder, Emerging Talent - English Speaking Market",
-      "locations": [
-        "Madrid, Community of Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482061639/",
-      "url": "https://trueinterview.io/jobs/salesforce-ai-builder-emerging-talent-english-speaking-market-209893b51c81",
-      "postedAt": "2026-11-12T12:06:00.000Z",
-      "updatedAt": "2026-11-12T12:06:00.000Z"
     },
     {
       "id": "788a1cb9-adb0-4325-93ef-4e4b0d1fcfc0",
