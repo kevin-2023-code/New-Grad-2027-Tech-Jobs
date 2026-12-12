@@ -6,9 +6,62 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T16:09:38.422Z",
-  "count": 2271,
+  "listingsChangedAt": "2026-12-12T17:08:11.200Z",
+  "count": 2268,
   "listings": [
+    {
+      "id": "664d1678-6c02-4e73-8ecc-9d0d6c28c64e",
+      "company": "Lockheed Martin",
+      "title": "Component Engineer - E2",
+      "locations": [
+        "Littleton, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499563590/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-component-engineer-e2-664d16786c02",
+      "postedAt": "2026-12-12T16:06:00.000Z",
+      "updatedAt": "2026-12-12T16:06:00.000Z"
+    },
+    {
+      "id": "176d86d3-2dc1-47b8-8aed-0c009c8b99cd",
+      "company": "Anduril Industries",
+      "title": "Field Test Engineer",
+      "locations": [
+        "Sydney, New South Wales, Australia"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4373548377/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-field-test-engineer-176d86d32dc1",
+      "postedAt": "2026-12-12T13:57:00.000Z",
+      "updatedAt": "2026-12-12T13:57:00.000Z"
+    },
     {
       "id": "ea1edb0b-7f4e-4a11-b0bd-11e1d65b66a9",
       "company": "HiJob.work",
@@ -42508,32 +42561,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "f7f9f05e-34db-4279-9069-f0e3d57f4a1d",
-      "company": "Viasat",
-      "title": "Technical Support Representative",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "http://careers.viasat.com/jobs/8094/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/viasat-technical-support-representative-f7f9f05e34db",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "e52051a9-c248-49c3-be90-bc700ba030de",
       "company": "VIAVI Solutions",
       "title": "Firmware Engineer",
@@ -51216,79 +51243,6 @@
       "updatedAt": "2026-11-12T16:48:00.000Z"
     },
     {
-      "id": "fde4d0dd-1937-451b-b0fa-a61c85d02675",
-      "company": "Wolters Kluwer",
-      "title": "Enterprise Software Engineer",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/USA---Waltham-MA/Enterprise-Software-Engineer_R0061393",
-      "url": "https://trueinterview.io/jobs/wolters-kluwer-enterprise-software-engineer-fde4d0dd1937",
-      "postedAt": "2026-11-12T16:44:00.000Z",
-      "updatedAt": "2026-11-12T16:44:00.000Z"
-    },
-    {
-      "id": "9a36e623-0872-4515-a917-fd4e565b9ed0",
-      "company": "SkillStorm",
-      "title": "Junior Full Stack Engineer",
-      "locations": [
-        "Greater Houston"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490367111/",
-      "url": "https://trueinterview.io/jobs/skillstorm-junior-full-stack-engineer-9a36e6230872",
-      "postedAt": "2026-11-12T16:19:00.000Z",
-      "updatedAt": "2026-11-12T16:19:00.000Z"
-    },
-    {
-      "id": "060bf115-5e48-4e86-aaff-1e453e2abbb6",
-      "company": "SkillStorm",
-      "title": "Developer (Entry Level)",
-      "locations": [
-        "Atlanta Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490347872/",
-      "url": "https://trueinterview.io/jobs/skillstorm-developer-entry-level-060bf1155e48",
-      "postedAt": "2026-11-12T15:57:00.000Z",
-      "updatedAt": "2026-11-12T15:57:00.000Z"
-    },
-    {
       "id": "4662ba01-d55e-422e-8516-96eadac7c271",
       "company": "Wavestone",
       "title": "Consultant·e Data et AI Engineer – Jeune diplômé·e (H/F) - Nantes",
@@ -58291,31 +58245,6 @@
       "url": "https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-packaging-engineer-phd-a85c3c486f57",
       "postedAt": "2026-10-14T00:00:00.000Z",
       "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "708ce395-fb0a-4635-9bae-f1c2333b3d5c",
-      "company": "INFICON",
-      "title": "Production Development Engineer - R&D",
-      "locations": [
-        "Mariehamn, Åland, Finland"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/INFICON2/744000155312789-production-development-engineer-r-d",
-      "url": "https://trueinterview.io/jobs/inficon-production-development-engineer-r-and-d-708ce395fb0a",
-      "postedAt": "2026-10-13T16:15:10.000Z",
-      "updatedAt": "2026-10-13T16:15:10.000Z"
     }
   ]
 }
