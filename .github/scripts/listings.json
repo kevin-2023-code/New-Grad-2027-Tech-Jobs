@@ -6,18 +6,45 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T01:14:08.285Z",
-  "count": 2314,
+  "listingsChangedAt": "2026-12-12T02:12:58.051Z",
+  "count": 2311,
   "listings": [
     {
-      "id": "854b551c-78c3-4745-8904-acac1a3a67da",
-      "company": "OpenAI",
-      "title": "Security Engineer, Host Assurance",
+      "id": "d43dc689-6128-4ec4-b566-430f5e959a30",
+      "company": "Lyft",
+      "title": "Data Scientist, Causal Inference - Offerings",
       "locations": [
-        "San Francisco, CA"
+        "Toronto, Ontario, Canada"
       ],
       "cities": [
-        "San Francisco, CA"
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501566230/",
+      "url": "https://trueinterview.io/jobs/lyft-data-scientist-causal-inference-offerings-d43dc6896128",
+      "postedAt": "2026-12-12T00:51:00.000Z",
+      "updatedAt": "2026-12-12T00:51:00.000Z"
+    },
+    {
+      "id": "790ec2a4-7048-46fa-88b7-ac1e7305ece3",
+      "company": "Trinzic",
+      "title": "Entry Level Software Engineer - Flight Software and Computer Vision",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "cities": [
+        "Fremont, CA"
       ],
       "countries": [
         "United States"
@@ -25,16 +52,16 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Security Engineer",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500523557/",
-      "url": "https://trueinterview.io/jobs/openai-security-engineer-host-assurance-854b551c78c3",
-      "postedAt": "2026-12-12T00:17:00.000Z",
-      "updatedAt": "2026-12-12T00:17:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501563362/",
+      "url": "https://trueinterview.io/jobs/trinzic-entry-level-software-engineer-flight-software-and-computer-790ec2a47048",
+      "postedAt": "2026-12-12T00:35:00.000Z",
+      "updatedAt": "2026-12-12T00:35:00.000Z"
     },
     {
       "id": "ce3b5070-cca3-482b-8507-41e44aab6e4a",
@@ -212,31 +239,6 @@
       "url": "https://trueinterview.io/jobs/qualis1-inc-azure-developer-5a7356bf2954",
       "postedAt": "2026-12-11T20:55:00.000Z",
       "updatedAt": "2026-12-11T20:55:00.000Z"
-    },
-    {
-      "id": "08dfefdc-893c-435c-8b3e-0bf4503c6552",
-      "company": "NSD International",
-      "title": "Application Developer at Major Japanese Bank 1637",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=e7ad82dd97409a60",
-      "url": "https://trueinterview.io/jobs/nsd-international-application-developer-at-major-japanese-bank-1637-08dfefdc893c",
-      "postedAt": "2026-12-11T20:19:19.000Z",
-      "updatedAt": "2026-12-11T20:19:19.000Z"
     },
     {
       "id": "b51b26cc-60b7-45e4-9995-5f9665719219",
@@ -740,32 +742,6 @@
       "updatedAt": "2026-12-11T06:20:00.000Z"
     },
     {
-      "id": "20a14129-2745-4559-8aa1-efdb74721e77",
-      "company": "Auto-Owners Insurance",
-      "title": "IT Document Automation Developer",
-      "locations": [
-        "Lansing, MI",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer_R_13785",
-      "url": "https://trueinterview.io/jobs/auto-owners-insurance-it-document-automation-developer-20a141292745",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "e118905a-7a06-4b92-b96c-c9bce4deedee",
       "company": "Buffalo Public Schools",
       "title": "Help Desk Support Specialist - IT Department - Provisional RB# 26-015a",
@@ -816,31 +792,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "3a28f5ff-fb24-43a4-80ae-26127a2f08ce",
-      "company": "Soren",
-      "title": "Full Stack Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://soren-template.webflow.io/career/full-stack-developer",
-      "url": "https://trueinterview.io/jobs/soren-full-stack-developer-3a28f5fffb24",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "940252fd-81fd-41f9-b875-136b3b301635",
       "company": "Southwest Research Institute",
       "title": "ENGINEER - RESEARCH ENGINEER - RF Antenna Design",
@@ -887,31 +838,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8",
       "url": "https://trueinterview.io/jobs/world-view-software-engineer-i-entry-level-d7b53cc341d8",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "92602819-e303-49c0-8bd0-854edcac6948",
-      "company": "Zotec Partners",
-      "title": "Software Engineer I",
-      "locations": [
-        "Carmel, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://zotecpartners.applytojob.com/apply/Yj3d5IlEsm/Software-Engineer-I?%7E=",
-      "url": "https://trueinterview.io/jobs/zotec-partners-software-engineer-i-92602819e303",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -1233,6 +1159,31 @@
       "url": "https://trueinterview.io/jobs/strategio-junior-data-engineer-9e964c9c7c25",
       "postedAt": "2026-12-10T22:49:00.000Z",
       "updatedAt": "2026-12-10T22:49:00.000Z"
+    },
+    {
+      "id": "73c94f62-4e66-448a-8a21-28296d336b0a",
+      "company": "Finitetek",
+      "title": "Electrical Engineer – MEP",
+      "locations": [
+        "Melville, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=8f1a8e3c094871b8",
+      "url": "https://trueinterview.io/jobs/finitetek-electrical-engineer-mep-73c94f624e66",
+      "postedAt": "2026-12-10T22:32:56.000Z",
+      "updatedAt": "2026-12-10T22:32:56.000Z"
     },
     {
       "id": "bd49ca36-f794-49ed-a8e9-1b43df4a6d46",
@@ -52396,31 +52347,6 @@
       "url": "https://trueinterview.io/jobs/bask-health-frontend-engineer-new-grad-188b420833c6",
       "postedAt": "2026-11-12T00:00:00.000Z",
       "updatedAt": "2026-11-12T03:08:07.000Z"
-    },
-    {
-      "id": "69999267-c732-4b82-9db5-9add8c9710c2",
-      "company": "New Vision Co-op",
-      "title": "Information Technology Support Technician",
-      "locations": [
-        "38438 210th Street, Brewster, MN, 56119, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4659236?listingId=8105d05f-7a2c-42c1-8490-f60a7c37db80",
-      "url": "https://trueinterview.io/jobs/new-vision-co-op-information-technology-support-technician-69999267c732",
-      "postedAt": "2026-11-12T01:27:27.000Z",
-      "updatedAt": "2026-11-12T01:27:27.000Z"
     },
     {
       "id": "116f677e-0f76-4283-acd3-3380b0324c57",
