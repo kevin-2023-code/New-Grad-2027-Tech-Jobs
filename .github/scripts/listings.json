@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T22:09:19.844Z",
-  "count": 2256,
+  "listingsChangedAt": "2026-12-12T23:08:14.574Z",
+  "count": 2248,
   "listings": [
     {
-      "id": "ac8b8456-838f-4fab-99a8-e59c7236dafb",
-      "company": "tour",
-      "title": "Forward Deployed Engineer",
+      "id": "420f615a-0021-4147-9ab1-79922fbcb9d9",
+      "company": "Mercury Systems",
+      "title": "RF Engineer, Rotational Engineering Program",
       "locations": [
-        "Atlanta Metropolitan Area"
+        "Oxnard, CA"
       ],
       "cities": [],
       "countries": [
@@ -22,17 +22,17 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500591390/",
-      "url": "https://trueinterview.io/jobs/tour-forward-deployed-engineer-ac8b8456838f",
-      "postedAt": "2026-12-12T21:37:00.000Z",
-      "updatedAt": "2026-12-12T21:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467806675/",
+      "url": "https://trueinterview.io/jobs/mercury-systems-rf-engineer-rotational-engineering-program-420f615a0021",
+      "postedAt": "2026-12-12T20:52:00.000Z",
+      "updatedAt": "2026-12-12T20:52:00.000Z"
     },
     {
       "id": "1bcc0a44-00ea-4344-9f3e-6ccfce7c3bf5",
@@ -50697,211 +50697,6 @@
       "url": "https://trueinterview.io/jobs/chubb-associate-presentation-designer-client-services-a55c4dbc1fcd",
       "postedAt": "2026-11-13T00:00:00.000Z",
       "updatedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "c0f21e33-5496-4bc7-8a30-20330fe64f10",
-      "company": "Playbook Sports",
-      "title": "Product Manager, Founder In Training Program",
-      "locations": [
-        "Hoboken, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490515631/",
-      "url": "https://trueinterview.io/jobs/playbook-sports-product-manager-founder-in-training-program-c0f21e335496",
-      "postedAt": "2026-11-12T22:52:00.000Z",
-      "updatedAt": "2026-11-12T22:52:00.000Z"
-    },
-    {
-      "id": "2d603366-1ee9-433e-867f-2c6b22441188",
-      "company": "Auburn University",
-      "title": "Student Machine Learning Engineer",
-      "locations": [
-        "Auburn, AL",
-        "Auburn University, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.auburn.edu/jobs/11612/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/auburn-university-student-machine-learning-engineer-2d6033661ee9",
-      "postedAt": "2026-11-12T22:51:00.000Z",
-      "updatedAt": "2026-11-12T22:51:00.000Z"
-    },
-    {
-      "id": "f4568326-0f66-4068-afd6-edafcafb1e08",
-      "company": "Alpaca Research",
-      "title": "Field Software Engineer",
-      "locations": [
-        "Boise, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490502990/",
-      "url": "https://trueinterview.io/jobs/alpaca-research-field-software-engineer-f45683260f66",
-      "postedAt": "2026-11-12T22:40:00.000Z",
-      "updatedAt": "2026-11-12T22:40:00.000Z"
-    },
-    {
-      "id": "a75542c5-2113-43b2-80b3-8045a4af215b",
-      "company": "Rokt",
-      "title": "Junior Infrastructure Software Engineer - Rokt Residency",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489291558/",
-      "url": "https://trueinterview.io/jobs/rokt-junior-infrastructure-software-engineer-rokt-residency-a75542c52113",
-      "postedAt": "2026-11-12T22:37:00.000Z",
-      "updatedAt": "2026-11-12T22:37:00.000Z"
-    },
-    {
-      "id": "7fb8729c-3576-4b92-b91f-0c873b62d271",
-      "company": "Cisco",
-      "title": "Software Engineer - Early in Career",
-      "locations": [
-        "Oeiras, Lisbon, Portugal"
-      ],
-      "cities": [],
-      "countries": [
-        "Portugal"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482722186/",
-      "url": "https://trueinterview.io/jobs/cisco-software-engineer-early-in-career-7fb8729c3576",
-      "postedAt": "2026-11-12T22:21:00.000Z",
-      "updatedAt": "2026-11-12T22:21:00.000Z"
-    },
-    {
-      "id": "00162309-31b0-40bd-b4a6-c4571438426f",
-      "company": "GovCIO",
-      "title": "Jr. Cybersecurity Associate",
-      "locations": [
-        "San Antonio, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490515608/",
-      "url": "https://trueinterview.io/jobs/govcio-jr-cybersecurity-associate-0016230931b0",
-      "postedAt": "2026-11-12T22:14:00.000Z",
-      "updatedAt": "2026-11-12T22:14:00.000Z"
-    },
-    {
-      "id": "b3edaf39-df3c-4a21-9336-6f939d8a4972",
-      "company": "ReferU.AI",
-      "title": "AI / ML Engineer (Unpaid for OPT Credit)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489284590/",
-      "url": "https://trueinterview.io/jobs/referu-ai-ai-ml-engineer-unpaid-for-opt-credit-b3edaf39df3c",
-      "postedAt": "2026-11-12T22:10:00.000Z",
-      "updatedAt": "2026-11-12T22:10:00.000Z"
-    },
-    {
-      "id": "ed61ff4a-c171-40d5-986f-af4b728c100c",
-      "company": "Rokt",
-      "title": "Junior Machine Learning Engineer - Rokt Residency",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489281769/",
-      "url": "https://trueinterview.io/jobs/rokt-junior-machine-learning-engineer-rokt-residency-ed61ff4ac171",
-      "postedAt": "2026-11-12T22:10:00.000Z",
-      "updatedAt": "2026-11-12T22:10:00.000Z"
     },
     {
       "id": "443528de-063a-4aed-9bb3-0aa4c28f33fe",
