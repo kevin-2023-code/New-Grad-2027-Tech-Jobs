@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T06:14:31.917Z",
-  "count": 2237,
+  "listingsChangedAt": "2026-12-13T07:09:24.204Z",
+  "count": 2228,
   "listings": [
+    {
+      "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
+      "company": "Torentify",
+      "title": "E‑Commerce UI/UX Designer for AI Training",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501769107/",
+      "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
+      "postedAt": "2026-12-13T06:34:00.000Z",
+      "updatedAt": "2026-12-13T06:34:00.000Z"
+    },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
       "company": "Alpimmo Immobilier SA",
@@ -1638,6 +1663,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "0cee52c2-9e2c-4803-b306-ea49521dc88f",
+      "company": "Owensboro Health",
+      "title": "Trauma Data Analyst",
+      "locations": [
+        "Owensboro, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://owensborohealth.wd1.myworkdayjobs.com/en-US/owensborohealth/job/Owensboro-Health-Regional-Hospital---Owensboro-KY/Trauma-Data-Analyst_JR102984",
+      "url": "https://trueinterview.io/jobs/owensboro-health-trauma-data-analyst-0cee52c29e2c",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "2ca61b9d-6dd4-4e40-9178-c577a42116a1",
       "company": "SLB",
       "title": "DrillOps Field Deployment Engineer",
@@ -2849,16 +2899,15 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
-      "id": "5a0d90b2-1956-437d-b6c9-0f530a558f7d",
-      "company": "Maury Microwave Corporation",
-      "title": "Microwave Test Engineer",
+      "id": "b0dec199-90f6-4711-800c-1f0072416e06",
+      "company": "IMEG",
+      "title": "Electrical Engineering New Grad | Cleveland, OH",
       "locations": [
-        "Ontario, CA"
+        "Cleveland, OH"
       ],
       "cities": [],
       "countries": [
-        "United States",
-        "Canada"
+        "United States"
       ],
       "remote": "onsite",
       "category": "Other",
@@ -2869,8 +2918,8 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=aacd6c8d-a8f0-480e-8711-7188572a3b67&ccId=19000101_000001&jobId=601271&lang=en_US",
-      "url": "https://trueinterview.io/jobs/maury-microwave-corporation-microwave-test-engineer-5a0d90b21956",
+      "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Cleveland-OH/Electrical-Engineering-New-Grad---Cleveland--OH_R-16350-1",
+      "url": "https://trueinterview.io/jobs/imeg-electrical-engineering-new-grad-cleveland-oh-b0dec19990f6",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -2896,6 +2945,56 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/46000853",
       "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-night-shift-process-engineer-1d1926b69eec",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "a6fd0b2c-678b-4622-84d5-61f1f8bb0fa9",
+      "company": "Northrop Grumman",
+      "title": "Electromechanical Engineer- San Diego Event",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075845872?code=JB-17946&domain=ngc.com",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-electromechanical-engineer-san-diego-event-a6fd0b2c678b",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "33afe9df-541e-439c-80e4-c6454ba919a9",
+      "company": "PS&S",
+      "title": "Electrical Designer",
+      "locations": [
+        "Warren, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45a2eaf9-05fc-4f70-bcc3-7f5e159ba74b&ccId=19000101_000001&jobId=586627&lang=en_US",
+      "url": "https://trueinterview.io/jobs/ps-and-s-electrical-designer-33afe9df541e",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -50033,58 +50132,6 @@
       "updatedAt": "2026-11-13T07:28:37.000Z"
     },
     {
-      "id": "84694adc-2e99-46d0-9968-c91c9527dd9d",
-      "company": "Natsoft",
-      "title": "Java Backend & FSD Developer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490508322/",
-      "url": "https://trueinterview.io/jobs/natsoft-java-backend-and-fsd-developer-84694adc2e99",
-      "postedAt": "2026-11-13T06:37:00.000Z",
-      "updatedAt": "2026-11-13T06:37:00.000Z"
-    },
-    {
-      "id": "caddc94a-a1e9-488a-bb05-bd5bfc2105b8",
-      "company": "Collins Aerospace",
-      "title": "Software Engineer I - Air Traffic Solutions (Onsite)",
-      "locations": [
-        "Marlborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01864077",
-      "url": "https://trueinterview.io/jobs/collins-aerospace-software-engineer-i-air-traffic-solutions-onsite-caddc94aa1e9",
-      "postedAt": "2026-11-13T06:15:00.000Z",
-      "updatedAt": "2026-11-13T06:15:00.000Z"
-    },
-    {
       "id": "92a89c87-5dda-4e2e-aa18-3c109fa11a56",
       "company": "AGS",
       "title": "Mechanical Engineer I",
@@ -50106,31 +50153,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4665904/AGS/Mechanical-Engineer-I",
       "url": "https://trueinterview.io/jobs/ags-mechanical-engineer-i-92a89c875dda",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "a1442392-a866-4e05-8dd3-218e429d25c0",
-      "company": "Ameren",
-      "title": "Electrical Engineer-Metering & Energy Systems",
-      "locations": [
-        "Decatur, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ameren.wd1.myworkdayjobs.com/en-US/External/job/Decatur-IL/Electrical-Engineer-Metering---Energy-Systems_034458",
-      "url": "https://trueinterview.io/jobs/ameren-electrical-engineer-metering-and-energy-systems-a1442392a866",
       "postedAt": "2026-11-13T06:00:00.000Z",
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
@@ -50162,31 +50184,6 @@
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
     {
-      "id": "ee3d29ae-baad-41a7-a3db-95e4c208d053",
-      "company": "Arup",
-      "title": "Graduate High Voltage Electrical Engineer (Available 2027)",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.arup.com/jobs/graduate-high-voltage-electrical-engineer-available-2027-36204",
-      "url": "https://trueinterview.io/jobs/arup-graduate-high-voltage-electrical-engineer-available-2027-ee3d29aebaad",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
       "id": "ebfcbd49-4656-4087-902c-5f954854bd3e",
       "company": "Bridgefront Capital LLC",
       "title": "Software Engineer - Trading Systems - University Graduate",
@@ -50214,110 +50211,6 @@
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
     {
-      "id": "18167a8f-1696-407b-bff0-c888de92bf74",
-      "company": "Clark County School District",
-      "title": "Computer Technician I - Lamping ES ( Paired with Lummis ES)",
-      "locations": [
-        "Henderson, NV"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ccsd.taleo.net/careersection/3/jobdetail.ftl?job=2600053L&tz=GMT-06%3A00&tzname=America%2FChicago",
-      "url": "https://trueinterview.io/jobs/clark-county-school-district-computer-technician-i-lamping-es-18167a8f1696",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "941c4a1e-de12-4843-8588-f2cb0a3af547",
-      "company": "Cummins",
-      "title": "Systems Engineer",
-      "locations": [
-        "Seymour, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cummins.jobs/F35FC65431D34FF2A2BAF195659069BE/job/",
-      "url": "https://trueinterview.io/jobs/cummins-systems-engineer-941c4a1ede12",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "f31b6724-6be3-47b1-978c-4c8ad24f61c6",
-      "company": "EEA Consulting Engineers",
-      "title": "Graduate Electrical Engineer",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/E3F6A2FBF344289A2F23430AA3500EDD/jobs/381799",
-      "url": "https://trueinterview.io/jobs/eea-consulting-engineers-graduate-electrical-engineer-f31b67246be3",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "92b2fbac-676e-4043-a2d2-403a41deabb2",
-      "company": "ERCOT/Electric Reliability Council of Texas",
-      "title": "Entry Level Power System Engineer",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Entry-Level-Power-System-Engineer_R2574-1",
-      "url": "https://trueinterview.io/jobs/ercot-electric-reliability-council-of-texas-entry-level-power-92b2fbac676e",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
       "id": "3db4962f-61ab-4dec-a4fa-26aa606cbfcf",
       "company": "ERCOT/Electric Reliability Council of Texas",
       "title": "Power System Engineer 1",
@@ -50341,30 +50234,6 @@
       "source": "indeed",
       "applyUrl": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Power-System-Engineer-1_R2573-1",
       "url": "https://trueinterview.io/jobs/ercot-electric-reliability-council-of-texas-power-system-engineer-1-3db4962f61ab",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "1eb3e2b9-ca86-47f1-b3e9-bb9d7c550449",
-      "company": "Foundever",
-      "title": "Work at Home - Seasonal Customer Service/Technical Support 1",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.foundever.com/job/Remote-Work-at-Home-Seasonal-Customer-ServiceTechnical-Support-1-Any/1450549400/",
-      "url": "https://trueinterview.io/jobs/foundever-work-at-home-seasonal-customer-service-technical-support-1eb3e2b9ca86",
       "postedAt": "2026-11-13T06:00:00.000Z",
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
@@ -50413,56 +50282,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.gevernova.com/graduate-field-service-engineer-electrical-2/job/R5057205",
       "url": "https://trueinterview.io/jobs/ge-vernova-graduate-field-service-engineer-electrical-2-e9335be33045",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "a474c673-2e2d-49e1-b8f8-f552fad5dbce",
-      "company": "Honeywell Aerospace",
-      "title": "Electronic Design Engineer I",
-      "locations": [
-        "Colorado Springs, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/128472",
-      "url": "https://trueinterview.io/jobs/honeywell-aerospace-electronic-design-engineer-i-a474c6732e2d",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "5c93a87b-b65f-41de-b0d1-519cc6f0621b",
-      "company": "HORIZON FOREST PRODUCTS",
-      "title": "IT Administrator Support",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/baillielumberco/Horizon/jobs/2859",
-      "url": "https://trueinterview.io/jobs/horizon-forest-products-it-administrator-support-5c93a87bb65f",
       "postedAt": "2026-11-13T06:00:00.000Z",
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
@@ -50542,33 +50361,6 @@
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
     {
-      "id": "af4e7ce5-885f-4e0c-9a95-29049ad8dd07",
-      "company": "Rambus",
-      "title": "MTS Signal Integrity",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-rambus.icims.com/jobs/23136/mts-signal-integrity/job?in_iframe=1",
-      "url": "https://trueinterview.io/jobs/rambus-mts-signal-integrity-af4e7ce5885f",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
       "id": "69ebd733-971a-4606-a31f-1c5abf74078c",
       "company": "Strategic Sanitation Services",
       "title": "Systems Associate",
@@ -50590,31 +50382,6 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/6355BA9773E1E60338824FBE4C3125D2/jobs/549652",
       "url": "https://trueinterview.io/jobs/strategic-sanitation-services-systems-associate-69ebd733971a",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "de6b71ab-f6d2-4d91-9ab8-141c48ddb805",
-      "company": "Tyson Foods Incorporated",
-      "title": "Assoc Automation Robotics Engineer (Onsite)",
-      "locations": [
-        "Springdale, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Corporate-Meadow---Springdale-Arkansas/Assoc-Automation-Robotics-Engineer--Onsite-_R0495375-2",
-      "url": "https://trueinterview.io/jobs/tyson-foods-incorporated-assoc-automation-robotics-engineer-onsite-de6b71abf6d2",
       "postedAt": "2026-11-13T06:00:00.000Z",
       "updatedAt": "2026-11-13T06:00:00.000Z"
     },
