@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T01:15:10.735Z",
-  "count": 2247,
+  "listingsChangedAt": "2026-12-13T02:13:59.474Z",
+  "count": 2240,
   "listings": [
     {
       "id": "947da797-7d23-4a4c-8aff-7fbdf2c67f17",
@@ -35,33 +35,6 @@
       "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-amazon-amazon-947da7977d23",
       "postedAt": "2026-12-12T23:06:00.000Z",
       "updatedAt": "2026-12-12T23:06:00.000Z"
-    },
-    {
-      "id": "10e7110f-5353-4603-a2b7-f4b3fd50ab61",
-      "company": "Amazon Science",
-      "title": "Applied Scientist- Simulation, Fauna",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499565916/",
-      "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-simulation-fauna-10e7110f5353",
-      "postedAt": "2026-12-12T22:55:00.000Z",
-      "updatedAt": "2026-12-12T22:55:00.000Z"
     },
     {
       "id": "420f615a-0021-4147-9ab1-79922fbcb9d9",
@@ -1562,31 +1535,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "1afe6a15-a169-4889-bcb1-931a1c770484",
-      "company": "KAUTAQ Construction Services",
-      "title": "Web Developer",
-      "locations": [
-        "Springfield, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://talentconnect.uicalaska.com/jobs/26986/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/kautaq-construction-services-web-developer-1afe6a15a169",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "3ba57b37-1ea6-4e1a-a8a4-0b1cba4b27d0",
       "company": "L3Harris",
       "title": "Associate, Mechanical Engineer",
@@ -1608,31 +1556,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/104453075952",
       "url": "https://trueinterview.io/jobs/l3harris-associate-mechanical-engineer-3ba57b371ea6",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "e71a9011-891a-4684-ab14-5335aa0e179b",
-      "company": "Regions Financial",
-      "title": "Software Engineer - Full Stack, C#, React",
-      "locations": [
-        "Hoover, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.regions.com/us/en/job/RFCOUSR108147ENUSEXTERNAL/Software-Engineer-Full-Stack-C-React",
-      "url": "https://trueinterview.io/jobs/regions-financial-software-engineer-full-stack-csharp-react-e71a9011891a",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3916,33 +3839,6 @@
       "source": "indeed",
       "applyUrl": "https://www.adnet-sys.com/careers/?gnk=job&gni=8a78839fa2397dff01a25203f6845ef2&gns=Indeed+Free",
       "url": "https://trueinterview.io/jobs/adnet-systems-inc-ap114-entry-level-mechanical-engineer-b0f846bf353c",
-      "postedAt": "2026-12-09T06:00:00.000Z",
-      "updatedAt": "2026-12-09T06:00:00.000Z"
-    },
-    {
-      "id": "9450f4ef-bf7b-4bca-838c-9ee1ba089e84",
-      "company": "Amazon Web Services",
-      "title": "Software Development Engineer, AWS Simple Storage Service, S3",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10626449/software-development-engineer-aws-simple-storage-service-s-?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-software-development-engineer-aws-simple-9450f4efbf7b",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -50774,85 +50670,6 @@
       "url": "https://trueinterview.io/jobs/tikva-partners-entry-level-software-develope-ff85cf61fa5a",
       "postedAt": "2026-11-13T02:09:00.000Z",
       "updatedAt": "2026-11-13T02:09:00.000Z"
-    },
-    {
-      "id": "9da8ec46-638e-42ea-8e76-a9ae239eb905",
-      "company": "Switchboard",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490559526/",
-      "url": "https://trueinterview.io/jobs/switchboard-junior-software-engineer-9da8ec46638e",
-      "postedAt": "2026-11-13T01:41:00.000Z",
-      "updatedAt": "2026-11-13T01:41:00.000Z"
-    },
-    {
-      "id": "4757059f-fcd7-45c1-9d2f-ef6145056b73",
-      "company": "Naked Zebra",
-      "title": "AI Operations Associate",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489294282/",
-      "url": "https://trueinterview.io/jobs/naked-zebra-ai-operations-associate-4757059ffcd7",
-      "postedAt": "2026-11-13T01:16:13.000Z",
-      "updatedAt": "2026-11-13T01:16:13.000Z"
-    },
-    {
-      "id": "2eef0ad4-1dcd-46c8-9a41-a8b3ec29a97f",
-      "company": "ASML",
-      "title": "Optical Fabrication Technician Front End Nights, 6:00 PM – 6:00 AM (Sunday, Monday, Tuesday, and every other Saturday)",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490509339/",
-      "url": "https://trueinterview.io/jobs/asml-optical-fabrication-technician-front-end-nights-6-00-pm-6-00-2eef0ad41dcd",
-      "postedAt": "2026-11-13T00:57:00.000Z",
-      "updatedAt": "2026-11-13T00:57:00.000Z"
     },
     {
       "id": "a55c4dbc-1fcd-4291-8fc6-829db741fd9c",
