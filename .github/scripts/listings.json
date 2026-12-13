@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T18:10:59.719Z",
-  "count": 2175,
+  "listingsChangedAt": "2026-12-13T19:07:55.426Z",
+  "count": 2173,
   "listings": [
     {
       "id": "857966d6-8c05-4bbe-894a-ce187666abcb",
@@ -48999,60 +48999,6 @@
       "url": "https://trueinterview.io/jobs/american-express-campus-graduate-masters-full-time-senior-associate-422a372d78f9",
       "postedAt": "2026-11-13T18:47:00.000Z",
       "updatedAt": "2026-11-13T18:47:00.000Z"
-    },
-    {
-      "id": "5a91996e-9471-463d-87e2-8180f32cf636",
-      "company": "Conduct",
-      "title": "Platform Engineer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490759885/",
-      "url": "https://trueinterview.io/jobs/conduct-platform-engineer-5a91996e9471",
-      "postedAt": "2026-11-13T18:23:00.000Z",
-      "updatedAt": "2026-11-13T18:23:00.000Z"
-    },
-    {
-      "id": "104c3cce-8a5c-443c-8c7c-fc3dcfc86d36",
-      "company": "Grant Thornton (US)",
-      "title": "Cybersecurity and Privacy Associate - Summer 2027",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459553814/",
-      "url": "https://trueinterview.io/jobs/grant-thornton-us-cybersecurity-and-privacy-associate-summer-2027-104c3cce8a5c",
-      "postedAt": "2026-11-13T18:16:00.000Z",
-      "updatedAt": "2026-11-13T18:16:00.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
