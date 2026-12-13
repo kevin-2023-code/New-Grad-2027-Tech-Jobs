@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T02:13:59.474Z",
-  "count": 2240,
+  "listingsChangedAt": "2026-12-13T03:11:45.343Z",
+  "count": 2236,
   "listings": [
     {
       "id": "947da797-7d23-4a4c-8aff-7fbdf2c67f17",
@@ -50621,57 +50621,6 @@
       "updatedAt": "2026-11-13T04:32:27.000Z"
     },
     {
-      "id": "a3416566-c509-45d6-a4f0-7b5d402e346c",
-      "company": "CCR Technologies",
-      "title": "Associate Software Developer",
-      "locations": [
-        "Cedar Rapids, IA",
-        "845 Capital Drive Southwest, Cedar Rapids, IA, 52404, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4662681?listingId=4ca1c096-deae-44dd-a03d-483c60e1d0b5",
-      "url": "https://trueinterview.io/jobs/ccr-technologies-associate-software-developer-a3416566c509",
-      "postedAt": "2026-11-12T22:20:00.000Z",
-      "updatedAt": "2026-11-13T02:49:02.000Z"
-    },
-    {
-      "id": "ff85cf61-fa5a-4cad-82a8-8636c78749f7",
-      "company": "Tikva Partners",
-      "title": "ENTRY LEVEL SOFTWARE DEVELOPE",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488587536/",
-      "url": "https://trueinterview.io/jobs/tikva-partners-entry-level-software-develope-ff85cf61fa5a",
-      "postedAt": "2026-11-13T02:09:00.000Z",
-      "updatedAt": "2026-11-13T02:09:00.000Z"
-    },
-    {
       "id": "a55c4dbc-1fcd-4291-8fc6-829db741fd9c",
       "company": "Chubb",
       "title": "Chubb Associate, Presentation Designer Client Services",
@@ -57305,33 +57254,6 @@
       "updatedAt": "2026-10-15T00:12:40.000Z"
     },
     {
-      "id": "db2a9fd4-aa49-4c95-af1d-cfabbab9ca1e",
-      "company": "Applied Materials",
-      "title": "Product Management II New College Grad- Master's (Santa Clara, CA)",
-      "locations": [
-        "Santa Clara, CA, US"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790318838118",
-      "url": "https://trueinterview.io/jobs/applied-materials-product-management-ii-new-college-grad-master-s-db2a9fd4aa49",
-      "postedAt": "2026-10-15T00:00:00.000Z",
-      "updatedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
       "id": "261c322b-9fa2-493e-8546-4139b0d778cf",
       "company": "egis-group",
       "title": "Entry Structural Engineer",
@@ -57487,33 +57409,6 @@
       "url": "https://trueinterview.io/jobs/e-tech-group-engineer-i-7ea31a34f39d",
       "postedAt": "2026-10-14T14:31:07.000Z",
       "updatedAt": "2026-10-14T14:31:07.000Z"
-    },
-    {
-      "id": "71fe171c-fb20-42a7-83f1-1d2235b47f9c",
-      "company": "Rocket Lab Corporation",
-      "title": "Junior Manufacturing Engineer",
-      "locations": [
-        "Auckland, NZ"
-      ],
-      "cities": [
-        "Auckland"
-      ],
-      "countries": [
-        "New Zealand"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8032172003",
-      "url": "https://trueinterview.io/jobs/rocket-lab-corporation-junior-manufacturing-engineer-71fe171cfb20",
-      "postedAt": "2026-10-14T02:36:12.000Z",
-      "updatedAt": "2026-10-14T02:36:12.000Z"
     }
   ]
 }
