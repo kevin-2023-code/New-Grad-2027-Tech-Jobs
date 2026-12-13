@@ -6,63 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T05:09:29.116Z",
-  "count": 2241,
+  "listingsChangedAt": "2026-12-13T06:14:31.917Z",
+  "count": 2237,
   "listings": [
-    {
-      "id": "2be30a29-8f69-42ee-9d13-1221782b198d",
-      "company": "EngRadar",
-      "title": "Appian Software Developer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501764045/",
-      "url": "https://trueinterview.io/jobs/engradar-appian-software-developer-2be30a298f69",
-      "postedAt": "2026-12-13T04:48:00.000Z",
-      "updatedAt": "2026-12-13T04:48:00.000Z"
-    },
-    {
-      "id": "85e35abe-2799-482d-8c11-8c4cccb26945",
-      "company": "Mem0",
-      "title": "Product Designer",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501742958/",
-      "url": "https://trueinterview.io/jobs/mem0-product-designer-85e35abe2799",
-      "postedAt": "2026-12-13T04:43:00.000Z",
-      "updatedAt": "2026-12-13T04:43:00.000Z"
-    },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
       "company": "Alpimmo Immobilier SA",
@@ -733,10 +679,13 @@
       "title": "Site Reliability Operations Analyst, Ass",
       "locations": [
         "Fairfield Computer Site",
-        "Fairfield"
+        "Fairfield",
+        "Pleasanton, CA"
       ],
       "cities": [],
-      "countries": [],
+      "countries": [
+        "United States"
+      ],
       "remote": "onsite",
       "category": "Software",
       "family": "IT & Support",
@@ -3354,7 +3303,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500494093/",
+      "applyUrl": "https://careers.rtx.com/global/en/job/01892556",
       "url": "https://trueinterview.io/jobs/collins-aerospace-systems-security-engineer-onsite-ebd36152c61a",
       "postedAt": "2026-12-09T23:20:49.000Z",
       "updatedAt": "2026-12-09T23:20:49.000Z"
@@ -50697,34 +50646,6 @@
       "updatedAt": "2026-11-13T05:54:59.000Z"
     },
     {
-      "id": "2b12816f-d6cb-40be-9c38-129e5709cf19",
-      "company": "CJE SeniorLife",
-      "title": "Data Engineer",
-      "locations": [
-        "Chicago, IL",
-        "Chicago, IL, 60645"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting2.ultipro.com/JEW1002/JobBoard/611d04e0-91b1-4be9-ac0d-1fa471bfccc7/OpportunityDetail?opportunityId=eaa00032-848b-4c9e-a8ab-71b0a86ad673&postingId=44b3bd23-31f4-40e3-92ff-e31b02afaa98",
-      "url": "https://trueinterview.io/jobs/cje-seniorlife-data-engineer-2b12816fd6cb",
-      "postedAt": "2026-11-13T02:52:49.000Z",
-      "updatedAt": "2026-11-13T05:50:00.000Z"
-    },
-    {
       "id": "60800492-9f0c-4106-96d7-170656a88c90",
       "company": "Bosch",
       "title": "IT Service Desk Associate (Level 1) - Urgent Hiring!",
@@ -56148,31 +56069,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://careers.amd.com/careers-home/jobs/94235?lang=en-us",
       "url": "https://trueinterview.io/jobs/amd-system-design-engineer-5fdca038b4eb",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "df4a9b36-5919-4c70-a76c-00f0dee2504b",
-      "company": "Applied Materials",
-      "title": "2027 Process Engineer III New College Grad - Doctorate (Gloucester, MA)",
-      "locations": [
-        "Gloucester, MA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319077042",
-      "url": "https://trueinterview.io/jobs/applied-materials-2027-process-engineer-iii-new-college-grad-df4a9b365919",
       "postedAt": "2026-10-22T00:00:00.000Z",
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
