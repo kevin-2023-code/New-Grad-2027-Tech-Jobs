@@ -6,9 +6,109 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T12:12:30.765Z",
-  "count": 2203,
+  "listingsChangedAt": "2026-12-13T13:08:50.778Z",
+  "count": 2202,
   "listings": [
+    {
+      "id": "c50adae5-7047-446a-acda-53956b13685a",
+      "company": "Precision Castparts",
+      "title": "AI Solutions Engineer, Manufacturing",
+      "locations": [
+        "Santa Ana, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4459632328/",
+      "url": "https://trueinterview.io/jobs/precision-castparts-ai-solutions-engineer-manufacturing-c50adae57047",
+      "postedAt": "2026-12-13T12:52:00.000Z",
+      "updatedAt": "2026-12-13T12:52:00.000Z"
+    },
+    {
+      "id": "94841e6b-cc8f-400d-ad75-3d92125a4d81",
+      "company": "Torentify",
+      "title": "DevOps Engineer AI",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501766793/",
+      "url": "https://trueinterview.io/jobs/torentify-devops-engineer-ai-94841e6bcc8f",
+      "postedAt": "2026-12-13T12:47:00.000Z",
+      "updatedAt": "2026-12-13T12:47:00.000Z"
+    },
+    {
+      "id": "64447241-a818-4012-aa16-b5be9e40babb",
+      "company": "Anduril Industries",
+      "title": "2027 Early Career Quality Engineer",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477880276/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-quality-engineer-64447241a818",
+      "postedAt": "2026-12-13T12:27:00.000Z",
+      "updatedAt": "2026-12-13T12:27:00.000Z"
+    },
+    {
+      "id": "c38af3f1-3375-4d53-aa70-4955ddaa9fc9",
+      "company": "Deloitte",
+      "title": "Palantir Forward Deployed Engineer - GPS",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4450675516/",
+      "url": "https://trueinterview.io/jobs/deloitte-palantir-forward-deployed-engineer-gps-c38af3f13375",
+      "postedAt": "2026-12-13T12:14:00.000Z",
+      "updatedAt": "2026-12-13T12:14:00.000Z"
+    },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
       "company": "Torentify",
@@ -1690,6 +1790,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "99eb93d6-c13a-4484-b195-bdda1f1d3b0b",
+      "company": "Jacobs",
+      "title": "Entry Level Civil Engineer (Water/Wastewater)",
+      "locations": [
+        "Birmingham, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Civil-Engineer-Water-Wastewater/49677",
+      "url": "https://trueinterview.io/jobs/jacobs-entry-level-civil-engineer-water-wastewater-99eb93d6c13a",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "979548f3-4659-4bb8-961b-2fd3b0fba484",
       "company": "JENSEN HUGHES",
       "title": "Graduate - Fire Safety Engineer",
@@ -1711,6 +1836,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/2r8f7lnf8us",
       "url": "https://trueinterview.io/jobs/jensen-hughes-graduate-fire-safety-engineer-979548f34659",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "188ab326-a411-4a9f-9606-d2f2c3ff6c8c",
+      "company": "Kimley-Horn",
+      "title": "Entry Level Mechanical Engineering Analyst",
+      "locations": [
+        "Richardson, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.kimley-horn.com/jobs/32658/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/kimley-horn-entry-level-mechanical-engineering-analyst-188ab326a411",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3025,6 +3175,31 @@
       "source": "indeed",
       "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Cleveland-OH/Electrical-Engineering-New-Grad---Cleveland--OH_R-16350-1",
       "url": "https://trueinterview.io/jobs/imeg-electrical-engineering-new-grad-cleveland-oh-b0dec19990f6",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "eba523ee-8f6f-420e-8f68-b996e317dc38",
+      "company": "Jacobs",
+      "title": "Entry Level Water Engineering Graduate",
+      "locations": [
+        "Silver Spring, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Water-Engineering-Graduate/49641",
+      "url": "https://trueinterview.io/jobs/jacobs-entry-level-water-engineering-graduate-eba523ee8f6f",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -49442,86 +49617,6 @@
       "updatedAt": "2026-11-13T12:44:00.000Z"
     },
     {
-      "id": "4e020bef-9b4f-4feb-83ab-95215de9088f",
-      "company": "Flexjet",
-      "title": "Machine Learning Engineer",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456326391/",
-      "url": "https://trueinterview.io/jobs/flexjet-machine-learning-engineer-4e020bef9b4f",
-      "postedAt": "2026-11-13T12:39:44.000Z",
-      "updatedAt": "2026-11-13T12:39:44.000Z"
-    },
-    {
-      "id": "c9fa7933-9a5c-41e5-9f40-aa564020a109",
-      "company": "Acuity",
-      "title": "Specialist Firmware Engineering BUILD Program (July)",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464876101/",
-      "url": "https://trueinterview.io/jobs/acuity-specialist-firmware-engineering-build-program-july-c9fa79339a5c",
-      "postedAt": "2026-11-13T12:39:00.000Z",
-      "updatedAt": "2026-11-13T12:39:00.000Z"
-    },
-    {
-      "id": "04b307df-ec23-413b-a062-9ed6aa16b211",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Solutions Architect, APJ Early Career Talent",
-      "locations": [
-        "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455906650/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-solutions-architect-apj-early-career-talent-04b307dfec23",
-      "postedAt": "2026-11-12T14:03:00.000Z",
-      "updatedAt": "2026-11-13T12:38:00.000Z"
-    },
-    {
       "id": "e4e32048-fc00-4111-858a-6c3ccdd10239",
       "company": "AECOM",
       "title": "Graduate Lighting Designer – Exterior Lighting & Electrical (Leeds/Chesterfield)",
@@ -49547,145 +49642,6 @@
       "url": "https://trueinterview.io/jobs/aecom-graduate-lighting-designer-exterior-lighting-and-electrical-e4e32048fc00",
       "postedAt": "2026-11-13T12:31:53.000Z",
       "updatedAt": "2026-11-13T12:31:53.000Z"
-    },
-    {
-      "id": "65423dfb-1343-4737-8475-5e9f104c45b7",
-      "company": "Nominal",
-      "title": "Software Engineer - New Grad (Summer 2027)",
-      "locations": [
-        "New York, NY",
-        "Austin, TX",
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "New York, NY",
-        "Austin, TX",
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463943949/",
-      "url": "https://trueinterview.io/jobs/nominal-software-engineer-new-grad-summer-2027-65423dfb1343",
-      "postedAt": "2026-11-13T10:25:00.000Z",
-      "updatedAt": "2026-11-13T12:26:00.000Z"
-    },
-    {
-      "id": "5effc62e-5137-4985-a6ea-2bb71fea8785",
-      "company": "Nominal",
-      "title": "Product Designer - New Grad (Summer 2027)",
-      "locations": [
-        "New York, NY",
-        "Los Angeles, CA",
-        "Austin, TX"
-      ],
-      "cities": [
-        "New York, NY",
-        "Los Angeles, CA",
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477032233/",
-      "url": "https://trueinterview.io/jobs/nominal-product-designer-new-grad-summer-2027-5effc62e5137",
-      "postedAt": "2026-11-13T10:33:00.000Z",
-      "updatedAt": "2026-11-13T12:16:00.000Z"
-    },
-    {
-      "id": "5d3e1602-fe9f-4c05-a865-ea80ba503573",
-      "company": "Amazon",
-      "title": "Software Development Graduate, 2027 Melbourne",
-      "locations": [
-        "Melbourne, Victoria, Australia"
-      ],
-      "cities": [
-        "Melbourne"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455795460/",
-      "url": "https://trueinterview.io/jobs/amazon-software-development-graduate-2027-melbourne-5d3e1602fe9f",
-      "postedAt": "2026-11-13T12:15:00.000Z",
-      "updatedAt": "2026-11-13T12:15:00.000Z"
-    },
-    {
-      "id": "ce789b37-8dee-4505-b3e2-96b24d21bf8d",
-      "company": "Georgia Tech Research Institute",
-      "title": "AI/ML Engineer - Smyrna, GA - ATAS - Open Rank",
-      "locations": [
-        "Smyrna, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473793364/",
-      "url": "https://trueinterview.io/jobs/georgia-tech-research-institute-ai-ml-engineer-smyrna-ga-atas-open-ce789b378dee",
-      "postedAt": "2026-11-13T12:08:00.000Z",
-      "updatedAt": "2026-11-13T12:08:00.000Z"
-    },
-    {
-      "id": "6a8c69fe-0181-4630-98ca-eff39e91230a",
-      "company": "Precision Castparts",
-      "title": "NC Programmer",
-      "locations": [
-        "Mason, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473971978/",
-      "url": "https://trueinterview.io/jobs/precision-castparts-nc-programmer-6a8c69fe0181",
-      "postedAt": "2026-11-13T12:02:00.000Z",
-      "updatedAt": "2026-11-13T12:02:00.000Z"
     },
     {
       "id": "6c938159-beeb-4ae4-9033-e17b54636973",
