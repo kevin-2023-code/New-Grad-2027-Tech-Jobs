@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T13:08:50.778Z",
-  "count": 2202,
+  "listingsChangedAt": "2026-12-13T14:09:06.491Z",
+  "count": 2203,
   "listings": [
-    {
-      "id": "c50adae5-7047-446a-acda-53956b13685a",
-      "company": "Precision Castparts",
-      "title": "AI Solutions Engineer, Manufacturing",
-      "locations": [
-        "Santa Ana, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459632328/",
-      "url": "https://trueinterview.io/jobs/precision-castparts-ai-solutions-engineer-manufacturing-c50adae57047",
-      "postedAt": "2026-12-13T12:52:00.000Z",
-      "updatedAt": "2026-12-13T12:52:00.000Z"
-    },
     {
       "id": "94841e6b-cc8f-400d-ad75-3d92125a4d81",
       "company": "Torentify",
@@ -45,7 +20,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Software",
       "family": "Software",
       "role": "DevOps Engineer",
@@ -60,36 +35,11 @@
       "updatedAt": "2026-12-13T12:47:00.000Z"
     },
     {
-      "id": "64447241-a818-4012-aa16-b5be9e40babb",
-      "company": "Anduril Industries",
-      "title": "2027 Early Career Quality Engineer",
+      "id": "97fd229a-d7bf-4fe8-a089-b1fddc17debe",
+      "company": "AgileGrid Solutions",
+      "title": "Cloud Engineer- aws",
       "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
         "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477880276/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-quality-engineer-64447241a818",
-      "postedAt": "2026-12-13T12:27:00.000Z",
-      "updatedAt": "2026-12-13T12:27:00.000Z"
-    },
-    {
-      "id": "c38af3f1-3375-4d53-aa70-4955ddaa9fc9",
-      "company": "Deloitte",
-      "title": "Palantir Forward Deployed Engineer - GPS",
-      "locations": [
-        "Arlington, VA"
       ],
       "cities": [],
       "countries": [
@@ -104,10 +54,62 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4450675516/",
-      "url": "https://trueinterview.io/jobs/deloitte-palantir-forward-deployed-engineer-gps-c38af3f13375",
-      "postedAt": "2026-12-13T12:14:00.000Z",
-      "updatedAt": "2026-12-13T12:14:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501782013/",
+      "url": "https://trueinterview.io/jobs/agilegrid-solutions-cloud-engineer-aws-97fd229ad7bf",
+      "postedAt": "2026-12-13T12:43:00.000Z",
+      "updatedAt": "2026-12-13T12:43:00.000Z"
+    },
+    {
+      "id": "80e3b96c-2170-4360-9e48-bb67036deaf3",
+      "company": "Softthink Solutions",
+      "title": "Forensic Triage or Cybersecurity Analyst",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499598712/",
+      "url": "https://trueinterview.io/jobs/softthink-solutions-forensic-triage-or-cybersecurity-analyst-80e3b96c2170",
+      "postedAt": "2026-12-13T12:43:00.000Z",
+      "updatedAt": "2026-12-13T12:43:00.000Z"
+    },
+    {
+      "id": "b719183e-1968-43d4-a527-ce6ebf23715b",
+      "company": "Air Force Civilian Service",
+      "title": "Nuclear Command, Control, and Communications (NC3) Cybersecurity Specialist",
+      "locations": [
+        "Bellevue, NE"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492877779/",
+      "url": "https://trueinterview.io/jobs/air-force-civilian-service-nuclear-command-control-b719183e1968",
+      "postedAt": "2026-12-13T10:43:00.000Z",
+      "updatedAt": "2026-12-13T10:43:00.000Z"
     },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
@@ -1890,6 +1892,56 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "d03a1c06-ef3c-497f-be8e-515c7e21b7f5",
+      "company": "PostFinance AG",
+      "title": "Performance Test Engineer",
+      "locations": [
+        "Bern, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.postfinance.ch/job/Performance-Test-Engineer/75158-de_DE",
+      "url": "https://trueinterview.io/jobs/postfinance-ag-performance-test-engineer-d03a1c06ef3c",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "9718c08e-70cc-4591-b565-f3c1849413e2",
+      "company": "PostFinance AG",
+      "title": "Security Engineer",
+      "locations": [
+        "Bern, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.postfinance.ch/job/Security-Engineer/75479-de_DE",
+      "url": "https://trueinterview.io/jobs/postfinance-ag-security-engineer-9718c08e70cc",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "2ca61b9d-6dd4-4e40-9178-c577a42116a1",
       "company": "SLB",
       "title": "DrillOps Field Deployment Engineer",
@@ -1936,6 +1988,31 @@
       "source": "indeed",
       "applyUrl": "https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01582&JOB_TITLE=ENGINEER%20-%20RESEARCH%20ENGINEER%20-%20RF%20Antenna%20Design",
       "url": "https://trueinterview.io/jobs/southwest-research-institute-engineer-research-engineer-rf-antenna-940252fd81fd",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "473b41c1-81a9-4fa7-b7c8-89b9570a567e",
+      "company": "Sulzer",
+      "title": "Development Engineer Mechanical Integrity – Structural Simulation",
+      "locations": [
+        "Winterthur, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://sulzer.wd502.myworkdayjobs.com/en-US/SulzerJobs/job/Winterthur/Development-Engineer-Mechanical-Integrity---Structural-Simulation_JR105988",
+      "url": "https://trueinterview.io/jobs/sulzer-development-engineer-mechanical-integrity-structural-473b41c181a9",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2494,6 +2571,31 @@
       "updatedAt": "2026-12-10T18:33:00.000Z"
     },
     {
+      "id": "c44612d6-1b05-484d-aa80-2de7800452e3",
+      "company": "Syntiant Corp",
+      "title": "Analog Mixed-Signal Design Engineer",
+      "locations": [
+        "Rapperswil-Jona, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.workable.com/j/29849EAE62",
+      "url": "https://trueinterview.io/jobs/syntiant-corp-analog-mixed-signal-design-engineer-c44612d61b05",
+      "postedAt": "2026-12-10T18:32:49.000Z",
+      "updatedAt": "2026-12-10T18:32:49.000Z"
+    },
+    {
       "id": "e39c6ece-d25b-4642-b945-8272af3497e3",
       "company": "Acuity",
       "title": "Cloud Infrastructure Engineer (Video Platform)",
@@ -2773,6 +2875,31 @@
       "url": "https://trueinterview.io/jobs/matricstek-inc-entry-level-data-engineer-4f9f1edb56d5",
       "postedAt": "2026-12-10T15:45:00.000Z",
       "updatedAt": "2026-12-10T15:45:00.000Z"
+    },
+    {
+      "id": "2cfe523a-592f-4c66-9555-d12a022652a9",
+      "company": "Ventoo AG",
+      "title": "Cloud Systems Engineer (f/m/d)",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://join.com/companies/ventoo/17030231-cloud-systems-engineer-f-m-d?pid=a13795120131dbe48464",
+      "url": "https://trueinterview.io/jobs/ventoo-ag-cloud-systems-engineer-f-m-d-2cfe523a592f",
+      "postedAt": "2026-12-10T15:25:33.000Z",
+      "updatedAt": "2026-12-10T15:25:33.000Z"
     },
     {
       "id": "b50dcf4f-83c1-4ca2-a90d-0993001ed861",
@@ -49540,83 +49667,6 @@
       "updatedAt": "2026-11-13T13:56:46.000Z"
     },
     {
-      "id": "059e8380-a0ff-47d5-9991-c1b656e31f77",
-      "company": "Shopee",
-      "title": "Regional Supply Chain Product Manager, Regional Logistics (2027 Graduate)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489569770/",
-      "url": "https://trueinterview.io/jobs/shopee-regional-supply-chain-product-manager-regional-logistics-059e8380a0ff",
-      "postedAt": "2026-11-13T13:43:00.000Z",
-      "updatedAt": "2026-11-13T13:43:00.000Z"
-    },
-    {
-      "id": "189b35d3-415e-4f1a-bfb2-99e2551a14f6",
-      "company": "Northrop Grumman",
-      "title": "2027 Associate Software Engineer - Pathways - Colorado Springs",
-      "locations": [
-        "Colorado Springs, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075272955?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-software-engineer-pathways-colorado-189b35d3415e",
-      "postedAt": "2026-11-13T13:03:00.000Z",
-      "updatedAt": "2026-11-13T13:03:00.000Z"
-    },
-    {
-      "id": "9cbaea1b-421b-4dc1-9e9f-ea0cbb1d0970",
-      "company": "Northrop Grumman",
-      "title": "2027 Associate Software Engineer - Pathways - Boulder CO",
-      "locations": [
-        "Boulder, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075272916?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-software-engineer-pathways-boulder-9cbaea1b421b",
-      "postedAt": "2026-11-13T12:44:00.000Z",
-      "updatedAt": "2026-11-13T12:44:00.000Z"
-    },
-    {
       "id": "e4e32048-fc00-4111-858a-6c3ccdd10239",
       "company": "AECOM",
       "title": "Graduate Lighting Designer – Exterior Lighting & Electrical (Leeds/Chesterfield)",
@@ -54197,31 +54247,6 @@
       "source": "1point3acres",
       "applyUrl": "https://job-boards.greenhouse.io/harbingermotors/jobs/5275723007",
       "url": "https://trueinterview.io/jobs/harbinger-motors-inc-associate-design-engineer-lv-devices-675102434913",
-      "postedAt": "2026-10-27T00:00:00.000Z",
-      "updatedAt": "2026-10-27T00:00:00.000Z"
-    },
-    {
-      "id": "e8b72dc7-3906-4e85-a8a0-4a3d05698eba",
-      "company": "Micron Technology",
-      "title": "Industrial Engineer",
-      "locations": [
-        "GJ,IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.micron.com/careers/job/45145664",
-      "url": "https://trueinterview.io/jobs/micron-technology-industrial-engineer-e8b72dc73906",
       "postedAt": "2026-10-27T00:00:00.000Z",
       "updatedAt": "2026-10-27T00:00:00.000Z"
     },
