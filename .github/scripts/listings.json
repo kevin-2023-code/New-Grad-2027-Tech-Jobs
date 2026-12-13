@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T10:09:08.803Z",
-  "count": 2208,
+  "listingsChangedAt": "2026-12-13T11:08:33.653Z",
+  "count": 2219,
   "listings": [
-    {
-      "id": "ee683b24-cbea-47b8-9255-49f932aaa3e1",
-      "company": "Sub-Zero Group, Inc.",
-      "title": "Design Engineer I – New Product Development Sub-Zero Refrigeration Systems",
-      "locations": [
-        "Madison, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458679959/",
-      "url": "https://trueinterview.io/jobs/sub-zero-group-inc-design-engineer-i-new-product-development-sub-ee683b24cbea",
-      "postedAt": "2026-12-13T09:41:00.000Z",
-      "updatedAt": "2026-12-13T09:41:00.000Z"
-    },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
       "company": "Torentify",
@@ -1231,6 +1206,33 @@
       "updatedAt": "2026-12-11T10:28:00.000Z"
     },
     {
+      "id": "1d090bb6-7b8e-45a8-9789-3145c2dbed2d",
+      "company": "TLS IT Solutionts",
+      "title": "Technical Support Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ae.indeed.com/viewjob?jk=bdcefda86e7cfd0f",
+      "url": "https://trueinterview.io/jobs/tls-it-solutionts-technical-support-engineer-1d090bb67b8e",
+      "postedAt": "2026-12-11T07:35:30.000Z",
+      "updatedAt": "2026-12-11T07:35:30.000Z"
+    },
+    {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
       "company": "Accenture",
       "title": "Application Developer Springboot Java 6616263",
@@ -1536,6 +1538,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "e1e4d8b1-71a6-4530-927c-b9f6326515e0",
+      "company": "George Washington University",
+      "title": "Security Engineer",
+      "locations": [
+        "Foggy Bottom, DC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.gwu.jobs/postings/130559",
+      "url": "https://trueinterview.io/jobs/george-washington-university-security-engineer-e1e4d8b171a6",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "6bbb93db-ba13-40d1-bdc8-22bdb580ff35",
       "company": "HBSE",
       "title": "Analytics Engineer",
@@ -1659,6 +1686,31 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/Physical-Design-Engineer_JR0289948",
       "url": "https://trueinterview.io/jobs/intel-corporation-physical-design-engineer-a9b34f53cd34",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "979548f3-4659-4bb8-961b-2fd3b0fba484",
+      "company": "JENSEN HUGHES",
+      "title": "Graduate - Fire Safety Engineer",
+      "locations": [
+        "Perth, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/2r8f7lnf8us",
+      "url": "https://trueinterview.io/jobs/jensen-hughes-graduate-fire-safety-engineer-979548f34659",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2824,6 +2876,33 @@
       "updatedAt": "2026-12-10T07:07:00.000Z"
     },
     {
+      "id": "795d6638-a7a2-47ff-a6f2-3c24309f6441",
+      "company": "Al-Futtaim",
+      "title": "Electrical Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.afuturewithus.com/job/Dubai-Electrical-Engineer-Real-Estate-Engineering-&-Technologies/1464931833/",
+      "url": "https://trueinterview.io/jobs/al-futtaim-electrical-engineer-795d6638a7a2",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "82708b31-bd2d-4be4-8c2e-461d8d9b07fb",
       "company": "Brillient Corporation",
       "title": "Entry-Level Software Engineer/AI Developer",
@@ -2845,6 +2924,162 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/80EF43593980FECEDCEB9296E2C34AF5/jobs/396088",
       "url": "https://trueinterview.io/jobs/brillient-corporation-entry-level-software-engineer-ai-developer-82708b31bd2d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "de949c69-8388-4375-92e5-07b6d32baf42",
+      "company": "ByteDance",
+      "title": "AI Full-Stack Engineer - Corporate Information System - CIS",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://joinbytedance.com/search/7717266495273863429",
+      "url": "https://trueinterview.io/jobs/bytedance-ai-full-stack-engineer-corporate-information-system-cis-de949c698388",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "5289dfd7-bd82-4f1f-84ce-1bead774a214",
+      "company": "CareSuper",
+      "title": "Digital Front End Developer",
+      "locations": [
+        "Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.caresuper.com.au/members/careers?ja-job=935322",
+      "url": "https://trueinterview.io/jobs/caresuper-digital-front-end-developer-5289dfd7bd82",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "dc1031f7-b3ed-41af-8eae-5f259612e30c",
+      "company": "Convergint",
+      "title": "Project Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://convergint.wd501.myworkdayjobs.com/Gbl/job/AE-DU-Dubai/Project-Engineer_R-1349",
+      "url": "https://trueinterview.io/jobs/convergint-project-engineer-dc1031f7b3ed",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "15cebdf1-e1ef-48b3-87c9-880c3a33b4bd",
+      "company": "Dematic",
+      "title": "Graduate AGV Software Engineer",
+      "locations": [
+        "Belrose, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://kiongroup.wd3.myworkdayjobs.com/de-DE/KIONGroup/job/Belrose-NSW-Australia/Graduate-AGV-Software-Engineer_JR-0099412-1",
+      "url": "https://trueinterview.io/jobs/dematic-graduate-agv-software-engineer-15cebdf1e1ef",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "1aa4a2e3-0f10-4c37-8cc6-928c5e1dac92",
+      "company": "DICETEK LLC",
+      "title": "Information Security Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://dicetek.talentrecruit.com/career-page/apply/U2FsdGVkX1%252F%252F%252FmvGlg0u2rfHlAGUhDIPn3e%252B0GWgAbw%253D?viewJD=true",
+      "url": "https://trueinterview.io/jobs/dicetek-llc-information-security-engineer-1aa4a2e30f10",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "a094324d-42c8-42e5-9e22-8305dcde127f",
+      "company": "Fortescue",
+      "title": "Platform Engineer - AI & Cloud Infrastructure",
+      "locations": [
+        "Perth, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-apply.fortescue.com/job/Perth-Platform-Engineer-AI-&-Cloud-Infrastructure-WA/1371531766/",
+      "url": "https://trueinterview.io/jobs/fortescue-platform-engineer-ai-and-cloud-infrastructure-a094324d42c8",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -2924,6 +3159,61 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "7d831f66-0b12-4b1b-a3fb-422797761e60",
+      "company": "Infosys",
+      "title": "Data Acquisition Engineer",
+      "locations": [
+        "Melbourne, Australia"
+      ],
+      "cities": [
+        "Melbourne"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156915BR",
+      "url": "https://trueinterview.io/jobs/infosys-data-acquisition-engineer-7d831f660b12",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "6f9b1a15-83f9-40d0-a724-525ea9151179",
+      "company": "Macquarie Group",
+      "title": "DevSecOps Engineer",
+      "locations": [
+        "Sydney, Australia",
+        "Remote"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruitment.macquarie.com/en_US/careers/JobDetail?jobId=25530",
+      "url": "https://trueinterview.io/jobs/macquarie-group-devsecops-engineer-6f9b1a1583f9",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "1d1926b6-9eec-489d-81d2-427b24d8f216",
       "company": "Micron Technology",
       "title": "New College Grad - Night Shift Process Engineer - Thin Films",
@@ -2945,6 +3235,86 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/46000853",
       "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-night-shift-process-engineer-1d1926b69eec",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "94ac2f20-d193-483d-bb97-b39660f8e77d",
+      "company": "Morse Micro",
+      "title": "Verification Test Engineer",
+      "locations": [
+        "Sydney, Australia",
+        "Remote"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/morse-micro/5608cf11-c757-4ae6-8d96-1466dfde6883",
+      "url": "https://trueinterview.io/jobs/morse-micro-verification-test-engineer-94ac2f20d193",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "b2ee2895-7981-4843-b3d3-d60617e81972",
+      "company": "News Corp",
+      "title": "Graduate Data Engineer",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.newscorp.com/sydney-aus/graduate-data-engineer/6F04FB08641146F8B3C0FDAC0D478ACB/job/",
+      "url": "https://trueinterview.io/jobs/news-corp-graduate-data-engineer-b2ee28957981",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "56307413-69cf-4843-90e5-804b17c6bb50",
+      "company": "News Corp Australia",
+      "title": "Graduate Data Engineer",
+      "locations": [
+        "Hills District, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946",
+      "url": "https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -3024,6 +3394,56 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "4cf13ff4-5405-4ef5-886b-caf038631ca6",
+      "company": "Regions Financial",
+      "title": "Cyber Security Engineer - Incident Response",
+      "locations": [
+        "Hoover, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.regions.com/us/en/job/RFCOUSR108190ENUSEXTERNAL/Cyber-Security-Engineer-Incident-Response",
+      "url": "https://trueinterview.io/jobs/regions-financial-cyber-security-engineer-incident-response-4cf13ff45405",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "4e431c19-3123-4eee-8d48-bd1f8de0f720",
+      "company": "Shred-X Pty",
+      "title": "BI Developer - Data Engineering / Microsoft Fabric (6-Month Contract)",
+      "locations": [
+        "Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career10.successfactors.com/career?career%5fns=job%5flisting&company=imsgroupau&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fGB&career_job_req_id=17479&selected_lang=en_GB&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=nfwNMXbK%2b9FfVhOEnMAP8VRHqqGgDCx8qTmDh80a3NU%3d",
+      "url": "https://trueinterview.io/jobs/shred-x-pty-bi-developer-data-engineering-microsoft-fabric-6-month-4e431c193123",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "ff003f62-2b83-4197-9ac8-56828fc0a035",
       "company": "SRC, Inc.",
       "title": "Machine Intelligence and Autonomy Engineer (Entry Level)",
@@ -3049,6 +3469,58 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "07cd0904-bb6e-491c-b42a-93ca4e060551",
+      "company": "Super Retail Group",
+      "title": ".NET Software Developer - Windows and POS",
+      "locations": [
+        "Strathpine, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.livehire.com/job/superretailgroup/6AQB6",
+      "url": "https://trueinterview.io/jobs/super-retail-group-net-software-developer-windows-and-pos-07cd0904bb6e",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "541d5135-8919-49fd-9789-c3ece82c8d1f",
+      "company": "Tata Consultancy Services (TCS)",
+      "title": "Penetration Tester",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ibegin.tcsapps.com/candidate/next/en-AU/jobs/441740J",
+      "url": "https://trueinterview.io/jobs/tata-consultancy-services-tcs-penetration-tester-541d51358919",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "182ff6f5-e73d-42a0-ae9a-df80b11a3e96",
       "company": "The Church of Jesus Christ of Latter-day Saints",
       "title": "MTC IT Service Desk Support Specialist I (Part-time)",
@@ -3070,6 +3542,33 @@
       "source": "indeed",
       "applyUrl": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/379607",
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-mtc-it-service-desk-182ff6f5e73d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "8ed676f8-b350-4610-9309-9d97cc6c9692",
+      "company": "Westinghouse Electric Company, LLC",
+      "title": "I&C Engineer (UAE National)",
+      "locations": [
+        "Abu Dhabi, UAE"
+      ],
+      "cities": [
+        "Abu Dhabi"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.westinghousenuclear.com/job/Abu-Dhabi-I&C-Engineer-%28UAE-National%29/1457543100/",
+      "url": "https://trueinterview.io/jobs/westinghouse-electric-company-llc-i-and-c-engineer-uae-national-8ed676f8b350",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -5903,6 +6402,33 @@
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
     {
+      "id": "d7370e10-ba02-474e-8cba-e7d1a4a594e9",
+      "company": "Microsoft",
+      "title": "Digital AI Business Process Solution Engineer",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557131057?domain=microsoft.com",
+      "url": "https://trueinterview.io/jobs/microsoft-digital-ai-business-process-solution-engineer-d7370e10ba02",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
       "id": "d13da850-6724-4ce6-abc3-6cbf75fd62bc",
       "company": "Motion",
       "title": "Systems Engineer II",
@@ -7090,33 +7616,6 @@
       "url": "https://trueinterview.io/jobs/hunter-bond-entry-level-research-scientist-5c8065d28460",
       "postedAt": "2026-12-07T10:08:00.000Z",
       "updatedAt": "2026-12-07T10:08:00.000Z"
-    },
-    {
-      "id": "e502fd89-37b6-4e4f-80ba-8d37b5124b5a",
-      "company": "EcoSmart Energy System LLC",
-      "title": "Automation Engineer",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ae.indeed.com/viewjob?jk=64f961027b28f0f8",
-      "url": "https://trueinterview.io/jobs/ecosmart-energy-system-llc-automation-engineer-e502fd8937b6",
-      "postedAt": "2026-12-07T09:58:57.000Z",
-      "updatedAt": "2026-12-07T09:58:57.000Z"
     },
     {
       "id": "8b3a8b6a-4d74-4e74-86ab-7d99ab1d7171",
@@ -49660,218 +50159,6 @@
       "url": "https://trueinterview.io/jobs/aecom-graduate-structural-engineer-manchester-2027-start-ad3b33d5fad9",
       "postedAt": "2026-11-13T10:35:53.000Z",
       "updatedAt": "2026-11-13T10:35:53.000Z"
-    },
-    {
-      "id": "0e384151-d5bb-440c-b070-eb3ca8eccdfc",
-      "company": "ByteDance",
-      "title": "Large Language Model Training System Engineer Graduate (Applied Machine Learning) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474544856/",
-      "url": "https://trueinterview.io/jobs/bytedance-large-language-model-training-system-engineer-graduate-0e384151d5bb",
-      "postedAt": "2026-11-13T10:20:00.000Z",
-      "updatedAt": "2026-11-13T10:20:00.000Z"
-    },
-    {
-      "id": "88fdb001-11f5-41e4-bbd1-60086037fe53",
-      "company": "TikTok",
-      "title": "AI Model Reinforcement Mandarin Speaking",
-      "locations": [
-        "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472518981/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-model-reinforcement-mandarin-speaking-88fdb00111f5",
-      "postedAt": "2026-11-13T10:20:00.000Z",
-      "updatedAt": "2026-11-13T10:20:00.000Z"
-    },
-    {
-      "id": "86c14731-13f5-4f80-9f5a-3fa22d59a3d6",
-      "company": "Milwaukee Tool",
-      "title": "Platform Engineer - Digital Measurement",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482823742/",
-      "url": "https://trueinterview.io/jobs/milwaukee-tool-platform-engineer-digital-measurement-86c1473113f5",
-      "postedAt": "2026-11-13T10:16:00.000Z",
-      "updatedAt": "2026-11-13T10:16:00.000Z"
-    },
-    {
-      "id": "99bac45d-0b5d-4a8a-b94c-7d27ea1106cc",
-      "company": "ByteDance",
-      "title": "Site Reliability Engineer System Graduate (System Service Global (Infrastructure Engineering)) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474563019/",
-      "url": "https://trueinterview.io/jobs/bytedance-site-reliability-engineer-system-graduate-system-service-99bac45d0b5d",
-      "postedAt": "2026-11-13T10:14:00.000Z",
-      "updatedAt": "2026-11-13T10:14:00.000Z"
-    },
-    {
-      "id": "57e578e6-e9b7-49ac-8baf-96c17080a3ff",
-      "company": "ByteDance",
-      "title": "Site Reliability Graduate (Data Infrastructure) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474558216/",
-      "url": "https://trueinterview.io/jobs/bytedance-site-reliability-graduate-data-infrastructure-2027-start-57e578e6e9b7",
-      "postedAt": "2026-11-13T10:09:00.000Z",
-      "updatedAt": "2026-11-13T10:09:00.000Z"
-    },
-    {
-      "id": "59229cb9-8940-4dc3-a6f7-df1ac3671a93",
-      "company": "ByteDance",
-      "title": "Hardware UX Designer Graduate (PICO-Edge AI & Spatial Computing) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474560129/",
-      "url": "https://trueinterview.io/jobs/bytedance-hardware-ux-designer-graduate-pico-edge-ai-and-spatial-59229cb98940",
-      "postedAt": "2026-11-13T10:05:00.000Z",
-      "updatedAt": "2026-11-13T10:05:00.000Z"
-    },
-    {
-      "id": "78858e66-4811-4768-9f27-593fe4ae84a4",
-      "company": "ByteDance",
-      "title": "Software Development Engineer-AI/LLM Network-Global Frontier Tech Research Program-2027 Start (PhD)",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474559119/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-development-engineer-ai-llm-network-global-78858e664811",
-      "postedAt": "2026-11-13T10:05:00.000Z",
-      "updatedAt": "2026-11-13T10:05:00.000Z"
-    },
-    {
-      "id": "555b8a76-a733-4824-bd26-e834d05f76d9",
-      "company": "ByteDance",
-      "title": "Research Scientist - LLM Training System as a Service - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474548610/",
-      "url": "https://trueinterview.io/jobs/bytedance-research-scientist-llm-training-system-as-a-service-555b8a76a733",
-      "postedAt": "2026-11-13T09:48:00.000Z",
-      "updatedAt": "2026-11-13T09:48:00.000Z"
     },
     {
       "id": "deb73b7b-136c-4849-9eb4-900ab4b0df44",
