@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T00:24:56.645Z",
-  "count": 2255,
+  "listingsChangedAt": "2026-12-13T01:15:10.735Z",
+  "count": 2247,
   "listings": [
     {
       "id": "947da797-7d23-4a4c-8aff-7fbdf2c67f17",
@@ -37,29 +37,31 @@
       "updatedAt": "2026-12-12T23:06:00.000Z"
     },
     {
-      "id": "8d537872-79b6-4e1a-a0ec-d89f64e60995",
-      "company": "Midwest Engines and Generators LLC",
-      "title": "Design Engineer",
+      "id": "10e7110f-5353-4603-a2b7-f4b3fd50ab61",
+      "company": "Amazon Science",
+      "title": "Applied Scientist- Simulation, Fauna",
       "locations": [
-        "Edinburgh, IN"
+        "New York, NY"
       ],
-      "cities": [],
+      "cities": [
+        "New York, NY"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=3f6ee49c8fdeca28",
-      "url": "https://trueinterview.io/jobs/midwest-engines-and-generators-llc-design-engineer-8d53787279b6",
-      "postedAt": "2026-12-12T20:55:24.000Z",
-      "updatedAt": "2026-12-12T20:55:24.000Z"
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499565916/",
+      "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-simulation-fauna-10e7110f5353",
+      "postedAt": "2026-12-12T22:55:00.000Z",
+      "updatedAt": "2026-12-12T22:55:00.000Z"
     },
     {
       "id": "420f615a-0021-4147-9ab1-79922fbcb9d9",
@@ -241,56 +243,6 @@
       "updatedAt": "2026-12-12T06:46:00.000Z"
     },
     {
-      "id": "2a1ac87c-42f9-410a-94b9-cd257b3d1eb9",
-      "company": "Armand Corporation",
-      "title": "Fire Protection / Fire Alarm Engineer",
-      "locations": [
-        "Jersey City, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://armandcorporation.applytojob.com/apply/EN2wYUws2a/Fire-Protection-Fire-Alarm-Engineer?%7E=",
-      "url": "https://trueinterview.io/jobs/armand-corporation-fire-protection-fire-alarm-engineer-2a1ac87c42f9",
-      "postedAt": "2026-12-12T06:00:00.000Z",
-      "updatedAt": "2026-12-12T06:00:00.000Z"
-    },
-    {
-      "id": "65bde640-40df-43b4-9377-6f676eaebdc5",
-      "company": "KPMG",
-      "title": "Specialist, Federal Application Developer",
-      "locations": [
-        "McLean, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.kpmguscareers.com/jobdetail/?jobId=140590",
-      "url": "https://trueinterview.io/jobs/kpmg-specialist-federal-application-developer-65bde64040df",
-      "postedAt": "2026-12-12T06:00:00.000Z",
-      "updatedAt": "2026-12-12T06:00:00.000Z"
-    },
-    {
       "id": "0db0d018-a656-4ddd-80ff-46a6b0b487b9",
       "company": "Lennar",
       "title": "Future Builder - Software Engineer",
@@ -445,6 +397,31 @@
       "url": "https://trueinterview.io/jobs/pacific-medical-specialty-group-it-support-technician-entry-level-f6b6afffdace",
       "postedAt": "2026-12-12T00:28:01.000Z",
       "updatedAt": "2026-12-12T00:28:01.000Z"
+    },
+    {
+      "id": "8b5631df-2458-4cf7-9c80-146bb4e8d209",
+      "company": "Axxess Networks",
+      "title": "Junior VoIP Network Engineer",
+      "locations": [
+        "Blue Bell, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=421f281f24f962d0",
+      "url": "https://trueinterview.io/jobs/axxess-networks-junior-voip-network-engineer-8b5631df2458",
+      "postedAt": "2026-12-12T00:07:49.000Z",
+      "updatedAt": "2026-12-12T00:07:49.000Z"
     },
     {
       "id": "ce3b5070-cca3-482b-8507-41e44aab6e4a",
@@ -1003,58 +980,6 @@
       "updatedAt": "2026-12-11T14:55:00.000Z"
     },
     {
-      "id": "de97976a-e0e4-42f5-8266-81900b7f165a",
-      "company": "DataColor Inc",
-      "title": "Mechanical Design Engineer",
-      "locations": [
-        "Lawrenceville, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/DAT1012DATAC/JobBoard/e1b88285-8a58-4b10-ae2a-dee5b3a22ef6/OpportunityDetail?opportunityId=30d93ee1-4a67-435f-a7de-c6143f58fd58&postingId=36fa86f7-430a-4690-9a6c-c53b2913fb05",
-      "url": "https://trueinterview.io/jobs/datacolor-inc-mechanical-design-engineer-de97976ae0e4",
-      "postedAt": "2026-12-11T14:03:10.000Z",
-      "updatedAt": "2026-12-11T14:03:10.000Z"
-    },
-    {
-      "id": "5607ff73-6585-4c6e-8241-4f4116701053",
-      "company": "M9 Solutions",
-      "title": "Field Software Engineer",
-      "locations": [
-        "New York, NY - Secret clearance required"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://job-boards.greenhouse.io/m9solutions/jobs/5323096007",
-      "url": "https://trueinterview.io/jobs/m9-solutions-field-software-engineer-5607ff736585",
-      "postedAt": "2026-12-11T13:58:14.000Z",
-      "updatedAt": "2026-12-11T13:58:14.000Z"
-    },
-    {
       "id": "a155fce4-bb6d-4a89-b87b-95f8147bdcf4",
       "company": "Ericsson",
       "title": "AI & Data Engineer | Early Career Program",
@@ -1282,33 +1207,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "3e2fd02c-4d4b-4074-82c5-76d70b3bfe5d",
-      "company": "Apex Technology",
-      "title": "Mechanical Engineer, Sensors (Early)",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/apex-technology-inc/dc0a4c37-6b64-4262-9936-3561410225ae",
-      "url": "https://trueinterview.io/jobs/apex-technology-mechanical-engineer-sensors-early-3e2fd02c4d4b",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "44207a95-6e98-4ad0-af6b-191a1bffd069",
       "company": "Boeing",
       "title": "Entry-Level Guidance & Control Engineer",
@@ -1321,7 +1219,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -1537,33 +1435,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "32a3db81-fd03-4e38-9994-657969bbfd6b",
-      "company": "GFT",
-      "title": "Entry Level Highway Engineer",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gftinc.com/us/en/job/GAFLUS202616015EXTERNALENUS/Entry-Level-Highway-Engineer?mode=job",
-      "url": "https://trueinterview.io/jobs/gft-entry-level-highway-engineer-32a3db81fd03",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "6bbb93db-ba13-40d1-bdc8-22bdb580ff35",
       "company": "HBSE",
       "title": "Analytics Engineer",
@@ -1691,6 +1562,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "1afe6a15-a169-4889-bcb1-931a1c770484",
+      "company": "KAUTAQ Construction Services",
+      "title": "Web Developer",
+      "locations": [
+        "Springfield, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://talentconnect.uicalaska.com/jobs/26986/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/kautaq-construction-services-web-developer-1afe6a15a169",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "3ba57b37-1ea6-4e1a-a8a4-0b1cba4b27d0",
       "company": "L3Harris",
       "title": "Associate, Mechanical Engineer",
@@ -1716,27 +1612,27 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "67901f53-57d2-414b-bdb7-a9e1dd6a40cb",
-      "company": "Microsoft",
-      "title": "SoC Integration Engineer",
+      "id": "e71a9011-891a-4684-ab14-5335aa0e179b",
+      "company": "Regions Financial",
+      "title": "Software Engineer - Full Stack, C#, React",
       "locations": [
-        "Raleigh, NC"
+        "Hoover, AL"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557135709?domain=microsoft.com",
-      "url": "https://trueinterview.io/jobs/microsoft-soc-integration-engineer-67901f5357d2",
+      "applyUrl": "https://careers.regions.com/us/en/job/RFCOUSR108147ENUSEXTERNAL/Software-Engineer-Full-Stack-C-React",
+      "url": "https://trueinterview.io/jobs/regions-financial-software-engineer-full-stack-csharp-react-e71a9011891a",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2902,31 +2798,6 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
-      "id": "14d658ac-00df-435a-87b5-9bd46d7b0b31",
-      "company": "Cummins",
-      "title": "Solution Engineer - ABU-CBU ESIT",
-      "locations": [
-        "Columbus, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cummins.jobs/A68A7ECB15A144288122A237BC1FB0FB/job/",
-      "url": "https://trueinterview.io/jobs/cummins-solution-engineer-abu-cbu-esit-14d658ac00df",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
       "id": "3b849481-cfe1-471b-a3d5-5de77ca2c0b5",
       "company": "GE Vernova",
       "title": "GE Vernova Controls Engineer - Generator",
@@ -3028,31 +2899,6 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
-      "id": "0067698d-1829-4868-b873-816fae3dd8b0",
-      "company": "Molex",
-      "title": "Engineer, GPU/MLOps",
-      "locations": [
-        "Lisle, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ars2.equest.com/?response_id=63d3c7b77b9be3c9310ba515ef13e24a",
-      "url": "https://trueinterview.io/jobs/molex-engineer-gpu-mlops-0067698d1829",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
       "id": "6803ecb8-baa5-453e-8f38-e6be4d6fc742",
       "company": "Raytheon",
       "title": "Electro-Optics Systems Engineer I - (Onsite)",
@@ -3124,33 +2970,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.jobvite.com/src-inc/job/oXK7Afw8",
       "url": "https://trueinterview.io/jobs/src-inc-machine-intelligence-and-autonomy-engineer-entry-level-ff003f622b83",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "f974c7f9-a204-40df-b703-614b5d841e12",
-      "company": "Tacit Labs",
-      "title": "Software Engineer - Evals Platform",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/tacit-labs/a15e6161-b30f-47e8-92c1-e69d5458d9da",
-      "url": "https://trueinterview.io/jobs/tacit-labs-software-engineer-evals-platform-f974c7f9a204",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -4101,6 +3920,33 @@
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
     {
+      "id": "9450f4ef-bf7b-4bca-838c-9ee1ba089e84",
+      "company": "Amazon Web Services",
+      "title": "Software Development Engineer, AWS Simple Storage Service, S3",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10626449/software-development-engineer-aws-simple-storage-service-s-?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-web-services-software-development-engineer-aws-simple-9450f4efbf7b",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T06:00:00.000Z"
+    },
+    {
       "id": "f617bdc0-3d4d-4fc4-9864-07c1b6a8534b",
       "company": "Axillon Aerospace",
       "title": "Manufacturing Engineering Technician (Temporary Staff)",
@@ -4224,33 +4070,6 @@
       "source": "indeed",
       "applyUrl": "https://cotaconsulting.hireclick.com/jb/electrical-engineer/view/278391",
       "url": "https://trueinterview.io/jobs/cota-coaching-and-consulting-electrical-engineer-f6e92ac11d52",
-      "postedAt": "2026-12-09T06:00:00.000Z",
-      "updatedAt": "2026-12-09T06:00:00.000Z"
-    },
-    {
-      "id": "dcfb7888-bf96-4b74-8742-44b88ee6e115",
-      "company": "DMI",
-      "title": "Website Engineer",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-dminc.icims.com/jobs/29400/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/dmi-website-engineer-dcfb7888bf96",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -4678,33 +4497,6 @@
       "source": "indeed",
       "applyUrl": "https://www.talentmatrixinc.com/careers",
       "url": "https://trueinterview.io/jobs/talent-matrix-software-developer-indianapolis-b22aa15ce025",
-      "postedAt": "2026-12-09T06:00:00.000Z",
-      "updatedAt": "2026-12-09T06:00:00.000Z"
-    },
-    {
-      "id": "853719b3-79ac-4cfb-8f86-699bf2dfdb85",
-      "company": "TikTok USDS JV",
-      "title": "Software Engineer, Privacy Infrastructure",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.tiktokusds.com/usds/position/7717011461989992757/detail",
-      "url": "https://trueinterview.io/jobs/tiktok-usds-jv-software-engineer-privacy-infrastructure-853719b379ac",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -16799,6 +16591,31 @@
       "source": "indeed",
       "applyUrl": "https://maximus.avature.net/careers/Job-Description?folderId=45267",
       "url": "https://trueinterview.io/jobs/maximus-technician-1-bilingual-spanish-help-desk-support-2b214c9ce288",
+      "postedAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
+      "id": "9d778d99-5401-4704-9808-e294dfa083cb",
+      "company": "Molex",
+      "title": "Quality Engineer, AQP",
+      "locations": [
+        "Conway, AR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ars2.equest.com/?response_id=ab280feed9197b154f0296dfb31f1180",
+      "url": "https://trueinterview.io/jobs/molex-quality-engineer-aqp-9d778d995401",
       "postedAt": "2026-12-01T06:00:00.000Z",
       "updatedAt": "2026-12-01T06:00:00.000Z"
     },
@@ -31399,33 +31216,6 @@
       "source": "indeed",
       "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Melbourne-Corporate/Graduate-Engineer_R-0023417",
       "url": "https://trueinterview.io/jobs/agl-energy-graduate-electrical-engineer-2e743fc5ddc5",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "2c417e68-33fb-48f7-8c5c-50786b9b1edf",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, Amazon People Insights and Experiences",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10627344/software-development-engineer-amazon-people-insights-and-experiences-?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-amazon-people-insights-2c417e6833fb",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
