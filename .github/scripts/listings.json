@@ -6,9 +6,63 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T04:11:12.373Z",
+  "listingsChangedAt": "2026-12-13T05:09:29.116Z",
   "count": 2241,
   "listings": [
+    {
+      "id": "2be30a29-8f69-42ee-9d13-1221782b198d",
+      "company": "EngRadar",
+      "title": "Appian Software Developer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501764045/",
+      "url": "https://trueinterview.io/jobs/engradar-appian-software-developer-2be30a298f69",
+      "postedAt": "2026-12-13T04:48:00.000Z",
+      "updatedAt": "2026-12-13T04:48:00.000Z"
+    },
+    {
+      "id": "85e35abe-2799-482d-8c11-8c4cccb26945",
+      "company": "Mem0",
+      "title": "Product Designer",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501742958/",
+      "url": "https://trueinterview.io/jobs/mem0-product-designer-85e35abe2799",
+      "postedAt": "2026-12-13T04:43:00.000Z",
+      "updatedAt": "2026-12-13T04:43:00.000Z"
+    },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
       "company": "Alpimmo Immobilier SA",
@@ -1226,34 +1280,6 @@
       "url": "https://trueinterview.io/jobs/pro-integrate-media-programmer-66d05d2f9905",
       "postedAt": "2026-12-11T06:20:00.000Z",
       "updatedAt": "2026-12-11T06:20:00.000Z"
-    },
-    {
-      "id": "17520502-ca33-457b-a52f-14ddb0358fe8",
-      "company": "Adidev Technologies Inc",
-      "title": "AI/ML Developer",
-      "locations": [
-        "Washington, DC",
-        "New Orleans, LA"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://adidevtechnologies.recruiterbox.com/jobs/fk0z4db?fjb_hash=ezLpq610",
-      "url": "https://trueinterview.io/jobs/adidev-technologies-inc-ai-ml-developer-17520502ca33",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
       "id": "ff65989c-de7e-49d4-acc2-65ce1bc6e5fc",
@@ -2820,31 +2846,6 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/80EF43593980FECEDCEB9296E2C34AF5/jobs/396088",
       "url": "https://trueinterview.io/jobs/brillient-corporation-entry-level-software-engineer-ai-developer-82708b31bd2d",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "d6b1aab6-4381-4c60-8a9b-b428ccdec2ce",
-      "company": "City of Baltimore",
-      "title": "Security Operations Specialist, IT Specialist I - Baltimore City Department of Information & Technology",
-      "locations": [
-        "Fayette, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://baltimorecity.wd1.myworkdayjobs.com/en-US/External/job/401-E-Fayette-St/Security-Operations-Specialist--IT-Specialist-I---Baltimore-City-Department-of-Information---Technology_R0021110",
-      "url": "https://trueinterview.io/jobs/city-of-baltimore-security-operations-specialist-it-specialist-i-d6b1aab64381",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
