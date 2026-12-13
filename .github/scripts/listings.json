@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T22:08:46.324Z",
-  "count": 2164,
+  "listingsChangedAt": "2026-12-13T23:08:20.871Z",
+  "count": 2163,
   "listings": [
-    {
-      "id": "488c9143-fe0d-4e68-a8e9-e14a452dd64e",
-      "company": "Spencer Scott - Technology Recruitment",
-      "title": "Full Stack Engineer",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499924601/",
-      "url": "https://trueinterview.io/jobs/spencer-scott-technology-recruitment-full-stack-engineer-488c9143fe0d",
-      "postedAt": "2026-12-13T21:29:00.000Z",
-      "updatedAt": "2026-12-13T21:29:00.000Z"
-    },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
       "company": "OyaCyber",
@@ -60,6 +33,56 @@
       "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
       "postedAt": "2026-12-13T21:04:00.000Z",
       "updatedAt": "2026-12-13T21:04:00.000Z"
+    },
+    {
+      "id": "4ce9e224-7179-4f03-8b15-ec9bb79bc84a",
+      "company": "SINC",
+      "title": "Help Desk & Field Technician",
+      "locations": [
+        "Carbondale, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=4d83f8b497a62843",
+      "url": "https://trueinterview.io/jobs/sinc-help-desk-and-field-technician-4ce9e2247179",
+      "postedAt": "2026-12-13T19:08:40.000Z",
+      "updatedAt": "2026-12-13T19:08:40.000Z"
+    },
+    {
+      "id": "e03f5d89-f721-4850-bf88-e208a9708499",
+      "company": "Mercury Systems",
+      "title": "Component Engineer, Rotational Engineering Program",
+      "locations": [
+        "Andover, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467812446/",
+      "url": "https://trueinterview.io/jobs/mercury-systems-component-engineer-rotational-engineering-program-e03f5d89f721",
+      "postedAt": "2026-12-13T17:51:00.000Z",
+      "updatedAt": "2026-12-13T17:51:00.000Z"
     },
     {
       "id": "857966d6-8c05-4bbe-894a-ce187666abcb",
@@ -260,31 +283,6 @@
       "url": "https://trueinterview.io/jobs/hatrabbits-data-analyst-58159de4b3b6",
       "postedAt": "2026-12-13T02:19:00.000Z",
       "updatedAt": "2026-12-13T02:19:00.000Z"
-    },
-    {
-      "id": "b8a5baf7-327f-4902-849d-ba0e8fb5057b",
-      "company": "Chism Automation",
-      "title": "Mechanical Designer",
-      "locations": [
-        "Somerset, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=199183e07a5b7e40",
-      "url": "https://trueinterview.io/jobs/chism-automation-mechanical-designer-b8a5baf7327f",
-      "postedAt": "2026-12-13T00:12:57.000Z",
-      "updatedAt": "2026-12-13T00:12:57.000Z"
     },
     {
       "id": "947da797-7d23-4a4c-8aff-7fbdf2c67f17",
@@ -48742,31 +48740,6 @@
       "url": "https://trueinterview.io/jobs/ibm-software-engineer-linux-kvm-and-openshift-virtualization-w-m-x-1803c2e45329",
       "postedAt": "2026-11-13T23:06:00.000Z",
       "updatedAt": "2026-11-13T23:06:00.000Z"
-    },
-    {
-      "id": "085fd660-907e-4de6-9dcb-372fed10e0b9",
-      "company": "Provision People",
-      "title": "Data Analyst – Entry Level",
-      "locations": [
-        "Natick, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489819754/",
-      "url": "https://trueinterview.io/jobs/provision-people-data-analyst-entry-level-085fd660907e",
-      "postedAt": "2026-11-13T22:16:00.000Z",
-      "updatedAt": "2026-11-13T22:16:00.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
