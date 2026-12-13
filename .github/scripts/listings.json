@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T08:11:38.268Z",
+  "listingsChangedAt": "2026-12-13T09:09:28.592Z",
   "count": 2215,
   "listings": [
+    {
+      "id": "79a2560a-29d7-42c6-95fa-69079c36acee",
+      "company": "Addepto",
+      "title": "Full-Stack Data Analyst (GCP, dbt, Looker)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499593541/",
+      "url": "https://trueinterview.io/jobs/addepto-full-stack-data-analyst-gcp-dbt-looker-79a2560a29d7",
+      "postedAt": "2026-12-13T07:53:00.000Z",
+      "updatedAt": "2026-12-13T07:53:00.000Z"
+    },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
       "company": "Torentify",
@@ -56459,31 +56484,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://jobs.infineon.com/careers/job/563808972202660",
       "url": "https://trueinterview.io/jobs/infineon-graduate-industrial-equipment-engineer-7622dd4ffd27",
-      "postedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-10-16T00:00:00.000Z"
-    },
-    {
-      "id": "e3f068ce-b526-44f6-a605-a7b8286ae60a",
-      "company": "Intel",
-      "title": "Intel Foundry Module Development Engineer – Advanced Wet Etch and Cleans",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-Module-Development-Engineer---Advanced-Wet-Etch-and-Cleans_JR0288080",
-      "url": "https://trueinterview.io/jobs/intel-foundry-module-development-engineer-advanced-wet-etch-e3f068ceb526",
       "postedAt": "2026-10-16T00:00:00.000Z",
       "updatedAt": "2026-10-16T00:00:00.000Z"
     },
