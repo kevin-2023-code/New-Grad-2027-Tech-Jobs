@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T15:08:49.126Z",
-  "count": 2189,
+  "listingsChangedAt": "2026-12-13T16:09:26.618Z",
+  "count": 2185,
   "listings": [
+    {
+      "id": "bc1b3679-219d-449e-8e9a-33974deb2783",
+      "company": "Caldeiraria Jambeirense Usinagem Industrial LTDA- ME",
+      "title": "Data Analyst",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501777364/",
+      "url": "https://trueinterview.io/jobs/caldeiraria-jambeirense-usinagem-industrial-ltda-me-data-analyst-bc1b3679219d",
+      "postedAt": "2026-12-13T14:13:00.000Z",
+      "updatedAt": "2026-12-13T14:13:00.000Z"
+    },
+    {
+      "id": "7a58c536-6ffb-4d0d-ade4-d31ea0d2745b",
+      "company": "Torentify",
+      "title": "AI UI/UX Designer & Design Evaluator",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501770693/",
+      "url": "https://trueinterview.io/jobs/torentify-ai-ui-ux-designer-and-design-evaluator-7a58c5366ffb",
+      "postedAt": "2026-12-13T13:41:00.000Z",
+      "updatedAt": "2026-12-13T13:41:00.000Z"
+    },
     {
       "id": "94841e6b-cc8f-400d-ad75-3d92125a4d81",
       "company": "Torentify",
@@ -33,6 +83,31 @@
       "url": "https://trueinterview.io/jobs/torentify-devops-engineer-ai-94841e6bcc8f",
       "postedAt": "2026-12-13T12:47:00.000Z",
       "updatedAt": "2026-12-13T12:47:00.000Z"
+    },
+    {
+      "id": "6fc9acde-38da-4130-a446-8afb0ffe46dd",
+      "company": "Pelican Products, Inc.",
+      "title": "Product Engineer I",
+      "locations": [
+        "Torrance, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475274225/",
+      "url": "https://trueinterview.io/jobs/pelican-products-inc-product-engineer-i-6fc9acde38da",
+      "postedAt": "2026-12-13T12:41:00.000Z",
+      "updatedAt": "2026-12-13T12:41:00.000Z"
     },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
@@ -49212,159 +49287,6 @@
       "updatedAt": "2026-11-13T15:43:07.000Z"
     },
     {
-      "id": "60c160be-87d7-4c1b-aac9-a4cd21a6af0d",
-      "company": "The Manitowoc Company",
-      "title": "Software Engineer I",
-      "locations": [
-        "Shady Grove, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482741750/",
-      "url": "https://trueinterview.io/jobs/the-manitowoc-company-software-engineer-i-60c160be87d7",
-      "postedAt": "2026-11-13T15:14:00.000Z",
-      "updatedAt": "2026-11-13T15:14:00.000Z"
-    },
-    {
-      "id": "11927ca9-16cf-483a-818c-4dfc61cc7411",
-      "company": "TubeWriter",
-      "title": "Junior Mechatronics Engineer, Research & Development",
-      "locations": [
-        "Danvers, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490393971/",
-      "url": "https://trueinterview.io/jobs/tubewriter-junior-mechatronics-engineer-research-and-development-11927ca916cf",
-      "postedAt": "2026-11-13T15:11:00.000Z",
-      "updatedAt": "2026-11-13T15:11:00.000Z"
-    },
-    {
-      "id": "1f67b953-d21d-4315-b369-70e3012caabd",
-      "company": "Nightwing",
-      "title": "Software Engineer - Full Stack with Security Clearance",
-      "locations": [
-        "Sterling, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489575738/",
-      "url": "https://trueinterview.io/jobs/nightwing-software-engineer-full-stack-with-security-clearance-1f67b953d21d",
-      "postedAt": "2026-11-13T15:10:00.000Z",
-      "updatedAt": "2026-11-13T15:10:00.000Z"
-    },
-    {
-      "id": "e6767f65-e76c-4917-8b2b-ebb2e25d4d9c",
-      "company": "Two Sigma",
-      "title": "Software Engineering Full-Time Campus Hire (Houston)",
-      "locations": [
-        "New York, United States",
-        "Houston, TX"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462529784/",
-      "url": "https://trueinterview.io/jobs/two-sigma-software-engineering-full-time-campus-hire-houston-e6767f65e76c",
-      "postedAt": "2026-11-12T16:15:00.000Z",
-      "updatedAt": "2026-11-13T15:07:00.000Z"
-    },
-    {
-      "id": "b9ec124b-5b51-4ac2-ad96-58c8f5ff9d5b",
-      "company": "Nextech Hypergroup Solution",
-      "title": "Quantitative Analyst",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488949179/",
-      "url": "https://trueinterview.io/jobs/nextech-hypergroup-solution-quantitative-analyst-b9ec124b5b51",
-      "postedAt": "2026-11-13T15:00:00.000Z",
-      "updatedAt": "2026-11-13T15:00:00.000Z"
-    },
-    {
-      "id": "d730b1bc-0c99-4505-b180-c284ef5dcd3a",
-      "company": "Motorola Solutions",
-      "title": "Entry Level Control Hardware Development Engineer",
-      "locations": [
-        "Schaumburg, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482814308/",
-      "url": "https://trueinterview.io/jobs/motorola-solutions-entry-level-control-hardware-development-d730b1bc0c99",
-      "postedAt": "2026-11-13T14:58:00.000Z",
-      "updatedAt": "2026-11-13T14:58:00.000Z"
-    },
-    {
       "id": "e4e32048-fc00-4111-858a-6c3ccdd10239",
       "company": "AECOM",
       "title": "Graduate Lighting Designer – Exterior Lighting & Electrical (Leeds/Chesterfield)",
@@ -56158,32 +56080,6 @@
       "url": "https://trueinterview.io/jobs/egis-group-engineer-associate-eit-75fb3df641c3",
       "postedAt": "2026-10-14T17:19:32.000Z",
       "updatedAt": "2026-10-14T17:19:32.000Z"
-    },
-    {
-      "id": "a405df8e-6915-4138-a328-9bf2c7c94630",
-      "company": "Coffman Engineers",
-      "title": "Fire Protection Engineer (Entry-Level)",
-      "locations": [
-        "Bozeman, Montana, United States",
-        "Meridian, Idaho, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000155557342-fire-protection-engineer-entry-level-",
-      "url": "https://trueinterview.io/jobs/coffman-engineers-fire-protection-engineer-entry-level-a405df8e6915",
-      "postedAt": "2026-10-14T15:48:44.000Z",
-      "updatedAt": "2026-10-14T15:48:44.000Z"
     }
   ]
 }
