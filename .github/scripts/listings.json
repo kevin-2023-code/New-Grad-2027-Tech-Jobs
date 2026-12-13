@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T16:09:26.618Z",
-  "count": 2185,
+  "listingsChangedAt": "2026-12-13T17:08:25.169Z",
+  "count": 2180,
   "listings": [
     {
       "id": "bc1b3679-219d-449e-8e9a-33974deb2783",
@@ -45,9 +45,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -83,31 +83,6 @@
       "url": "https://trueinterview.io/jobs/torentify-devops-engineer-ai-94841e6bcc8f",
       "postedAt": "2026-12-13T12:47:00.000Z",
       "updatedAt": "2026-12-13T12:47:00.000Z"
-    },
-    {
-      "id": "6fc9acde-38da-4130-a446-8afb0ffe46dd",
-      "company": "Pelican Products, Inc.",
-      "title": "Product Engineer I",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475274225/",
-      "url": "https://trueinterview.io/jobs/pelican-products-inc-product-engineer-i-6fc9acde38da",
-      "postedAt": "2026-12-13T12:41:00.000Z",
-      "updatedAt": "2026-12-13T12:41:00.000Z"
     },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
@@ -49158,108 +49133,6 @@
       "url": "https://trueinterview.io/jobs/applab-systems-inc-java-developer-with-couchbase-w2-contract-only-6cb19fc72c1c",
       "postedAt": "2026-11-13T17:12:00.000Z",
       "updatedAt": "2026-11-13T17:12:00.000Z"
-    },
-    {
-      "id": "b21f3312-c228-4ce2-9927-2d94a94cbc4f",
-      "company": "American Express",
-      "title": "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- New York, NY",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460943562/",
-      "url": "https://trueinterview.io/jobs/american-express-campus-undergraduate-full-time-engineer-2027-b21f3312c228",
-      "postedAt": "2026-11-13T16:43:00.000Z",
-      "updatedAt": "2026-11-13T16:43:00.000Z"
-    },
-    {
-      "id": "c87054ef-7bb6-4a16-823b-e17c897cf8e5",
-      "company": "Talentize",
-      "title": "Full Stack Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490735168/",
-      "url": "https://trueinterview.io/jobs/talentize-full-stack-engineer-c87054ef7bb6",
-      "postedAt": "2026-11-13T16:29:00.000Z",
-      "updatedAt": "2026-11-13T16:29:00.000Z"
-    },
-    {
-      "id": "c8c8844c-df1c-4be5-808e-f16c4d83fec0",
-      "company": "CATIC",
-      "title": "Help Desk Administrator",
-      "locations": [
-        "Rocky Hill, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://catic.com/about-us/careers?gnk=job&gni=8a78859fa1ccddd201a1d5b125d51bc2&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/catic-help-desk-administrator-c8c8844cdf1c",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T16:15:19.000Z"
-    },
-    {
-      "id": "c3ceb270-8537-45e4-801d-8130d5dfb0f7",
-      "company": "DNOW",
-      "title": "Programmer I",
-      "locations": [
-        "Midland County, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463948524/",
-      "url": "https://trueinterview.io/jobs/dnow-programmer-i-c3ceb2708537",
-      "postedAt": "2026-11-13T16:14:00.000Z",
-      "updatedAt": "2026-11-13T16:14:00.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
