@@ -6,40 +6,40 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T21:08:37.075Z",
-  "count": 2165,
+  "listingsChangedAt": "2026-12-13T22:08:46.324Z",
+  "count": 2164,
   "listings": [
     {
-      "id": "01d5a1ee-22b0-40ac-890d-dfbc1d8cb6b1",
-      "company": "Virtualan Software, LLC",
-      "title": "AI Engineer",
+      "id": "488c9143-fe0d-4e68-a8e9-e14a452dd64e",
+      "company": "Spencer Scott - Technology Recruitment",
+      "title": "Full Stack Engineer",
       "locations": [
-        "Los Angeles, CA"
+        "New York, United States"
       ],
       "cities": [
-        "Los Angeles, CA"
+        "New York, NY"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501787385/",
-      "url": "https://trueinterview.io/jobs/virtualan-software-llc-ai-engineer-01d5a1ee22b0",
-      "postedAt": "2026-12-13T20:04:00.000Z",
-      "updatedAt": "2026-12-13T20:04:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499924601/",
+      "url": "https://trueinterview.io/jobs/spencer-scott-technology-recruitment-full-stack-engineer-488c9143fe0d",
+      "postedAt": "2026-12-13T21:29:00.000Z",
+      "updatedAt": "2026-12-13T21:29:00.000Z"
     },
     {
-      "id": "785287a7-baeb-47a7-8379-f84e49aa7f5b",
-      "company": "Remote Hunter",
-      "title": "SSIS ETL Developer Remote",
+      "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
+      "company": "OyaCyber",
+      "title": "Cybersecurity Pre-Sales Specialist",
       "locations": [
         "United States"
       ],
@@ -47,19 +47,19 @@
       "countries": [
         "United States"
       ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500934074/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-ssis-etl-developer-remote-785287a7baeb",
-      "postedAt": "2026-12-13T19:59:00.000Z",
-      "updatedAt": "2026-12-13T19:59:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501795654/",
+      "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
+      "postedAt": "2026-12-13T21:04:00.000Z",
+      "updatedAt": "2026-12-13T21:04:00.000Z"
     },
     {
       "id": "857966d6-8c05-4bbe-894a-ce187666abcb",
@@ -48767,31 +48767,6 @@
       "url": "https://trueinterview.io/jobs/provision-people-data-analyst-entry-level-085fd660907e",
       "postedAt": "2026-11-13T22:16:00.000Z",
       "updatedAt": "2026-11-13T22:16:00.000Z"
-    },
-    {
-      "id": "2d0f436c-e8bd-45f0-aca8-4c778aade2b0",
-      "company": "CSA Engineering Services",
-      "title": "Entry Level Electrical Engineer",
-      "locations": [
-        "Brookfield, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://csaengineeringservicesllc.betterteam.com/entry-level-electrical-engineer-target-start-date-june-%282025%29",
-      "url": "https://trueinterview.io/jobs/csa-engineering-services-entry-level-electrical-engineer-2d0f436ce8bd",
-      "postedAt": "2026-11-13T21:04:16.000Z",
-      "updatedAt": "2026-11-13T21:04:16.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
