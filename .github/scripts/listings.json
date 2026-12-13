@@ -6,9 +6,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T20:08:57.336Z",
-  "count": 2164,
+  "listingsChangedAt": "2026-12-13T21:08:37.075Z",
+  "count": 2165,
   "listings": [
+    {
+      "id": "01d5a1ee-22b0-40ac-890d-dfbc1d8cb6b1",
+      "company": "Virtualan Software, LLC",
+      "title": "AI Engineer",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501787385/",
+      "url": "https://trueinterview.io/jobs/virtualan-software-llc-ai-engineer-01d5a1ee22b0",
+      "postedAt": "2026-12-13T20:04:00.000Z",
+      "updatedAt": "2026-12-13T20:04:00.000Z"
+    },
+    {
+      "id": "785287a7-baeb-47a7-8379-f84e49aa7f5b",
+      "company": "Remote Hunter",
+      "title": "SSIS ETL Developer Remote",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500934074/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-ssis-etl-developer-remote-785287a7baeb",
+      "postedAt": "2026-12-13T19:59:00.000Z",
+      "updatedAt": "2026-12-13T19:59:00.000Z"
+    },
     {
       "id": "857966d6-8c05-4bbe-894a-ce187666abcb",
       "company": "OpenTrain AI",
@@ -48740,31 +48792,6 @@
       "url": "https://trueinterview.io/jobs/csa-engineering-services-entry-level-electrical-engineer-2d0f436ce8bd",
       "postedAt": "2026-11-13T21:04:16.000Z",
       "updatedAt": "2026-11-13T21:04:16.000Z"
-    },
-    {
-      "id": "abf5e116-5ce5-4280-947b-12ed2105a49e",
-      "company": "Marlabs",
-      "title": "Front-end Software Engineer",
-      "locations": [
-        "Plano, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489814741/",
-      "url": "https://trueinterview.io/jobs/marlabs-front-end-software-engineer-abf5e1165ce5",
-      "postedAt": "2026-11-13T20:19:00.000Z",
-      "updatedAt": "2026-11-13T20:19:00.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
