@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T07:09:24.204Z",
-  "count": 2228,
+  "listingsChangedAt": "2026-12-13T08:11:38.268Z",
+  "count": 2215,
   "listings": [
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
@@ -20,7 +20,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Other",
       "family": "Product & Design",
       "role": "Other",
@@ -1663,31 +1663,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "0cee52c2-9e2c-4803-b306-ea49521dc88f",
-      "company": "Owensboro Health",
-      "title": "Trauma Data Analyst",
-      "locations": [
-        "Owensboro, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://owensborohealth.wd1.myworkdayjobs.com/en-US/owensborohealth/job/Owensboro-Health-Regional-Hospital---Owensboro-KY/Trauma-Data-Analyst_JR102984",
-      "url": "https://trueinterview.io/jobs/owensboro-health-trauma-data-analyst-0cee52c29e2c",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "2ca61b9d-6dd4-4e40-9178-c577a42116a1",
       "company": "SLB",
       "title": "DrillOps Field Deployment Engineer",
@@ -2945,31 +2920,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/46000853",
       "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-night-shift-process-engineer-1d1926b69eec",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "a6fd0b2c-678b-4622-84d5-61f1f8bb0fa9",
-      "company": "Northrop Grumman",
-      "title": "Electromechanical Engineer- San Diego Event",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075845872?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-electromechanical-engineer-san-diego-event-a6fd0b2c678b",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -50132,260 +50082,6 @@
       "updatedAt": "2026-11-13T07:28:37.000Z"
     },
     {
-      "id": "92a89c87-5dda-4e2e-aa18-3c109fa11a56",
-      "company": "AGS",
-      "title": "Mechanical Engineer I",
-      "locations": [
-        "Duluth, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4665904/AGS/Mechanical-Engineer-I",
-      "url": "https://trueinterview.io/jobs/ags-mechanical-engineer-i-92a89c875dda",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "848e9c3e-e1d1-4499-a0ed-60328e4d2ffe",
-      "company": "Analog Devices",
-      "title": "Design Evaluation Engineer - Summer 2027",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineer---Summer-2027_R266633",
-      "url": "https://trueinterview.io/jobs/analog-devices-design-evaluation-engineer-summer-2027-848e9c3ee1d1",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "ebfcbd49-4656-4087-902c-5f954854bd3e",
-      "company": "Bridgefront Capital LLC",
-      "title": "Software Engineer - Trading Systems - University Graduate",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.bridgefront.capital/careers-at-bfc",
-      "url": "https://trueinterview.io/jobs/bridgefront-capital-llc-software-engineer-trading-systems-ebfcbd494656",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "3db4962f-61ab-4dec-a4fa-26aa606cbfcf",
-      "company": "ERCOT/Electric Reliability Council of Texas",
-      "title": "Power System Engineer 1",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Power-System-Engineer-1_R2573-1",
-      "url": "https://trueinterview.io/jobs/ercot-electric-reliability-council-of-texas-power-system-engineer-1-3db4962f61ab",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "8905bbb6-22e5-485e-afa1-3c2d99e8ae18",
-      "company": "FujiFilm",
-      "title": "Tech Support Engineer, MI - 1",
-      "locations": [
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://uscareers-fujifilm.icims.com/jobs/39231/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/fujifilm-tech-support-engineer-mi-1-8905bbb622e5",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "e9335be3-3045-4c2a-8cae-31a7896413fa",
-      "company": "GE Vernova",
-      "title": "Graduate Field Service Engineer Electrical-2",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gevernova.com/graduate-field-service-engineer-electrical-2/job/R5057205",
-      "url": "https://trueinterview.io/jobs/ge-vernova-graduate-field-service-engineer-electrical-2-e9335be33045",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "24c19ea4-5feb-4d44-bf46-57704089fd97",
-      "company": "Lam Research",
-      "title": "Plasma Engineer 3",
-      "locations": [
-        "Tualatin, OR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.lamresearch.com/careers/job/1099542306252",
-      "url": "https://trueinterview.io/jobs/lam-research-plasma-engineer-3-24c19ea45feb",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "ab8f3329-cfb1-4e58-b88c-cf7363d4e7f5",
-      "company": "Moody Gardens, Inc. Resort and Attractions",
-      "title": "Computer Admin",
-      "locations": [
-        "Galveston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/CC57593A08A59D7DB5E2B60A579C71B3/jobs/379978",
-      "url": "https://trueinterview.io/jobs/moody-gardens-inc-resort-and-attractions-computer-admin-ab8f3329cfb1",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "5cde5020-b5fa-4957-9788-3c44dc01fca4",
-      "company": "Qnity",
-      "title": "Quality Engineer – Entry Level",
-      "locations": [
-        "Newark, DE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.qnityelectronics.com/us/en/job/254112W/Quality-Engineer---Entry-Level/",
-      "url": "https://trueinterview.io/jobs/qnity-quality-engineer-entry-level-5cde5020b5fa",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "69ebd733-971a-4606-a31f-1c5abf74078c",
-      "company": "Strategic Sanitation Services",
-      "title": "Systems Associate",
-      "locations": [
-        "Mission Viejo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/6355BA9773E1E60338824FBE4C3125D2/jobs/549652",
-      "url": "https://trueinterview.io/jobs/strategic-sanitation-services-systems-associate-69ebd733971a",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
       "id": "491af20e-26c1-4c0f-bcaf-7139f450dba3",
       "company": "Egis Group",
       "title": "Pre Graduate Project Engineer (UAE National)",
@@ -56815,31 +56511,6 @@
       "source": "1point3acres",
       "applyUrl": "https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1/application",
       "url": "https://trueinterview.io/jobs/skydio-product-design-engineer-early-career-5ef062becd78",
-      "postedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-10-16T00:00:00.000Z"
-    },
-    {
-      "id": "e1446a7e-cc45-4639-8fc4-28f5f55cf4f6",
-      "company": "VMware",
-      "title": "Test Engineer (ATE)",
-      "locations": [
-        "USA-CA San Jose Innovation Drive, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Test-Engineer--ATE-_R027448",
-      "url": "https://trueinterview.io/jobs/vmware-test-engineer-ate-e1446a7ecc45",
       "postedAt": "2026-10-16T00:00:00.000Z",
       "updatedAt": "2026-10-16T00:00:00.000Z"
     },
