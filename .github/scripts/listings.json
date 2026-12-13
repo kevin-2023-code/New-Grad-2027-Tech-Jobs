@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T17:08:25.169Z",
-  "count": 2180,
+  "listingsChangedAt": "2026-12-13T18:10:59.719Z",
+  "count": 2175,
   "listings": [
+    {
+      "id": "857966d6-8c05-4bbe-894a-ce187666abcb",
+      "company": "OpenTrain AI",
+      "title": "Open-Source Engineer, Part-Time AI Code Work - Remote (United States)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500909748/",
+      "url": "https://trueinterview.io/jobs/opentrain-ai-open-source-engineer-part-time-ai-code-work-remote-857966d68c05",
+      "postedAt": "2026-12-13T16:57:00.000Z",
+      "updatedAt": "2026-12-13T16:57:00.000Z"
+    },
     {
       "id": "bc1b3679-219d-449e-8e9a-33974deb2783",
       "company": "Caldeiraria Jambeirense Usinagem Industrial LTDA- ME",
@@ -1584,6 +1609,29 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729200/Enchanted-Rock-Management-LLC/System-Controls-Engineer",
       "url": "https://trueinterview.io/jobs/enchanted-rock-system-controls-engineer-853544807d4c",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "5a24fe57-5bf9-472c-9881-4da6b6986cf5",
+      "company": "GE Vernova",
+      "title": "Software Engineer – SCADA & EDGE",
+      "locations": [
+        "Salzbergen, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.gevernova.com/software-engineer-scada-edge/job/R5060695",
+      "url": "https://trueinterview.io/jobs/ge-vernova-software-engineer-scada-and-edge-5a24fe575bf9",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -41916,31 +41964,6 @@
       "updatedAt": "2026-11-17T14:22:00.000Z"
     },
     {
-      "id": "2ad75afa-8d53-464f-ad4b-fb79c36db22a",
-      "company": "GeorgiaTEK Systems Inc.",
-      "title": "Platform Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490435375/",
-      "url": "https://trueinterview.io/jobs/georgiatek-systems-inc-platform-engineer-2ad75afa8d53",
-      "postedAt": "2026-11-17T14:10:00.000Z",
-      "updatedAt": "2026-11-17T14:10:00.000Z"
-    },
-    {
       "id": "92b40977-259e-4cd6-b08b-10b5307c51e2",
       "company": "Siemens",
       "title": "Data Analyst- Technology and Finance Audit",
@@ -49032,109 +49055,6 @@
       "updatedAt": "2026-11-13T18:16:00.000Z"
     },
     {
-      "id": "bc38cc51-a1f7-4658-a6b1-7ae8c6a28624",
-      "company": "Cisco",
-      "title": "System Reliability Engineer II (Full Time) - United States",
-      "locations": [
-        "Durham, NC",
-        "Research Triangle Park, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.cisco.com/global/en/job/2031595",
-      "url": "https://trueinterview.io/jobs/cisco-system-reliability-engineer-ii-full-time-united-states-bc38cc51a1f7",
-      "postedAt": "2026-11-13T17:21:00.000Z",
-      "updatedAt": "2026-11-13T17:21:00.000Z"
-    },
-    {
-      "id": "be944656-8603-462e-a970-afd508aaec02",
-      "company": "European Sovereign Tech Industry Alliance",
-      "title": "ENTRY LEVEL SOFTWARE DEVELOPE",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490748681/",
-      "url": "https://trueinterview.io/jobs/european-sovereign-tech-industry-alliance-entry-level-software-be9446568603",
-      "postedAt": "2026-11-13T17:15:00.000Z",
-      "updatedAt": "2026-11-13T17:15:00.000Z"
-    },
-    {
-      "id": "85322d30-2f58-4653-8fff-2d2751570270",
-      "company": "Pratt & Whitney",
-      "title": "Embedded Software Engineer I (Onsite)",
-      "locations": [
-        "East Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474150371/",
-      "url": "https://trueinterview.io/jobs/pratt-and-whitney-embedded-software-engineer-i-onsite-85322d302f58",
-      "postedAt": "2026-11-13T17:13:00.000Z",
-      "updatedAt": "2026-11-13T17:13:00.000Z"
-    },
-    {
-      "id": "6cb19fc7-2c1c-43dc-b579-94f7f1f0caf3",
-      "company": "AppLab Systems, Inc",
-      "title": "Java Developer with CouchBase – W2 Contract only Location – Austin, Texas – Onsite",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489593117/",
-      "url": "https://trueinterview.io/jobs/applab-systems-inc-java-developer-with-couchbase-w2-contract-only-6cb19fc72c1c",
-      "postedAt": "2026-11-13T17:12:00.000Z",
-      "updatedAt": "2026-11-13T17:12:00.000Z"
-    },
-    {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
       "company": "Frasers Group",
       "title": "Trainee Data Analyst - Elevation Programme",
@@ -54794,31 +54714,6 @@
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
     {
-      "id": "efbbc522-f083-4b9c-8926-5b46639f19a0",
-      "company": "Intel",
-      "title": "Intel Foundry/PCC Semiconductor Manufacturing Student Technician – ICE Program",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Intel-Foundry-PCC-Semiconductor-Manufacturing-Student-Technician---ICE-Program_JR0288600",
-      "url": "https://trueinterview.io/jobs/intel-foundry-pcc-semiconductor-manufacturing-student-technician-efbbc522f083",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "6109d8d8-2fc3-4a6f-88f9-d7bfdca0cd2e",
       "company": "Samsung",
       "title": "Photo Equipment Engineer",
@@ -55928,31 +55823,6 @@
       "url": "https://trueinterview.io/jobs/waymo-field-safety-engineer-5ea4d436a626",
       "postedAt": "2026-10-15T00:00:00.000Z",
       "updatedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "id": "75fb3df6-41c3-47cc-95fb-359f24d4bdd5",
-      "company": "Egis Group",
-      "title": "Engineer Associate - EIT",
-      "locations": [
-        "Albuquerque, New Mexico, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000155576031-engineer-associate-eit",
-      "url": "https://trueinterview.io/jobs/egis-group-engineer-associate-eit-75fb3df641c3",
-      "postedAt": "2026-10-14T17:19:32.000Z",
-      "updatedAt": "2026-10-14T17:19:32.000Z"
     }
   ]
 }
