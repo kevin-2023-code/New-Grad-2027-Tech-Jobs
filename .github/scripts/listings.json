@@ -6,33 +6,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T09:09:28.592Z",
-  "count": 2215,
+  "listingsChangedAt": "2026-12-13T10:09:08.803Z",
+  "count": 2208,
   "listings": [
     {
-      "id": "79a2560a-29d7-42c6-95fa-69079c36acee",
-      "company": "Addepto",
-      "title": "Full-Stack Data Analyst (GCP, dbt, Looker)",
+      "id": "ee683b24-cbea-47b8-9255-49f932aaa3e1",
+      "company": "Sub-Zero Group, Inc.",
+      "title": "Design Engineer I – New Product Development Sub-Zero Refrigeration Systems",
       "locations": [
-        "United States"
+        "Madison, WI"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499593541/",
-      "url": "https://trueinterview.io/jobs/addepto-full-stack-data-analyst-gcp-dbt-looker-79a2560a29d7",
-      "postedAt": "2026-12-13T07:53:00.000Z",
-      "updatedAt": "2026-12-13T07:53:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4458679959/",
+      "url": "https://trueinterview.io/jobs/sub-zero-group-inc-design-engineer-i-new-product-development-sub-ee683b24cbea",
+      "postedAt": "2026-12-13T09:41:00.000Z",
+      "updatedAt": "2026-12-13T09:41:00.000Z"
     },
     {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
@@ -135,11 +135,11 @@
       "updatedAt": "2026-12-13T02:19:00.000Z"
     },
     {
-      "id": "98c4ef5b-0c3d-49d0-ad0e-c22e5558f84e",
-      "company": "Danville Machine Shop",
-      "title": "Technical Support Representative-No Experience,",
+      "id": "b8a5baf7-327f-4902-849d-ba0e8fb5057b",
+      "company": "Chism Automation",
+      "title": "Mechanical Designer",
       "locations": [
-        "Danville, VA"
+        "Somerset, KY"
       ],
       "cities": [],
       "countries": [
@@ -147,17 +147,17 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "IT & Support",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=baa8bb6aa12d9ba8",
-      "url": "https://trueinterview.io/jobs/danville-machine-shop-technical-support-representative-no-98c4ef5b0c3d",
-      "postedAt": "2026-12-13T00:08:24.000Z",
-      "updatedAt": "2026-12-13T00:08:24.000Z"
+      "applyUrl": "https://www.indeed.com/viewjob?jk=199183e07a5b7e40",
+      "url": "https://trueinterview.io/jobs/chism-automation-mechanical-designer-b8a5baf7327f",
+      "postedAt": "2026-12-13T00:12:57.000Z",
+      "updatedAt": "2026-12-13T00:12:57.000Z"
     },
     {
       "id": "947da797-7d23-4a4c-8aff-7fbdf2c67f17",
@@ -49874,87 +49874,6 @@
       "updatedAt": "2026-11-13T09:48:00.000Z"
     },
     {
-      "id": "694aae91-946f-4d14-ab66-772ee47047c7",
-      "company": "ByteDance",
-      "title": "Solutions Architect Graduate (BytePlus, Japan) - 2027 Start",
-      "locations": [
-        "Tokyo, Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4435849659/",
-      "url": "https://trueinterview.io/jobs/bytedance-solutions-architect-graduate-byteplus-japan-2027-start-694aae91946f",
-      "postedAt": "2026-11-13T09:37:00.000Z",
-      "updatedAt": "2026-11-13T09:37:00.000Z"
-    },
-    {
-      "id": "bca7829d-3d83-459e-ae7a-67c8392c1068",
-      "company": "TikTok",
-      "title": "Software Engineer Graduate (Data Arch - AI/ML Infrastructure) - 2026 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4262546412/",
-      "url": "https://trueinterview.io/jobs/tiktok-software-engineer-graduate-data-arch-ai-ml-infrastructure-bca7829d3d83",
-      "postedAt": "2026-11-13T09:37:00.000Z",
-      "updatedAt": "2026-11-13T09:37:00.000Z"
-    },
-    {
-      "id": "09e141b4-006d-474d-be24-9f9ae7d8d41c",
-      "company": "TikTok",
-      "title": "AI Machine Learning Engineer - Graduate (TikTok Content Ecology) - 2027 Start (PhD) - Graduate (TikTok Content Ecology) - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4446274962/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-machine-learning-engineer-graduate-tiktok-content-ecology-09e141b4006d",
-      "postedAt": "2026-11-13T09:36:00.000Z",
-      "updatedAt": "2026-11-13T09:36:00.000Z"
-    },
-    {
       "id": "deb73b7b-136c-4849-9eb4-900ab4b0df44",
       "company": "SAP IT Business Systeme",
       "title": "Junior Application Engineer (AI & Backend)",
@@ -49978,108 +49897,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-junior-application-engineer-ai-and-backend-deb73b7b136c",
       "postedAt": "2026-11-13T09:31:15.000Z",
       "updatedAt": "2026-11-13T09:31:15.000Z"
-    },
-    {
-      "id": "401063e5-95c0-4f5a-a4c3-89e866aeb51f",
-      "company": "FTI Defense - Frontier Technology Inc.",
-      "title": "Associate Software Developer – Early Career / Student Talent",
-      "locations": [
-        "Norfolk, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473981881/",
-      "url": "https://trueinterview.io/jobs/fti-defense-frontier-technology-inc-associate-software-developer-401063e595c0",
-      "postedAt": "2026-11-13T09:06:59.000Z",
-      "updatedAt": "2026-11-13T09:06:59.000Z"
-    },
-    {
-      "id": "03514602-8400-44d3-8000-2da7032f6de7",
-      "company": "Johnson Controls",
-      "title": "NextGen Hardware Engineer- Controls",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480038047/",
-      "url": "https://trueinterview.io/jobs/johnson-controls-nextgen-hardware-engineer-controls-035146028400",
-      "postedAt": "2026-11-13T09:03:00.000Z",
-      "updatedAt": "2026-11-13T09:03:00.000Z"
-    },
-    {
-      "id": "66c68ff4-e407-415e-a04e-58812b822813",
-      "company": "LandOffer.ai",
-      "title": "Data Analyst",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489547716/",
-      "url": "https://trueinterview.io/jobs/landoffer-ai-data-analyst-66c68ff4e407",
-      "postedAt": "2026-11-13T09:01:00.000Z",
-      "updatedAt": "2026-11-13T09:01:00.000Z"
-    },
-    {
-      "id": "4a95287b-b32f-4322-854d-2e55a0401530",
-      "company": "Oho Group",
-      "title": "Founding Hardware Research Engineer",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489553332/",
-      "url": "https://trueinterview.io/jobs/oho-group-founding-hardware-research-engineer-4a95287bb32f",
-      "postedAt": "2026-11-13T08:50:00.000Z",
-      "updatedAt": "2026-11-13T08:50:00.000Z"
     },
     {
       "id": "ea740452-30b0-4d46-ab2d-7fcacaf731b5",
