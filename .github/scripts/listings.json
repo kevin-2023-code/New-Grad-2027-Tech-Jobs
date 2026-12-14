@@ -6,9 +6,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T03:13:21.034Z",
-  "count": 2151,
+  "listingsChangedAt": "2026-12-14T04:12:16.175Z",
+  "count": 2155,
   "listings": [
+    {
+      "id": "c51779ef-c5fb-4496-b96d-e9157357396e",
+      "company": "HCLTech",
+      "title": "Workday Developer",
+      "locations": [
+        "San Antonio, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499924930/",
+      "url": "https://trueinterview.io/jobs/hcltech-workday-developer-c51779efc5fb",
+      "postedAt": "2026-12-14T03:46:51.000Z",
+      "updatedAt": "2026-12-14T03:46:51.000Z"
+    },
+    {
+      "id": "7011551b-909d-4a6c-93a8-29a82d838c26",
+      "company": "Pathway Inc.",
+      "title": "IT Technician- Service Desk Level 1",
+      "locations": [
+        "Atmore, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.higherme.com/jobs/67c74934dbb70",
+      "url": "https://trueinterview.io/jobs/pathway-inc-it-technician-service-desk-level-1-7011551b909d",
+      "postedAt": "2026-12-14T03:21:47.000Z",
+      "updatedAt": "2026-12-14T03:21:47.000Z"
+    },
+    {
+      "id": "91c62163-5cf3-44d4-9c21-61bc4927e0aa",
+      "company": "Sakana AI",
+      "title": "Forward Deployed Engineer（Defense）",
+      "locations": [
+        "Tokyo, Japan"
+      ],
+      "cities": [
+        "Tokyo"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495055694/",
+      "url": "https://trueinterview.io/jobs/sakana-ai-forward-deployed-engineer-defense-91c621635cf3",
+      "postedAt": "2026-12-14T02:51:00.000Z",
+      "updatedAt": "2026-12-14T02:51:00.000Z"
+    },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
       "company": "OyaCyber",
@@ -3501,6 +3578,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.rtx.com/global/en/job/01892977",
       "url": "https://trueinterview.io/jobs/raytheon-production-test-engineer-onsite-5063f411d6ef",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "449a79c8-6724-444b-b37f-06b1fc270a9a",
+      "company": "SAIC",
+      "title": "Field Support Engineer",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.saic.com/jobs/18567405-field-support-engineer?bid=336&tm_company=2520&tm_event=view&tm_job=2619941",
+      "url": "https://trueinterview.io/jobs/saic-field-support-engineer-449a79c86724",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
