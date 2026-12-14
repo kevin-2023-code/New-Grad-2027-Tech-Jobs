@@ -6,61 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T09:13:28.430Z",
-  "count": 2143,
+  "listingsChangedAt": "2026-12-14T10:09:52.944Z",
+  "count": 2139,
   "listings": [
-    {
-      "id": "9baa71f7-56d5-4d55-b55a-b655aebd8412",
-      "company": "Navokaar",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501940229/",
-      "url": "https://trueinterview.io/jobs/navokaar-data-analyst-9baa71f756d5",
-      "postedAt": "2026-12-14T08:22:00.000Z",
-      "updatedAt": "2026-12-14T08:22:00.000Z"
-    },
-    {
-      "id": "168628d8-5a9d-4b5f-833b-0054fdffde8c",
-      "company": "BioSpace",
-      "title": "Head, Data & Quantitative Sciences DD&T",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501927202/",
-      "url": "https://trueinterview.io/jobs/biospace-head-data-and-quantitative-sciences-dd-and-t-168628d85a9d",
-      "postedAt": "2026-12-14T05:56:00.000Z",
-      "updatedAt": "2026-12-14T05:56:00.000Z"
-    },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
       "company": "Taiwan Surface Mounting Technology Corp",
@@ -9305,31 +9253,6 @@
       "url": "https://trueinterview.io/jobs/f1-talent-connect-junior-cybersecurity-analyst-december-2026-3a16fe681507",
       "postedAt": "2026-12-06T02:30:00.000Z",
       "updatedAt": "2026-12-06T02:30:00.000Z"
-    },
-    {
-      "id": "c16054b6-56f4-4f57-a205-8ef06c1ef615",
-      "company": "Intel",
-      "title": "Testchip Analog Product Development Engineer- HVM position",
-      "locations": [
-        "Taman Pulau Pinang, Penang, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497776095/",
-      "url": "https://trueinterview.io/jobs/intel-testchip-analog-product-development-engineer-hvm-position-c16054b656f4",
-      "postedAt": "2026-12-05T23:34:00.000Z",
-      "updatedAt": "2026-12-05T23:34:00.000Z"
     },
     {
       "id": "99c5e483-d404-48a4-afff-349642e2c0ae",
@@ -48208,31 +48131,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-machine-learning-system-scheduling-engineer-graduate-b52d921f08e2",
       "postedAt": "2026-11-14T09:50:00.000Z",
       "updatedAt": "2026-11-14T09:50:00.000Z"
-    },
-    {
-      "id": "f30f773f-25d1-422d-acb8-89a9592e325f",
-      "company": "Susquehanna International Group",
-      "title": "Quantitative Strategy Developer - New Grad",
-      "locations": [
-        "Bala-Cynwyd, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4453487626/",
-      "url": "https://trueinterview.io/jobs/susquehanna-international-group-quantitative-strategy-developer-new-f30f773f25d1",
-      "postedAt": "2026-11-14T09:13:00.000Z",
-      "updatedAt": "2026-11-14T09:13:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
