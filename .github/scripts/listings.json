@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T00:25:07.736Z",
-  "count": 2159,
+  "listingsChangedAt": "2026-12-14T01:17:35.652Z",
+  "count": 2154,
   "listings": [
     {
-      "id": "37763f74-aeb3-4a70-a9e2-62fae1ef0165",
-      "company": "Korn Ferry",
-      "title": "Capital Project and Reliability Engineer",
+      "id": "ecca8b58-e75e-4aa1-9408-e39565f6f9d5",
+      "company": "Lockheed Martin",
+      "title": "Aerostructures Manufacturing Engineer",
       "locations": [
-        "Elk Grove Village, IL"
+        "Stratford, CT"
       ],
       "cities": [],
       "countries": [
@@ -29,10 +29,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500925696/",
-      "url": "https://trueinterview.io/jobs/korn-ferry-capital-project-and-reliability-engineer-37763f74aeb3",
-      "postedAt": "2026-12-13T23:56:00.000Z",
-      "updatedAt": "2026-12-13T23:56:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499917946/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-aerostructures-manufacturing-engineer-ecca8b58e75e",
+      "postedAt": "2026-12-13T22:51:00.000Z",
+      "updatedAt": "2026-12-13T22:51:00.000Z"
     },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
@@ -233,6 +233,31 @@
       "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
       "postedAt": "2026-12-13T06:34:00.000Z",
       "updatedAt": "2026-12-13T06:34:00.000Z"
+    },
+    {
+      "id": "b01b1ec6-f579-4352-853f-5cef54d1a645",
+      "company": "Persona AI",
+      "title": "Engineer I, Perception",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6",
+      "url": "https://trueinterview.io/jobs/persona-ai-engineer-i-perception-b01b1ec6f579",
+      "postedAt": "2026-12-13T06:00:00.000Z",
+      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
@@ -1536,33 +1561,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "f55ed377-5913-4818-a08e-019949b29145",
-      "company": "Branom Instrument Company",
-      "title": "Application Engineer - Process Heat",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://branom.bamboohr.com/careers/52?postedDate=2026-12-11",
-      "url": "https://trueinterview.io/jobs/branom-instrument-company-application-engineer-process-heat-f55ed3775913",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "e118905a-7a06-4b92-b96c-c9bce4deedee",
       "company": "Buffalo Public Schools",
       "title": "Help Desk Support Specialist - IT Department - Provisional RB# 26-015a",
@@ -1864,32 +1862,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "d9406b48-f6b4-4120-b04c-2c6a19348dd5",
-      "company": "Index Analytics LLC",
-      "title": "Copado Engineer",
-      "locations": [
-        "Windsor Mill, MD",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/F631D597336939B4041FBF6F99B99804/jobs/197420",
-      "url": "https://trueinterview.io/jobs/index-analytics-llc-copado-engineer-d9406b48f6b4",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "69968712-0f58-469a-87ae-81c8a7f30e99",
       "company": "Inmar",
       "title": "Software Engineer",
@@ -2117,31 +2089,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "435a0af4-d32c-4471-8074-231a654c99f5",
-      "company": "STERIS",
-      "title": "Field Services Engineer I",
-      "locations": [
-        "Mentor, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.steris.com/us/en/job/57567",
-      "url": "https://trueinterview.io/jobs/steris-field-services-engineer-i-435a0af4d32c",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "01e62a2e-8642-428d-8362-10e7e5670282",
       "company": "Symbotic",
       "title": "New Grad- Field Services Engineer",
@@ -2213,6 +2160,31 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Hardware-Security-Engineer_R017232",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-hardware-security-engineer-0f5b7f8a18b1",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "7eb960ae-b302-41e0-a37d-e60abb565e6a",
+      "company": "University of South Carolina",
+      "title": "IT Student Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://uscjobs.sc.edu/postings/218176",
+      "url": "https://trueinterview.io/jobs/university-of-south-carolina-it-student-developer-7eb960aeb302",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3629,31 +3601,6 @@
       "source": "indeed",
       "applyUrl": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Plastics-Engineer--Color-Management_REQ-1000054337",
       "url": "https://trueinterview.io/jobs/stanley-black-and-decker-plastics-engineer-color-management-e38cacf11bdf",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "32b40cff-0be6-4c8b-91c5-741c6d359c0b",
-      "company": "Suffolk Construction",
-      "title": "BIM/VDC Engineer",
-      "locations": [
-        "Turkey, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-suffolkconstruction.icims.com/jobs/13232/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/suffolk-construction-bim-vdc-engineer-32b40cff0be6",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -48663,83 +48610,6 @@
       "updatedAt": "2026-11-14T01:12:49.000Z"
     },
     {
-      "id": "7de47feb-4913-4404-b515-25d1148b9021",
-      "company": "PwC",
-      "title": "Cybersecurity Consulting Associate - Winter 2027",
-      "locations": [
-        "Atlanta, GA",
-        "New York, NY",
-        "San Francisco, CA",
-        "Houston, TX",
-        "Dallas, TX",
-        "Silicon Valley, CA",
-        "Philadelphia, PA",
-        "Washington, DC",
-        "Los Angeles, CA",
-        "Boston, MA",
-        "Chicago, IL",
-        "Seattle, WA",
-        "Rosemont, IL",
-        "Minneapolis, MN"
-      ],
-      "cities": [
-        "Atlanta, GA",
-        "New York, NY",
-        "San Francisco, CA",
-        "Washington, DC",
-        "Los Angeles, CA",
-        "Boston, MA",
-        "Chicago, IL",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491032010/",
-      "url": "https://trueinterview.io/jobs/pwc-cybersecurity-consulting-associate-winter-2027-7de47feb4913",
-      "postedAt": "2026-11-14T00:44:00.000Z",
-      "updatedAt": "2026-11-14T00:44:00.000Z"
-    },
-    {
-      "id": "aa9bf5ef-af4e-4370-aaa6-b01be5be2c91",
-      "company": "Greystar",
-      "title": "Associate Analytics Engineer",
-      "locations": [
-        "Charlotte, NC",
-        "Charleston, SC",
-        "Michigan, United States",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489594874/",
-      "url": "https://trueinterview.io/jobs/greystar-associate-analytics-engineer-aa9bf5efaf4e",
-      "postedAt": "2026-11-13T18:36:00.000Z",
-      "updatedAt": "2026-11-14T00:35:00.000Z"
-    },
-    {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
       "company": "Frasers Group",
       "title": "Trainee Data Analyst - Elevation Programme",
@@ -54933,31 +54803,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12828",
       "url": "https://trueinterview.io/jobs/j-d-irving-limited-engineer-in-training-combat-systems-d4ce8a8f7938",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "f87452d7-d773-444c-a1df-b218fd428fc7",
-      "company": "Micron Technology",
-      "title": "Global Quality Product Quality and Reliability Engineer",
-      "locations": [
-        "GJ,IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.micron.com/careers/job/44125362",
-      "url": "https://trueinterview.io/jobs/micron-technology-global-quality-product-quality-and-reliability-f87452d7d773",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
