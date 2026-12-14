@@ -6,7 +6,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T14:11:08.899Z",
+  "listingsChangedAt": "2026-12-14T15:10:01.832Z",
   "count": 2112,
   "listings": [
     {
@@ -58,33 +58,6 @@
       "url": "https://trueinterview.io/jobs/sap-machine-learning-engineering-specialist-sap-hana-security-a5b8be522466",
       "postedAt": "2026-12-14T12:16:00.000Z",
       "updatedAt": "2026-12-14T12:16:00.000Z"
-    },
-    {
-      "id": "702f1573-fef3-4b28-943a-cfe38bad4218",
-      "company": "Kenos Technology",
-      "title": "Data Scientist / Gen AI Engineer",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://trabajo.kenostechnology.com/data-scientist-gen-ai-engineer-2XbPMTSh26vM/",
-      "url": "https://trueinterview.io/jobs/kenos-technology-data-scientist-gen-ai-engineer-702f1573fef3",
-      "postedAt": "2026-12-14T11:47:14.000Z",
-      "updatedAt": "2026-12-14T11:47:14.000Z"
     },
     {
       "id": "7f328e6b-1818-4a8c-952c-dfcb53857f17",
@@ -215,6 +188,58 @@
       "updatedAt": "2026-12-14T00:00:00.000Z"
     },
     {
+      "id": "28a62e57-d802-4db9-9dab-769246472a1a",
+      "company": "Nelnet",
+      "title": "IT Software Engineer - DBA",
+      "locations": [
+        "Madison, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477922430/",
+      "url": "https://trueinterview.io/jobs/nelnet-it-software-engineer-dba-28a62e57d802",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "7330e428-ea5c-4e2c-981c-144643500fcc",
+      "company": "Royal Bank of Canada",
+      "title": "2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months",
+      "locations": [
+        "TORONTO, Ontario, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-2",
+      "url": "https://trueinterview.io/jobs/royal-bank-of-canada-2027-summer-student-opportunities-rbc-borealis-7330e428ea5c",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
       "id": "de58af94-a87f-442d-b453-a4bf888be1ea",
       "company": "Weekday AI (YC W21)",
       "title": "Frontend Engineer",
@@ -264,6 +289,31 @@
       "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
       "postedAt": "2026-12-13T21:04:00.000Z",
       "updatedAt": "2026-12-13T21:04:00.000Z"
+    },
+    {
+      "id": "6693328d-4d15-4c53-93bd-9feb55c008e2",
+      "company": "VetJobs",
+      "title": "Engineer I - Cranberry, PA",
+      "locations": [
+        "Cranberry Twp, Pennsylvania"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://sjobs.brassring.com/TGnewUI/Search/Home/HomeWithPreLoad?partnerid=16030&siteid=6090&PageType=JobDetails&jobid=3403311",
+      "url": "https://trueinterview.io/jobs/vetjobs-engineer-i-cranberry-pa-6693328d4d15",
+      "postedAt": "2026-12-13T20:39:13.000Z",
+      "updatedAt": "2026-12-13T20:39:13.000Z"
     },
     {
       "id": "4ce9e224-7179-4f03-8b15-ec9bb79bc84a",
@@ -1209,32 +1259,6 @@
       "updatedAt": "2026-12-11T18:22:00.000Z"
     },
     {
-      "id": "9d0e24ed-58bc-492e-8bb2-a845b44f768a",
-      "company": "Executive Decision",
-      "title": "Facilities Storage Engineer",
-      "locations": [
-        "Ridgewood, NY",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://executive-decision-llc.careerplug.com/j/038ba0n",
-      "url": "https://trueinterview.io/jobs/executive-decision-facilities-storage-engineer-9d0e24ed58bc",
-      "postedAt": "2026-12-11T16:33:35.000Z",
-      "updatedAt": "2026-12-11T16:33:35.000Z"
-    },
-    {
       "id": "68af3cb1-52be-488a-a2ad-0a11969d781e",
       "company": "NXP Semiconductors",
       "title": "Entry Level Silicon Validation Engineer",
@@ -1718,31 +1742,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "f2c33a2f-74e3-4e69-9f29-40e24587bf46",
-      "company": "Amazon.com",
-      "title": "SDE, Constellation Operations, Amazon Leo",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10627195/sde-constellation-operations-amazon-leo?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-sde-constellation-operations-amazon-leo-f2c33a2f74e3",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "741a0124-1255-432d-a751-03a9143b4688",
       "company": "AXA / France",
       "title": "Data Scientist / ML Engineer (F/H) stage",
@@ -2069,6 +2068,33 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "ebea2fe0-b534-482c-87f0-7c5fcdb7bf9c",
+      "company": "GlobeTech",
+      "title": "Localisation QA Engineer with Spanish - Latin American",
+      "locations": [
+        "Cork, Ireland"
+      ],
+      "cities": [
+        "Cork"
+      ],
+      "countries": [
+        "Ireland"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/25wo7b92teu",
+      "url": "https://trueinterview.io/jobs/globetech-localisation-qa-engineer-with-spanish-latin-american-ebea2fe0b534",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "6bbb93db-ba13-40d1-bdc8-22bdb580ff35",
       "company": "HBSE",
       "title": "Analytics Engineer",
@@ -2371,6 +2397,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "abaca93d-10f1-4e42-b10a-7264c258fda3",
+      "company": "Spanish Point Technologies",
+      "title": "Graduate Site Reliability Engineer",
+      "locations": [
+        "Clontarf, Ireland"
+      ],
+      "cities": [],
+      "countries": [
+        "Ireland"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.spanishpoint.ie/Careers/Graduate-Site-Reliability-Engineer",
+      "url": "https://trueinterview.io/jobs/spanish-point-technologies-graduate-site-reliability-engineer-abaca93d10f1",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "01e62a2e-8642-428d-8362-10e7e5670282",
       "company": "Symbotic",
       "title": "New Grad- Field Services Engineer",
@@ -2396,6 +2447,33 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "38b3bb74-4ce6-411d-8a9e-0182148c8e3d",
+      "company": "T Bourke & Co Ltd",
+      "title": "Graduate Mechanical Project Engineer",
+      "locations": [
+        "Dublin, Ireland"
+      ],
+      "cities": [
+        "Dublin"
+      ],
+      "countries": [
+        "Ireland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://api.occupop.com/shared/job/graduate-mechanical-project-engineer-4ada7/indeed",
+      "url": "https://trueinterview.io/jobs/t-bourke-and-co-ltd-graduate-mechanical-project-engineer-38b3bb744ce6",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "8d139119-9d8b-4e97-b89e-b9a8e2552f25",
       "company": "Talisman Advisory Partners",
       "title": "Arc Flash Power Systems Engineer",
@@ -2417,6 +2495,31 @@
       "source": "indeed",
       "applyUrl": "https://talismanap.com/jobs/arc-flash-power-systems-engineer-7522/",
       "url": "https://trueinterview.io/jobs/talisman-advisory-partners-arc-flash-power-systems-engineer-8d1391199d8b",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "d42c4457-995d-4269-8660-e563a2733b8d",
+      "company": "Telgian Corporation",
+      "title": "Engineering Associate",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2d978511-fc2a-438d-a6a7-bd865de86bb9&ccId=19000101_000001&jobId=68341&lang=en_US",
+      "url": "https://trueinterview.io/jobs/telgian-corporation-engineering-associate-d42c4457995d",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3506,6 +3609,33 @@
       "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
       "postedAt": "2026-12-10T07:07:00.000Z",
       "updatedAt": "2026-12-10T07:07:00.000Z"
+    },
+    {
+      "id": "d5111588-db96-4483-b61b-eecc7f1397e9",
+      "company": "Apple",
+      "title": "Site Reliability Engineer, Early Careers",
+      "locations": [
+        "Dublin, Ireland"
+      ],
+      "cities": [
+        "Dublin"
+      ],
+      "countries": [
+        "Ireland"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200682973-0562?board_id=JB001",
+      "url": "https://trueinterview.io/jobs/apple-site-reliability-engineer-early-careers-d5111588db96",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
       "id": "82708b31-bd2d-4be4-8c2e-461d8d9b07fb",
@@ -8613,31 +8743,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/00g9mm4n9us",
       "url": "https://trueinterview.io/jobs/mach-industries-help-desk-technician-entry-level-1ad3fc836ae7",
-      "postedAt": "2026-12-07T06:00:00.000Z",
-      "updatedAt": "2026-12-07T06:00:00.000Z"
-    },
-    {
-      "id": "40dc5377-7d5a-4da8-8598-8a1459281113",
-      "company": "Naval Nuclear Laboratory",
-      "title": "Mechanical Engineer, Associate (Entry Level)",
-      "locations": [
-        "Schenectady, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://navalnuclearlab.energy.gov/job-search/job-detail/?job-id=9432",
-      "url": "https://trueinterview.io/jobs/naval-nuclear-laboratory-mechanical-engineer-associate-entry-level-40dc53777d5a",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
@@ -30978,32 +31083,6 @@
       "updatedAt": "2026-11-20T20:53:00.000Z"
     },
     {
-      "id": "d54ed066-7ae3-4b9c-aacd-3d67f93a0630",
-      "company": "Texas Tech University",
-      "title": "Business Intelligence Developer",
-      "locations": [
-        "Lubbock, TX",
-        "Lubbock"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://sjobs.brassring.com/TGNewUI/Search/Home/Homewithpreload?partnerid=25898&siteid=5635&Pagetype=jobdetails&jobid=916871",
-      "url": "https://trueinterview.io/jobs/texas-tech-university-business-intelligence-developer-d54ed0667ae3",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T20:28:14.000Z"
-    },
-    {
       "id": "12d747b8-cb27-423b-83e9-baca2a3762aa",
       "company": "Dev10",
       "title": "Entry Level Software Developer",
@@ -47419,84 +47498,6 @@
       "url": "https://trueinterview.io/jobs/raytheon-software-test-engineer-i-c8c88b477ffc",
       "postedAt": "2026-11-14T16:16:00.000Z",
       "updatedAt": "2026-11-14T16:16:00.000Z"
-    },
-    {
-      "id": "af85e9ec-990d-4a2b-88e0-a1f469730f57",
-      "company": "H&P",
-      "title": "Cybersecurity Analyst I",
-      "locations": [
-        "Tulsa, OK"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481962366/",
-      "url": "https://trueinterview.io/jobs/h-and-p-cybersecurity-analyst-i-af85e9ec990d",
-      "postedAt": "2026-11-14T14:41:00.000Z",
-      "updatedAt": "2026-11-14T14:41:00.000Z"
-    },
-    {
-      "id": "64364cd9-2eb1-46aa-8a18-3af4a5c9a638",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Software Development Graduate, AWS, 2027 Sydney",
-      "locations": [
-        "Sydney, New South Wales, Australia"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455933434/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-software-development-graduate-aws-2027-64364cd92eb1",
-      "postedAt": "2026-11-14T14:27:00.000Z",
-      "updatedAt": "2026-11-14T14:27:00.000Z"
-    },
-    {
-      "id": "e349efeb-09ec-42bb-bae8-57d7e1afa5ea",
-      "company": "Arlo Technologies, Inc.",
-      "title": "Hardware Engineer",
-      "locations": [
-        "Carlsbad, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4452570902/",
-      "url": "https://trueinterview.io/jobs/arlo-technologies-inc-hardware-engineer-e349efeb09ec",
-      "postedAt": "2026-11-14T14:16:00.000Z",
-      "updatedAt": "2026-11-14T14:16:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
