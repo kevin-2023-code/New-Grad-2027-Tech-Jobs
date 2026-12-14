@@ -6,59 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T07:21:20.112Z",
-  "count": 2146,
+  "listingsChangedAt": "2026-12-14T08:13:26.907Z",
+  "count": 2142,
   "listings": [
-    {
-      "id": "eb97ef89-74f0-4adb-9aac-0c2e7f547bdf",
-      "company": "EPITEC",
-      "title": "Product Engineer Body",
-      "locations": [
-        "Dearborn, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498581306/",
-      "url": "https://trueinterview.io/jobs/epitec-product-engineer-body-eb97ef8974f0",
-      "postedAt": "2026-12-14T07:07:00.000Z",
-      "updatedAt": "2026-12-14T07:07:00.000Z"
-    },
-    {
-      "id": "03d647c0-94b0-4859-b447-7d24c64a2dd3",
-      "company": "Archer",
-      "title": "Flight Control Software Engineer I (Onsite)",
-      "locations": [
-        "Cedar Rapids, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500967017/",
-      "url": "https://trueinterview.io/jobs/archer-flight-control-software-engineer-i-onsite-03d647c094b0",
-      "postedAt": "2026-12-14T06:45:00.000Z",
-      "updatedAt": "2026-12-14T06:45:00.000Z"
-    },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
       "company": "Taiwan Surface Mounting Technology Corp",
@@ -136,31 +86,6 @@
       "updatedAt": "2026-12-14T04:51:00.000Z"
     },
     {
-      "id": "c23c67b8-e289-4088-bac0-c90392736074",
-      "company": "PARKER FINANCIAL SERVICES",
-      "title": "Medical Data Analyst- Urgent Vacancy",
-      "locations": [
-        "Philadelphia, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=98984c18f138fdbf",
-      "url": "https://trueinterview.io/jobs/parker-financial-services-medical-data-analyst-urgent-vacancy-c23c67b8e289",
-      "postedAt": "2026-12-14T01:00:01.000Z",
-      "updatedAt": "2026-12-14T01:00:01.000Z"
-    },
-    {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
       "company": "OyaCyber",
       "title": "Cybersecurity Pre-Sales Specialist",
@@ -184,6 +109,31 @@
       "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
       "postedAt": "2026-12-13T21:04:00.000Z",
       "updatedAt": "2026-12-13T21:04:00.000Z"
+    },
+    {
+      "id": "4ce9e224-7179-4f03-8b15-ec9bb79bc84a",
+      "company": "SINC",
+      "title": "Help Desk & Field Technician",
+      "locations": [
+        "Carbondale, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=4d83f8b497a62843",
+      "url": "https://trueinterview.io/jobs/sinc-help-desk-and-field-technician-4ce9e2247179",
+      "postedAt": "2026-12-13T19:08:40.000Z",
+      "updatedAt": "2026-12-13T19:08:40.000Z"
     },
     {
       "id": "e03f5d89-f721-4850-bf88-e208a9708499",
@@ -1612,31 +1562,6 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
-      "id": "f0c44604-cddc-4ce1-b127-b30f8b7207a8",
-      "company": "BlueCross BlueShield of Vermont",
-      "title": "Business Intelligence Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c0391ed8-867c-4bc1-889e-a5e307b5d8c4&ccId=19000101_000001&jobId=576961&lang=en_US",
-      "url": "https://trueinterview.io/jobs/bluecross-blueshield-of-vermont-business-intelligence-developer-f0c44604cddc",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
       "id": "44207a95-6e98-4ad0-af6b-191a1bffd069",
       "company": "Boeing",
       "title": "Entry-Level Guidance & Control Engineer",
@@ -2161,33 +2086,6 @@
       "source": "indeed",
       "applyUrl": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678",
       "url": "https://trueinterview.io/jobs/pratt-miller-design-engineer-i-db0a9419e89a",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "abca83f2-d1c5-40a8-a8cb-278816379d9a",
-      "company": "Sargent & Lundy",
-      "title": "Operations Specialist – Data Analytics/Power Platform Developer",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-sargentlundy.icims.com/jobs/31328/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/sargent-and-lundy-operations-specialist-data-analytics-power-abca83f2d1c5",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3629,6 +3527,31 @@
       "source": "indeed",
       "applyUrl": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946",
       "url": "https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "33afe9df-541e-439c-80e4-c6454ba919a9",
+      "company": "PS&S",
+      "title": "Electrical Designer",
+      "locations": [
+        "Warren, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45a2eaf9-05fc-4f70-bcc3-7f5e159ba74b&ccId=19000101_000001&jobId=586627&lang=en_US",
+      "url": "https://trueinterview.io/jobs/ps-and-s-electrical-designer-33afe9df541e",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -55009,31 +54932,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-limited-employment-up-to-6-months-f-m-d-efd0f609ce5b",
       "postedAt": "2026-10-15T10:14:52.000Z",
       "updatedAt": "2026-10-15T10:14:52.000Z"
-    },
-    {
-      "id": "798a6edc-4c0f-40ae-83a2-26c4436602cd",
-      "company": "PA Consulting",
-      "title": "2027 Graduate - Electronic Engineer - Cambridge",
-      "locations": [
-        "Melbourn, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/PAConsulting/744000155681297-2027-graduate-electronic-engineer-cambridge",
-      "url": "https://trueinterview.io/jobs/pa-consulting-2027-graduate-electronic-engineer-cambridge-798a6edc4c0f",
-      "postedAt": "2026-10-15T07:37:13.000Z",
-      "updatedAt": "2026-10-15T07:37:13.000Z"
     }
   ]
 }
