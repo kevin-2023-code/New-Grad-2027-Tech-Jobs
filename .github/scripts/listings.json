@@ -6,33 +6,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T01:17:35.652Z",
-  "count": 2154,
+  "listingsChangedAt": "2026-12-14T02:13:43.189Z",
+  "count": 2152,
   "listings": [
     {
-      "id": "ecca8b58-e75e-4aa1-9408-e39565f6f9d5",
-      "company": "Lockheed Martin",
-      "title": "Aerostructures Manufacturing Engineer",
+      "id": "bd594c76-2f5c-4eab-95a4-850c8dba6bfc",
+      "company": "Coupang",
+      "title": "가격운영 디렉터 (AI 에이전트 기반 운영 및 ML 데이터 엔진)",
       "locations": [
-        "Stratford, CT"
+        "Seoul, South Korea"
       ],
-      "cities": [],
+      "cities": [
+        "Seoul"
+      ],
       "countries": [
-        "United States"
+        "South Korea"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499917946/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-aerostructures-manufacturing-engineer-ecca8b58e75e",
-      "postedAt": "2026-12-13T22:51:00.000Z",
-      "updatedAt": "2026-12-13T22:51:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500926680/",
+      "url": "https://trueinterview.io/jobs/coupang-ai-ml-bd594c762f5c",
+      "postedAt": "2026-12-14T00:56:00.000Z",
+      "updatedAt": "2026-12-14T00:56:00.000Z"
     },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
@@ -233,31 +235,6 @@
       "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
       "postedAt": "2026-12-13T06:34:00.000Z",
       "updatedAt": "2026-12-13T06:34:00.000Z"
-    },
-    {
-      "id": "b01b1ec6-f579-4352-853f-5cef54d1a645",
-      "company": "Persona AI",
-      "title": "Engineer I, Perception",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6",
-      "url": "https://trueinterview.io/jobs/persona-ai-engineer-i-perception-b01b1ec6f579",
-      "postedAt": "2026-12-13T06:00:00.000Z",
-      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
@@ -48579,35 +48556,6 @@
       "url": "https://trueinterview.io/jobs/maven-robotics-robotics-ai-research-engineer-corl-2048d7ba9cb1",
       "postedAt": "2026-11-14T04:15:00.000Z",
       "updatedAt": "2026-11-14T04:15:00.000Z"
-    },
-    {
-      "id": "e9d3ea18-6c27-4ac0-9c8e-b12925ae7a5f",
-      "company": "aPriori Technologies",
-      "title": "IT Support Technician",
-      "locations": [
-        "Boston, MA, 02109, US",
-        "Remote",
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4658220?listingId=53da37ff-3177-4ee9-8111-0522697c7d3b",
-      "url": "https://trueinterview.io/jobs/apriori-technologies-it-support-technician-e9d3ea186c27",
-      "postedAt": "2026-11-14T01:12:49.000Z",
-      "updatedAt": "2026-11-14T01:12:49.000Z"
     },
     {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
