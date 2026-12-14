@@ -6,113 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T13:11:02.006Z",
-  "count": 2126,
+  "listingsChangedAt": "2026-12-14T14:11:08.899Z",
+  "count": 2112,
   "listings": [
-    {
-      "id": "d7575f22-3f63-40ff-b80e-6614e33cf406",
-      "company": "Mistral",
-      "title": "Research Engineer - Cybersecurity (RL Environments)",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501949244/",
-      "url": "https://trueinterview.io/jobs/mistral-research-engineer-cybersecurity-rl-environments-d7575f223f63",
-      "postedAt": "2026-12-14T12:45:00.000Z",
-      "updatedAt": "2026-12-14T12:45:00.000Z"
-    },
-    {
-      "id": "98725387-8009-4692-9601-d98902f000d6",
-      "company": "Coherent Corp.",
-      "title": "Process Engineer, Lithography",
-      "locations": [
-        "Stockholm, Stockholm County, Sweden"
-      ],
-      "cities": [
-        "Stockholm"
-      ],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501952744/",
-      "url": "https://trueinterview.io/jobs/coherent-corp-process-engineer-lithography-987253878009",
-      "postedAt": "2026-12-14T12:42:00.000Z",
-      "updatedAt": "2026-12-14T12:42:00.000Z"
-    },
-    {
-      "id": "4974e100-3fd0-4c27-bd7c-745e4c781fa5",
-      "company": "IBM",
-      "title": "AI Software Engineer, Digital Workforce",
-      "locations": [
-        "Boston, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499975192/",
-      "url": "https://trueinterview.io/jobs/ibm-ai-software-engineer-digital-workforce-4974e1003fd0",
-      "postedAt": "2026-12-14T12:28:00.000Z",
-      "updatedAt": "2026-12-14T12:28:00.000Z"
-    },
-    {
-      "id": "9c9282dd-0f1e-4ce9-aa75-e080bbbc7132",
-      "company": "ON Data Staffing",
-      "title": "Snowflake AI Data Engineer",
-      "locations": [
-        "Atlanta Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501946968/",
-      "url": "https://trueinterview.io/jobs/on-data-staffing-snowflake-ai-data-engineer-9c9282dd0f1e",
-      "postedAt": "2026-12-14T12:25:00.000Z",
-      "updatedAt": "2026-12-14T12:25:00.000Z"
-    },
     {
       "id": "34b18029-0198-485c-894c-a658fda6876a",
       "company": "Ladders",
@@ -139,156 +35,56 @@
       "updatedAt": "2026-12-14T12:18:00.000Z"
     },
     {
-      "id": "4ad62af9-ef53-4354-81fd-d5f029a44a15",
-      "company": "Coherent Corp.",
-      "title": "Engineer 1, Industrial Engineering",
+      "id": "a5b8be52-2466-40d3-8cca-8cbeab50cd52",
+      "company": "SAP",
+      "title": "Machine Learning Engineering Specialist – SAP HANA Security",
       "locations": [
-        "Dong Nai, Vietnam"
+        "Xi'an, Shaanxi, China"
       ],
       "cities": [],
       "countries": [
         "Other"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501969153/",
-      "url": "https://trueinterview.io/jobs/coherent-corp-engineer-1-industrial-engineering-4ad62af9ef53",
-      "postedAt": "2026-12-14T12:12:00.000Z",
-      "updatedAt": "2026-12-14T12:12:00.000Z"
-    },
-    {
-      "id": "85e03c0a-7327-4e90-bb65-5ca071db513e",
-      "company": "Crewlia",
-      "title": "Data Scientist (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Scientist",
+      "role": "Machine Learning Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501965086/",
-      "url": "https://trueinterview.io/jobs/crewlia-data-scientist-remote-85e03c0a7327",
-      "postedAt": "2026-12-14T12:07:00.000Z",
-      "updatedAt": "2026-12-14T12:07:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499972336/",
+      "url": "https://trueinterview.io/jobs/sap-machine-learning-engineering-specialist-sap-hana-security-a5b8be522466",
+      "postedAt": "2026-12-14T12:16:00.000Z",
+      "updatedAt": "2026-12-14T12:16:00.000Z"
     },
     {
-      "id": "45dc6cdf-fe7d-4daa-b598-8740845767d5",
-      "company": "Avalon Healthcare Solutions",
-      "title": "Data Engineer - Healthcare Claims & Analytics",
+      "id": "702f1573-fef3-4b28-943a-cfe38bad4218",
+      "company": "Kenos Technology",
+      "title": "Data Scientist / Gen AI Engineer",
       "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492725143/",
-      "url": "https://trueinterview.io/jobs/avalon-healthcare-solutions-data-engineer-healthcare-claims-45dc6cdffe7d",
-      "postedAt": "2026-12-14T11:59:00.000Z",
-      "updatedAt": "2026-12-14T11:59:00.000Z"
-    },
-    {
-      "id": "ab1aabf3-2bd2-4c06-8dbb-233fc0daee2a",
-      "company": "Caliber Smart",
-      "title": "Microsoft Fabric Data Engineer Local to GA (Contract to Hire)",
-      "locations": [
-        "Conyers, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499977273/",
-      "url": "https://trueinterview.io/jobs/caliber-smart-microsoft-fabric-data-engineer-local-to-ga-contract-ab1aabf32bd2",
-      "postedAt": "2026-12-14T11:59:00.000Z",
-      "updatedAt": "2026-12-14T11:59:00.000Z"
-    },
-    {
-      "id": "567d2e0b-1909-4f45-b9b6-3e0753c4e998",
-      "company": "Coherent Corp.",
-      "title": "Engineer - Polishing",
-      "locations": [
-        "Bandar Prai (Mukim 1A), Penang, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500968943/",
-      "url": "https://trueinterview.io/jobs/coherent-corp-engineer-polishing-567d2e0b1909",
-      "postedAt": "2026-12-14T11:52:00.000Z",
-      "updatedAt": "2026-12-14T11:52:00.000Z"
-    },
-    {
-      "id": "e9e8ebbb-8456-4e81-b06f-dede0b2228af",
-      "company": "SpaceX Super Intelligence",
-      "title": "Network Engineer - Planning & Procurement",
-      "locations": [
-        "Seattle, WA"
+        "Madrid, Spain"
       ],
       "cities": [
-        "Seattle, WA"
+        "Madrid"
       ],
       "countries": [
-        "United States"
+        "Spain"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4405895104/",
-      "url": "https://trueinterview.io/jobs/spacex-super-intelligence-network-engineer-planning-and-procurement-e9e8ebbb8456",
-      "postedAt": "2026-12-14T11:52:00.000Z",
-      "updatedAt": "2026-12-14T11:52:00.000Z"
+      "source": "indeed",
+      "applyUrl": "https://trabajo.kenostechnology.com/data-scientist-gen-ai-engineer-2XbPMTSh26vM/",
+      "url": "https://trueinterview.io/jobs/kenos-technology-data-scientist-gen-ai-engineer-702f1573fef3",
+      "postedAt": "2026-12-14T11:47:14.000Z",
+      "updatedAt": "2026-12-14T11:47:14.000Z"
     },
     {
       "id": "7f328e6b-1818-4a8c-952c-dfcb53857f17",
@@ -314,58 +110,6 @@
       "url": "https://trueinterview.io/jobs/nxp-semiconductors-2027-campus-field-application-engineer-mpu-7f328e6b1818",
       "postedAt": "2026-12-14T09:43:00.000Z",
       "updatedAt": "2026-12-14T09:43:00.000Z"
-    },
-    {
-      "id": "c81a95a4-2e98-4c1d-b081-3044c38ef531",
-      "company": "LGT Group",
-      "title": "DevOps Plattform Engineer–AI Platforms 80-100% (w/m/d)",
-      "locations": [
-        "Bendern, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.lgt.com/global-de/karriere/jobs/devops-plattform-engineer-ai-platforms-80-100-w-m-d--391268",
-      "url": "https://trueinterview.io/jobs/lgt-group-devops-plattform-engineer-ai-platforms-80-100-w-m-d-c81a95a42e98",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "8cee2cde-aea5-4e1e-a507-e427973d0857",
-      "company": "Safir Consulting",
-      "title": "Développeur Python / Quant - Risque de Crédit - H/F/X",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.efinancialcareers.fr/jobs-France-Paris-D%C3%A9veloppeur_Python__Quant_-_Risque_de_Cr%C3%A9dit_-_HFX.id25081598",
-      "url": "https://trueinterview.io/jobs/safir-consulting-developpeur-python-quant-risque-de-credit-h-f-x-8cee2cdeaea5",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
@@ -442,6 +186,59 @@
       "url": "https://trueinterview.io/jobs/siemens-healthineers-duales-masterstudium-cyber-security-engineer-m-7ca65d10e496",
       "postedAt": "2026-12-14T04:51:00.000Z",
       "updatedAt": "2026-12-14T04:51:00.000Z"
+    },
+    {
+      "id": "412458d0-f569-4bb0-bb0a-75939f226033",
+      "company": "Amazon",
+      "title": "Datacenter IT Technician Trainee (12 months), Data Centre Operations, Melbourne",
+      "locations": [
+        "Melbourne, Victoria, Australia"
+      ],
+      "cities": [
+        "Melbourne"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10627577/datacenter-it-technician-trainee-12-months-data-centre-operations-melbourne",
+      "url": "https://trueinterview.io/jobs/amazon-datacenter-it-technician-trainee-12-months-data-centre-412458d0f569",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "de58af94-a87f-442d-b453-a4bf888be1ea",
+      "company": "Weekday AI (YC W21)",
+      "title": "Frontend Engineer",
+      "locations": [
+        "United States",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://apply.workable.com/weekday-1/j/156FFC1AAD/",
+      "url": "https://trueinterview.io/jobs/weekday-ai-yc-w21-frontend-engineer-de58af94a87f",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
@@ -1412,6 +1209,32 @@
       "updatedAt": "2026-12-11T18:22:00.000Z"
     },
     {
+      "id": "9d0e24ed-58bc-492e-8bb2-a845b44f768a",
+      "company": "Executive Decision",
+      "title": "Facilities Storage Engineer",
+      "locations": [
+        "Ridgewood, NY",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://executive-decision-llc.careerplug.com/j/038ba0n",
+      "url": "https://trueinterview.io/jobs/executive-decision-facilities-storage-engineer-9d0e24ed58bc",
+      "postedAt": "2026-12-11T16:33:35.000Z",
+      "updatedAt": "2026-12-11T16:33:35.000Z"
+    },
+    {
       "id": "68af3cb1-52be-488a-a2ad-0a11969d781e",
       "company": "NXP Semiconductors",
       "title": "Entry Level Silicon Validation Engineer",
@@ -1895,6 +1718,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "f2c33a2f-74e3-4e69-9f29-40e24587bf46",
+      "company": "Amazon.com",
+      "title": "SDE, Constellation Operations, Amazon Leo",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10627195/sde-constellation-operations-amazon-leo?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-sde-constellation-operations-amazon-leo-f2c33a2f74e3",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "741a0124-1255-432d-a751-03a9143b4688",
       "company": "AXA / France",
       "title": "Data Scientist / ML Engineer (F/H) stage",
@@ -2094,6 +1942,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ekpc.coop/psc/HRAPPPRD/EMPLOYEE/JOBS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&JobOpeningId=5518&SiteId=1&PostingSeq=1",
       "url": "https://trueinterview.io/jobs/east-kentucky-power-cooperative-reliability-and-technical-support-51783981a0f0",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "167ae665-bb2e-4e56-97b9-79a0f159e508",
+      "company": "EMERTON GROUP",
+      "title": "Strategy Consultant & Data Scientist - Hong Kong Office",
+      "locations": [
+        "Hong Kong"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://emertongroup.recruitee.com/l/en/o/strategy-consultant-data-scientist-hong-kong-office",
+      "url": "https://trueinterview.io/jobs/emerton-group-strategy-consultant-and-data-scientist-hong-kong-167ae665bb2e",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2569,6 +2442,31 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/XMLNAME-2027-Hardware-Security-Engineer_R017232",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-hardware-security-engineer-0f5b7f8a18b1",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "cc9262b6-e319-4f47-ae53-f8d81b79773d",
+      "company": "TPC Wire & Cable",
+      "title": "Application Engineer I",
+      "locations": [
+        "Macedonia, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729026/TPC-Wire-and-Cable/Application-Engineer-I",
+      "url": "https://trueinterview.io/jobs/tpc-wire-and-cable-application-engineer-i-cc9262b6e319",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3506,33 +3404,6 @@
       "url": "https://trueinterview.io/jobs/tetra-pak-future-talent-junior-it-analyst-bf34c975230a",
       "postedAt": "2026-12-10T12:45:17.000Z",
       "updatedAt": "2026-12-10T12:45:17.000Z"
-    },
-    {
-      "id": "1a1fcf59-1f37-4d9d-8e87-e0430c31ab7d",
-      "company": "SAP Fioneer",
-      "title": "Graduate ABAP Developer South Africa (f/d/m)",
-      "locations": [
-        "Cape Town, Western Cape, South Africa",
-        "Johannesburg, Gauteng, South Africa",
-        "Pretoria, Gauteng, South Africa"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499659543/",
-      "url": "https://trueinterview.io/jobs/sap-fioneer-graduate-abap-developer-south-africa-f-d-m-1a1fcf591f37",
-      "postedAt": "2026-12-10T12:21:00.000Z",
-      "updatedAt": "2026-12-10T12:21:00.000Z"
     },
     {
       "id": "d30fdfb4-14ac-4132-baa4-d1c2b991cb62",
@@ -47628,225 +47499,6 @@
       "updatedAt": "2026-11-14T14:16:00.000Z"
     },
     {
-      "id": "889c0df3-32a6-4fad-8b97-3d12635ad9aa",
-      "company": "Two Sigma",
-      "title": "AI Research Scientist - Campus Full-Time",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4353221258/",
-      "url": "https://trueinterview.io/jobs/two-sigma-ai-research-scientist-campus-full-time-889c0df332a6",
-      "postedAt": "2026-11-14T13:39:00.000Z",
-      "updatedAt": "2026-11-14T13:39:00.000Z"
-    },
-    {
-      "id": "797fb51d-5021-441d-a9c3-ec3ded4e5053",
-      "company": "ByteDance",
-      "title": "iOS Engineer Graduate (Global Payment) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474551513/",
-      "url": "https://trueinterview.io/jobs/bytedance-ios-engineer-graduate-global-payment-2027-start-797fb51d5021",
-      "postedAt": "2026-11-14T13:20:00.000Z",
-      "updatedAt": "2026-11-14T13:20:00.000Z"
-    },
-    {
-      "id": "f4c5e6c1-5f1b-4d86-a8e8-ab820cf1525d",
-      "company": "ByteDance",
-      "title": "LLM System Backend Engineer Graduate (AML Ark) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475059371/",
-      "url": "https://trueinterview.io/jobs/bytedance-llm-system-backend-engineer-graduate-aml-ark-2027-start-f4c5e6c15f1b",
-      "postedAt": "2026-11-14T13:19:00.000Z",
-      "updatedAt": "2026-11-14T13:19:00.000Z"
-    },
-    {
-      "id": "58e3bb91-7cf0-412a-a828-2414449f62f2",
-      "company": "ByteDance",
-      "title": "Security Engineer (Infrastructure Security SDLC) Graduate (Security BP) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475049699/",
-      "url": "https://trueinterview.io/jobs/bytedance-security-engineer-infrastructure-security-sdlc-graduate-58e3bb917cf0",
-      "postedAt": "2026-11-14T13:19:00.000Z",
-      "updatedAt": "2026-11-14T13:19:00.000Z"
-    },
-    {
-      "id": "630c4682-7ee6-4c18-9e52-24682d033432",
-      "company": "ByteDance",
-      "title": "Front-end Development Software Engineer Graduate (BytePlus) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475063173/",
-      "url": "https://trueinterview.io/jobs/bytedance-front-end-development-software-engineer-graduate-byteplus-630c46827ee6",
-      "postedAt": "2026-11-14T13:09:00.000Z",
-      "updatedAt": "2026-11-14T13:09:00.000Z"
-    },
-    {
-      "id": "43a1d945-7419-41e1-b659-ff0a33fb668c",
-      "company": "ByteDance",
-      "title": "Machine Learning Backend Engineer Graduate (AML MLdev) - 2027 Start",
-      "locations": [
-        "San Jose, CA",
-        "Singapore"
-      ],
-      "cities": [
-        "San Jose, CA",
-        "Singapore"
-      ],
-      "countries": [
-        "United States",
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475063213/",
-      "url": "https://trueinterview.io/jobs/bytedance-machine-learning-backend-engineer-graduate-aml-mldev-2027-43a1d9457419",
-      "postedAt": "2026-11-14T10:00:00.000Z",
-      "updatedAt": "2026-11-14T13:05:00.000Z"
-    },
-    {
-      "id": "dff669dd-2626-41c5-afe6-52a3ae3e90ec",
-      "company": "ByteDance",
-      "title": "Machine Learning System Engineer Graduate (AML) - 2026 Start (PhD)",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475048736/",
-      "url": "https://trueinterview.io/jobs/bytedance-machine-learning-system-engineer-graduate-aml-2026-start-dff669dd2626",
-      "postedAt": "2026-11-14T13:00:00.000Z",
-      "updatedAt": "2026-11-14T13:00:00.000Z"
-    },
-    {
-      "id": "5933ea89-e92a-4bb3-9c71-d9981a1a9b7b",
-      "company": "ByteDance",
-      "title": "Backend Applied Machine Learning Engineer Graduate (AML Efficiency Tool) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475059300/",
-      "url": "https://trueinterview.io/jobs/bytedance-backend-applied-machine-learning-engineer-graduate-aml-5933ea89e92a",
-      "postedAt": "2026-11-14T12:59:00.000Z",
-      "updatedAt": "2026-11-14T12:59:00.000Z"
-    },
-    {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
       "company": "Shield",
       "title": "Electrical Engineer I - New Grad (SEA) (R6107)",
@@ -54473,31 +54125,6 @@
       "url": "https://trueinterview.io/jobs/walker-consultants-entry-level-structural-engineer-restoration-c3960dc661ea",
       "postedAt": "2026-10-15T15:29:13.000Z",
       "updatedAt": "2026-10-15T15:29:13.000Z"
-    },
-    {
-      "id": "e42de3d6-6fd7-4744-9176-50269ddd2d21",
-      "company": "Wabtec",
-      "title": "LEAD Program - Engineering",
-      "locations": [
-        "Erie, Pennsylvania, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Wabtec/3743990016144076-lead-program-engineering",
-      "url": "https://trueinterview.io/jobs/wabtec-lead-program-engineering-e42de3d66fd7",
-      "postedAt": "2026-10-15T13:47:50.000Z",
-      "updatedAt": "2026-10-15T13:47:50.000Z"
     }
   ]
 }
