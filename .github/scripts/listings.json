@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T23:08:20.871Z",
-  "count": 2163,
+  "listingsChangedAt": "2026-12-14T00:25:07.736Z",
+  "count": 2159,
   "listings": [
+    {
+      "id": "37763f74-aeb3-4a70-a9e2-62fae1ef0165",
+      "company": "Korn Ferry",
+      "title": "Capital Project and Reliability Engineer",
+      "locations": [
+        "Elk Grove Village, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500925696/",
+      "url": "https://trueinterview.io/jobs/korn-ferry-capital-project-and-reliability-engineer-37763f74aeb3",
+      "postedAt": "2026-12-13T23:56:00.000Z",
+      "updatedAt": "2026-12-13T23:56:00.000Z"
+    },
     {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
       "company": "OyaCyber",
@@ -1437,7 +1462,8 @@
       "company": "Amazon Web Services",
       "title": "Systems Development Engineer, Early Career – 2027 (US)",
       "locations": [
-        "Seattle, WA"
+        "Seattle, WA",
+        "Arlington, VA"
       ],
       "cities": [
         "Seattle, WA"
@@ -1506,6 +1532,33 @@
       "source": "indeed",
       "applyUrl": "https://bowwavellc.jobs.agile-ats.com/jobs/details/393",
       "url": "https://trueinterview.io/jobs/bow-wave-llc-data-engineer-2-ts-required-washington-dc-area-163d8a542436",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "f55ed377-5913-4818-a08e-019949b29145",
+      "company": "Branom Instrument Company",
+      "title": "Application Engineer - Process Heat",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://branom.bamboohr.com/careers/52?postedDate=2026-12-11",
+      "url": "https://trueinterview.io/jobs/branom-instrument-company-application-engineer-process-heat-f55ed3775913",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -1811,6 +1864,32 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "d9406b48-f6b4-4120-b04c-2c6a19348dd5",
+      "company": "Index Analytics LLC",
+      "title": "Copado Engineer",
+      "locations": [
+        "Windsor Mill, MD",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/F631D597336939B4041FBF6F99B99804/jobs/197420",
+      "url": "https://trueinterview.io/jobs/index-analytics-llc-copado-engineer-d9406b48f6b4",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "69968712-0f58-469a-87ae-81c8a7f30e99",
       "company": "Inmar",
       "title": "Software Engineer",
@@ -2034,6 +2113,31 @@
       "source": "indeed",
       "applyUrl": "https://resapp.swri.org/ResApp/Job_Details.aspx?JOB_CD=16-01582&JOB_TITLE=ENGINEER%20-%20RESEARCH%20ENGINEER%20-%20RF%20Antenna%20Design",
       "url": "https://trueinterview.io/jobs/southwest-research-institute-engineer-research-engineer-rf-antenna-940252fd81fd",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "435a0af4-d32c-4471-8074-231a654c99f5",
+      "company": "STERIS",
+      "title": "Field Services Engineer I",
+      "locations": [
+        "Mentor, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.steris.com/us/en/job/57567",
+      "url": "https://trueinterview.io/jobs/steris-field-services-engineer-i-435a0af4d32c",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3525,6 +3629,31 @@
       "source": "indeed",
       "applyUrl": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Plastics-Engineer--Color-Management_REQ-1000054337",
       "url": "https://trueinterview.io/jobs/stanley-black-and-decker-plastics-engineer-color-management-e38cacf11bdf",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "32b40cff-0be6-4c8b-91c5-741c6d359c0b",
+      "company": "Suffolk Construction",
+      "title": "BIM/VDC Engineer",
+      "locations": [
+        "Turkey, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-suffolkconstruction.icims.com/jobs/13232/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/suffolk-construction-bim-vdc-engineer-32b40cff0be6",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -48611,137 +48740,6 @@
       "updatedAt": "2026-11-14T00:35:00.000Z"
     },
     {
-      "id": "7a667462-edd3-406e-9d4a-461b7a3c32f5",
-      "company": "ByteDance",
-      "title": "AI Solution Architect Graduate (BytePlus) - 2027 Start",
-      "locations": [
-        "London Area, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475056540/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-solution-architect-graduate-byteplus-2027-start-7a667462edd3",
-      "postedAt": "2026-11-14T00:00:00.000Z",
-      "updatedAt": "2026-11-14T00:00:00.000Z"
-    },
-    {
-      "id": "bf9ad991-543a-44b1-9e67-45c6f41ce59e",
-      "company": "Shield",
-      "title": "Engineer I, Software - New Grad - 6531",
-      "locations": [
-        "Washington, DC",
-        "Arlington, VA"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490717300/",
-      "url": "https://trueinterview.io/jobs/shield-engineer-i-software-new-grad-6531-bf9ad991543a",
-      "postedAt": "2026-11-13T13:00:00.000Z",
-      "updatedAt": "2026-11-13T23:15:00.000Z"
-    },
-    {
-      "id": "7148fe44-63a2-46a7-85fe-f4349b3368e3",
-      "company": "Newport News Shipbuilding, A Division of HII",
-      "title": "SOFTWARE DEVELOPMENT ENGINEER 1",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489816856/",
-      "url": "https://trueinterview.io/jobs/newport-news-shipbuilding-a-division-of-hii-software-development-7148fe4463a2",
-      "postedAt": "2026-11-13T23:13:00.000Z",
-      "updatedAt": "2026-11-13T23:13:00.000Z"
-    },
-    {
-      "id": "75f18ab4-ffb4-44bc-b137-d24a894ffe2d",
-      "company": "Cisco",
-      "title": "Software Developer I (Full Time) - Canada",
-      "locations": [
-        "Ottawa, Ontario, Canada",
-        "Kanata, Ontario, Canada"
-      ],
-      "cities": [
-        "Ottawa, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490750743/",
-      "url": "https://trueinterview.io/jobs/cisco-software-developer-i-full-time-canada-75f18ab4ffb4",
-      "postedAt": "2026-11-13T23:06:00.000Z",
-      "updatedAt": "2026-11-13T23:06:00.000Z"
-    },
-    {
-      "id": "1803c2e4-5329-4438-8838-1781cc839aa7",
-      "company": "IBM",
-      "title": "Software Engineer - Linux, KVM & OpenShift Virtualization (w/m/x)",
-      "locations": [
-        "Ehningen, Baden-Württemberg, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488958147/",
-      "url": "https://trueinterview.io/jobs/ibm-software-engineer-linux-kvm-and-openshift-virtualization-w-m-x-1803c2e45329",
-      "postedAt": "2026-11-13T23:06:00.000Z",
-      "updatedAt": "2026-11-13T23:06:00.000Z"
-    },
-    {
       "id": "a1ed6900-5ed1-40eb-8a83-2cd1f5bb21fc",
       "company": "Frasers Group",
       "title": "Trainee Data Analyst - Elevation Programme",
@@ -53431,33 +53429,6 @@
       "updatedAt": "2026-10-26T08:23:53.000Z"
     },
     {
-      "id": "f6c582e2-0cf9-45e6-bc50-a6b37864e3c5",
-      "company": "Applied Materials",
-      "title": "Algorithm Developer II - New College Grad (Masters - Santa Clara, CA)",
-      "locations": [
-        "Santa Clara, CA, US"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319047027",
-      "url": "https://trueinterview.io/jobs/applied-materials-algorithm-developer-ii-new-college-grad-masters-f6c582e20cf9",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
       "id": "96d17dcb-0ef5-443d-97ad-09a31602c452",
       "company": "Infineon",
       "title": "Graduate - Regional Account Manager Space and Defense",
@@ -55430,86 +55401,6 @@
       "url": "https://trueinterview.io/jobs/pa-consulting-2027-graduate-electronic-engineer-cambridge-798a6edc4c0f",
       "postedAt": "2026-10-15T07:37:13.000Z",
       "updatedAt": "2026-10-15T07:37:13.000Z"
-    },
-    {
-      "id": "0d15186c-dbd4-4baf-adf3-f0428fa1f340",
-      "company": "Sirenopt",
-      "title": "Software Engineer (Early Career) – C++ & Systems",
-      "locations": [
-        "San Leandro, California, United States, Headquarters",
-        "San Leandro, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/sirenopt/jobs/4452002009",
-      "url": "https://trueinterview.io/jobs/sirenopt-software-engineer-early-career-cpp-and-systems-0d15186cdbd4",
-      "postedAt": "2026-10-15T00:00:00.000Z",
-      "updatedAt": "2026-10-15T00:12:40.000Z"
-    },
-    {
-      "id": "261c322b-9fa2-493e-8546-4139b0d778cf",
-      "company": "egis-group",
-      "title": "Entry Structural Engineer",
-      "locations": [
-        "Tewksbury, MA, United States",
-        "Tewksbury, Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000155615291-entry-structural-engineer?oga=true",
-      "url": "https://trueinterview.io/jobs/egis-group-entry-structural-engineer-261c322b9fa2",
-      "postedAt": "2026-10-15T00:00:00.000Z",
-      "updatedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "id": "5ea4d436-a626-478b-a201-96fd9b917736",
-      "company": "waymo",
-      "title": "Field Safety Engineer",
-      "locations": [
-        "Mountain View, CA, USA, Mountain View (US-MTV-EMF680), San Francisco (US-SFO-MKT555)",
-        "Mountain View, CA, USA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8248373",
-      "url": "https://trueinterview.io/jobs/waymo-field-safety-engineer-5ea4d436a626",
-      "postedAt": "2026-10-15T00:00:00.000Z",
-      "updatedAt": "2026-10-15T00:00:00.000Z"
     }
   ]
 }
