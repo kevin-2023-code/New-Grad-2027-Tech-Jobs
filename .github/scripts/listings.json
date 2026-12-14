@@ -6,9 +6,62 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T18:11:07.569Z",
-  "count": 2106,
+  "listingsChangedAt": "2026-12-14T19:08:49.354Z",
+  "count": 2104,
   "listings": [
+    {
+      "id": "1c71c361-b4e8-4076-8a46-73092ce1b532",
+      "company": "Alpaca Research",
+      "title": "Compiler Engineer",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501997852/",
+      "url": "https://trueinterview.io/jobs/alpaca-research-compiler-engineer-1c71c361b4e8",
+      "postedAt": "2026-12-14T18:32:00.000Z",
+      "updatedAt": "2026-12-14T18:32:00.000Z"
+    },
+    {
+      "id": "41ca6a29-196f-4872-8d7a-ec122108abea",
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Software Engineer – Computational Geometry",
+      "locations": [
+        "Fremont, CA",
+        "Wilsonville, OR"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501247848/",
+      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-software-engineer-41ca6a29196f",
+      "postedAt": "2026-12-14T17:42:00.000Z",
+      "updatedAt": "2026-12-14T17:50:00.000Z"
+    },
     {
       "id": "0dfaeec5-00de-4bda-8100-7d621ede9d78",
       "company": "NOV",
@@ -33,33 +86,6 @@
       "url": "https://trueinterview.io/jobs/nov-product-development-engineer-diamond-program-0dfaeec500de",
       "postedAt": "2026-12-14T17:44:00.000Z",
       "updatedAt": "2026-12-14T17:44:00.000Z"
-    },
-    {
-      "id": "41ca6a29-196f-4872-8d7a-ec122108abea",
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Software Engineer – Computational Geometry",
-      "locations": [
-        "Fremont, CA"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501247848/",
-      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-software-engineer-41ca6a29196f",
-      "postedAt": "2026-12-14T17:42:00.000Z",
-      "updatedAt": "2026-12-14T17:42:00.000Z"
     },
     {
       "id": "8b0aa8c3-5a0d-487e-b734-a23f1165aec8",
@@ -47351,85 +47377,6 @@
       "url": "https://trueinterview.io/jobs/husco-data-and-analytics-engineer-c52685343894",
       "postedAt": "2026-11-14T18:54:00.000Z",
       "updatedAt": "2026-11-14T18:54:00.000Z"
-    },
-    {
-      "id": "dcd80933-e3d8-4945-8fca-28ed232c60fa",
-      "company": "SKAFFON",
-      "title": "DevSecOps Engineer (m/w/d) Kubernetes und Supply Chain",
-      "locations": [
-        "Falco, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491086796/",
-      "url": "https://trueinterview.io/jobs/skaffon-devsecops-engineer-m-w-d-kubernetes-und-supply-chain-dcd80933e3d8",
-      "postedAt": "2026-11-14T18:29:00.000Z",
-      "updatedAt": "2026-11-14T18:29:00.000Z"
-    },
-    {
-      "id": "273afdae-678b-4889-9085-14b4d0293a64",
-      "company": "CPS, Inc.",
-      "title": "FPGA Engineer - HFT",
-      "locations": [
-        "Chicago, IL",
-        "Austin, TX"
-      ],
-      "cities": [
-        "Chicago, IL",
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481959697/",
-      "url": "https://trueinterview.io/jobs/cps-inc-fpga-engineer-hft-273afdae678b",
-      "postedAt": "2026-11-14T15:15:00.000Z",
-      "updatedAt": "2026-11-14T18:04:00.000Z"
-    },
-    {
-      "id": "3d735aad-2189-4ed6-890b-2653c486b410",
-      "company": "MediaTek",
-      "title": "5G/6G Software/Firmware Engineer",
-      "locations": [
-        "Hsinchu, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473350661/",
-      "url": "https://trueinterview.io/jobs/mediatek-5g-6g-software-firmware-engineer-3d735aad2189",
-      "postedAt": "2026-11-14T17:55:00.000Z",
-      "updatedAt": "2026-11-14T17:55:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
