@@ -6,9 +6,196 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T17:09:26.033Z",
-  "count": 2107,
+  "listingsChangedAt": "2026-12-14T18:11:07.569Z",
+  "count": 2106,
   "listings": [
+    {
+      "id": "0dfaeec5-00de-4bda-8100-7d621ede9d78",
+      "company": "NOV",
+      "title": "Product Development Engineer- Diamond Program",
+      "locations": [
+        "Conroe, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500324313/",
+      "url": "https://trueinterview.io/jobs/nov-product-development-engineer-diamond-program-0dfaeec500de",
+      "postedAt": "2026-12-14T17:44:00.000Z",
+      "updatedAt": "2026-12-14T17:44:00.000Z"
+    },
+    {
+      "id": "41ca6a29-196f-4872-8d7a-ec122108abea",
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Software Engineer – Computational Geometry",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501247848/",
+      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-software-engineer-41ca6a29196f",
+      "postedAt": "2026-12-14T17:42:00.000Z",
+      "updatedAt": "2026-12-14T17:42:00.000Z"
+    },
+    {
+      "id": "8b0aa8c3-5a0d-487e-b734-a23f1165aec8",
+      "company": "The Cypress Group",
+      "title": "Software Engineer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493918256/",
+      "url": "https://trueinterview.io/jobs/the-cypress-group-software-engineer-8b0aa8c35a0d",
+      "postedAt": "2026-12-14T17:31:00.000Z",
+      "updatedAt": "2026-12-14T17:31:00.000Z"
+    },
+    {
+      "id": "8aedce62-177e-4f15-89b0-c6f946c27b3a",
+      "company": "Virtu Financial",
+      "title": "Quantitative Trader",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Trader",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501993727/",
+      "url": "https://trueinterview.io/jobs/virtu-financial-quantitative-trader-8aedce62177e",
+      "postedAt": "2026-12-14T17:00:00.000Z",
+      "updatedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "dab6aeb6-0bb7-464c-b830-54d133333211",
+      "company": "KGS Technology Group, Inc",
+      "title": "DevOps Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501259062/",
+      "url": "https://trueinterview.io/jobs/kgs-technology-group-inc-devops-engineer-dab6aeb60bb7",
+      "postedAt": "2026-12-14T16:53:00.000Z",
+      "updatedAt": "2026-12-14T16:53:00.000Z"
+    },
+    {
+      "id": "cb28a0ed-a380-4010-9dd5-c2df1b6fa9d6",
+      "company": "Talent Groups",
+      "title": "DevOps Engineer",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501528189/",
+      "url": "https://trueinterview.io/jobs/talent-groups-devops-engineer-cb28a0eda380",
+      "postedAt": "2026-12-14T16:43:00.000Z",
+      "updatedAt": "2026-12-14T16:43:00.000Z"
+    },
+    {
+      "id": "3df06c2c-e8e3-4373-af77-d8d438eb0d9d",
+      "company": "Intel",
+      "title": "Firmware Development Undergraduate Engineer",
+      "locations": [
+        "Hillsboro, OR",
+        "Santa Clara, CA",
+        "Folsom, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501240539/",
+      "url": "https://trueinterview.io/jobs/intel-firmware-development-undergraduate-engineer-3df06c2ce8e3",
+      "postedAt": "2026-12-14T16:26:00.000Z",
+      "updatedAt": "2026-12-14T16:26:00.000Z"
+    },
     {
       "id": "0b7f3f03-57a8-4195-981b-475d3eb5dc1c",
       "company": "Aptean",
@@ -108,6 +295,31 @@
       "url": "https://trueinterview.io/jobs/sap-machine-learning-engineering-specialist-sap-hana-security-a5b8be522466",
       "postedAt": "2026-12-14T12:16:00.000Z",
       "updatedAt": "2026-12-14T12:16:00.000Z"
+    },
+    {
+      "id": "7455648c-d90f-4e99-9eab-3a1e941e4204",
+      "company": "Winngoo Link india pvt Ltd",
+      "title": "Junior PHP Developer",
+      "locations": [
+        "India"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://in.indeed.com/viewjob?jk=5926aaa261d2456a",
+      "url": "https://trueinterview.io/jobs/winngoo-link-india-pvt-ltd-junior-php-developer-7455648cd90f",
+      "postedAt": "2026-12-14T11:14:08.000Z",
+      "updatedAt": "2026-12-14T11:14:08.000Z"
     },
     {
       "id": "7f328e6b-1818-4a8c-952c-dfcb53857f17",
@@ -514,31 +726,6 @@
       "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
       "postedAt": "2026-12-13T06:34:00.000Z",
       "updatedAt": "2026-12-13T06:34:00.000Z"
-    },
-    {
-      "id": "4e92a148-d5dc-4c14-a49c-a5e1c223c917",
-      "company": "Triumph Enterprises",
-      "title": "Process Analyst / Technical Writer - WHS OLDCC IT Support Services (Arlington, VA)",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.clearcompany.com/triumphenterprises?jobId=12904fdd-0b76-a864-dba7-2ea590c8a7a2",
-      "url": "https://trueinterview.io/jobs/triumph-enterprises-process-analyst-technical-writer-whs-oldcc-it-4e92a148d5dc",
-      "postedAt": "2026-12-13T06:00:00.000Z",
-      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
@@ -7947,31 +8134,6 @@
       "updatedAt": "2026-12-07T14:45:00.000Z"
     },
     {
-      "id": "5972ee64-7a21-4e07-a8c7-6fe34968d4ae",
-      "company": "Global Lancers",
-      "title": "Flutter Developer",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://in.indeed.com/viewjob?jk=14991dd1308c91df",
-      "url": "https://trueinterview.io/jobs/global-lancers-flutter-developer-5972ee647a21",
-      "postedAt": "2026-12-07T13:44:19.000Z",
-      "updatedAt": "2026-12-07T13:44:19.000Z"
-    },
-    {
       "id": "c4ee05d6-32c6-463c-b04d-bf820f79a94f",
       "company": "Enjoyor Co., Ltd.",
       "title": "Full Stack Engineer",
@@ -11765,31 +11927,6 @@
       "updatedAt": "2026-12-04T05:00:00.000Z"
     },
     {
-      "id": "84b5296c-5871-4547-b8fc-5020f0ec1bbf",
-      "company": "Intel",
-      "title": "IP Design Verification Engineer",
-      "locations": [
-        "Taman Pulau Pinang, Penang, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497380588/",
-      "url": "https://trueinterview.io/jobs/intel-ip-design-verification-engineer-84b5296c5871",
-      "postedAt": "2026-12-04T04:22:00.000Z",
-      "updatedAt": "2026-12-04T04:22:00.000Z"
-    },
-    {
       "id": "134515a5-7e73-4f69-9b65-8eda0be45a18",
       "company": "AV",
       "title": "Junior Software Quality Engineer",
@@ -13496,31 +13633,6 @@
       "url": "https://trueinterview.io/jobs/mediatek-field-application-engineer-embedded-linux-5d07cbdd79cd",
       "postedAt": "2026-12-03T00:04:00.000Z",
       "updatedAt": "2026-12-03T00:04:00.000Z"
-    },
-    {
-      "id": "85b52bf2-3b33-475b-bc7b-1e3d7acf63a3",
-      "company": "RK Infotech LLC",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "Florida, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496954891/",
-      "url": "https://trueinterview.io/jobs/rk-infotech-llc-junior-software-engineer-85b52bf23b33",
-      "postedAt": "2026-12-03T00:01:00.000Z",
-      "updatedAt": "2026-12-03T00:01:00.000Z"
     },
     {
       "id": "3453924a-add8-4370-a9f5-2770a605234d",
@@ -28967,33 +29079,6 @@
       "updatedAt": "2026-11-23T10:10:44.000Z"
     },
     {
-      "id": "b4e2c7e1-9d43-4081-ba99-8f71fcc0199f",
-      "company": "PhonePe",
-      "title": "Platform Engineer 1",
-      "locations": [
-        "Bengaluru, Karnataka, India"
-      ],
-      "cities": [
-        "Bengaluru"
-      ],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006623-platform-engineer-1",
-      "url": "https://trueinterview.io/jobs/phonepe-platform-engineer-1-b4e2c7e19d43",
-      "postedAt": "2026-11-23T08:25:49.000Z",
-      "updatedAt": "2026-11-23T08:25:49.000Z"
-    },
-    {
       "id": "111d33d8-eb71-4875-9a01-2b30a9a857bd",
       "company": "ALLETE",
       "title": "Business Intelligence Analyst I",
@@ -30712,33 +30797,6 @@
       "url": "https://trueinterview.io/jobs/ford-design-tpp-technical-program-manager-bb3e4c75521a",
       "postedAt": "2026-11-21T12:25:00.000Z",
       "updatedAt": "2026-11-21T12:25:00.000Z"
-    },
-    {
-      "id": "93fcd8af-693b-4538-b4d4-d44381091ad3",
-      "company": "Avature",
-      "title": "AWS Cloud Engineer",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13477",
-      "url": "https://trueinterview.io/jobs/avature-aws-cloud-engineer-93fcd8af693b",
-      "postedAt": "2026-11-21T06:00:00.000Z",
-      "updatedAt": "2026-11-21T06:00:00.000Z"
     },
     {
       "id": "a8ec1c72-64d0-4d60-be44-8769b6e63bef",
@@ -47372,81 +47430,6 @@
       "url": "https://trueinterview.io/jobs/mediatek-5g-6g-software-firmware-engineer-3d735aad2189",
       "postedAt": "2026-11-14T17:55:00.000Z",
       "updatedAt": "2026-11-14T17:55:00.000Z"
-    },
-    {
-      "id": "910ddb2b-294d-4217-8255-043598ec2df4",
-      "company": "Kyndryl",
-      "title": "Early Career Consult Program - Associate AI Engineer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490201341/",
-      "url": "https://trueinterview.io/jobs/kyndryl-early-career-consult-program-associate-ai-engineer-910ddb2b294d",
-      "postedAt": "2026-11-14T17:38:00.000Z",
-      "updatedAt": "2026-11-14T17:38:00.000Z"
-    },
-    {
-      "id": "a4c1e2ec-d605-4f94-8ac4-ad99cd10dc71",
-      "company": "HII",
-      "title": "SOFTWARE DEVELOPMENT ENGINEER 1",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.huntingtoningalls.com/job/Newport-News-SOFTWARE-DEVELOPMENT-ENGINEER-1-Virg/1450616800/",
-      "url": "https://trueinterview.io/jobs/hii-software-development-engineer-1-a4c1e2ecd605",
-      "postedAt": "2026-11-14T17:04:00.000Z",
-      "updatedAt": "2026-11-14T17:04:00.000Z"
-    },
-    {
-      "id": "4bed853d-c1b1-4000-b3c0-e176378b896a",
-      "company": "Sequel Med Tech",
-      "title": "Associate Validation Engineer - Test Automation",
-      "locations": [
-        "Manchester, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483132927/",
-      "url": "https://trueinterview.io/jobs/sequel-med-tech-associate-validation-engineer-test-automation-4bed853dc1b1",
-      "postedAt": "2026-11-14T17:00:00.000Z",
-      "updatedAt": "2026-11-14T17:00:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
