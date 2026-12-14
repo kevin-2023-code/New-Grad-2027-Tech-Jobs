@@ -6,31 +6,81 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T19:08:49.354Z",
-  "count": 2104,
+  "listingsChangedAt": "2026-12-14T20:09:48.084Z",
+  "count": 2106,
   "listings": [
     {
-      "id": "1c71c361-b4e8-4076-8a46-73092ce1b532",
-      "company": "Alpaca Research",
-      "title": "Compiler Engineer",
+      "id": "528f9fa0-6467-4942-819f-c205d3aae4f0",
+      "company": "Colossus Technologies Group",
+      "title": "AI Engineer",
       "locations": [
-        "Cambridge, MA"
+        "San Francisco Bay Area"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501247654/",
+      "url": "https://trueinterview.io/jobs/colossus-technologies-group-ai-engineer-528f9fa06467",
+      "postedAt": "2026-12-14T19:26:00.000Z",
+      "updatedAt": "2026-12-14T19:26:00.000Z"
+    },
+    {
+      "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
+      "company": "Remote Hunter",
+      "title": "Associate Cloud Support Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
       "category": "Other",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501997852/",
-      "url": "https://trueinterview.io/jobs/alpaca-research-compiler-engineer-1c71c361b4e8",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501264710/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-associate-cloud-support-engineer-ecabfb2680ab",
+      "postedAt": "2026-12-14T19:04:00.000Z",
+      "updatedAt": "2026-12-14T19:04:00.000Z"
+    },
+    {
+      "id": "b455ec77-ae70-4eac-b7f1-8d28889315dc",
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "2027 BS/MS Graduate - Quantum Software Engineer",
+      "locations": [
+        "Laurel, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500334049/",
+      "url": "https://trueinterview.io/jobs/johns-hopkins-applied-physics-laboratory-2027-bs-ms-graduate-b455ec77ae70",
       "postedAt": "2026-12-14T18:32:00.000Z",
       "updatedAt": "2026-12-14T18:32:00.000Z"
     },
@@ -371,6 +421,32 @@
       "url": "https://trueinterview.io/jobs/nxp-semiconductors-2027-campus-field-application-engineer-mpu-7f328e6b1818",
       "postedAt": "2026-12-14T09:43:00.000Z",
       "updatedAt": "2026-12-14T09:43:00.000Z"
+    },
+    {
+      "id": "ba51a83c-f409-4149-a245-60923410cc31",
+      "company": "Databricks",
+      "title": "AI Engineer, AI FDE",
+      "locations": [
+        "India",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/e2s3icx02us",
+      "url": "https://trueinterview.io/jobs/databricks-ai-engineer-ai-fde-ba51a83cf409",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
@@ -2132,6 +2208,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "5f200186-5539-4b8d-a183-ee8cfbd8b900",
+      "company": "CBR",
+      "title": "Devops Engineer Windows",
+      "locations": [
+        "Rijswijk, Netherlands"
+      ],
+      "cities": [],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.werkenbijcbr.nl/vacatures/devops-engineer-windows-rijswijk-1370237",
+      "url": "https://trueinterview.io/jobs/cbr-devops-engineer-windows-5f2001865539",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "cc47f9ab-ee60-4a64-9208-82751d614dc3",
       "company": "Challenge Manufacturing",
       "title": "Controls Engineer",
@@ -2581,6 +2682,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/104453075952",
       "url": "https://trueinterview.io/jobs/l3harris-associate-mechanical-engineer-3ba57b371ea6",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "b0a7ede5-0d91-42ba-8096-73beda7d3f01",
+      "company": "Lloyds Technology Centre",
+      "title": "Data & AI Scientist",
+      "locations": [
+        "India"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://lbg.wd3.myworkdayjobs.com/en-US/Lloyds_Technology_Centre/job/Hyderabad-Knowledge-Park-Tower-2/Data---AI-Scientist_168141",
+      "url": "https://trueinterview.io/jobs/lloyds-technology-centre-data-and-ai-scientist-b0a7ede50d91",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -47302,81 +47428,6 @@
       "url": "https://trueinterview.io/jobs/futurepillar-software-engineering-entry-level-3c92552a8bda",
       "postedAt": "2026-11-14T20:21:00.000Z",
       "updatedAt": "2026-11-14T20:21:00.000Z"
-    },
-    {
-      "id": "7afe6839-e07d-4d04-98e7-51e3f74a151b",
-      "company": "Kaleidoscope Innovation",
-      "title": "DOT NET Developer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483157997/",
-      "url": "https://trueinterview.io/jobs/kaleidoscope-innovation-dot-net-developer-7afe6839e07d",
-      "postedAt": "2026-11-14T19:29:00.000Z",
-      "updatedAt": "2026-11-14T19:29:00.000Z"
-    },
-    {
-      "id": "700c0355-8d78-4a9e-9e59-9fd5bbcbc124",
-      "company": "DMA - DuCharme, McMillen & Associates, Inc.",
-      "title": "Associate Software Support",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466352099/",
-      "url": "https://trueinterview.io/jobs/dma-ducharme-mcmillen-and-associates-inc-associate-software-support-700c03558d78",
-      "postedAt": "2026-11-14T19:07:00.000Z",
-      "updatedAt": "2026-11-14T19:07:00.000Z"
-    },
-    {
-      "id": "c5268534-3894-443e-9edf-2bdf36d299d7",
-      "company": "Husco",
-      "title": "Data & Analytics Engineer",
-      "locations": [
-        "Waukesha, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470057820/",
-      "url": "https://trueinterview.io/jobs/husco-data-and-analytics-engineer-c52685343894",
-      "postedAt": "2026-11-14T18:54:00.000Z",
-      "updatedAt": "2026-11-14T18:54:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
