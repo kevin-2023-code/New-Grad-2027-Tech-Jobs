@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T06:21:59.614Z",
-  "count": 2153,
+  "listingsChangedAt": "2026-12-14T07:21:20.112Z",
+  "count": 2146,
   "listings": [
     {
-      "id": "8db2cda5-12b3-4e26-9f74-82dbd8190dc4",
-      "company": "Aptos Retail",
-      "title": "Cloud Operations Engineer",
+      "id": "eb97ef89-74f0-4adb-9aac-0c2e7f547bdf",
+      "company": "EPITEC",
+      "title": "Product Engineer Body",
       "locations": [
-        "Elkhart County, IN"
+        "Dearborn, MI"
       ],
       "cities": [],
       "countries": [
@@ -29,10 +29,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501923421/",
-      "url": "https://trueinterview.io/jobs/aptos-retail-cloud-operations-engineer-8db2cda512b3",
-      "postedAt": "2026-12-14T05:53:00.000Z",
-      "updatedAt": "2026-12-14T05:53:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498581306/",
+      "url": "https://trueinterview.io/jobs/epitec-product-engineer-body-eb97ef8974f0",
+      "postedAt": "2026-12-14T07:07:00.000Z",
+      "updatedAt": "2026-12-14T07:07:00.000Z"
+    },
+    {
+      "id": "03d647c0-94b0-4859-b447-7d24c64a2dd3",
+      "company": "Archer",
+      "title": "Flight Control Software Engineer I (Onsite)",
+      "locations": [
+        "Cedar Rapids, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500967017/",
+      "url": "https://trueinterview.io/jobs/archer-flight-control-software-engineer-i-onsite-03d647c094b0",
+      "postedAt": "2026-12-14T06:45:00.000Z",
+      "updatedAt": "2026-12-14T06:45:00.000Z"
     },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
@@ -111,6 +136,31 @@
       "updatedAt": "2026-12-14T04:51:00.000Z"
     },
     {
+      "id": "c23c67b8-e289-4088-bac0-c90392736074",
+      "company": "PARKER FINANCIAL SERVICES",
+      "title": "Medical Data Analyst- Urgent Vacancy",
+      "locations": [
+        "Philadelphia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=98984c18f138fdbf",
+      "url": "https://trueinterview.io/jobs/parker-financial-services-medical-data-analyst-urgent-vacancy-c23c67b8e289",
+      "postedAt": "2026-12-14T01:00:01.000Z",
+      "updatedAt": "2026-12-14T01:00:01.000Z"
+    },
+    {
       "id": "854b6f4f-3f8a-408e-8a42-9b0fa4b8f389",
       "company": "OyaCyber",
       "title": "Cybersecurity Pre-Sales Specialist",
@@ -134,31 +184,6 @@
       "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
       "postedAt": "2026-12-13T21:04:00.000Z",
       "updatedAt": "2026-12-13T21:04:00.000Z"
-    },
-    {
-      "id": "4ce9e224-7179-4f03-8b15-ec9bb79bc84a",
-      "company": "SINC",
-      "title": "Help Desk & Field Technician",
-      "locations": [
-        "Carbondale, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=4d83f8b497a62843",
-      "url": "https://trueinterview.io/jobs/sinc-help-desk-and-field-technician-4ce9e2247179",
-      "postedAt": "2026-12-13T19:08:40.000Z",
-      "updatedAt": "2026-12-13T19:08:40.000Z"
     },
     {
       "id": "e03f5d89-f721-4850-bf88-e208a9708499",
@@ -286,32 +311,6 @@
       "updatedAt": "2026-12-13T12:47:00.000Z"
     },
     {
-      "id": "9f22bea2-8214-4192-9ea0-a10e3d952b8a",
-      "company": "KODA Technologies Inc.",
-      "title": "Vehicle Test Bed Engineer",
-      "locations": [
-        "Huntsville, AL",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.applicantpro.com/openings/kodatech/jobs/4305402-214198",
-      "url": "https://trueinterview.io/jobs/koda-technologies-inc-vehicle-test-bed-engineer-9f22bea28214",
-      "postedAt": "2026-12-13T07:00:00.000Z",
-      "updatedAt": "2026-12-13T07:00:00.000Z"
-    },
-    {
       "id": "5156b354-7051-4a73-a6f5-0dade2561bee",
       "company": "Torentify",
       "title": "E‑Commerce UI/UX Designer for AI Training",
@@ -335,33 +334,6 @@
       "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
       "postedAt": "2026-12-13T06:34:00.000Z",
       "updatedAt": "2026-12-13T06:34:00.000Z"
-    },
-    {
-      "id": "bc6580bd-f773-4929-831f-dbcead0274e5",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "Electrical Hardware Engineer I - 0T1011",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1214966EXTERNALENUS/Electrical-Hardware-Engineer-I-0T1011",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-electrical-hardware-engineer-i-bc6580bdf773",
-      "postedAt": "2026-12-13T06:00:00.000Z",
-      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
@@ -714,7 +686,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501574969/",
+      "applyUrl": "https://job-boards.greenhouse.io/spacex/jobs/8743440002",
       "url": "https://trueinterview.io/jobs/spacex-new-graduate-software-engineer-starshield-a75a13ec7544",
       "postedAt": "2026-12-12T04:42:00.000Z",
       "updatedAt": "2026-12-12T04:42:00.000Z"
@@ -1615,6 +1587,56 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "741a0124-1255-432d-a751-03a9143b4688",
+      "company": "AXA / France",
+      "title": "Data Scientist / ML Engineer (F/H) stage",
+      "locations": [
+        "Nanterre, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recrutement.axa.fr/emploi/nanterre/data-scientist-ml-engineer-f-h-stage/3441/46366053312",
+      "url": "https://trueinterview.io/jobs/axa-france-data-scientist-ml-engineer-f-h-stage-741a01241255",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "f0c44604-cddc-4ce1-b127-b30f8b7207a8",
+      "company": "BlueCross BlueShield of Vermont",
+      "title": "Business Intelligence Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c0391ed8-867c-4bc1-889e-a5e307b5d8c4&ccId=19000101_000001&jobId=576961&lang=en_US",
+      "url": "https://trueinterview.io/jobs/bluecross-blueshield-of-vermont-business-intelligence-developer-f0c44604cddc",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "44207a95-6e98-4ad0-af6b-191a1bffd069",
       "company": "Boeing",
       "title": "Entry-Level Guidance & Control Engineer",
@@ -2139,6 +2161,33 @@
       "source": "indeed",
       "applyUrl": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/New-Hudson-Michigan-United-States/Design-Engineer-I_R52678",
       "url": "https://trueinterview.io/jobs/pratt-miller-design-engineer-i-db0a9419e89a",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "abca83f2-d1c5-40a8-a8cb-278816379d9a",
+      "company": "Sargent & Lundy",
+      "title": "Operations Specialist – Data Analytics/Power Platform Developer",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-sargentlundy.icims.com/jobs/31328/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/sargent-and-lundy-operations-specialist-data-analytics-power-abca83f2d1c5",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -2688,31 +2737,6 @@
       "url": "https://trueinterview.io/jobs/hamr-industries-llc-research-engineer-7f85bc6d4c86",
       "postedAt": "2026-12-10T20:55:00.000Z",
       "updatedAt": "2026-12-10T20:55:00.000Z"
-    },
-    {
-      "id": "d324b77f-0330-4b93-a1e3-f67104f3636e",
-      "company": "SpaceX",
-      "title": "Software Engineer, C++ - Top Secret Clearance",
-      "locations": [
-        "Hawthorne, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://job-boards.greenhouse.io/spacex/jobs/8943827002",
-      "url": "https://trueinterview.io/jobs/spacex-software-engineer-cpp-top-secret-clearance-d324b77f0330",
-      "postedAt": "2026-12-10T20:08:50.000Z",
-      "updatedAt": "2026-12-10T20:08:50.000Z"
     },
     {
       "id": "ebdafd36-040f-4de3-b667-9816427587a5",
@@ -3605,31 +3629,6 @@
       "source": "indeed",
       "applyUrl": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946",
       "url": "https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "33afe9df-541e-439c-80e4-c6454ba919a9",
-      "company": "PS&S",
-      "title": "Electrical Designer",
-      "locations": [
-        "Warren, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45a2eaf9-05fc-4f70-bcc3-7f5e159ba74b&ccId=19000101_000001&jobId=586627&lang=en_US",
-      "url": "https://trueinterview.io/jobs/ps-and-s-electrical-designer-33afe9df541e",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -48284,185 +48283,6 @@
       "url": "https://trueinterview.io/jobs/fairly-software-engineer-73c34c664fb2",
       "postedAt": "2026-11-14T08:33:00.000Z",
       "updatedAt": "2026-11-14T08:33:00.000Z"
-    },
-    {
-      "id": "bd011926-5de9-4b4c-a1fa-f257d78e74fe",
-      "company": "ASML",
-      "title": "Optical Fabrication Technician Back End Nights, 6:00 PM – 6:00 AM (Wednesday, Thursday, Friday, and every other Saturday) - Coating",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491055358/",
-      "url": "https://trueinterview.io/jobs/asml-optical-fabrication-technician-back-end-nights-6-00-pm-6-00-am-bd0119265de9",
-      "postedAt": "2026-11-14T06:34:00.000Z",
-      "updatedAt": "2026-11-14T06:38:00.000Z"
-    },
-    {
-      "id": "57bb7f8e-411b-46ff-b44a-74194474e439",
-      "company": "ASML",
-      "title": "Optical Fabrication Technician CWW Back End Nights, 6:00 PM – 6:00 AM (Wednesday, Thursday, Friday, and every other Saturday)",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491044910/",
-      "url": "https://trueinterview.io/jobs/asml-optical-fabrication-technician-cww-back-end-nights-6-00-pm-6-57bb7f8e411b",
-      "postedAt": "2026-11-14T06:34:00.000Z",
-      "updatedAt": "2026-11-14T06:34:00.000Z"
-    },
-    {
-      "id": "543ff36d-5fe8-4973-9e9f-a7835ebcb090",
-      "company": "Maryland Department of Health",
-      "title": "Data Scientist and Strategist (ADMINISTRATOR IV) - #26-002589-0024",
-      "locations": [
-        "Maryland, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489855795/",
-      "url": "https://trueinterview.io/jobs/maryland-department-of-health-data-scientist-and-strategist-543ff36d5fe8",
-      "postedAt": "2026-11-14T06:15:00.000Z",
-      "updatedAt": "2026-11-14T06:15:00.000Z"
-    },
-    {
-      "id": "76b6ab7f-3a93-4117-8be2-cffc890efd2e",
-      "company": "Coca-Cola Canada Bottling Limited",
-      "title": "Anaplan Solutions Analyst",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://conaservices.jobs2web.com/canada/job/Toronto-Anaplan-Solutions-Analyst-ON/1440529600/?feedId=331200",
-      "url": "https://trueinterview.io/jobs/coca-cola-canada-bottling-limited-anaplan-solutions-analyst-76b6ab7f3a93",
-      "postedAt": "2026-11-14T06:00:00.000Z",
-      "updatedAt": "2026-11-14T06:00:00.000Z"
-    },
-    {
-      "id": "4bff88bf-c5bf-469a-a5a5-2960679b82ef",
-      "company": "Everest Re Group",
-      "title": "2027 Information Technology Rotational Development Program",
-      "locations": [
-        "Warren, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wd5.myworkdaysite.com/en-US/recruiting/everestre/careers/job/Warren-NJ/XMLNAME-2026-Underwriting-Rotational-Development-Program_R6900",
-      "url": "https://trueinterview.io/jobs/everest-re-group-2027-information-technology-rotational-development-4bff88bfc5bf",
-      "postedAt": "2026-11-14T06:00:00.000Z",
-      "updatedAt": "2026-11-14T06:00:00.000Z"
-    },
-    {
-      "id": "e0f72545-abef-45ec-8135-5588a0722f13",
-      "company": "Idera, Inc.",
-      "title": "C# Integration Developer",
-      "locations": [
-        "Houston, TX",
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://idera.applytojob.com/apply/UDiUb3F8gr/C-Integration-Developer?%7E=",
-      "url": "https://trueinterview.io/jobs/idera-inc-csharp-integration-developer-e0f72545abef",
-      "postedAt": "2026-11-14T00:29:00.000Z",
-      "updatedAt": "2026-11-14T06:00:00.000Z"
-    },
-    {
-      "id": "d5d87946-48d9-4a5f-8390-e51f68d765d1",
-      "company": "School District of Palm Beach County, Florida",
-      "title": "Asst Instr Technical Support (7-3:30)",
-      "locations": [
-        "West Palm Beach, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.schoolspring.com/jobdetail?jobId=5992976",
-      "url": "https://trueinterview.io/jobs/school-district-of-palm-beach-county-florida-asst-instr-technical-d5d8794648d9",
-      "postedAt": "2026-11-14T06:00:00.000Z",
-      "updatedAt": "2026-11-14T06:00:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
