@@ -6,9 +6,178 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T10:09:52.944Z",
-  "count": 2139,
+  "listingsChangedAt": "2026-12-14T11:09:38.543Z",
+  "count": 2130,
   "listings": [
+    {
+      "id": "7f328e6b-1818-4a8c-952c-dfcb53857f17",
+      "company": "NXP Semiconductors",
+      "title": "2027 Campus - Field Application Engineer - MPU & AI",
+      "locations": [
+        "Shanghai, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493712919/",
+      "url": "https://trueinterview.io/jobs/nxp-semiconductors-2027-campus-field-application-engineer-mpu-7f328e6b1818",
+      "postedAt": "2026-12-14T09:43:00.000Z",
+      "updatedAt": "2026-12-14T09:43:00.000Z"
+    },
+    {
+      "id": "d18ead38-b2bc-4002-9ad0-2fbb7f20dc91",
+      "company": "HOSOKAWA ALPINE Aktiengesellschaft",
+      "title": "IT Software Engineer (m/w/d) – Business Applications & DevOps",
+      "locations": [
+        "Augsburg, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.b-ite.com/jobposting/654730ea39d10523ddfcfe735ab3957408a394e20",
+      "url": "https://trueinterview.io/jobs/hosokawa-alpine-aktiengesellschaft-it-software-engineer-m-w-d-d18ead38b2bc",
+      "postedAt": "2026-12-14T06:32:09.000Z",
+      "updatedAt": "2026-12-14T06:32:09.000Z"
+    },
+    {
+      "id": "3ecf67cb-6a6c-4048-b800-1f598a74c8a3",
+      "company": "CREDIT VALLEY CONSERVATION AUTHORITY",
+      "title": "Engineering Analyst",
+      "locations": [
+        "Mississauga, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=628c6eb9-02b8-492d-b651-c4f1a4220344&ccId=19000101_000001&jobId=960451&lang=en_CA",
+      "url": "https://trueinterview.io/jobs/credit-valley-conservation-authority-engineering-analyst-3ecf67cb6a6c",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "a7a44996-2785-4b45-9b4a-3ad52370a648",
+      "company": "DVZ Datenverarbeitungszentrum Mecklenburg-Vorpommern GmbH",
+      "title": "Container Plattform Engineer (m/w/d) - Aufbau, Betrieb und Weiterentwicklung einer Kubernetes-Plattform",
+      "locations": [
+        "Schwerin, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://karriere.dvz-mv.de/jobs/container-plattform-engineer-m-w-d-aufbau,-betrieb-und-weiterentwicklung-einer-kubernetes-plattform-nr-064-j/1521950",
+      "url": "https://trueinterview.io/jobs/dvz-datenverarbeitungszentrum-mecklenburg-vorpommern-gmbh-container-a7a449962785",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "3d017e03-9430-45fe-82e0-8d884550bf75",
+      "company": "Omterra",
+      "title": "Finance Data Enablement Engineer (f/m/d)",
+      "locations": [
+        "Erlangen, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Finance-Data-Enablement-Engineer-f-m-d-/308754",
+      "url": "https://trueinterview.io/jobs/omterra-finance-data-enablement-engineer-f-m-d-3d017e039430",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "e1fbc784-9000-46c8-9e4e-41501b464b34",
+      "company": "RUAG MRO Holding AG",
+      "title": "Radar Systems Engineer / Radar Data Scientist m/w/d",
+      "locations": [
+        "Wangen, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ruag.ch/offene-stellen/radar-systems-engineer-radar-data-scientist/65d0839e-e875-4a69-8846-4a2e1f787fce",
+      "url": "https://trueinterview.io/jobs/ruag-mro-holding-ag-radar-systems-engineer-radar-data-scientist-m-w-e1fbc7849000",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "e7bdaed3-4dcb-429a-af07-3d87b07c71ea",
+      "company": "University of British Columbia",
+      "title": "Data & Reporting Analyst",
+      "locations": [
+        "Okanagan, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/UBC-Okanagan-Campus---Kelowna-BC-Canada/Data---Reporting-Analyst_JR26900",
+      "url": "https://trueinterview.io/jobs/university-of-british-columbia-data-and-reporting-analyst-e7bdaed34dcb",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
     {
       "id": "cd6f2899-6453-434e-9fd5-c68b110670ed",
       "company": "Taiwan Surface Mounting Technology Corp",
@@ -134,6 +303,31 @@
       "url": "https://trueinterview.io/jobs/sinc-help-desk-and-field-technician-4ce9e2247179",
       "postedAt": "2026-12-13T19:08:40.000Z",
       "updatedAt": "2026-12-13T19:08:40.000Z"
+    },
+    {
+      "id": "de5c1603-459c-49f8-aadd-7e2c80a3c92a",
+      "company": "Siram Precision Inc.",
+      "title": "CNC Machinist and MasterCam Programmer | Precision Job Shop",
+      "locations": [
+        "Markham, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=b03ef642a6d43e2c",
+      "url": "https://trueinterview.io/jobs/siram-precision-inc-cnc-machinist-and-mastercam-programmer-de5c1603459c",
+      "postedAt": "2026-12-13T18:38:30.000Z",
+      "updatedAt": "2026-12-13T18:38:30.000Z"
     },
     {
       "id": "e03f5d89-f721-4850-bf88-e208a9708499",
@@ -284,6 +478,31 @@
       "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designer-for-ai-training-5156b3547051",
       "postedAt": "2026-12-13T06:34:00.000Z",
       "updatedAt": "2026-12-13T06:34:00.000Z"
+    },
+    {
+      "id": "99d99fb7-3ed5-4702-b231-3f1335d80547",
+      "company": "CITY OF WINNIPEG",
+      "title": "Control System Programmer Analyst",
+      "locations": [
+        "Winnipeg, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.winnipeg.ca/psc/cgext/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=127661&PostingSeq=1",
+      "url": "https://trueinterview.io/jobs/city-of-winnipeg-control-system-programmer-analyst-99d99fb73ed5",
+      "postedAt": "2026-12-13T06:00:00.000Z",
+      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "566e20e4-924f-44bd-b0a7-d5d631d603fa",
@@ -3527,31 +3746,6 @@
       "source": "indeed",
       "applyUrl": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946",
       "url": "https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "33afe9df-541e-439c-80e4-c6454ba919a9",
-      "company": "PS&S",
-      "title": "Electrical Designer",
-      "locations": [
-        "Warren, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45a2eaf9-05fc-4f70-bcc3-7f5e159ba74b&ccId=19000101_000001&jobId=586627&lang=en_US",
-      "url": "https://trueinterview.io/jobs/ps-and-s-electrical-designer-33afe9df541e",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -7362,32 +7556,6 @@
       "updatedAt": "2026-12-07T16:01:45.000Z"
     },
     {
-      "id": "18d04c79-fb4d-4912-9282-301d87afd784",
-      "company": "Tido Inc.",
-      "title": "Associate Data Engineer – Healthcare & AI",
-      "locations": [
-        "Remote, Canada",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=8c65bbf0d12fb757",
-      "url": "https://trueinterview.io/jobs/tido-inc-associate-data-engineer-healthcare-and-ai-18d04c79fb4d",
-      "postedAt": "2026-12-07T15:36:14.000Z",
-      "updatedAt": "2026-12-07T15:36:14.000Z"
-    },
-    {
       "id": "1f63c779-cb21-4e0b-9525-8e5091fe21c8",
       "company": "Orabase Solutions",
       "title": "AWS Cloud Engineer/DevOps Engineer",
@@ -10890,6 +11058,29 @@
       "source": "indeed",
       "applyUrl": "https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5225?c=gmv&lang=en-US",
       "url": "https://trueinterview.io/jobs/gmv-systems-test-engineer-e62620182ccd",
+      "postedAt": "2026-12-04T06:00:00.000Z",
+      "updatedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "id": "158a0db1-b706-4241-b8b1-e5ca752850dc",
+      "company": "HENSOLDT",
+      "title": "Ingenieur für Machine Learning in der Bildverarbeitung (w/m/d)",
+      "locations": [
+        "Oberkochen, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.hensoldt.net/job/Oberkochen-Ingenieur-f%C3%BCr-Machine-Learning-in-der-Bildverarbeitung-%28wmd%29-73447/1379727355/",
+      "url": "https://trueinterview.io/jobs/hensoldt-ingenieur-fur-machine-learning-in-der-bildverarbeitung-w-m-158a0db1b706",
       "postedAt": "2026-12-04T06:00:00.000Z",
       "updatedAt": "2026-12-04T06:00:00.000Z"
     },
@@ -47753,386 +47944,6 @@
       "updatedAt": "2026-11-14T11:01:00.000Z"
     },
     {
-      "id": "a7005b3d-7add-47b0-a41d-a7462ef5a0fb",
-      "company": "ByteDance",
-      "title": "GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474550518/",
-      "url": "https://trueinterview.io/jobs/bytedance-gpu-application-platform-engineer-graduate-server-a7005b3d7add",
-      "postedAt": "2026-11-14T10:43:00.000Z",
-      "updatedAt": "2026-11-14T10:43:00.000Z"
-    },
-    {
-      "id": "05c009a2-4edd-45f0-adf9-69f0f6db78a7",
-      "company": "ByteDance",
-      "title": "Research Scientist - Technologies of Data Management, LLM and AI Agents - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475051646/",
-      "url": "https://trueinterview.io/jobs/bytedance-research-scientist-technologies-of-data-management-llm-05c009a24edd",
-      "postedAt": "2026-11-14T10:43:00.000Z",
-      "updatedAt": "2026-11-14T10:43:00.000Z"
-    },
-    {
-      "id": "d72969ff-8ca4-4a3a-85a5-9cda439619ba",
-      "company": "Westinghouse Electric Company",
-      "title": "Engineer - AI Delivery (high-potential program)",
-      "locations": [
-        "Cranberry Township, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473806103/",
-      "url": "https://trueinterview.io/jobs/westinghouse-electric-company-engineer-ai-delivery-high-potential-d72969ff8ca4",
-      "postedAt": "2026-11-14T10:36:09.000Z",
-      "updatedAt": "2026-11-14T10:36:09.000Z"
-    },
-    {
-      "id": "60c9688a-193a-4409-80ea-647fef3de260",
-      "company": "ByteDance",
-      "title": "Dev AI Software Engineer Graduate (Dev Infra US) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475010094/",
-      "url": "https://trueinterview.io/jobs/bytedance-dev-ai-software-engineer-graduate-dev-infra-us-2027-start-60c9688a193a",
-      "postedAt": "2026-11-14T10:26:00.000Z",
-      "updatedAt": "2026-11-14T10:26:00.000Z"
-    },
-    {
-      "id": "0b84e996-f9f9-4a77-a9cd-ede0833f8f40",
-      "company": "ByteDance",
-      "title": "Software Development Engineer Graduate (Intent-Based Networking) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475054517/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-development-engineer-graduate-intent-based-0b84e996f9f9",
-      "postedAt": "2026-11-14T10:26:00.000Z",
-      "updatedAt": "2026-11-14T10:26:00.000Z"
-    },
-    {
-      "id": "adf2202e-f458-4434-882a-33a1101bcba7",
-      "company": "ByteDance",
-      "title": "Test Software Engineer Graduate (Douyin Research and Development Middle Platform) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475048705/",
-      "url": "https://trueinterview.io/jobs/bytedance-test-software-engineer-graduate-douyin-research-adf2202ef458",
-      "postedAt": "2026-11-14T10:26:00.000Z",
-      "updatedAt": "2026-11-14T10:26:00.000Z"
-    },
-    {
-      "id": "71bfaf9c-fafa-42e8-a2ef-38601f51277e",
-      "company": "ByteDance",
-      "title": "AI Agent Algorithm Engineer Graduate (Global E-Commerce, Conversational AI) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474552363/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-agent-algorithm-engineer-graduate-global-e-commerce-71bfaf9cfafa",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "664cc0ad-040b-4426-950a-b8f743696cd6",
-      "company": "ByteDance",
-      "title": "AI Vision Research Engineer Graduate (Pico) - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474553280/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-vision-research-engineer-graduate-pico-2027-start-phd-664cc0ad040b",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "fb0c8dd6-c376-4db2-9004-99287fcfe167",
-      "company": "ByteDance",
-      "title": "Research Scientist, Generative AI Graduate (Intelligent Creation) -Global Frontier Tech Recruitment Program -2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475058363/",
-      "url": "https://trueinterview.io/jobs/bytedance-research-scientist-generative-ai-graduate-intelligent-fb0c8dd6c376",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "4609cab3-8221-4474-aa2b-1681f957e14c",
-      "company": "ByteDance",
-      "title": "Backend and Infra Software Engineer Graduate (Dev Infra US) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475054574/",
-      "url": "https://trueinterview.io/jobs/bytedance-backend-and-infra-software-engineer-graduate-dev-infra-us-4609cab38221",
-      "postedAt": "2026-11-14T10:02:00.000Z",
-      "updatedAt": "2026-11-14T10:02:00.000Z"
-    },
-    {
-      "id": "005b4966-6fb2-4d34-ba9d-a9d4ab58fdb9",
-      "company": "ByteDance",
-      "title": "Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start",
-      "locations": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474554282/",
-      "url": "https://trueinterview.io/jobs/bytedance-multi-cloud-cdn-data-platform-engineer-graduate-cdn-005b49666fb2",
-      "postedAt": "2026-11-14T09:51:00.000Z",
-      "updatedAt": "2026-11-14T10:01:00.000Z"
-    },
-    {
-      "id": "00a3e87f-43e4-4d9a-a801-c1ec14671f07",
-      "company": "ByteDance",
-      "title": "Large Language Model Inference System Engineer Graduate (Applied Machine Learning) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475054520/",
-      "url": "https://trueinterview.io/jobs/bytedance-large-language-model-inference-system-engineer-graduate-00a3e87f43e4",
-      "postedAt": "2026-11-14T09:59:00.000Z",
-      "updatedAt": "2026-11-14T09:59:00.000Z"
-    },
-    {
-      "id": "ed5417b1-f507-4bbd-bed2-004c4eaeb452",
-      "company": "ByteDance",
-      "title": "AI Agent Security Software Engineer Graduate (Security Engineering) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475044994/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-agent-security-software-engineer-graduate-security-ed5417b1f507",
-      "postedAt": "2026-11-14T09:50:00.000Z",
-      "updatedAt": "2026-11-14T09:50:00.000Z"
-    },
-    {
-      "id": "b52d921f-08e2-425f-adef-2ee9886a30e0",
-      "company": "ByteDance",
-      "title": "Machine Learning System Scheduling Engineer Graduate (Applied Machine Learning) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475051627/",
-      "url": "https://trueinterview.io/jobs/bytedance-machine-learning-system-scheduling-engineer-graduate-b52d921f08e2",
-      "postedAt": "2026-11-14T09:50:00.000Z",
-      "updatedAt": "2026-11-14T09:50:00.000Z"
-    },
-    {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
       "company": "Shield",
       "title": "Electrical Engineer I - New Grad (SEA) (R6107)",
@@ -53831,31 +53642,6 @@
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
     {
-      "id": "0504b086-07a0-4853-8367-4b23874a92f6",
-      "company": "Applied Materials",
-      "title": "Process Engineer I, New College Grad - Bachelors (Billerica, MA)",
-      "locations": [
-        "Billerica, MA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319076671",
-      "url": "https://trueinterview.io/jobs/applied-materials-process-engineer-i-new-college-grad-bachelors-0504b08607a0",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "0b850b13-be84-4f11-92d0-9610f9803777",
       "company": "Canonical",
       "title": "Ubuntu Security Engineer",
@@ -54809,54 +54595,6 @@
       "url": "https://trueinterview.io/jobs/wabtec-lead-program-engineering-e42de3d66fd7",
       "postedAt": "2026-10-15T13:47:50.000Z",
       "updatedAt": "2026-10-15T13:47:50.000Z"
-    },
-    {
-      "id": "1416efe2-2746-4186-9916-a1a6d3556313",
-      "company": "INFICON",
-      "title": "Product Engineer (m/f/d)",
-      "locations": [
-        "Balzers, Balzers, Liechtenstein"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/INFICON2/744000155728239-product-engineer-m-f-d-",
-      "url": "https://trueinterview.io/jobs/inficon-product-engineer-m-f-d-1416efe22746",
-      "postedAt": "2026-10-15T10:49:24.000Z",
-      "updatedAt": "2026-10-15T10:49:24.000Z"
-    },
-    {
-      "id": "efd0f609-ce5b-4461-814a-b3d6f6bd38bc",
-      "company": "SAP IT Business Systeme",
-      "title": "Limited employment up to 6 months (f/m/d) –Developer (w/m/d) – Agentic Foundation for SAP Cloud ALM Development & Operations",
-      "locations": [
-        "Sankt Leon-Rot, Baden-Württemberg, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000155721228-limited-employment-up-to-6-months-f-m-d-developer-w-m-d-agentic-foundation-for-sap-cloud-alm-development-operations",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-limited-employment-up-to-6-months-f-m-d-efd0f609ce5b",
-      "postedAt": "2026-10-15T10:14:52.000Z",
-      "updatedAt": "2026-10-15T10:14:52.000Z"
     }
   ]
 }
