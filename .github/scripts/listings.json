@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T18:11:40.946Z",
-  "count": 2099,
+  "listingsChangedAt": "2026-12-15T19:07:40.140Z",
+  "count": 2098,
   "listings": [
-    {
-      "id": "833070c7-5c29-4cb9-9e76-14afd34d74c8",
-      "company": "Samsung Electronics UK",
-      "title": "Research Scientist",
-      "locations": [
-        "Cambridge, England, United Kingdom"
-      ],
-      "cities": [
-        "Cambridge"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502725435/",
-      "url": "https://trueinterview.io/jobs/samsung-electronics-uk-research-scientist-833070c75c29",
-      "postedAt": "2026-12-15T17:50:00.000Z",
-      "updatedAt": "2026-12-15T17:50:00.000Z"
-    },
     {
       "id": "3a444f7d-a6c1-4a0c-9a10-d214cb25e912",
       "company": "Samsung Electronics",
@@ -62,6 +35,31 @@
       "url": "https://trueinterview.io/jobs/samsung-electronics-ai-research-scientist-3a444f7da6c1",
       "postedAt": "2026-12-15T17:47:00.000Z",
       "updatedAt": "2026-12-15T17:47:00.000Z"
+    },
+    {
+      "id": "ed1f1795-fa8c-45a6-9be1-9e8da57a3998",
+      "company": "KLA",
+      "title": "RAPID Product Installation Engineer",
+      "locations": [
+        "Pyeongtaek, Gyeonggi, South Korea"
+      ],
+      "cities": [],
+      "countries": [
+        "South Korea"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500750284/",
+      "url": "https://trueinterview.io/jobs/kla-rapid-product-installation-engineer-ed1f1795fa8c",
+      "postedAt": "2026-12-15T17:28:00.000Z",
+      "updatedAt": "2026-12-15T17:28:00.000Z"
     },
     {
       "id": "7780a0cb-6e84-48fa-8b5e-9717446aba6a",
@@ -1815,6 +1813,31 @@
       "source": "indeed",
       "applyUrl": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/EMC-and-Hardware-Development-Engineer_R50869",
       "url": "https://trueinterview.io/jobs/jlg-emc-and-hardware-development-engineer-59a4c1bf7d8b",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "4f7439c5-380a-4c87-9a46-74bf7ab9a173",
+      "company": "Labcorp",
+      "title": "Associate Data Scientist",
+      "locations": [
+        "Lansing, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.labcorp.com/associate-data-scientist/job/2642402",
+      "url": "https://trueinterview.io/jobs/labcorp-associate-data-scientist-4f7439c5380a",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -47519,57 +47542,6 @@
       "url": "https://trueinterview.io/jobs/siemens-new-product-introduction-npi-project-manager-new-grad-12-99ac497a5402",
       "postedAt": "2026-11-15T20:02:00.000Z",
       "updatedAt": "2026-11-15T20:02:00.000Z"
-    },
-    {
-      "id": "893bcf88-4e6d-423f-8aa0-0b8cbd63e7b9",
-      "company": "Netrolynx AI",
-      "title": "Full Stack Software Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489706105/",
-      "url": "https://trueinterview.io/jobs/netrolynx-ai-full-stack-software-developer-893bcf884e6d",
-      "postedAt": "2026-11-15T18:40:00.000Z",
-      "updatedAt": "2026-11-15T18:40:00.000Z"
-    },
-    {
-      "id": "3b863a87-dd2a-47f5-8faa-1b9b8bf0351b",
-      "company": "NVIDIA",
-      "title": "NVIDIA 2027 New College Graduate: Software Engineering - China",
-      "locations": [
-        "Beijing, Beijing, China",
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456286931/",
-      "url": "https://trueinterview.io/jobs/nvidia-2027-new-college-graduate-software-engineering-china-3b863a87dd2a",
-      "postedAt": "2026-11-15T16:46:00.000Z",
-      "updatedAt": "2026-11-15T18:34:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
