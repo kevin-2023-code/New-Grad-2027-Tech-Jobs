@@ -6,9 +6,265 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T20:09:13.186Z",
-  "count": 2114,
+  "listingsChangedAt": "2026-12-15T21:09:21.190Z",
+  "count": 2112,
   "listings": [
+    {
+      "id": "867fc378-7ff3-4c12-9945-6fa5ab8c2993",
+      "company": "MPower Plus",
+      "title": "AI/ML Data Engineer",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502742929/",
+      "url": "https://trueinterview.io/jobs/mpower-plus-ai-ml-data-engineer-867fc3787ff3",
+      "postedAt": "2026-12-15T20:48:00.000Z",
+      "updatedAt": "2026-12-15T20:48:00.000Z"
+    },
+    {
+      "id": "d77c74cf-8d55-427c-8224-3bfca1e943f5",
+      "company": "Axiom Engineering",
+      "title": "Computer Numerical Control Programmer",
+      "locations": [
+        "Wichita, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502745796/",
+      "url": "https://trueinterview.io/jobs/axiom-engineering-computer-numerical-control-programmer-d77c74cf8d55",
+      "postedAt": "2026-12-15T20:46:00.000Z",
+      "updatedAt": "2026-12-15T20:46:00.000Z"
+    },
+    {
+      "id": "a735be52-9cb9-4e0b-bd6f-965864f79126",
+      "company": "City of Philadelphia",
+      "title": "Data Engineer",
+      "locations": [
+        "Philadelphia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502745468/",
+      "url": "https://trueinterview.io/jobs/city-of-philadelphia-data-engineer-a735be529cb9",
+      "postedAt": "2026-12-15T20:34:00.000Z",
+      "updatedAt": "2026-12-15T20:34:00.000Z"
+    },
+    {
+      "id": "c6dd0b23-5e00-4d88-b157-3f767b47e835",
+      "company": "North Highland",
+      "title": "AI & Data Engineer",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501838061/",
+      "url": "https://trueinterview.io/jobs/north-highland-ai-and-data-engineer-c6dd0b235e00",
+      "postedAt": "2026-12-15T20:34:00.000Z",
+      "updatedAt": "2026-12-15T20:34:00.000Z"
+    },
+    {
+      "id": "12ec1c65-88dc-4827-a0b0-b0d3b38f4734",
+      "company": "Alliance of Professionals & Consultants, Inc. (APC)",
+      "title": "Reservoir Simulation & Machine Learning Engineer (Data Engineer)",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501820539/",
+      "url": "https://trueinterview.io/jobs/alliance-of-professionals-and-consultants-inc-apc-reservoir-12ec1c6588dc",
+      "postedAt": "2026-12-15T20:20:00.000Z",
+      "updatedAt": "2026-12-15T20:20:00.000Z"
+    },
+    {
+      "id": "ff8754c3-9692-40db-95a0-50afbbdd6a47",
+      "company": "Delmar Nord",
+      "title": "Forward Deployed Engineer",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502745192/",
+      "url": "https://trueinterview.io/jobs/delmar-nord-forward-deployed-engineer-ff8754c39692",
+      "postedAt": "2026-12-15T20:18:00.000Z",
+      "updatedAt": "2026-12-15T20:18:00.000Z"
+    },
+    {
+      "id": "58d1ca29-dd03-4e9b-bbd8-23ac98bee3b6",
+      "company": "SpaceX",
+      "title": "Test Engineer, Integration (Starship)",
+      "locations": [
+        "Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502711141/",
+      "url": "https://trueinterview.io/jobs/spacex-test-engineer-integration-starship-58d1ca29dd03",
+      "postedAt": "2026-12-15T20:11:00.000Z",
+      "updatedAt": "2026-12-15T20:11:00.000Z"
+    },
+    {
+      "id": "4740456c-743c-4bcb-b2b5-7f927473d737",
+      "company": "TikTok USDS Joint Venture",
+      "title": "Machine Learning Engineer, TikTok Risk & Integrity",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502719583/",
+      "url": "https://trueinterview.io/jobs/tiktok-usds-joint-venture-machine-learning-engineer-tiktok-risk-4740456c743c",
+      "postedAt": "2026-12-15T20:02:00.000Z",
+      "updatedAt": "2026-12-15T20:02:00.000Z"
+    },
+    {
+      "id": "88c4370d-cee5-46ab-9b24-efbb7ed53ea2",
+      "company": "Leading Path Consulting",
+      "title": "Data Engineer/Scientist - TS/SCI FSP",
+      "locations": [
+        "Chantilly, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501817123/",
+      "url": "https://trueinterview.io/jobs/leading-path-consulting-data-engineer-scientist-ts-sci-fsp-88c4370dcee5",
+      "postedAt": "2026-12-15T19:54:00.000Z",
+      "updatedAt": "2026-12-15T19:54:00.000Z"
+    },
+    {
+      "id": "39c505fd-3ded-4b69-98f4-da25dec9bfa2",
+      "company": "Northwestern Medicine",
+      "title": "Quantitative Research Engineer (Griffin Esophageal Center)",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Developer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500750458/",
+      "url": "https://trueinterview.io/jobs/northwestern-medicine-quantitative-research-engineer-griffin-39c505fd3ded",
+      "postedAt": "2026-12-15T19:54:00.000Z",
+      "updatedAt": "2026-12-15T19:54:00.000Z"
+    },
     {
       "id": "6cf1e735-ddc0-407b-8ac5-124d261064c8",
       "company": "Bloomberg",
@@ -33,56 +289,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4500764078/",
       "url": "https://trueinterview.io/jobs/bloomberg-2027-bloomberg-apprenticeship-digital-technology-6cf1e735ddc0",
-      "postedAt": "2026-12-15T19:26:00.000Z",
-      "updatedAt": "2026-12-15T19:26:00.000Z"
-    },
-    {
-      "id": "fa0fc976-820c-4044-a991-9d2bb299de3a",
-      "company": "Premier Crop Systems, LLC",
-      "title": "Product Owner",
-      "locations": [
-        "Iowa, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501810958/",
-      "url": "https://trueinterview.io/jobs/premier-crop-systems-llc-product-owner-fa0fc976820c",
-      "postedAt": "2026-12-15T19:26:00.000Z",
-      "updatedAt": "2026-12-15T19:26:00.000Z"
-    },
-    {
-      "id": "2951ea19-3911-4c73-82ea-6069a1ec64db",
-      "company": "Software Technology Inc.",
-      "title": "AI UX Design Researcher - AI-Powered",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502715878/",
-      "url": "https://trueinterview.io/jobs/software-technology-inc-ai-ux-design-researcher-ai-powered-2951ea193911",
       "postedAt": "2026-12-15T19:26:00.000Z",
       "updatedAt": "2026-12-15T19:26:00.000Z"
     },
@@ -139,54 +345,79 @@
       "updatedAt": "2026-12-15T19:14:00.000Z"
     },
     {
-      "id": "138f5e4f-624a-4b23-8d1b-e684a12e6935",
-      "company": "Smart IT Frame LLC",
-      "title": "Product Owner with Rule Engine",
+      "id": "3ee6b4f7-d02a-4f6c-abbc-90302c79b8d3",
+      "company": "PCI Technology & Mission Solutions Sector",
+      "title": "AI Research Scientist",
       "locations": [
-        "Jersey City, NJ"
+        "Reston, VA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501824392/",
-      "url": "https://trueinterview.io/jobs/smart-it-frame-llc-product-owner-with-rule-engine-138f5e4f624a",
-      "postedAt": "2026-12-15T18:52:00.000Z",
-      "updatedAt": "2026-12-15T18:52:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500765049/",
+      "url": "https://trueinterview.io/jobs/pci-technology-and-mission-solutions-sector-ai-research-scientist-3ee6b4f7d02a",
+      "postedAt": "2026-12-15T18:54:00.000Z",
+      "updatedAt": "2026-12-15T18:54:00.000Z"
     },
     {
-      "id": "6ce6c443-a0d9-481f-861e-41d8fa9de9c5",
-      "company": "Kastech Software Solutions Group",
-      "title": "Product Owner",
+      "id": "2bb04070-d2b6-474f-8de9-5d027c8bd8b6",
+      "company": "Amoha Recruitment Services LLC",
+      "title": "Embedded Software Engineer",
       "locations": [
-        "Plano, TX"
+        "California, United States"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501493864/",
-      "url": "https://trueinterview.io/jobs/kastech-software-solutions-group-product-owner-6ce6c443a0d9",
-      "postedAt": "2026-12-15T18:45:00.000Z",
-      "updatedAt": "2026-12-15T18:45:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500764037/",
+      "url": "https://trueinterview.io/jobs/amoha-recruitment-services-llc-embedded-software-engineer-2bb04070d2b6",
+      "postedAt": "2026-12-15T18:21:00.000Z",
+      "updatedAt": "2026-12-15T18:21:00.000Z"
+    },
+    {
+      "id": "de38b739-f55f-45a6-88e9-4345ff45d562",
+      "company": "Anduril Industries",
+      "title": "Manufacturing Test Engineer - Product & Integration Test",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502715379/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-manufacturing-test-engineer-product-de38b739f55f",
+      "postedAt": "2026-12-15T17:52:00.000Z",
+      "updatedAt": "2026-12-15T17:52:00.000Z"
     },
     {
       "id": "3a444f7d-a6c1-4a0c-9a10-d214cb25e912",
@@ -341,58 +572,6 @@
       "updatedAt": "2026-12-15T16:15:00.000Z"
     },
     {
-      "id": "3402b228-48d3-46e9-be8e-de61860571e2",
-      "company": "Sika Corporation",
-      "title": "DATA SCIENTIST H/F",
-      "locations": [
-        "Meudon, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/SikaAG/744000167226625-data-scientist-h-f",
-      "url": "https://trueinterview.io/jobs/sika-corporation-data-scientist-h-f-3402b22848d3",
-      "postedAt": "2026-12-15T14:21:47.000Z",
-      "updatedAt": "2026-12-15T14:21:47.000Z"
-    },
-    {
-      "id": "012dadd9-c658-4b9b-9a88-4f936881fdf0",
-      "company": "Chargeviz",
-      "title": "Stage Data Scientist – Élasticité-prix, forecasting et scoring (F/H)",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fr.indeed.com/viewjob?jk=e6ffbf193374d906",
-      "url": "https://trueinterview.io/jobs/chargeviz-stage-data-scientist-elasticite-prix-forecasting-et-012dadd9c658",
-      "postedAt": "2026-12-15T13:53:05.000Z",
-      "updatedAt": "2026-12-15T13:53:05.000Z"
-    },
-    {
       "id": "3908b61a-8bd2-4129-98d1-f194a213a3ac",
       "company": "Koddi",
       "title": "Associate Platform Engineer",
@@ -487,31 +666,6 @@
       "updatedAt": "2026-12-15T12:25:00.000Z"
     },
     {
-      "id": "2326312c-518d-4001-b298-6b4d08986a5f",
-      "company": "Veolia",
-      "title": "Stage - Data Science : Développement d’un Simulateur d’Échantillonnage Avancé pour l’optimisation des mesures sur matières solides - H/F",
-      "locations": [
-        "Aubervilliers, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/Veolia/744000167184436-stage-data-science-developpement-d-un-simulateur-d-echantillonnage-avance-pour-l-optimisation-des-mesures-sur-matieres-solides-h-f",
-      "url": "https://trueinterview.io/jobs/veolia-stage-data-science-developpement-d-un-simulateur-d-2326312c518d",
-      "postedAt": "2026-12-15T11:38:43.000Z",
-      "updatedAt": "2026-12-15T11:38:43.000Z"
-    },
-    {
       "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
       "company": "SAIC",
       "title": "Entry-Level Java Developer",
@@ -531,7 +685,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501417889/",
+      "applyUrl": "https://jobs.saic.com/jobs/18576524-entry-level-java-developer?bid=336&tm_company=2520&tm_event=view&tm_job=2619997",
       "url": "https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6",
       "postedAt": "2026-12-15T05:27:00.000Z",
       "updatedAt": "2026-12-15T11:11:00.000Z"
@@ -665,77 +819,27 @@
       "updatedAt": "2026-12-15T06:43:00.000Z"
     },
     {
-      "id": "c02d0441-ff5b-413f-8f22-befdf5922c8c",
-      "company": "Generali",
-      "title": "STAGIAIRE DATA SCIENTIST ACTUARIAT (F/H)",
+      "id": "90726f57-39e6-4293-8bad-aae6c5611122",
+      "company": "ALTEN",
+      "title": "ADAS- Software Engineer",
       "locations": [
-        "Saint-Denis, France"
+        "Troy, MI"
       ],
       "cities": [],
       "countries": [
-        "France"
+        "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://carrieres.generali.fr/job/ST-DENIS-STAGIAIRE-DATA-SCIENTIST-ACTUARIAT-%28FH%29-93210/1380175357/",
-      "url": "https://trueinterview.io/jobs/generali-stagiaire-data-scientist-actuariat-f-h-c02d0441ff5b",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "e8e52573-35b5-4592-bb63-3b9a5114a12f",
-      "company": "Grifols",
-      "title": "GLOBAL PLANNING & MASTER DATA ANALYST",
-      "locations": [
-        "Sant Cugat del Vallès, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobsearch.grifols.com/job-invite/550095/?locale=es_ES",
-      "url": "https://trueinterview.io/jobs/grifols-global-planning-and-master-data-analyst-e8e5257335b5",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "eb38ce40-a668-4298-b0df-b180b6b8cf0b",
-      "company": "lehibou",
-      "title": "Data Analyst H/F (IT) / Freelance",
-      "locations": [
-        "Meudon, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.free-work.com/fr/tech-it/job-mission/data-analyst/data-analyst-h-f-542",
-      "url": "https://trueinterview.io/jobs/lehibou-data-analyst-h-f-it-freelance-eb38ce40a668",
+      "applyUrl": "https://grnh.se/j1s4p1w17us",
+      "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -1893,33 +1997,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "7b1d44e9-77f6-4690-b5e5-bc15f795462d",
-      "company": "Capgemini Engineering",
-      "title": "BUSINESS DATA ANALYST",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.capgemini.com/jobs/604123-es_ES_SAPBTP/",
-      "url": "https://trueinterview.io/jobs/capgemini-engineering-business-data-analyst-7b1d44e977f6",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "20c491a4-3fec-48a2-9dd7-3d55137dea0a",
       "company": "Chromalloy",
       "title": "Associate Design Engineer",
@@ -2018,33 +2095,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.google.com/jobs/results/93417524359504582-research-engineer/",
       "url": "https://trueinterview.io/jobs/deepmind-research-engineer-polaris-deepmind-fd6ebdc894f2",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "8ae7b82e-4e5e-4958-9503-54b495e01bf4",
-      "company": "Deloitte",
-      "title": "EMEA Cybersecurity Strategy Analyst",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://empleo.es.deloitte.com/job/Madrid-EMEA-Cybersecurity-Strategy-Analyst/1465884633/",
-      "url": "https://trueinterview.io/jobs/deloitte-emea-cybersecurity-strategy-analyst-8ae7b82e4e5e",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2277,33 +2327,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "f20492e5-ea73-402b-a2f3-794cbbbec5af",
-      "company": "Nicholson SAS",
-      "title": "514* - Data Scientist – Recherche Opérationnelle (Grade C) (IT) / Freelance",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.free-work.com/fr/tech-it/job-mission/data-scientist/514-data-scientist-recherche-operationnelle-grade-c",
-      "url": "https://trueinterview.io/jobs/nicholson-sas-514-data-scientist-recherche-operationnelle-grade-c-f20492e5ea73",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "b8e1fc85-96f8-4c65-b79c-50dd16b95e77",
       "company": "Nu Skin",
       "title": "Desktop Support IT Technician",
@@ -2350,31 +2373,6 @@
       "source": "indeed",
       "applyUrl": "https://app.eightfold.ai/careers/job/446722650952?domain=qualcomm.com",
       "url": "https://trueinterview.io/jobs/qualcomm-engineer-modem-technologies-7e80c9d25680",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "6ff69cce-b467-4478-8319-82a21dcd39e2",
-      "company": "Qualcomm",
-      "title": "#Software Engineer - Modem",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446722548751?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-software-engineer-modem-6ff69cceb467",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2475,33 +2473,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Manufacturing-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1458435100/",
       "url": "https://trueinterview.io/jobs/teradyne-manufacturing-engineer-af61e9769f99",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "1a4a8b74-e597-48c5-a19c-ca40059bdf94",
-      "company": "Uncovr",
-      "title": "Data Scientist",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/uncovr/9872a8ba-5ec7-417c-876f-c88a248b78f2",
-      "url": "https://trueinterview.io/jobs/uncovr-data-scientist-1a4a8b74e597",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -25686,6 +25657,31 @@
       "updatedAt": "2026-11-26T15:14:07.000Z"
     },
     {
+      "id": "4cbe9af2-a872-4aaa-98e5-8fd0c722cfbb",
+      "company": "JEOL EUROPE SAS",
+      "title": "Adjoint(e) au Responsable Informatique F/H",
+      "locations": [
+        "Croissy-sur-Seine, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fr.indeed.com/viewjob?jk=8e8bc60eb42bc021",
+      "url": "https://trueinterview.io/jobs/jeol-europe-sas-adjoint-e-au-responsable-informatique-f-h-4cbe9af2a872",
+      "postedAt": "2026-11-26T14:52:24.000Z",
+      "updatedAt": "2026-11-26T14:52:24.000Z"
+    },
+    {
       "id": "cf6708a8-190d-48b2-aca4-32920689c247",
       "company": "SAP IT Business Systeme",
       "title": "Application Engineering Associate - SAP Globalization",
@@ -47933,31 +47929,6 @@
       "updatedAt": "2026-11-15T22:29:00.000Z"
     },
     {
-      "id": "99ac497a-5402-4a27-89dd-3912ce8f99d9",
-      "company": "Siemens",
-      "title": "New Product Introduction (NPI) Project Manager, New Grad (12-month contract) Experience@Siemens",
-      "locations": [
-        "Vaughan, Ontario, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Hardware & Engineering",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465191854/",
-      "url": "https://trueinterview.io/jobs/siemens-new-product-introduction-npi-project-manager-new-grad-12-99ac497a5402",
-      "postedAt": "2026-11-15T20:02:00.000Z",
-      "updatedAt": "2026-11-15T20:02:00.000Z"
-    },
-    {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
       "company": "Shield",
       "title": "Electrical Engineer I - New Grad (SEA) (R6107)",
@@ -53987,31 +53958,6 @@
       "url": "https://trueinterview.io/jobs/ncs-eg-talend-developer-9d307b648dea",
       "postedAt": "2026-10-19T05:55:40.000Z",
       "updatedAt": "2026-10-19T05:55:40.000Z"
-    },
-    {
-      "id": "306858f0-7c38-4fc6-97bb-64a8e093d4c4",
-      "company": "Cisco",
-      "title": "Information Security Engineer II (Full-Time) – United States",
-      "locations": [
-        "RTP, North Carolina, US, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Information-Security-Engineer-II--Full-Time----United-States_2028339",
-      "url": "https://trueinterview.io/jobs/cisco-information-security-engineer-ii-full-time-united-states-306858f07c38",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
     },
     {
       "id": "1d848427-dce5-46be-95fe-06542cb75343",
