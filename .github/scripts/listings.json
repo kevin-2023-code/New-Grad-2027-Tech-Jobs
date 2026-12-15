@@ -6,9 +6,109 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T08:13:01.168Z",
-  "count": 2107,
+  "listingsChangedAt": "2026-12-15T09:11:09.585Z",
+  "count": 2108,
   "listings": [
+    {
+      "id": "0d902366-82e3-465a-8370-96a590fda63d",
+      "company": "Harris Blitzer Sports & Entertainment",
+      "title": "Analytics Engineer",
+      "locations": [
+        "Camden, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502619755/",
+      "url": "https://trueinterview.io/jobs/harris-blitzer-sports-and-entertainment-analytics-engineer-0d90236682e3",
+      "postedAt": "2026-12-15T08:05:00.000Z",
+      "updatedAt": "2026-12-15T08:05:00.000Z"
+    },
+    {
+      "id": "ebead626-23d1-4703-9ca3-cf3bfb468c25",
+      "company": "Coherent Corp.",
+      "title": "Engineer 1, Process Quality",
+      "locations": [
+        "Gia Tan 1 Commune, Dong Nai, Vietnam"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502610951/",
+      "url": "https://trueinterview.io/jobs/coherent-corp-engineer-1-process-quality-ebead62623d1",
+      "postedAt": "2026-12-15T06:52:00.000Z",
+      "updatedAt": "2026-12-15T06:52:00.000Z"
+    },
+    {
+      "id": "99cc21c1-908b-4ec6-a7f6-391c59d48f7a",
+      "company": "Anduril Industries",
+      "title": "Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)",
+      "locations": [
+        "Fort Collins, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502612840/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-failure-analysis-and-supplier-quality-engineer-99cc21c1908b",
+      "postedAt": "2026-12-15T05:52:00.000Z",
+      "updatedAt": "2026-12-15T05:52:00.000Z"
+    },
+    {
+      "id": "9041f46d-266c-4ce4-8210-54cb6411b7b5",
+      "company": "Anduril Industries",
+      "title": "Research Scientist, Path Planning",
+      "locations": [
+        "Broomfield, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502604916/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-research-scientist-path-planning-9041f46d266c",
+      "postedAt": "2026-12-15T05:52:00.000Z",
+      "updatedAt": "2026-12-15T05:52:00.000Z"
+    },
     {
       "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
       "company": "SAIC",
@@ -783,56 +883,6 @@
       "updatedAt": "2026-12-14T15:46:00.000Z"
     },
     {
-      "id": "5ac3be91-aa5c-4bae-81e5-a1f69287a3cb",
-      "company": "Südvolt GmbH",
-      "title": "Software Developer (w/m/d)",
-      "locations": [
-        "München, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://join.com/companies/suedvolt/17040710-software-developer-w-m-d?pid=a13795120131dbe48464",
-      "url": "https://trueinterview.io/jobs/sudvolt-gmbh-software-developer-w-m-d-5ac3be91aa5c",
-      "postedAt": "2026-12-14T15:14:15.000Z",
-      "updatedAt": "2026-12-14T15:14:15.000Z"
-    },
-    {
-      "id": "fbba8cee-b179-48bd-8c69-f3c58ccddd84",
-      "company": "Wilmina",
-      "title": "Product Engineer (Full-Stack, TypeScript)",
-      "locations": [
-        "Berlin, Deutschland"
-      ],
-      "cities": [
-        "Berlin"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://de.indeed.com/viewjob?jk=e593ab2868716461",
-      "url": "https://trueinterview.io/jobs/wilmina-product-engineer-full-stack-typescript-fbba8ceeb179",
-      "postedAt": "2026-12-14T14:12:02.000Z",
-      "updatedAt": "2026-12-14T14:12:02.000Z"
-    },
-    {
       "id": "34b18029-0198-485c-894c-a658fda6876a",
       "company": "Ladders",
       "title": "AI and Quant DevTech Engineer - New College Grad 2027",
@@ -1054,52 +1104,6 @@
       "source": "indeed",
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807",
       "url": "https://trueinterview.io/jobs/analog-devices-analog-design-engineering-56addc1efe3f",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "aa4e33d2-8d21-45b3-8160-9b7be73012b0",
-      "company": "arf Gesellschaft für Organisationsentwicklung",
-      "title": "BTP Full Stack Developer (m/w/d)",
-      "locations": [
-        "Nürnberg, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://arf-gmbh.de/stellenangebot/btp-full-stack-developer-m-w-d/",
-      "url": "https://trueinterview.io/jobs/arf-gesellschaft-fur-organisationsentwicklung-btp-full-stack-aa4e33d28d21",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "02744b7f-d860-43a5-8b3a-1e869a6f7f16",
-      "company": "BKW Management AG",
-      "title": "Software Developer (w/m/d)",
-      "locations": [
-        "München, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://job.bkw.com/offene-stellen/software-developer-w-m-d/1f0bb75e-17c3-46a2-b8b1-622b3fbfd11f",
-      "url": "https://trueinterview.io/jobs/bkw-management-ag-software-developer-w-m-d-02744b7fd860",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -7808,6 +7812,29 @@
       "url": "https://trueinterview.io/jobs/ion-software-developer-2027-leadership-development-program-houston-69f0418b7fe0",
       "postedAt": "2026-12-08T11:08:00.000Z",
       "updatedAt": "2026-12-08T11:08:00.000Z"
+    },
+    {
+      "id": "51a5d82e-de46-44e8-b7e1-792e41a0a45f",
+      "company": "Biq Consulting",
+      "title": "(Junior) Engineer AI & Automation (m/w/d)",
+      "locations": [
+        "Kiel, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://de.indeed.com/viewjob?jk=d9c34a1c7eaec518",
+      "url": "https://trueinterview.io/jobs/biq-consulting-junior-engineer-ai-and-automation-m-w-d-51a5d82ede46",
+      "postedAt": "2026-12-08T11:02:22.000Z",
+      "updatedAt": "2026-12-08T11:02:22.000Z"
     },
     {
       "id": "b07c60b6-5124-428b-86b2-1aab637866c5",
