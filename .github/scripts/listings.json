@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T10:09:57.119Z",
-  "count": 2115,
+  "listingsChangedAt": "2026-12-15T11:09:25.211Z",
+  "count": 2106,
   "listings": [
-    {
-      "id": "20e8395e-459f-4dd9-922e-91e7afa26aab",
-      "company": "UICGS / Bowhead Family of Companies",
-      "title": "Linux Systems Security Engineer",
-      "locations": [
-        "Norfolk, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494040569/",
-      "url": "https://trueinterview.io/jobs/uicgs-bowhead-family-of-companies-linux-systems-security-engineer-20e8395e459f",
-      "postedAt": "2026-12-15T09:19:00.000Z",
-      "updatedAt": "2026-12-15T09:19:00.000Z"
-    },
     {
       "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
       "company": "Remote Hunter",
@@ -112,38 +87,11 @@
       "updatedAt": "2026-12-15T08:05:00.000Z"
     },
     {
-      "id": "b5b1353d-3650-46ea-a254-070e88de5c73",
-      "company": "AppLab Systems, Inc",
-      "title": "AWS DevOps / Site Reliability Engineer (SRE)",
+      "id": "9efd64c2-10d1-45e7-9ae2-27a115be3d13",
+      "company": "Memorial Healthcare System",
+      "title": "Associate Analyst - Cybersecurity - FT - Days - DIO",
       "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502631018/",
-      "url": "https://trueinterview.io/jobs/applab-systems-inc-aws-devops-site-reliability-engineer-sre-b5b1353d3650",
-      "postedAt": "2026-12-15T06:43:00.000Z",
-      "updatedAt": "2026-12-15T06:43:00.000Z"
-    },
-    {
-      "id": "466cc8b3-6dd9-44f5-be0a-1fc646636e85",
-      "company": "TEKsystems",
-      "title": "Security Engineer",
-      "locations": [
-        "McKinney, TX"
+        "Miramar, FL"
       ],
       "cities": [],
       "countries": [
@@ -151,17 +99,71 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502631030/",
-      "url": "https://trueinterview.io/jobs/teksystems-security-engineer-466cc8b36dd9",
+      "applyUrl": "https://memorialhealthcare.wd1.myworkdayjobs.com/en-US/MHS_Careers/job/Digital-Innovation-Office/Associate-Analyst---Cybersecurity---FT---Days---DIO_JR-25823-1",
+      "url": "https://trueinterview.io/jobs/memorial-healthcare-system-associate-analyst-cybersecurity-ft-days-9efd64c210d1",
       "postedAt": "2026-12-15T06:43:00.000Z",
       "updatedAt": "2026-12-15T06:43:00.000Z"
+    },
+    {
+      "id": "8e0322ce-19f1-417b-9b62-7c95ef90fa9c",
+      "company": "RBC",
+      "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000195011",
+      "url": "https://trueinterview.io/jobs/rbc-summer-2027-student-data-analyst-commercial-banking-8e0322ce19f1",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "2f0ca437-52ca-4f80-ae63-63500a91ffae",
+      "company": "RBC",
+      "title": "Summer 2027 Student – Data Analyst, Personal Banking",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194713",
+      "url": "https://trueinterview.io/jobs/rbc-summer-2027-student-data-analyst-personal-banking-2f0ca43752ca",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
       "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
@@ -937,6 +939,31 @@
       "updatedAt": "2026-12-14T15:46:00.000Z"
     },
     {
+      "id": "174869c4-0107-498b-a515-0191cd3b5a26",
+      "company": "MEGlobal Canada ULC",
+      "title": "Supply Chain Data Analyst",
+      "locations": [
+        "Red Deer, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=6ff4e503cad20f65",
+      "url": "https://trueinterview.io/jobs/meglobal-canada-ulc-supply-chain-data-analyst-174869c40107",
+      "postedAt": "2026-12-14T14:45:13.000Z",
+      "updatedAt": "2026-12-14T14:45:13.000Z"
+    },
+    {
       "id": "34b18029-0198-485c-894c-a658fda6876a",
       "company": "Ladders",
       "title": "AI and Quant DevTech Engineer - New College Grad 2027",
@@ -1112,31 +1139,6 @@
       "updatedAt": "2026-12-14T07:00:00.000Z"
     },
     {
-      "id": "d970405d-b37f-410f-a172-74311d33158a",
-      "company": "Absolute Business Solutions Corp. (ABSc)",
-      "title": "Platform Support Engineer",
-      "locations": [
-        "Springfield, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=6c909ff8-bd7b-4ed1-e0ca-97953710ecdc",
-      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-platform-support-engineer-d970405db37f",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
       "company": "American Electric Power",
       "title": "Engineer Assc - Engineer",
@@ -1183,56 +1185,6 @@
       "source": "indeed",
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-VT-Colchester/Analog-Design-Engineering_R266807",
       "url": "https://trueinterview.io/jobs/analog-devices-analog-design-engineering-56addc1efe3f",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "650bb8b7-24c9-4225-84ab-683b809f1b18",
-      "company": "Avco Consulting",
-      "title": "Salesforce Developer",
-      "locations": [
-        "Worcester, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://avcoconsulting.com/careers/",
-      "url": "https://trueinterview.io/jobs/avco-consulting-salesforce-developer-650bb8b724c9",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "71830fe0-c1f1-4b0c-aa7a-134cdf810b9d",
-      "company": "BDO",
-      "title": "Cloud Engineer - Public Sector, Operations",
-      "locations": [
-        "Grand Rapids, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/15065",
-      "url": "https://trueinterview.io/jobs/bdo-cloud-engineer-public-sector-operations-71830fe0c1f1",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -1439,31 +1391,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "4866d451-ffa3-45da-b879-d6bf223073fb",
-      "company": "Invid",
-      "title": "Cloud Engineer",
-      "locations": [
-        "San Juan, PR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://invid.bamboohr.com/careers/328?postedDate=2026-12-14",
-      "url": "https://trueinterview.io/jobs/invid-cloud-engineer-4866d451ffa3",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "59a4c1bf-7d8b-4add-bb9e-44800171ce4a",
       "company": "JLG",
       "title": "EMC and Hardware Development Engineer",
@@ -1664,6 +1591,31 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "a0e4a3b9-ec16-48ea-99c7-c84bc5f0a51d",
+      "company": "RBC",
+      "title": "2027 Insurance, Summer Business and Data Analyst (4-16 months)",
+      "locations": [
+        "Mississauga, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194832",
+      "url": "https://trueinterview.io/jobs/rbc-2027-insurance-summer-business-and-data-analyst-4-16-months-a0e4a3b9ec16",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "eb9d5c3d-0f64-4c82-91de-b3a3eff3e134",
       "company": "Schweitzer Engineering Laboratories",
       "title": "Associate Software Engineer - AI/ML",
@@ -1689,31 +1641,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "befefe96-9bc2-4019-b3e4-715c5038e7df",
-      "company": "State of Washington",
-      "title": "IT Application Developer - Entry | Medicaid Fraud & Abuse Division | Olympia",
-      "locations": [
-        "Olympia, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/washington/jobs/5580214/it-application-developer-entry-medicaid-fraud-abuse-division-olympia",
-      "url": "https://trueinterview.io/jobs/state-of-washington-it-application-developer-entry-medicaid-fraud-befefe969bc2",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "4e1fe277-62a5-4857-9b65-aee1e36b2f39",
       "company": "University of New England",
       "title": "Network Technician",
@@ -1735,34 +1662,6 @@
       "source": "indeed",
       "applyUrl": "https://apptrkr.com/10040596",
       "url": "https://trueinterview.io/jobs/university-of-new-england-network-technician-4e1fe27762a5",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "26943b81-4c52-42fa-8b06-e9c2e4d28c36",
-      "company": "Vailexa",
-      "title": "On-Prem Kubernetes Platform Engineer",
-      "locations": [
-        "Seattle, WA",
-        "Remote"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/fwq4gycx9us",
-      "url": "https://trueinterview.io/jobs/vailexa-on-prem-kubernetes-platform-engineer-26943b814c52",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -4181,6 +4080,33 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "8d9c3a0b-4658-48a4-8237-20a3766695c8",
+      "company": "University of Toronto",
+      "title": "Sessional Lecturer - CSC413H1S - Neural Networks and Deep Learning",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.utoronto.ca/job/Toronto-Sessional-Lecturer-CSC413H1S-Neural-Networks-and-Deep-Learning-ON/608937517/",
+      "url": "https://trueinterview.io/jobs/university-of-toronto-sessional-lecturer-csc413h1s-neural-networks-8d9c3a0b4658",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "6ab5f069-82a2-427d-9b90-25f20cf31fc8",
       "company": "Silvus Technologies",
       "title": "Associate Software Test Engineer",
@@ -5191,31 +5117,6 @@
       "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
       "postedAt": "2026-12-10T07:07:00.000Z",
       "updatedAt": "2026-12-10T07:07:00.000Z"
-    },
-    {
-      "id": "759e3d6b-2d5b-49cc-a8e8-d6c29a2a0175",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, EGSE",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10628846/software-development-engineer-egse?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-egse-759e3d6b2d5b",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
       "id": "d5111588-db96-4483-b61b-eecc7f1397e9",
@@ -9300,32 +9201,6 @@
       "url": "https://trueinterview.io/jobs/sopra-steria-junior-agentic-ai-engineer-m-w-d-a47f7827b96c",
       "postedAt": "2026-12-07T16:01:45.000Z",
       "updatedAt": "2026-12-07T16:01:45.000Z"
-    },
-    {
-      "id": "18d04c79-fb4d-4912-9282-301d87afd784",
-      "company": "Tido Inc.",
-      "title": "Associate Data Engineer – Healthcare & AI",
-      "locations": [
-        "Remote, Canada",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=8c65bbf0d12fb757",
-      "url": "https://trueinterview.io/jobs/tido-inc-associate-data-engineer-healthcare-and-ai-18d04c79fb4d",
-      "postedAt": "2026-12-07T15:36:14.000Z",
-      "updatedAt": "2026-12-07T15:36:14.000Z"
     },
     {
       "id": "1f63c779-cb21-4e0b-9525-8e5091fe21c8",
@@ -46030,6 +45905,31 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
+      "id": "f7d10e30-d58e-46d4-823f-49d1cf779729",
+      "company": "Absolute Business Solutions Corp. (ABSc)",
+      "title": "Service Desk Technician",
+      "locations": [
+        "Temple Hills, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=d0f89bdf-9025-5ccc-cca7-06393daad6df",
+      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-service-desk-technician-f7d10e30d58e",
+      "postedAt": "2026-11-16T06:00:00.000Z",
+      "updatedAt": "2026-11-16T06:00:00.000Z"
+    },
+    {
       "id": "d328fc50-d74a-45cf-b511-4724780d5384",
       "company": "Airbus",
       "title": "Cabin Systems Engineer I (Contract)",
@@ -47811,143 +47711,6 @@
       "url": "https://trueinterview.io/jobs/astronautics-corporation-of-america-data-security-engineer-i-5115dcc8578e",
       "postedAt": "2026-11-15T10:48:00.000Z",
       "updatedAt": "2026-11-15T10:48:00.000Z"
-    },
-    {
-      "id": "e2eaa106-94f5-49b1-b177-0661bc03ff0a",
-      "company": "ByteDance",
-      "title": "LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475056506/",
-      "url": "https://trueinterview.io/jobs/bytedance-llm-ai-ops-development-engineer-graduate-data-center-e2eaa10694f5",
-      "postedAt": "2026-11-15T10:36:00.000Z",
-      "updatedAt": "2026-11-15T10:36:00.000Z"
-    },
-    {
-      "id": "4a9161d1-c9b1-4be3-9142-713d11e19b80",
-      "company": "ByteDance",
-      "title": "Infrastructure Delivery Engineer Graduate (Server Delivery) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475057418/",
-      "url": "https://trueinterview.io/jobs/bytedance-infrastructure-delivery-engineer-graduate-server-delivery-4a9161d1c9b1",
-      "postedAt": "2026-11-15T10:16:00.000Z",
-      "updatedAt": "2026-11-15T10:16:00.000Z"
-    },
-    {
-      "id": "1a54142c-1813-4fd0-b096-a67bf089ccc8",
-      "company": "ByteDance",
-      "title": "Research Scientist - AI Agent Memory Infrastructure - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475044930/",
-      "url": "https://trueinterview.io/jobs/bytedance-research-scientist-ai-agent-memory-infrastructure-global-1a54142c1813",
-      "postedAt": "2026-11-15T10:16:00.000Z",
-      "updatedAt": "2026-11-15T10:16:00.000Z"
-    },
-    {
-      "id": "ddab6bde-fc3b-471e-8a1b-6ddc0427f1b9",
-      "company": "ByteDance",
-      "title": "Software Development Engineer Graduate (SDN Traffic Intelligence & Control) - 2026 Start (PhD)",
-      "locations": [
-        "San Jose, CA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "San Jose, CA",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475061179/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-development-engineer-graduate-sdn-traffic-ddab6bdefc3b",
-      "postedAt": "2026-11-14T11:43:00.000Z",
-      "updatedAt": "2026-11-15T10:16:00.000Z"
-    },
-    {
-      "id": "4b7ba86e-e475-46d9-9407-c341556c029c",
-      "company": "ByteDance",
-      "title": "Research Scientist - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475061158/",
-      "url": "https://trueinterview.io/jobs/bytedance-research-scientist-global-frontier-tech-recruitment-4b7ba86ee475",
-      "postedAt": "2026-11-15T09:52:00.000Z",
-      "updatedAt": "2026-11-15T09:52:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
