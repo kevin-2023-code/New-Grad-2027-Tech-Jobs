@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 454 new-grad roles by category
+### Browse 453 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (171)
+💻 **[Software Engineering](#-software-engineering)** (170)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (90)
 
@@ -48,7 +48,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Jacobs</strong></td><td>Student Engineer - Part-time | Emiratization</td><td>Abu Dhabi, UAE</td><td><a href="https://careers.jacobs.com/en_US/careers/JobDetail/Student-Engineer-Part-time-Emiratization/49695"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/jacobs-student-engineer-part-time-emiratization-9325cd8844ff?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>0d</td></tr>
 <tr><td><strong>GE Vernova</strong></td><td>Software Engineer – SCADA &amp; EDGE</td><td>Salzbergen, Deutschland</td><td><a href="https://careers.gevernova.com/software-engineer-scada-edge/job/R5060695"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/ge-vernova-software-engineer-scada-and-edge-5a24fe575bf9?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>3d</td></tr>
 <tr><td><strong>GlobeTech</strong></td><td>Localisation QA Engineer with Spanish - Latin American</td><td>Cork, Ireland</td><td><a href="https://grnh.se/25wo7b92teu"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/globetech-localisation-qa-engineer-with-spanish-latin-american-ebea2fe0b534?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>3d</td></tr>
 <tr><td><strong>Google</strong></td><td>Software Engineer, PhD, Google Compute Engine Node 🔥 🎓</td><td>Hyderabad, Telangana, India</td><td><a href="https://www.google.com/about/careers/applications/jobs/results/109223381965906630-software-engineer-phd-google-compute-engine-node"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/google-software-engineer-phd-google-compute-engine-node-9241415df14b?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>3d</td></tr>

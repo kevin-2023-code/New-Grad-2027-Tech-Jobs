@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T02:13:39.843Z",
-  "count": 2097,
+  "listingsChangedAt": "2026-12-15T03:11:40.336Z",
+  "count": 2096,
   "listings": [
+    {
+      "id": "6ce5bf38-4e3f-412a-b447-d3a96df409d8",
+      "company": "Smateso GmbH",
+      "title": "Data Scientist & KI-Entwickler",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502294474/",
+      "url": "https://trueinterview.io/jobs/smateso-gmbh-data-scientist-and-ki-entwickler-6ce5bf384e3f",
+      "postedAt": "2026-12-15T02:42:00.000Z",
+      "updatedAt": "2026-12-15T02:42:00.000Z"
+    },
     {
       "id": "88f49b59-0ae8-4161-87c9-695295137db7",
       "company": "DeepMorph AI",
@@ -730,31 +755,6 @@
       "updatedAt": "2026-12-14T11:14:08.000Z"
     },
     {
-      "id": "39e01f24-9247-4ce1-944c-60a1f72488ad",
-      "company": "BlackStone eIT",
-      "title": "IT Support Engineer / Agent (Helpdesk Engineer)",
-      "locations": [
-        "Ras al-Khaimah, UAE"
-      ],
-      "cities": [],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/2FE60D802F",
-      "url": "https://trueinterview.io/jobs/blackstone-eit-it-support-engineer-agent-helpdesk-engineer-39e01f249247",
-      "postedAt": "2026-12-14T10:22:19.000Z",
-      "updatedAt": "2026-12-14T10:22:19.000Z"
-    },
-    {
       "id": "7f328e6b-1818-4a8c-952c-dfcb53857f17",
       "company": "NXP Semiconductors",
       "title": "2027 Campus - Field Application Engineer - MPU & AI",
@@ -778,33 +778,6 @@
       "url": "https://trueinterview.io/jobs/nxp-semiconductors-2027-campus-field-application-engineer-mpu-7f328e6b1818",
       "postedAt": "2026-12-14T09:43:00.000Z",
       "updatedAt": "2026-12-14T09:43:00.000Z"
-    },
-    {
-      "id": "7f764924-61f4-465f-9578-b72a08dc4414",
-      "company": "OQK STEEL METAL MANUFACTURING LLC",
-      "title": "Engineering Coordinator",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ae.indeed.com/viewjob?jk=b6ee1650ab40ce76",
-      "url": "https://trueinterview.io/jobs/oqk-steel-metal-manufacturing-llc-engineering-coordinator-7f76492461f4",
-      "postedAt": "2026-12-14T07:07:43.000Z",
-      "updatedAt": "2026-12-14T07:07:43.000Z"
     },
     {
       "id": "31cc72f3-9ec0-4e7c-b899-bea85c9b1fd6",
@@ -930,33 +903,6 @@
       "source": "indeed",
       "applyUrl": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156743BR",
       "url": "https://trueinterview.io/jobs/infosys-desktop-mdm-engineer-9fb784c25cc3",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "9325cd88-44ff-4368-856a-15553d48b5a7",
-      "company": "Jacobs",
-      "title": "Student Engineer - Part-time | Emiratization",
-      "locations": [
-        "Abu Dhabi, UAE"
-      ],
-      "cities": [
-        "Abu Dhabi"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.jacobs.com/en_US/careers/JobDetail/Student-Engineer-Part-time-Emiratization/49695",
-      "url": "https://trueinterview.io/jobs/jacobs-student-engineer-part-time-emiratization-9325cd8844ff",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2461,6 +2407,33 @@
       "url": "https://trueinterview.io/jobs/apziva-fellowship-data-scientist-in-residence-c9242409f11d",
       "postedAt": "2026-12-11T10:28:00.000Z",
       "updatedAt": "2026-12-11T10:28:00.000Z"
+    },
+    {
+      "id": "1d090bb6-7b8e-45a8-9789-3145c2dbed2d",
+      "company": "TLS IT Solutionts",
+      "title": "Technical Support Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ae.indeed.com/viewjob?jk=bdcefda86e7cfd0f",
+      "url": "https://trueinterview.io/jobs/tls-it-solutionts-technical-support-engineer-1d090bb67b8e",
+      "postedAt": "2026-12-11T07:35:30.000Z",
+      "updatedAt": "2026-12-11T07:35:30.000Z"
     },
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
