@@ -6,42 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T21:09:21.190Z",
-  "count": 2112,
+  "listingsChangedAt": "2026-12-15T22:09:03.376Z",
+  "count": 2108,
   "listings": [
     {
-      "id": "867fc378-7ff3-4c12-9945-6fa5ab8c2993",
-      "company": "MPower Plus",
-      "title": "AI/ML Data Engineer",
+      "id": "cd155358-d895-46d8-af27-a59ccec77ae5",
+      "company": "SMX",
+      "title": "Cloud Security Engineer (5914)",
       "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
         "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502742929/",
-      "url": "https://trueinterview.io/jobs/mpower-plus-ai-ml-data-engineer-867fc3787ff3",
-      "postedAt": "2026-12-15T20:48:00.000Z",
-      "updatedAt": "2026-12-15T20:48:00.000Z"
-    },
-    {
-      "id": "d77c74cf-8d55-427c-8224-3bfca1e943f5",
-      "company": "Axiom Engineering",
-      "title": "Computer Numerical Control Programmer",
-      "locations": [
-        "Wichita, KS"
       ],
       "cities": [],
       "countries": [
@@ -50,98 +23,48 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502745796/",
-      "url": "https://trueinterview.io/jobs/axiom-engineering-computer-numerical-control-programmer-d77c74cf8d55",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502726769/",
+      "url": "https://trueinterview.io/jobs/smx-cloud-security-engineer-5914-cd155358d895",
+      "postedAt": "2026-12-15T21:33:00.000Z",
+      "updatedAt": "2026-12-15T21:33:00.000Z"
+    },
+    {
+      "id": "0ca5ba42-2088-425b-850e-74de63a033bf",
+      "company": "Apexon",
+      "title": "AWS DevOps Engineer",
+      "locations": [
+        "Virginia, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502755290/",
+      "url": "https://trueinterview.io/jobs/apexon-aws-devops-engineer-0ca5ba422088",
       "postedAt": "2026-12-15T20:46:00.000Z",
       "updatedAt": "2026-12-15T20:46:00.000Z"
     },
     {
-      "id": "a735be52-9cb9-4e0b-bd6f-965864f79126",
-      "company": "City of Philadelphia",
-      "title": "Data Engineer",
+      "id": "c40d850c-ab11-4463-8d47-25c5ceffd1ae",
+      "company": "Koniag Cyber",
+      "title": "Cyber Incident Response Infrastructure Engineer",
       "locations": [
-        "Philadelphia, PA"
-      ],
-      "cities": [],
-      "countries": [
         "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502745468/",
-      "url": "https://trueinterview.io/jobs/city-of-philadelphia-data-engineer-a735be529cb9",
-      "postedAt": "2026-12-15T20:34:00.000Z",
-      "updatedAt": "2026-12-15T20:34:00.000Z"
-    },
-    {
-      "id": "c6dd0b23-5e00-4d88-b157-3f767b47e835",
-      "company": "North Highland",
-      "title": "AI & Data Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501838061/",
-      "url": "https://trueinterview.io/jobs/north-highland-ai-and-data-engineer-c6dd0b235e00",
-      "postedAt": "2026-12-15T20:34:00.000Z",
-      "updatedAt": "2026-12-15T20:34:00.000Z"
-    },
-    {
-      "id": "12ec1c65-88dc-4827-a0b0-b0d3b38f4734",
-      "company": "Alliance of Professionals & Consultants, Inc. (APC)",
-      "title": "Reservoir Simulation & Machine Learning Engineer (Data Engineer)",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501820539/",
-      "url": "https://trueinterview.io/jobs/alliance-of-professionals-and-consultants-inc-apc-reservoir-12ec1c6588dc",
-      "postedAt": "2026-12-15T20:20:00.000Z",
-      "updatedAt": "2026-12-15T20:20:00.000Z"
-    },
-    {
-      "id": "ff8754c3-9692-40db-95a0-50afbbdd6a47",
-      "company": "Delmar Nord",
-      "title": "Forward Deployed Engineer",
-      "locations": [
-        "New York City Metropolitan Area"
       ],
       "cities": [],
       "countries": [
@@ -156,114 +79,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502745192/",
-      "url": "https://trueinterview.io/jobs/delmar-nord-forward-deployed-engineer-ff8754c39692",
-      "postedAt": "2026-12-15T20:18:00.000Z",
-      "updatedAt": "2026-12-15T20:18:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502714780/",
+      "url": "https://trueinterview.io/jobs/koniag-cyber-cyber-incident-response-infrastructure-engineer-c40d850cab11",
+      "postedAt": "2026-12-15T19:46:00.000Z",
+      "updatedAt": "2026-12-15T19:46:00.000Z"
     },
     {
-      "id": "58d1ca29-dd03-4e9b-bbd8-23ac98bee3b6",
-      "company": "SpaceX",
-      "title": "Test Engineer, Integration (Starship)",
+      "id": "903d8e34-d834-4c7e-9a02-a23748c92765",
+      "company": "Sibitalent Corp",
+      "title": "AWS DevOps Engineer (UTILITY CLIENT EXPERIENCE IS MANDATORY)",
       "locations": [
-        "Texas, United States"
+        "United States"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "DevOps Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502711141/",
-      "url": "https://trueinterview.io/jobs/spacex-test-engineer-integration-starship-58d1ca29dd03",
-      "postedAt": "2026-12-15T20:11:00.000Z",
-      "updatedAt": "2026-12-15T20:11:00.000Z"
-    },
-    {
-      "id": "4740456c-743c-4bcb-b2b5-7f927473d737",
-      "company": "TikTok USDS Joint Venture",
-      "title": "Machine Learning Engineer, TikTok Risk & Integrity",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502719583/",
-      "url": "https://trueinterview.io/jobs/tiktok-usds-joint-venture-machine-learning-engineer-tiktok-risk-4740456c743c",
-      "postedAt": "2026-12-15T20:02:00.000Z",
-      "updatedAt": "2026-12-15T20:02:00.000Z"
-    },
-    {
-      "id": "88c4370d-cee5-46ab-9b24-efbb7ed53ea2",
-      "company": "Leading Path Consulting",
-      "title": "Data Engineer/Scientist - TS/SCI FSP",
-      "locations": [
-        "Chantilly, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501817123/",
-      "url": "https://trueinterview.io/jobs/leading-path-consulting-data-engineer-scientist-ts-sci-fsp-88c4370dcee5",
-      "postedAt": "2026-12-15T19:54:00.000Z",
-      "updatedAt": "2026-12-15T19:54:00.000Z"
-    },
-    {
-      "id": "39c505fd-3ded-4b69-98f4-da25dec9bfa2",
-      "company": "Northwestern Medicine",
-      "title": "Quantitative Research Engineer (Griffin Esophageal Center)",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500750458/",
-      "url": "https://trueinterview.io/jobs/northwestern-medicine-quantitative-research-engineer-griffin-39c505fd3ded",
-      "postedAt": "2026-12-15T19:54:00.000Z",
-      "updatedAt": "2026-12-15T19:54:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501818619/",
+      "url": "https://trueinterview.io/jobs/sibitalent-corp-aws-devops-engineer-utility-client-experience-is-903d8e34d834",
+      "postedAt": "2026-12-15T19:46:00.000Z",
+      "updatedAt": "2026-12-15T19:46:00.000Z"
     },
     {
       "id": "6cf1e735-ddc0-407b-8ac5-124d261064c8",
@@ -345,11 +189,11 @@
       "updatedAt": "2026-12-15T19:14:00.000Z"
     },
     {
-      "id": "3ee6b4f7-d02a-4f6c-abbc-90302c79b8d3",
-      "company": "PCI Technology & Mission Solutions Sector",
-      "title": "AI Research Scientist",
+      "id": "45141c90-aa5a-4aab-b5c2-35256d006402",
+      "company": "Genentech",
+      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
       "locations": [
-        "Reston, VA"
+        "South San Francisco, CA"
       ],
       "cities": [],
       "countries": [
@@ -358,16 +202,41 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Research Scientist",
+      "role": "Machine Learning Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500765049/",
-      "url": "https://trueinterview.io/jobs/pci-technology-and-mission-solutions-sector-ai-research-scientist-3ee6b4f7d02a",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494167343/",
+      "url": "https://trueinterview.io/jobs/genentech-postdoctoral-fellow-computational-biology-and-machine-45141c90aa5a",
       "postedAt": "2026-12-15T18:54:00.000Z",
       "updatedAt": "2026-12-15T18:54:00.000Z"
+    },
+    {
+      "id": "8dd0be8a-8c39-43da-b2ad-618269c7ab38",
+      "company": "Collabera",
+      "title": "Information Security Engineer",
+      "locations": [
+        "Tustin, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500775298/",
+      "url": "https://trueinterview.io/jobs/collabera-information-security-engineer-8dd0be8a8c39",
+      "postedAt": "2026-12-15T18:46:00.000Z",
+      "updatedAt": "2026-12-15T18:46:00.000Z"
     },
     {
       "id": "2bb04070-d2b6-474f-8de9-5d027c8bd8b6",
@@ -393,31 +262,6 @@
       "url": "https://trueinterview.io/jobs/amoha-recruitment-services-llc-embedded-software-engineer-2bb04070d2b6",
       "postedAt": "2026-12-15T18:21:00.000Z",
       "updatedAt": "2026-12-15T18:21:00.000Z"
-    },
-    {
-      "id": "de38b739-f55f-45a6-88e9-4345ff45d562",
-      "company": "Anduril Industries",
-      "title": "Manufacturing Test Engineer - Product & Integration Test",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502715379/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-manufacturing-test-engineer-product-de38b739f55f",
-      "postedAt": "2026-12-15T17:52:00.000Z",
-      "updatedAt": "2026-12-15T17:52:00.000Z"
     },
     {
       "id": "3a444f7d-a6c1-4a0c-9a10-d214cb25e912",
@@ -1096,6 +940,60 @@
       "source": "career-sites",
       "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=483094",
       "url": "https://trueinterview.io/jobs/3500-square-help-desk-technician-apprenticeship-program-d562c9f22de8",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "0173fe6f-fa97-4ea4-9b7c-3b309a376ad7",
+      "company": "Distyl",
+      "title": "Research Engineer, Data",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4458053105/",
+      "url": "https://trueinterview.io/jobs/distyl-research-engineer-data-0173fe6ffa97",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "8b464bb8-717b-4f21-8eaf-ef0fc8f113ff",
+      "company": "Distyl",
+      "title": "Research Engineer, Post-Training",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4458055063/",
+      "url": "https://trueinterview.io/jobs/distyl-research-engineer-post-training-8b464bb8717b",
       "postedAt": "2026-12-15T00:00:00.000Z",
       "updatedAt": "2026-12-15T00:00:00.000Z"
     },
