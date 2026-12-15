@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T16:11:21.691Z",
-  "count": 2108,
+  "listingsChangedAt": "2026-12-15T17:07:34.593Z",
+  "count": 2098,
   "listings": [
     {
-      "id": "0f1e55d4-31fa-4609-8296-754f1a6332a3",
-      "company": "Noxx",
-      "title": "Backend Product Engineer (Go)",
+      "id": "257a8098-63dd-424c-a223-19fd6ddcb0c0",
+      "company": "Lean TECHniques",
+      "title": "Front End Engineer - React",
       "locations": [
-        "San Francisco Bay Area"
+        "Iowa, United States"
       ],
       "cities": [],
       "countries": [
@@ -23,23 +23,23 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Backend Engineer",
+      "role": "Frontend Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502690434/",
-      "url": "https://trueinterview.io/jobs/noxx-backend-product-engineer-go-0f1e55d431fa",
-      "postedAt": "2026-12-15T15:43:00.000Z",
-      "updatedAt": "2026-12-15T15:43:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502696862/",
+      "url": "https://trueinterview.io/jobs/lean-techniques-front-end-engineer-react-257a809863dd",
+      "postedAt": "2026-12-15T16:41:00.000Z",
+      "updatedAt": "2026-12-15T16:41:00.000Z"
     },
     {
-      "id": "31d9666b-8824-4c6e-95ba-caf4657b4ed7",
-      "company": "Noxx",
-      "title": "Software Engineer, Product",
+      "id": "a95cb173-8903-48f7-91b7-29b12d318ba8",
+      "company": "TRAX International Corporation",
+      "title": "Software Engineer",
       "locations": [
-        "El Segundo, CA"
+        "Yuma Proving Ground, AZ"
       ],
       "cities": [],
       "countries": [
@@ -54,162 +54,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502697106/",
-      "url": "https://trueinterview.io/jobs/noxx-software-engineer-product-31d9666b8824",
-      "postedAt": "2026-12-15T15:38:00.000Z",
-      "updatedAt": "2026-12-15T15:38:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501497510/",
+      "url": "https://trueinterview.io/jobs/trax-international-corporation-software-engineer-a95cb1738903",
+      "postedAt": "2026-12-15T16:21:00.000Z",
+      "updatedAt": "2026-12-15T16:21:00.000Z"
     },
     {
-      "id": "8e17a16c-2406-461f-bf19-3f8fcbf3d67d",
-      "company": "Amaze Systems",
-      "title": "Technical Product Owner",
+      "id": "3d84d8d9-5c80-4c7d-aae2-33b60a862a77",
+      "company": "Liongate AG",
+      "title": "Junior Software Developer – Java & Cloud",
       "locations": [
-        "United States"
+        "Indiana, United States"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484107328/",
-      "url": "https://trueinterview.io/jobs/amaze-systems-technical-product-owner-8e17a16c2406",
-      "postedAt": "2026-12-15T15:36:00.000Z",
-      "updatedAt": "2026-12-15T15:36:00.000Z"
-    },
-    {
-      "id": "42ca2906-0dde-4629-8671-30387e2bc7da",
-      "company": "Swoon",
-      "title": "Product Designer #101960",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501484775/",
-      "url": "https://trueinterview.io/jobs/swoon-product-designer-101960-42ca29060dde",
-      "postedAt": "2026-12-15T15:28:00.000Z",
-      "updatedAt": "2026-12-15T15:28:00.000Z"
-    },
-    {
-      "id": "3318df9f-93f8-40d3-a9dd-3001c6e50bd5",
-      "company": "TECHEAD",
-      "title": "UX Engineer",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502667517/",
-      "url": "https://trueinterview.io/jobs/techead-ux-engineer-3318df9f93f8",
-      "postedAt": "2026-12-15T15:28:00.000Z",
-      "updatedAt": "2026-12-15T15:28:00.000Z"
-    },
-    {
-      "id": "ea1ac76d-c52e-4150-b378-0fd34c8c940d",
-      "company": "fjorge",
-      "title": "Product Owner",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494044122/",
-      "url": "https://trueinterview.io/jobs/fjorge-product-owner-ea1ac76dc52e",
-      "postedAt": "2026-12-15T14:43:00.000Z",
-      "updatedAt": "2026-12-15T14:43:00.000Z"
-    },
-    {
-      "id": "eefaf952-fdbd-40fd-affb-a6e28e1001c7",
-      "company": "Smart IT Frame LLC",
-      "title": "Techno-Functional Product Owner",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501489405/",
-      "url": "https://trueinterview.io/jobs/smart-it-frame-llc-techno-functional-product-owner-eefaf952fdbd",
-      "postedAt": "2026-12-15T14:43:00.000Z",
-      "updatedAt": "2026-12-15T14:43:00.000Z"
-    },
-    {
-      "id": "7337219c-3495-4534-b915-aa0b904ef20d",
-      "company": "Torentify",
-      "title": "E‑Commerce UI/UX Designe",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502661946/",
-      "url": "https://trueinterview.io/jobs/torentify-e-commerce-ui-ux-designe-7337219c3495",
-      "postedAt": "2026-12-15T13:43:00.000Z",
-      "updatedAt": "2026-12-15T13:43:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502671112/",
+      "url": "https://trueinterview.io/jobs/liongate-ag-junior-software-developer-java-and-cloud-3d84d8d95c80",
+      "postedAt": "2026-12-15T16:17:00.000Z",
+      "updatedAt": "2026-12-15T16:17:00.000Z"
     },
     {
       "id": "3908b61a-8bd2-4129-98d1-f194a213a3ac",
@@ -459,29 +332,27 @@
       "updatedAt": "2026-12-15T06:43:00.000Z"
     },
     {
-      "id": "403c83f5-5b95-4e7f-8045-1ddfa56e639e",
-      "company": "Alpaca Health",
-      "title": "Design Engineer",
+      "id": "926d11a8-1f9d-49c1-a5c7-fa748e2cc6b1",
+      "company": "Eursdale Companies",
+      "title": "Multimedia Developer, Technical Writer",
       "locations": [
-        "New York, NY"
+        "Church, IA"
       ],
-      "cities": [
-        "New York, NY"
-      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/alpacahealth/450d6dab-ac02-4409-a6e9-c73f83e11291",
-      "url": "https://trueinterview.io/jobs/alpaca-health-design-engineer-403c83f55b95",
+      "applyUrl": "https://www.eursdale.com/jobs/multimedia-developer-technical-writer/",
+      "url": "https://trueinterview.io/jobs/eursdale-companies-multimedia-developer-technical-writer-926d11a81f9d",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -1539,6 +1410,31 @@
       "updatedAt": "2026-12-14T07:00:00.000Z"
     },
     {
+      "id": "dc55559d-6eb8-4b9a-b04a-a24489a5b2f5",
+      "company": "Airbus",
+      "title": "Powerplant Integration Engineer",
+      "locations": [
+        "Getafe, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Powerplant-Integration-Engineer_JR10461723-1",
+      "url": "https://trueinterview.io/jobs/airbus-powerplant-integration-engineer-dc55559d6eb8",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "a7fc9e28-0dc4-4f74-ab51-d1f2c51d38fd",
       "company": "All IT Solutions LLC",
       "title": "Cybersecurity Network Specialist",
@@ -1819,33 +1715,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "178b58d0-661b-4f1d-a6d4-f302f4a1d202",
-      "company": "Hilton",
-      "title": "Engineer (Substitute) - Millennium Hilton New York One UN Plaza",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/235064",
-      "url": "https://trueinterview.io/jobs/hilton-engineer-substitute-millennium-hilton-new-york-one-un-plaza-178b58d0661b",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "f802471b-c39c-4bb5-aa6e-281a34f56dc2",
       "company": "Hoplite Solutions LLC",
       "title": "Software Engineer - Entry Level",
@@ -1867,31 +1736,6 @@
       "source": "indeed",
       "applyUrl": "https://hoplitesolutions.jobs.agile-ats.com/jobs/details/107",
       "url": "https://trueinterview.io/jobs/hoplite-solutions-llc-software-engineer-entry-level-f802471bc39c",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "1fba161f-1d08-4e57-b2f1-8ddc8d8b04c0",
-      "company": "IDEMIA",
-      "title": "Automation Engineer",
-      "locations": [
-        "Exton, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.idemia.com/job-invite/88032/?locale=en%5fGB",
-      "url": "https://trueinterview.io/jobs/idemia-automation-engineer-1fba161f1d08",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2096,31 +1940,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "6fbd6104-4b3f-4bbc-936c-0a1a6229f7c3",
-      "company": "Qualcomm",
-      "title": "GPU DE Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446718486360?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-gpu-de-engineer-6fbd61044b3f",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "a5c52518-98da-477c-9840-d4f3e1eec204",
       "company": "RBC",
       "title": "2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months",
@@ -2192,31 +2011,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Manufacturing-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1458435100/",
       "url": "https://trueinterview.io/jobs/teradyne-manufacturing-engineer-af61e9769f99",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "c4711734-e119-48c6-96eb-593116368510",
-      "company": "U.S. Department of Commerce",
-      "title": "Supervisory IT Specialist (OS/SYSADMIN/CUSTSPT)",
-      "locations": [
-        "Alexandria, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.usajobs.gov/job/896519800",
-      "url": "https://trueinterview.io/jobs/u-s-department-of-commerce-supervisory-it-specialist-os-sysadmin-c4711734e119",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -47747,56 +47541,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-2027-new-college-graduate-software-engineering-china-3b863a87dd2a",
       "postedAt": "2026-11-15T16:46:00.000Z",
       "updatedAt": "2026-11-15T18:34:00.000Z"
-    },
-    {
-      "id": "9c2fe54c-3069-4b81-9b73-04ec426f7879",
-      "company": "IBM",
-      "title": "Associate Security Consultant - Cyber Strategy & Risk 2027",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4451258825/",
-      "url": "https://trueinterview.io/jobs/ibm-associate-security-consultant-cyber-strategy-and-risk-2027-9c2fe54c3069",
-      "postedAt": "2026-11-15T16:15:00.000Z",
-      "updatedAt": "2026-11-15T16:15:00.000Z"
-    },
-    {
-      "id": "e648f6f8-21d5-48d9-8d5d-d7d3d1f76af1",
-      "company": "MediaTek",
-      "title": "CPU Silicon Validation Software Engineer",
-      "locations": [
-        "Hsinchu, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456036843/",
-      "url": "https://trueinterview.io/jobs/mediatek-cpu-silicon-validation-software-engineer-e648f6f821d5",
-      "postedAt": "2026-11-15T15:52:00.000Z",
-      "updatedAt": "2026-11-15T15:52:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
