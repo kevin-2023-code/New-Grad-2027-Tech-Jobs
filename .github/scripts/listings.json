@@ -6,65 +6,42 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T22:09:03.376Z",
-  "count": 2108,
+  "listingsChangedAt": "2026-12-15T23:09:07.458Z",
+  "count": 2105,
   "listings": [
     {
-      "id": "cd155358-d895-46d8-af27-a59ccec77ae5",
-      "company": "SMX",
-      "title": "Cloud Security Engineer (5914)",
+      "id": "37c9089f-92b1-417f-b5e0-81dbc2c9a8cc",
+      "company": "Graspium",
+      "title": "Software Engineer",
       "locations": [
-        "United States"
+        "San Francisco, CA"
       ],
-      "cities": [],
+      "cities": [
+        "San Francisco, CA"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Security Engineer",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502726769/",
-      "url": "https://trueinterview.io/jobs/smx-cloud-security-engineer-5914-cd155358d895",
-      "postedAt": "2026-12-15T21:33:00.000Z",
-      "updatedAt": "2026-12-15T21:33:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502786144/",
+      "url": "https://trueinterview.io/jobs/graspium-software-engineer-37c9089f92b1",
+      "postedAt": "2026-12-15T22:46:00.000Z",
+      "updatedAt": "2026-12-15T22:46:00.000Z"
     },
     {
-      "id": "0ca5ba42-2088-425b-850e-74de63a033bf",
-      "company": "Apexon",
-      "title": "AWS DevOps Engineer",
+      "id": "9ed5acad-1956-447b-a780-a097397a5dd9",
+      "company": "Ultra Clean Technology",
+      "title": "Design Engineer I (Product Validation)",
       "locations": [
-        "Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502755290/",
-      "url": "https://trueinterview.io/jobs/apexon-aws-devops-engineer-0ca5ba422088",
-      "postedAt": "2026-12-15T20:46:00.000Z",
-      "updatedAt": "2026-12-15T20:46:00.000Z"
-    },
-    {
-      "id": "c40d850c-ab11-4463-8d47-25c5ceffd1ae",
-      "company": "Koniag Cyber",
-      "title": "Cyber Incident Response Infrastructure Engineer",
-      "locations": [
-        "United States"
+        "Hayward, CA"
       ],
       "cities": [],
       "countries": [
@@ -79,35 +56,62 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502714780/",
-      "url": "https://trueinterview.io/jobs/koniag-cyber-cyber-incident-response-infrastructure-engineer-c40d850cab11",
-      "postedAt": "2026-12-15T19:46:00.000Z",
-      "updatedAt": "2026-12-15T19:46:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500776890/",
+      "url": "https://trueinterview.io/jobs/ultra-clean-technology-design-engineer-i-product-validation-9ed5acad1956",
+      "postedAt": "2026-12-15T22:40:00.000Z",
+      "updatedAt": "2026-12-15T22:40:00.000Z"
     },
     {
-      "id": "903d8e34-d834-4c7e-9a02-a23748c92765",
-      "company": "Sibitalent Corp",
-      "title": "AWS DevOps Engineer (UTILITY CLIENT EXPERIENCE IS MANDATORY)",
+      "id": "0153f724-89bf-495c-b32d-cf2f66536977",
+      "company": "Veridian Tech Solutions, Inc.",
+      "title": "AI/ML Engineer",
       "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
         "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501829693/",
+      "url": "https://trueinterview.io/jobs/veridian-tech-solutions-inc-ai-ml-engineer-0153f72489bf",
+      "postedAt": "2026-12-15T22:06:00.000Z",
+      "updatedAt": "2026-12-15T22:06:00.000Z"
+    },
+    {
+      "id": "3aecce5d-af69-4da8-9cad-2ab4a320548c",
+      "company": "City of Westminster, CO",
+      "title": "Help Desk Technician",
+      "locations": [
+        "Westminster, MD"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501818619/",
-      "url": "https://trueinterview.io/jobs/sibitalent-corp-aws-devops-engineer-utility-client-experience-is-903d8e34d834",
-      "postedAt": "2026-12-15T19:46:00.000Z",
-      "updatedAt": "2026-12-15T19:46:00.000Z"
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=132c8e4528e62ab4",
+      "url": "https://trueinterview.io/jobs/city-of-westminster-co-help-desk-technician-3aecce5daf69",
+      "postedAt": "2026-12-15T20:53:10.000Z",
+      "updatedAt": "2026-12-15T20:53:10.000Z"
     },
     {
       "id": "6cf1e735-ddc0-407b-8ac5-124d261064c8",
@@ -212,31 +216,6 @@
       "url": "https://trueinterview.io/jobs/genentech-postdoctoral-fellow-computational-biology-and-machine-45141c90aa5a",
       "postedAt": "2026-12-15T18:54:00.000Z",
       "updatedAt": "2026-12-15T18:54:00.000Z"
-    },
-    {
-      "id": "8dd0be8a-8c39-43da-b2ad-618269c7ab38",
-      "company": "Collabera",
-      "title": "Information Security Engineer",
-      "locations": [
-        "Tustin, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500775298/",
-      "url": "https://trueinterview.io/jobs/collabera-information-security-engineer-8dd0be8a8c39",
-      "postedAt": "2026-12-15T18:46:00.000Z",
-      "updatedAt": "2026-12-15T18:46:00.000Z"
     },
     {
       "id": "2bb04070-d2b6-474f-8de9-5d027c8bd8b6",
@@ -414,6 +393,56 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-design-engineer-asc-early-career-f4f5c3e51fbd",
       "postedAt": "2026-12-15T16:15:00.000Z",
       "updatedAt": "2026-12-15T16:15:00.000Z"
+    },
+    {
+      "id": "0d73cfa2-91f1-4b87-86df-ae29a20e044d",
+      "company": "Wright-Pierce",
+      "title": "IT Helpdesk Technician",
+      "locations": [
+        "Topsham, ME"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.ultipro.com/WRI1004WRPI/JobBoard/e91a4e74-901c-48b2-bc05-892991d3ef15/OpportunityDetail?opportunityId=31f360dd-51e7-49fd-8d2a-de9e53cdbcca&postingId=a4d2e62a-c5c4-489c-9435-06f6059f3f4b",
+      "url": "https://trueinterview.io/jobs/wright-pierce-it-helpdesk-technician-0d73cfa291f1",
+      "postedAt": "2026-12-15T15:05:09.000Z",
+      "updatedAt": "2026-12-15T15:05:09.000Z"
+    },
+    {
+      "id": "fcd98e12-ff00-4ed7-b7c8-a516625941e4",
+      "company": "enVista",
+      "title": "Service Desk Associate",
+      "locations": [
+        "Carmel, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.ultipro.com/ENV1003ENVIS/JobBoard/adc7da17-182d-0b77-a5c5-46cf3cb50218/OpportunityDetail?opportunityId=9a0c0dd9-c92e-4180-a4ba-35903245ce3a&postingId=c2a20ee0-ee87-44d5-897a-6b98fec4210b",
+      "url": "https://trueinterview.io/jobs/envista-service-desk-associate-fcd98e12ff00",
+      "postedAt": "2026-12-15T14:40:17.000Z",
+      "updatedAt": "2026-12-15T14:40:17.000Z"
     },
     {
       "id": "3908b61a-8bd2-4129-98d1-f194a213a3ac",
@@ -663,6 +692,58 @@
       "updatedAt": "2026-12-15T06:43:00.000Z"
     },
     {
+      "id": "d562c9f2-2de8-45df-b5f2-4669274cf364",
+      "company": "3500 Square LLC",
+      "title": "Help Desk Technician- Apprenticeship Program",
+      "locations": [
+        "Utuado, PR, 00641",
+        "Utuado, PR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=483094",
+      "url": "https://trueinterview.io/jobs/3500-square-llc-help-desk-technician-apprenticeship-program-d562c9f22de8",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "67369cec-79c9-4535-816f-9df41b237ff2",
+      "company": "Absolute Business Solutions Corp. (ABSc)",
+      "title": "Service Desk Technician - Entry Level",
+      "locations": [
+        "Temple Hills, MD",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=a0871323-9530-8ee4-5551-8f4820309919",
+      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-service-desk-technician-entry-67369cec79c9",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "90726f57-39e6-4293-8bad-aae6c5611122",
       "company": "ALTEN",
       "title": "ADAS- Software Engineer",
@@ -684,6 +765,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/j1s4p1w17us",
       "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "69f27799-c731-4986-9b1e-ad3082ce91e1",
+      "company": "Volunteers of America- Greater New York, Inc.",
+      "title": "IT Support Associate",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23371",
+      "url": "https://trueinterview.io/jobs/volunteers-of-america-greater-new-york-inc-it-support-associate-69f27799c731",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -919,85 +1027,6 @@
       "updatedAt": "2026-12-15T00:03:00.000Z"
     },
     {
-      "id": "d562c9f2-2de8-45df-b5f2-4669274cf364",
-      "company": "3500 Square",
-      "title": "Help Desk Technician- Apprenticeship Program",
-      "locations": [
-        "Utuado, PR, 00641"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=483094",
-      "url": "https://trueinterview.io/jobs/3500-square-help-desk-technician-apprenticeship-program-d562c9f22de8",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "0173fe6f-fa97-4ea4-9b7c-3b309a376ad7",
-      "company": "Distyl",
-      "title": "Research Engineer, Data",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458053105/",
-      "url": "https://trueinterview.io/jobs/distyl-research-engineer-data-0173fe6ffa97",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "8b464bb8-717b-4f21-8eaf-ef0fc8f113ff",
-      "company": "Distyl",
-      "title": "Research Engineer, Post-Training",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458055063/",
-      "url": "https://trueinterview.io/jobs/distyl-research-engineer-post-training-8b464bb8717b",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
       "id": "0e9fb8b0-4e79-4f65-84cd-398e435e9a3b",
       "company": "German Business Review",
       "title": "Software Engineer",
@@ -1154,31 +1183,6 @@
       "updatedAt": "2026-12-14T21:02:00.000Z"
     },
     {
-      "id": "51e5239f-b2ed-4a4e-bc31-afb1331fdd0b",
-      "company": "Phoenix Business Computing",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "Hooksett, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=0ec0f367ff2fab25",
-      "url": "https://trueinterview.io/jobs/phoenix-business-computing-junior-software-engineer-51e5239fb2ed",
-      "postedAt": "2026-12-14T20:41:12.000Z",
-      "updatedAt": "2026-12-14T20:41:12.000Z"
-    },
-    {
       "id": "972d27df-30f9-4da5-9916-c07eea2ab865",
       "company": "Huntington Ingalls",
       "title": "ENGINEER SYSTEMS 1",
@@ -1327,34 +1331,6 @@
       "url": "https://trueinterview.io/jobs/sparkcharge-systems-engineer-e2e7dc60db1b",
       "postedAt": "2026-12-14T18:13:00.000Z",
       "updatedAt": "2026-12-14T18:13:00.000Z"
-    },
-    {
-      "id": "41ca6a29-196f-4872-8d7a-ec122108abea",
-      "company": "Siemens EDA (Siemens Digital Industries Software)",
-      "title": "Software Engineer – Computational Geometry",
-      "locations": [
-        "Fremont, CA",
-        "Wilsonville, OR"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501247848/",
-      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-software-engineer-41ca6a29196f",
-      "postedAt": "2026-12-14T17:42:00.000Z",
-      "updatedAt": "2026-12-14T17:50:00.000Z"
     },
     {
       "id": "0dfaeec5-00de-4bda-8100-7d621ede9d78",
@@ -46530,31 +46506,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "f7d10e30-d58e-46d4-823f-49d1cf779729",
-      "company": "Absolute Business Solutions Corp. (ABSc)",
-      "title": "Service Desk Technician",
-      "locations": [
-        "Temple Hills, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=d0f89bdf-9025-5ccc-cca7-06393daad6df",
-      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-service-desk-technician-f7d10e30d58e",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "d328fc50-d74a-45cf-b511-4724780d5384",
       "company": "Airbus",
       "title": "Cabin Systems Engineer I (Contract)",
@@ -47800,31 +47751,6 @@
       "url": "https://trueinterview.io/jobs/aecom-2027-graduate-civil-engineer-water-c44332455382",
       "postedAt": "2026-11-15T23:08:08.000Z",
       "updatedAt": "2026-11-15T23:08:08.000Z"
-    },
-    {
-      "id": "9b1a66ec-98f6-43d2-8f8b-a97c547a3271",
-      "company": "SINTRO",
-      "title": "Software Engineer",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490249304/",
-      "url": "https://trueinterview.io/jobs/sintro-software-engineer-9b1a66ec98f6",
-      "postedAt": "2026-11-15T22:29:00.000Z",
-      "updatedAt": "2026-11-15T22:29:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
