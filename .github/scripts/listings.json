@@ -6,9 +6,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T09:11:09.585Z",
-  "count": 2108,
+  "listingsChangedAt": "2026-12-15T10:09:57.119Z",
+  "count": 2115,
   "listings": [
+    {
+      "id": "20e8395e-459f-4dd9-922e-91e7afa26aab",
+      "company": "UICGS / Bowhead Family of Companies",
+      "title": "Linux Systems Security Engineer",
+      "locations": [
+        "Norfolk, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494040569/",
+      "url": "https://trueinterview.io/jobs/uicgs-bowhead-family-of-companies-linux-systems-security-engineer-20e8395e459f",
+      "postedAt": "2026-12-15T09:19:00.000Z",
+      "updatedAt": "2026-12-15T09:19:00.000Z"
+    },
+    {
+      "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
+      "company": "Remote Hunter",
+      "title": "Associate Cloud Support Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501264710/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-associate-cloud-support-engineer-ecabfb2680ab",
+      "postedAt": "2026-12-14T19:04:00.000Z",
+      "updatedAt": "2026-12-15T09:16:00.000Z"
+    },
+    {
+      "id": "49ef4d67-3730-4f89-ac6e-026d279ec6d1",
+      "company": "Apple",
+      "title": "Site Reliability Engineering, Radar Engineering",
+      "locations": [
+        "Dublin, County Dublin, Ireland"
+      ],
+      "cities": [
+        "Dublin"
+      ],
+      "countries": [
+        "Ireland"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501424197/",
+      "url": "https://trueinterview.io/jobs/apple-site-reliability-engineering-radar-engineering-49ef4d673730",
+      "postedAt": "2026-12-15T08:55:00.000Z",
+      "updatedAt": "2026-12-15T08:55:00.000Z"
+    },
     {
       "id": "0d902366-82e3-465a-8370-96a590fda63d",
       "company": "Harris Blitzer Sports & Entertainment",
@@ -35,79 +112,56 @@
       "updatedAt": "2026-12-15T08:05:00.000Z"
     },
     {
-      "id": "ebead626-23d1-4703-9ca3-cf3bfb468c25",
-      "company": "Coherent Corp.",
-      "title": "Engineer 1, Process Quality",
+      "id": "b5b1353d-3650-46ea-a254-070e88de5c73",
+      "company": "AppLab Systems, Inc",
+      "title": "AWS DevOps / Site Reliability Engineer (SRE)",
       "locations": [
-        "Gia Tan 1 Commune, Dong Nai, Vietnam"
+        "Austin, TX"
       ],
-      "cities": [],
+      "cities": [
+        "Austin, TX"
+      ],
       "countries": [
-        "Other"
+        "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Site Reliability Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502610951/",
-      "url": "https://trueinterview.io/jobs/coherent-corp-engineer-1-process-quality-ebead62623d1",
-      "postedAt": "2026-12-15T06:52:00.000Z",
-      "updatedAt": "2026-12-15T06:52:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502631018/",
+      "url": "https://trueinterview.io/jobs/applab-systems-inc-aws-devops-site-reliability-engineer-sre-b5b1353d3650",
+      "postedAt": "2026-12-15T06:43:00.000Z",
+      "updatedAt": "2026-12-15T06:43:00.000Z"
     },
     {
-      "id": "99cc21c1-908b-4ec6-a7f6-391c59d48f7a",
-      "company": "Anduril Industries",
-      "title": "Failure Analysis & Supplier Quality Engineer (Electronics/PCBA)",
+      "id": "466cc8b3-6dd9-44f5-be0a-1fc646636e85",
+      "company": "TEKsystems",
+      "title": "Security Engineer",
       "locations": [
-        "Fort Collins, CO"
+        "McKinney, TX"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502612840/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-failure-analysis-and-supplier-quality-engineer-99cc21c1908b",
-      "postedAt": "2026-12-15T05:52:00.000Z",
-      "updatedAt": "2026-12-15T05:52:00.000Z"
-    },
-    {
-      "id": "9041f46d-266c-4ce4-8210-54cb6411b7b5",
-      "company": "Anduril Industries",
-      "title": "Research Scientist, Path Planning",
-      "locations": [
-        "Broomfield, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502604916/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-research-scientist-path-planning-9041f46d266c",
-      "postedAt": "2026-12-15T05:52:00.000Z",
-      "updatedAt": "2026-12-15T05:52:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502631030/",
+      "url": "https://trueinterview.io/jobs/teksystems-security-engineer-466cc8b36dd9",
+      "postedAt": "2026-12-15T06:43:00.000Z",
+      "updatedAt": "2026-12-15T06:43:00.000Z"
     },
     {
       "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
@@ -133,6 +187,31 @@
       "url": "https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6",
       "postedAt": "2026-12-15T05:27:00.000Z",
       "updatedAt": "2026-12-15T05:27:00.000Z"
+    },
+    {
+      "id": "1ff8f2d3-bbc9-4147-aeea-bcb2a0291fba",
+      "company": "Intel",
+      "title": "Physical AI Software Engineer",
+      "locations": [
+        "Shanghai, Shanghai, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501411675/",
+      "url": "https://trueinterview.io/jobs/intel-physical-ai-software-engineer-1ff8f2d3bbc9",
+      "postedAt": "2026-12-15T05:15:00.000Z",
+      "updatedAt": "2026-12-15T05:15:00.000Z"
     },
     {
       "id": "f26b6443-e257-4de3-a23b-0dd2392fcd0b",
@@ -597,31 +676,6 @@
       "updatedAt": "2026-12-14T19:05:00.000Z"
     },
     {
-      "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
-      "company": "Remote Hunter",
-      "title": "Associate Cloud Support Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501264710/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-associate-cloud-support-engineer-ecabfb2680ab",
-      "postedAt": "2026-12-14T19:04:00.000Z",
-      "updatedAt": "2026-12-14T19:04:00.000Z"
-    },
-    {
       "id": "b455ec77-ae70-4eac-b7f1-8d28889315dc",
       "company": "Johns Hopkins Applied Physics Laboratory",
       "title": "2027 BS/MS Graduate - Quantum Software Engineer",
@@ -1058,6 +1112,31 @@
       "updatedAt": "2026-12-14T07:00:00.000Z"
     },
     {
+      "id": "d970405d-b37f-410f-a172-74311d33158a",
+      "company": "Absolute Business Solutions Corp. (ABSc)",
+      "title": "Platform Support Engineer",
+      "locations": [
+        "Springfield, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=6c909ff8-bd7b-4ed1-e0ca-97953710ecdc",
+      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-platform-support-engineer-d970405db37f",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
       "company": "American Electric Power",
       "title": "Engineer Assc - Engineer",
@@ -1108,6 +1187,56 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "650bb8b7-24c9-4225-84ab-683b809f1b18",
+      "company": "Avco Consulting",
+      "title": "Salesforce Developer",
+      "locations": [
+        "Worcester, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://avcoconsulting.com/careers/",
+      "url": "https://trueinterview.io/jobs/avco-consulting-salesforce-developer-650bb8b724c9",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "71830fe0-c1f1-4b0c-aa7a-134cdf810b9d",
+      "company": "BDO",
+      "title": "Cloud Engineer - Public Sector, Operations",
+      "locations": [
+        "Grand Rapids, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/15065",
+      "url": "https://trueinterview.io/jobs/bdo-cloud-engineer-public-sector-operations-71830fe0c1f1",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "e636726b-c9a9-4a5d-94ad-6f40b3fc0d52",
       "company": "BWX Technologies",
       "title": "Engineer 1 -- Electronic & Instrumentation Engineering",
@@ -1154,6 +1283,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43083",
       "url": "https://trueinterview.io/jobs/chromalloy-associate-design-engineer-20c491a43fec",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "3168d454-9596-4746-860a-0b8a9f84acea",
+      "company": "CNH Industrial",
+      "title": "Design Engineer",
+      "locations": [
+        "Sioux Falls, SD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://join.cnh.com/job/Design-Engineer/6743-en_US",
+      "url": "https://trueinterview.io/jobs/cnh-industrial-design-engineer-3168d4549596",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -1281,6 +1435,31 @@
       "source": "indeed",
       "applyUrl": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156743BR",
       "url": "https://trueinterview.io/jobs/infosys-desktop-mdm-engineer-9fb784c25cc3",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "4866d451-ffa3-45da-b879-d6bf223073fb",
+      "company": "Invid",
+      "title": "Cloud Engineer",
+      "locations": [
+        "San Juan, PR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://invid.bamboohr.com/careers/328?postedDate=2026-12-14",
+      "url": "https://trueinterview.io/jobs/invid-cloud-engineer-4866d451ffa3",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -1510,6 +1689,31 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "befefe96-9bc2-4019-b3e4-715c5038e7df",
+      "company": "State of Washington",
+      "title": "IT Application Developer - Entry | Medicaid Fraud & Abuse Division | Olympia",
+      "locations": [
+        "Olympia, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.governmentjobs.com/careers/washington/jobs/5580214/it-application-developer-entry-medicaid-fraud-abuse-division-olympia",
+      "url": "https://trueinterview.io/jobs/state-of-washington-it-application-developer-entry-medicaid-fraud-befefe969bc2",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "4e1fe277-62a5-4857-9b65-aee1e36b2f39",
       "company": "University of New England",
       "title": "Network Technician",
@@ -1531,6 +1735,34 @@
       "source": "indeed",
       "applyUrl": "https://apptrkr.com/10040596",
       "url": "https://trueinterview.io/jobs/university-of-new-england-network-technician-4e1fe27762a5",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "26943b81-4c52-42fa-8b06-e9c2e4d28c36",
+      "company": "Vailexa",
+      "title": "On-Prem Kubernetes Platform Engineer",
+      "locations": [
+        "Seattle, WA",
+        "Remote"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/fwq4gycx9us",
+      "url": "https://trueinterview.io/jobs/vailexa-on-prem-kubernetes-platform-engineer-26943b814c52",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -4959,6 +5191,31 @@
       "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
       "postedAt": "2026-12-10T07:07:00.000Z",
       "updatedAt": "2026-12-10T07:07:00.000Z"
+    },
+    {
+      "id": "759e3d6b-2d5b-49cc-a8e8-d6c29a2a0175",
+      "company": "Amazon.com",
+      "title": "Software Development Engineer, EGSE",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10628846/software-development-engineer-egse?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-egse-759e3d6b2d5b",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
       "id": "d5111588-db96-4483-b61b-eecc7f1397e9",
@@ -45773,31 +46030,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "f7d10e30-d58e-46d4-823f-49d1cf779729",
-      "company": "Absolute Business Solutions Corp. (ABSc)",
-      "title": "Service Desk Technician",
-      "locations": [
-        "Temple Hills, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.clearcompany.com/absc-us?jobId=d0f89bdf-9025-5ccc-cca7-06393daad6df",
-      "url": "https://trueinterview.io/jobs/absolute-business-solutions-corp-absc-service-desk-technician-f7d10e30d58e",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "d328fc50-d74a-45cf-b511-4724780d5384",
       "company": "Airbus",
       "title": "Cabin Systems Engineer I (Contract)",
@@ -47716,56 +47948,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-research-scientist-global-frontier-tech-recruitment-4b7ba86ee475",
       "postedAt": "2026-11-15T09:52:00.000Z",
       "updatedAt": "2026-11-15T09:52:00.000Z"
-    },
-    {
-      "id": "ac9df5e8-b43d-4cc9-bd46-9e92a24e61fa",
-      "company": "Susquehanna International Group",
-      "title": "Trading System Engineer - New Grad",
-      "locations": [
-        "Bala-Cynwyd, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Quantitative Finance",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454660119/",
-      "url": "https://trueinterview.io/jobs/susquehanna-international-group-trading-system-engineer-new-grad-ac9df5e8b43d",
-      "postedAt": "2026-11-15T09:41:00.000Z",
-      "updatedAt": "2026-11-15T09:41:00.000Z"
-    },
-    {
-      "id": "285adb3f-328b-4753-a167-2138ad6ce615",
-      "company": "TSMC",
-      "title": "Software Engineer (New Graduate) - North America Software Center",
-      "locations": [
-        "Vancouver, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456299517/",
-      "url": "https://trueinterview.io/jobs/tsmc-software-engineer-new-graduate-north-america-software-center-285adb3f328b",
-      "postedAt": "2026-11-15T09:14:41.000Z",
-      "updatedAt": "2026-11-15T09:14:41.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
