@@ -6,60 +6,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T14:10:43.256Z",
-  "count": 2104,
+  "listingsChangedAt": "2026-12-15T15:09:26.254Z",
+  "count": 2101,
   "listings": [
     {
-      "id": "255725d0-587e-498e-842c-e2045709d44e",
-      "company": "BryceTech",
-      "title": "DevSecOps Software Engineer",
+      "id": "aa74f401-4db9-43ee-80d2-3bb7e0ea5241",
+      "company": "Rippling",
+      "title": "Technical Support Specialist, Platform",
       "locations": [
-        "Alexandria, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502673343/",
-      "url": "https://trueinterview.io/jobs/brycetech-devsecops-software-engineer-255725d0587e",
-      "postedAt": "2026-12-15T13:42:00.000Z",
-      "updatedAt": "2026-12-15T13:42:00.000Z"
-    },
-    {
-      "id": "b937a30f-bf4f-47e0-8c4b-a576050fab59",
-      "company": "Hadrian",
-      "title": "Manufacturing Engineer, Customer Success",
-      "locations": [
-        "Los Angeles, CA"
+        "San Francisco, CA"
       ],
       "cities": [
-        "Los Angeles, CA"
+        "San Francisco, CA"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Hardware & Engineering",
+      "family": "IT & Support",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492656502/",
-      "url": "https://trueinterview.io/jobs/hadrian-manufacturing-engineer-customer-success-b937a30fbf4f",
-      "postedAt": "2026-12-15T13:33:00.000Z",
-      "updatedAt": "2026-12-15T13:33:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494104991/",
+      "url": "https://trueinterview.io/jobs/rippling-technical-support-specialist-platform-aa74f4014db9",
+      "postedAt": "2026-12-15T13:55:00.000Z",
+      "updatedAt": "2026-12-15T13:55:00.000Z"
     },
     {
       "id": "3908b61a-8bd2-4129-98d1-f194a213a3ac",
@@ -85,58 +60,6 @@
       "updatedAt": "2026-12-15T13:14:16.000Z"
     },
     {
-      "id": "59e4e53f-3b19-4d00-bbe0-0bd013c3cb2d",
-      "company": "Synergis",
-      "title": "Datacenter Cloud Engineer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492998875/",
-      "url": "https://trueinterview.io/jobs/synergis-datacenter-cloud-engineer-59e4e53f3b19",
-      "postedAt": "2026-12-15T13:09:00.000Z",
-      "updatedAt": "2026-12-15T13:09:00.000Z"
-    },
-    {
-      "id": "89323f51-f3ec-450a-9a07-7211ac3441b4",
-      "company": "MANTECH",
-      "title": "Network Infrastructure Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492674578/",
-      "url": "https://trueinterview.io/jobs/mantech-network-infrastructure-engineer-89323f51f3ec",
-      "postedAt": "2026-12-15T13:04:00.000Z",
-      "updatedAt": "2026-12-15T13:04:00.000Z"
-    },
-    {
       "id": "803a61fb-fdb8-4035-819e-51c2c2c4fc38",
       "company": "Koddi",
       "title": "Associate Security Engineer",
@@ -158,56 +81,6 @@
       "url": "https://trueinterview.io/jobs/koddi-associate-security-engineer-803a61fbfdb8",
       "postedAt": "2026-12-15T12:53:00.000Z",
       "updatedAt": "2026-12-15T12:53:00.000Z"
-    },
-    {
-      "id": "d5019c74-7be0-4749-86b2-b8091a88b977",
-      "company": "Tachyon Technologies",
-      "title": "DevOps",
-      "locations": [
-        "San Ramon, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500700889/",
-      "url": "https://trueinterview.io/jobs/tachyon-technologies-devops-d5019c747be0",
-      "postedAt": "2026-12-15T12:45:00.000Z",
-      "updatedAt": "2026-12-15T12:45:00.000Z"
-    },
-    {
-      "id": "494f7b5c-1f05-40e0-9640-f0a49bedd14d",
-      "company": "Tror - AI for everyone",
-      "title": "Azure Platform Engineer - DevOps / SecOps / SRE",
-      "locations": [
-        "Nashville, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493664281/",
-      "url": "https://trueinterview.io/jobs/tror-ai-for-everyone-azure-platform-engineer-devops-secops-sre-494f7b5c1f05",
-      "postedAt": "2026-12-15T12:45:00.000Z",
-      "updatedAt": "2026-12-15T12:45:00.000Z"
     },
     {
       "id": "e2334734-1f56-496f-b00a-94598774037b",
@@ -256,33 +129,6 @@
       "url": "https://trueinterview.io/jobs/eitacies-inc-junior-ai-engineer-entry-level-and-freshers-welcome-e50e3aaeb697",
       "postedAt": "2026-12-15T12:25:00.000Z",
       "updatedAt": "2026-12-15T12:25:00.000Z"
-    },
-    {
-      "id": "45a41a4d-d2f2-4701-adbb-287fb10d6c5d",
-      "company": "Experis",
-      "title": "Infrastructure Engineer",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501466484/",
-      "url": "https://trueinterview.io/jobs/experis-infrastructure-engineer-45a41a4dd2f2",
-      "postedAt": "2026-12-15T11:45:00.000Z",
-      "updatedAt": "2026-12-15T11:45:00.000Z"
     },
     {
       "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
@@ -416,7 +262,8 @@
       "company": "Memorial Healthcare System",
       "title": "Associate Analyst - Cybersecurity - FT - Days - DIO",
       "locations": [
-        "Miramar, FL"
+        "Miramar, FL",
+        "Digital Innovation Office, United States of America"
       ],
       "cities": [],
       "countries": [
@@ -668,6 +515,31 @@
       "updatedAt": "2026-12-15T00:03:00.000Z"
     },
     {
+      "id": "d562c9f2-2de8-45df-b5f2-4669274cf364",
+      "company": "3500 Square",
+      "title": "Help Desk Technician- Apprenticeship Program",
+      "locations": [
+        "Utuado, PR, 00641"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=483094",
+      "url": "https://trueinterview.io/jobs/3500-square-help-desk-technician-apprenticeship-program-d562c9f22de8",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "id": "0e9fb8b0-4e79-4f65-84cd-398e435e9a3b",
       "company": "German Business Review",
       "title": "Software Engineer",
@@ -872,6 +744,31 @@
       "url": "https://trueinterview.io/jobs/phoenix-business-computing-junior-software-engineer-51e5239fb2ed",
       "postedAt": "2026-12-14T20:41:12.000Z",
       "updatedAt": "2026-12-14T20:41:12.000Z"
+    },
+    {
+      "id": "972d27df-30f9-4da5-9916-c07eea2ab865",
+      "company": "Huntington Ingalls",
+      "title": "ENGINEER SYSTEMS 1",
+      "locations": [
+        "Virginia, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=huntingt01P2&rcm_site_locale=en_US&career_job_req_id=50496",
+      "url": "https://trueinterview.io/jobs/huntington-ingalls-engineer-systems-1-972d27df30f9",
+      "postedAt": "2026-12-14T20:38:09.000Z",
+      "updatedAt": "2026-12-14T20:38:09.000Z"
     },
     {
       "id": "817a47d9-98cf-4399-b063-c007fb376dce",
@@ -1079,6 +976,32 @@
       "updatedAt": "2026-12-14T17:31:00.000Z"
     },
     {
+      "id": "0b7f3f03-57a8-4195-981b-475d3eb5dc1c",
+      "company": "Aptean",
+      "title": "Product Engineer, AI",
+      "locations": [
+        "Alpharetta, GA",
+        "Alpharetta, GA, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://americas-aptean.icims.com/jobs/8078/product-engineer%2c-ai/job?in_iframe=1",
+      "url": "https://trueinterview.io/jobs/aptean-product-engineer-ai-0b7f3f0357a8",
+      "postedAt": "2026-12-14T15:58:00.000Z",
+      "updatedAt": "2026-12-14T17:02:13.000Z"
+    },
+    {
       "id": "8aedce62-177e-4f15-89b0-c6f946c27b3a",
       "company": "Virtu Financial",
       "title": "Quantitative Trader",
@@ -1129,6 +1052,31 @@
       "url": "https://trueinterview.io/jobs/kgs-technology-group-inc-devops-engineer-dab6aeb60bb7",
       "postedAt": "2026-12-14T16:53:00.000Z",
       "updatedAt": "2026-12-14T16:53:00.000Z"
+    },
+    {
+      "id": "6e44c081-be7c-4e1b-801d-caa5372d7ff3",
+      "company": "TotalEnergies",
+      "title": "VIE – Data Scientist (M/F) – United States",
+      "locations": [
+        "HOUSTON, United States / US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.totalenergies.com/en_US/careers/JobDetail/VIE-Data-Scientist-H-F-tats-Unis/87735",
+      "url": "https://trueinterview.io/jobs/totalenergies-vie-data-scientist-m-f-united-states-6e44c081be7c",
+      "postedAt": "2026-12-14T16:31:32.000Z",
+      "updatedAt": "2026-12-14T16:31:32.000Z"
     },
     {
       "id": "3df06c2c-e8e3-4373-af77-d8d438eb0d9d",
@@ -1187,31 +1135,6 @@
       "url": "https://trueinterview.io/jobs/capgemini-uk-junior-ai-native-software-engineer-530e9bec149a",
       "postedAt": "2026-12-14T16:25:05.000Z",
       "updatedAt": "2026-12-14T16:25:05.000Z"
-    },
-    {
-      "id": "0b7f3f03-57a8-4195-981b-475d3eb5dc1c",
-      "company": "Aptean",
-      "title": "Product Engineer, AI",
-      "locations": [
-        "Alpharetta, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.aptean.com/jobs/8078/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/aptean-product-engineer-ai-0b7f3f0357a8",
-      "postedAt": "2026-12-14T15:58:00.000Z",
-      "updatedAt": "2026-12-14T15:58:00.000Z"
     },
     {
       "id": "a87dde5c-7c4a-4ca5-909f-88df3329e3bc",
@@ -1666,6 +1589,34 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "562c34f3-abbb-4538-ae11-0b3b6cfd4bfd",
+      "company": "Helen of Troy",
+      "title": "Operations Associate Product Engineer",
+      "locations": [
+        "New York, NY",
+        "Remote"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://helenoftroy.wd503.myworkdayjobs.com/en-US/Main_HoT/job/USA---New-York-New-York/Operations-Associate-Product-Engineer_R0006237",
+      "url": "https://trueinterview.io/jobs/helen-of-troy-operations-associate-product-engineer-562c34f3abbb",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "f802471b-c39c-4bb5-aa6e-281a34f56dc2",
       "company": "Hoplite Solutions LLC",
       "title": "Software Engineer - Entry Level",
@@ -1962,6 +1913,31 @@
       "source": "indeed",
       "applyUrl": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421",
       "url": "https://trueinterview.io/jobs/schweitzer-engineering-laboratories-associate-software-engineer-ai-eb9d5c3d0f64",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "af61e976-9f99-41b1-a6b5-de8131307005",
+      "company": "Teradyne",
+      "title": "Manufacturing Engineer",
+      "locations": [
+        "North Reading, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Manufacturing-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1458435100/",
+      "url": "https://trueinterview.io/jobs/teradyne-manufacturing-engineer-af61e9769f99",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2959,33 +2935,6 @@
       "url": "https://trueinterview.io/jobs/yochana-qa-engineer-sdet-b51b26cc60b7",
       "postedAt": "2026-12-11T19:22:00.000Z",
       "updatedAt": "2026-12-11T19:22:00.000Z"
-    },
-    {
-      "id": "61b18857-ee2e-44f8-975c-37bb82ae14f8",
-      "company": "Pacific Gas And Electric Company",
-      "title": "Site Reliability Operations Analyst, Ass",
-      "locations": [
-        "Fairfield Computer Site",
-        "Fairfield",
-        "Pleasanton, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=C0000161245P&rcm_site_locale=en_US&career_job_req_id=176047",
-      "url": "https://trueinterview.io/jobs/pacific-gas-and-electric-company-site-reliability-operations-61b18857ee2e",
-      "postedAt": "2026-12-11T19:18:23.000Z",
-      "updatedAt": "2026-12-11T19:18:23.000Z"
     },
     {
       "id": "9241415d-f14b-469c-ad69-529bf855a708",
@@ -5692,31 +5641,6 @@
       "source": "indeed",
       "applyUrl": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946",
       "url": "https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "33afe9df-541e-439c-80e4-c6454ba919a9",
-      "company": "PS&S",
-      "title": "Electrical Designer",
-      "locations": [
-        "Warren, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45a2eaf9-05fc-4f70-bcc3-7f5e159ba74b&ccId=19000101_000001&jobId=586627&lang=en_US",
-      "url": "https://trueinterview.io/jobs/ps-and-s-electrical-designer-33afe9df541e",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
