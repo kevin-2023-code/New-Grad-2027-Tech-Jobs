@@ -6,15 +6,69 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T17:07:34.593Z",
-  "count": 2098,
+  "listingsChangedAt": "2026-12-15T18:11:40.946Z",
+  "count": 2099,
   "listings": [
     {
-      "id": "257a8098-63dd-424c-a223-19fd6ddcb0c0",
-      "company": "Lean TECHniques",
-      "title": "Front End Engineer - React",
+      "id": "833070c7-5c29-4cb9-9e76-14afd34d74c8",
+      "company": "Samsung Electronics UK",
+      "title": "Research Scientist",
       "locations": [
-        "Iowa, United States"
+        "Cambridge, England, United Kingdom"
+      ],
+      "cities": [
+        "Cambridge"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502725435/",
+      "url": "https://trueinterview.io/jobs/samsung-electronics-uk-research-scientist-833070c75c29",
+      "postedAt": "2026-12-15T17:50:00.000Z",
+      "updatedAt": "2026-12-15T17:50:00.000Z"
+    },
+    {
+      "id": "3a444f7d-a6c1-4a0c-9a10-d214cb25e912",
+      "company": "Samsung Electronics",
+      "title": "AI Research Scientist",
+      "locations": [
+        "Cambridge, England, United Kingdom"
+      ],
+      "cities": [
+        "Cambridge"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500751519/",
+      "url": "https://trueinterview.io/jobs/samsung-electronics-ai-research-scientist-3a444f7da6c1",
+      "postedAt": "2026-12-15T17:47:00.000Z",
+      "updatedAt": "2026-12-15T17:47:00.000Z"
+    },
+    {
+      "id": "7780a0cb-6e84-48fa-8b5e-9717446aba6a",
+      "company": "EPB",
+      "title": "Quantum Software Engineer Fellow",
+      "locations": [
+        "Chattanooga, TN"
       ],
       "cities": [],
       "countries": [
@@ -23,16 +77,16 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Frontend Engineer",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502696862/",
-      "url": "https://trueinterview.io/jobs/lean-techniques-front-end-engineer-react-257a809863dd",
-      "postedAt": "2026-12-15T16:41:00.000Z",
-      "updatedAt": "2026-12-15T16:41:00.000Z"
+      "applyUrl": "https://epb.hcshiring.com/jobs/iC0caCuNM0yTr3kwov0FDw?title=Quantum+Software+Engineer+Fellow",
+      "url": "https://trueinterview.io/jobs/epb-quantum-software-engineer-fellow-7780a0cb6e84",
+      "postedAt": "2026-12-14T23:22:00.000Z",
+      "updatedAt": "2026-12-15T16:54:00.000Z"
     },
     {
       "id": "a95cb173-8903-48f7-91b7-29b12d318ba8",
@@ -83,6 +137,31 @@
       "url": "https://trueinterview.io/jobs/liongate-ag-junior-software-developer-java-and-cloud-3d84d8d95c80",
       "postedAt": "2026-12-15T16:17:00.000Z",
       "updatedAt": "2026-12-15T16:17:00.000Z"
+    },
+    {
+      "id": "f4f5c3e5-1fbd-4e07-bed4-6e4722cd2e05",
+      "company": "Lockheed Martin",
+      "title": "Design Engineer Asc - Early Career",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500742390/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-design-engineer-asc-early-career-f4f5c3e51fbd",
+      "postedAt": "2026-12-15T16:15:00.000Z",
+      "updatedAt": "2026-12-15T16:15:00.000Z"
     },
     {
       "id": "3908b61a-8bd2-4129-98d1-f194a213a3ac",
@@ -330,31 +409,6 @@
       "url": "https://trueinterview.io/jobs/memorial-healthcare-system-associate-analyst-cybersecurity-ft-days-9efd64c210d1",
       "postedAt": "2026-12-15T06:43:00.000Z",
       "updatedAt": "2026-12-15T06:43:00.000Z"
-    },
-    {
-      "id": "926d11a8-1f9d-49c1-a5c7-fa748e2cc6b1",
-      "company": "Eursdale Companies",
-      "title": "Multimedia Developer, Technical Writer",
-      "locations": [
-        "Church, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.eursdale.com/jobs/multimedia-developer-technical-writer/",
-      "url": "https://trueinterview.io/jobs/eursdale-companies-multimedia-developer-technical-writer-926d11a81f9d",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
       "id": "1ff8f2d3-bbc9-4147-aeea-bcb2a0291fba",
@@ -636,31 +690,6 @@
       "url": "https://trueinterview.io/jobs/german-business-review-software-engineer-0e9fb8b04e79",
       "postedAt": "2026-12-14T23:58:00.000Z",
       "updatedAt": "2026-12-14T23:58:00.000Z"
-    },
-    {
-      "id": "7780a0cb-6e84-48fa-8b5e-9717446aba6a",
-      "company": "EPB",
-      "title": "Quantum Software Engineer Fellow",
-      "locations": [
-        "Chattanooga, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://epb.hcshiring.com/jobs/iC0caCuNM0yTr3kwov0FDw?title=Quantum+Software+Engineer+Fellow",
-      "url": "https://trueinterview.io/jobs/epb-quantum-software-engineer-fellow-7780a0cb6e84",
-      "postedAt": "2026-12-14T23:22:00.000Z",
-      "updatedAt": "2026-12-14T23:22:00.000Z"
     },
     {
       "id": "c248502b-9777-496e-a58e-5bd4d52c1b02",
