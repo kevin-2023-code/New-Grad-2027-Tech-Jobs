@@ -6,33 +6,60 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T05:11:15.883Z",
-  "count": 2115,
+  "listingsChangedAt": "2026-12-15T06:16:12.816Z",
+  "count": 2100,
   "listings": [
     {
-      "id": "71f63ace-5d09-4418-8dec-a2fd4fc4c94c",
-      "company": "Strive Solutions",
-      "title": "AI/ML Engineer",
+      "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
+      "company": "SAIC",
+      "title": "Entry-Level Java Developer",
       "locations": [
-        "McLean, VA"
+        "Ashburn, VA"
       ],
       "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501417889/",
+      "url": "https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6",
+      "postedAt": "2026-12-15T05:27:00.000Z",
+      "updatedAt": "2026-12-15T05:27:00.000Z"
+    },
+    {
+      "id": "f26b6443-e257-4de3-a23b-0dd2392fcd0b",
+      "company": "Advanced Solutions, Inc.",
+      "title": "Data Scientist",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "role": "Data Scientist",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500373152/",
-      "url": "https://trueinterview.io/jobs/strive-solutions-ai-ml-engineer-71f63ace5d09",
-      "postedAt": "2026-12-15T04:56:00.000Z",
-      "updatedAt": "2026-12-15T04:56:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501408856/",
+      "url": "https://trueinterview.io/jobs/advanced-solutions-inc-data-scientist-f26b6443e257",
+      "postedAt": "2026-12-15T05:01:00.000Z",
+      "updatedAt": "2026-12-15T05:01:00.000Z"
     },
     {
       "id": "1ff6f179-37fa-46e7-992f-07dc8eaba0b1",
@@ -45,9 +72,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -58,383 +85,6 @@
       "url": "https://trueinterview.io/jobs/lbmc-entry-level-data-and-ai-engineer-1ff6f17937fa",
       "postedAt": "2026-12-15T04:52:00.000Z",
       "updatedAt": "2026-12-15T04:52:00.000Z"
-    },
-    {
-      "id": "cf932501-eeb7-4a0f-bcbd-f4c2766d318e",
-      "company": "DingoBlu Financial, Inc.",
-      "title": "Forward Deployed Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502298948/",
-      "url": "https://trueinterview.io/jobs/dingoblu-financial-inc-forward-deployed-engineer-cf932501eeb7",
-      "postedAt": "2026-12-15T04:50:00.000Z",
-      "updatedAt": "2026-12-15T04:50:00.000Z"
-    },
-    {
-      "id": "3d3ba8b0-ca53-401c-bffd-718577c88426",
-      "company": "LINX",
-      "title": "Data Engineer",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502622022/",
-      "url": "https://trueinterview.io/jobs/linx-data-engineer-3d3ba8b0ca53",
-      "postedAt": "2026-12-15T04:49:00.000Z",
-      "updatedAt": "2026-12-15T04:49:00.000Z"
-    },
-    {
-      "id": "528c5e40-b6b0-411d-94a8-c5a855f48cee",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Toxicology (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501414181/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-toxicology-phd-528c5e40b6b0",
-      "postedAt": "2026-12-15T04:34:00.000Z",
-      "updatedAt": "2026-12-15T04:34:00.000Z"
-    },
-    {
-      "id": "3fd3d7cc-9d45-49af-b959-59b8965d2234",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Assay Data (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501297761/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-assay-data-phd-3fd3d7cc9d45",
-      "postedAt": "2026-12-15T04:20:00.000Z",
-      "updatedAt": "2026-12-15T04:20:00.000Z"
-    },
-    {
-      "id": "c23f374f-ff05-407a-802d-a6751e3137b4",
-      "company": "K18 Hair",
-      "title": "Computational Biologist & Data Scientist - Postdoc (Temporary)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502602551/",
-      "url": "https://trueinterview.io/jobs/k18-hair-computational-biologist-and-data-scientist-postdoc-c23f374fff05",
-      "postedAt": "2026-12-15T04:19:00.000Z",
-      "updatedAt": "2026-12-15T04:19:00.000Z"
-    },
-    {
-      "id": "31a923c7-0286-4ad8-881c-02ef462185a2",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Mass Spectrometry (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501413025/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-mass-spectrometry-phd-31a923c70286",
-      "postedAt": "2026-12-15T04:14:00.000Z",
-      "updatedAt": "2026-12-15T04:14:00.000Z"
-    },
-    {
-      "id": "24678490-5c1e-43b4-ae30-948e5cd4a0e6",
-      "company": "Cobalt",
-      "title": "Data Scientist, Life Sciences (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501291802/",
-      "url": "https://trueinterview.io/jobs/cobalt-data-scientist-life-sciences-phd-246784905c1e",
-      "postedAt": "2026-12-15T04:06:00.000Z",
-      "updatedAt": "2026-12-15T04:06:00.000Z"
-    },
-    {
-      "id": "a4ebe609-a2cc-46fd-987f-93c5ec62c787",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Cheminformatics (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501297576/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-cheminformatics-phd-a4ebe609a2cc",
-      "postedAt": "2026-12-15T04:03:00.000Z",
-      "updatedAt": "2026-12-15T04:03:00.000Z"
-    },
-    {
-      "id": "5108bb58-af52-46c4-82d1-00f5a6e680ac",
-      "company": "Lockheed Martin",
-      "title": "Verification & Validation Engineer opportunities",
-      "locations": [
-        "Mawson Lakes, South Australia, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500372295/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-verification-and-validation-engineer-opportunities-5108bb58af52",
-      "postedAt": "2026-12-15T04:01:00.000Z",
-      "updatedAt": "2026-12-15T04:01:00.000Z"
-    },
-    {
-      "id": "5ae98ba1-26f4-4100-8da3-405820bb0634",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Medicinal Chemistry (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501295569/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-medicinal-chemistry-phd-5ae98ba126f4",
-      "postedAt": "2026-12-15T03:57:00.000Z",
-      "updatedAt": "2026-12-15T03:57:00.000Z"
-    },
-    {
-      "id": "e7d4aa55-7934-4f24-8d9f-98dbb2d25646",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Omics (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501403194/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-omics-phd-e7d4aa557934",
-      "postedAt": "2026-12-15T03:57:00.000Z",
-      "updatedAt": "2026-12-15T03:57:00.000Z"
-    },
-    {
-      "id": "788f0287-9fb0-4f9d-a0c6-a353e051d2aa",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Pharmacokinetics (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501404203/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-pharmacokinetics-phd-788f02879fb0",
-      "postedAt": "2026-12-15T03:57:00.000Z",
-      "updatedAt": "2026-12-15T03:57:00.000Z"
-    },
-    {
-      "id": "64b98555-6b19-4735-9ec7-a2d3ffcefc3a",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Pharmacology (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501295473/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-pharmacology-phd-64b985556b19",
-      "postedAt": "2026-12-15T03:57:00.000Z",
-      "updatedAt": "2026-12-15T03:57:00.000Z"
-    },
-    {
-      "id": "19cff575-10e6-4b86-b0c9-8bacaac4a47a",
-      "company": "Cobalt",
-      "title": "Machine Learning Statistician, Life Sciences (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501294555/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-statistician-life-sciences-phd-19cff57510e6",
-      "postedAt": "2026-12-15T03:57:00.000Z",
-      "updatedAt": "2026-12-15T03:57:00.000Z"
-    },
-    {
-      "id": "45468345-b8c5-4f1e-bbcd-d126f3940b72",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Translational Medicine (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501291151/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-translational-medicine-phd-45468345b8c5",
-      "postedAt": "2026-12-15T02:57:00.000Z",
-      "updatedAt": "2026-12-15T02:57:00.000Z"
     },
     {
       "id": "6ce5bf38-4e3f-412a-b447-d3a96df409d8",
@@ -460,56 +110,6 @@
       "url": "https://trueinterview.io/jobs/smateso-gmbh-data-scientist-and-ki-entwickler-6ce5bf384e3f",
       "postedAt": "2026-12-15T02:42:00.000Z",
       "updatedAt": "2026-12-15T02:42:00.000Z"
-    },
-    {
-      "id": "16f424c0-5a9e-4a77-8c32-12c7265cd922",
-      "company": "Cobalt",
-      "title": "Machine Learning Scientist, Life Sciences (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501288207/",
-      "url": "https://trueinterview.io/jobs/cobalt-machine-learning-scientist-life-sciences-phd-16f424c05a9e",
-      "postedAt": "2026-12-15T01:57:00.000Z",
-      "updatedAt": "2026-12-15T01:57:00.000Z"
-    },
-    {
-      "id": "7894e4bc-3195-43b6-af7f-48af7ba5efce",
-      "company": "Cobalt",
-      "title": "Transcriptomics Data Analyst (PhD)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501290047/",
-      "url": "https://trueinterview.io/jobs/cobalt-transcriptomics-data-analyst-phd-7894e4bc3195",
-      "postedAt": "2026-12-15T01:57:00.000Z",
-      "updatedAt": "2026-12-15T01:57:00.000Z"
     },
     {
       "id": "88f49b59-0ae8-4161-87c9-695295137db7",
@@ -685,7 +285,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501403017/",
+      "applyUrl": "https://epb.hcshiring.com/jobs/iC0caCuNM0yTr3kwov0FDw?title=Quantum+Software+Engineer+Fellow",
       "url": "https://trueinterview.io/jobs/epb-quantum-software-engineer-fellow-7780a0cb6e84",
       "postedAt": "2026-12-14T23:22:00.000Z",
       "updatedAt": "2026-12-14T23:22:00.000Z"
@@ -920,6 +520,31 @@
       "url": "https://trueinterview.io/jobs/johns-hopkins-applied-physics-laboratory-2027-bs-ms-graduate-b455ec77ae70",
       "postedAt": "2026-12-14T18:32:00.000Z",
       "updatedAt": "2026-12-14T18:32:00.000Z"
+    },
+    {
+      "id": "e2e7dc60-db1b-4e29-bd39-f6213b21a778",
+      "company": "Sparkcharge",
+      "title": "Systems Engineer",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/sparkcharge/jobs/b7d8c751-b3fd-4dfa-9528-a83031506585?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/sparkcharge-systems-engineer-e2e7dc60db1b",
+      "postedAt": "2026-12-14T18:13:00.000Z",
+      "updatedAt": "2026-12-14T18:13:00.000Z"
     },
     {
       "id": "41ca6a29-196f-4872-8d7a-ec122108abea",
@@ -1308,31 +933,6 @@
       "updatedAt": "2026-12-14T07:00:00.000Z"
     },
     {
-      "id": "acbccf4f-93cf-44f0-a664-51458249d644",
-      "company": "BABYGROW FZC",
-      "title": "Graphic Designer - Creative Designer & 3D Visualizer",
-      "locations": [
-        "Sharjah, UAE"
-      ],
-      "cities": [],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ae.indeed.com/viewjob?jk=7611c539ba317657",
-      "url": "https://trueinterview.io/jobs/babygrow-fzc-graphic-designer-creative-designer-and-3d-visualizer-acbccf4f93cf",
-      "postedAt": "2026-12-14T06:41:53.000Z",
-      "updatedAt": "2026-12-14T06:41:53.000Z"
-    },
-    {
       "id": "20c491a4-3fec-48a2-9dd7-3d55137dea0a",
       "company": "Chromalloy",
       "title": "Associate Design Engineer",
@@ -1381,6 +981,56 @@
       "source": "indeed",
       "applyUrl": "https://careers.google.com/jobs/results/93417524359504582-research-engineer/",
       "url": "https://trueinterview.io/jobs/deepmind-research-engineer-polaris-deepmind-fd6ebdc894f2",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "40cad295-2d9f-45a3-a5b3-5f4492fed98e",
+      "company": "ELUTIONS Inc",
+      "title": "Systems and Control Integration Engineer",
+      "locations": [
+        "Tampa, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://elutions.bamboohr.com/careers/185?postedDate=2026-12-14",
+      "url": "https://trueinterview.io/jobs/elutions-inc-systems-and-control-integration-engineer-40cad2952d9f",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "a32f8c45-5317-4406-a0f2-fe71f5ed5162",
+      "company": "Equinix",
+      "title": "Data Center Customer Operations Engineer (Entry-level)",
+      "locations": [
+        "Alexandria, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.equinix.com/data-center-customer-operations-engineer-entry-level/job/JR-165189",
+      "url": "https://trueinterview.io/jobs/equinix-data-center-customer-operations-engineer-entry-level-a32f8c455317",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -3010,6 +2660,33 @@
       "url": "https://trueinterview.io/jobs/apziva-fellowship-data-scientist-in-residence-c9242409f11d",
       "postedAt": "2026-12-11T10:28:00.000Z",
       "updatedAt": "2026-12-11T10:28:00.000Z"
+    },
+    {
+      "id": "1d090bb6-7b8e-45a8-9789-3145c2dbed2d",
+      "company": "TLS IT Solutionts",
+      "title": "Technical Support Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ae.indeed.com/viewjob?jk=bdcefda86e7cfd0f",
+      "url": "https://trueinterview.io/jobs/tls-it-solutionts-technical-support-engineer-1d090bb67b8e",
+      "postedAt": "2026-12-11T07:35:30.000Z",
+      "updatedAt": "2026-12-11T07:35:30.000Z"
     },
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
@@ -37249,31 +36926,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "c9cda29d-2e5d-42bf-85f8-60ada6bc8b85",
-      "company": "Cummins",
-      "title": "Product Systems Design Engineer",
-      "locations": [
-        "Stoughton, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cummins.jobs/916001710D1B4D1BAD91DDB0A4E18AEC/job/",
-      "url": "https://trueinterview.io/jobs/cummins-product-systems-design-engineer-c9cda29d2e5d",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "47e26935-cee4-4f0e-8931-fe07e7a0b76d",
       "company": "Dassault Systèmes",
       "title": "Junior Software Engineer",
@@ -47916,31 +47568,6 @@
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-systems-engineer-systems-engineer-b232510830e0",
       "postedAt": "2026-11-15T06:00:00.000Z",
       "updatedAt": "2026-11-15T06:00:00.000Z"
-    },
-    {
-      "id": "68b289dd-c310-4967-91a3-22becf4ceff5",
-      "company": "Northrop Grumman",
-      "title": "2027 - Associate Software Engineer - McClellan CA",
-      "locations": [
-        "McClellan Park, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491222646/",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-software-engineer-mcclellan-ca-68b289ddc310",
-      "postedAt": "2026-11-15T05:26:00.000Z",
-      "updatedAt": "2026-11-15T05:26:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
