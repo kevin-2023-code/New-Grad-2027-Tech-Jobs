@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T11:09:25.211Z",
-  "count": 2106,
+  "listingsChangedAt": "2026-12-15T12:13:36.340Z",
+  "count": 2101,
   "listings": [
+    {
+      "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
+      "company": "SAIC",
+      "title": "Entry-Level Java Developer",
+      "locations": [
+        "Ashburn, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501417889/",
+      "url": "https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6",
+      "postedAt": "2026-12-15T05:27:00.000Z",
+      "updatedAt": "2026-12-15T11:11:00.000Z"
+    },
+    {
+      "id": "eb99df7f-11a4-4b4e-a7a0-16ba0148b461",
+      "company": "Susquehanna International Group",
+      "title": "Associate Network Engineer - New Grad",
+      "locations": [
+        "Bala-Cynwyd, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4421104102/",
+      "url": "https://trueinterview.io/jobs/susquehanna-international-group-associate-network-engineer-new-grad-eb99df7f11a4",
+      "postedAt": "2026-12-15T09:32:00.000Z",
+      "updatedAt": "2026-12-15T09:32:00.000Z"
+    },
     {
       "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
       "company": "Remote Hunter",
@@ -110,85 +160,6 @@
       "url": "https://trueinterview.io/jobs/memorial-healthcare-system-associate-analyst-cybersecurity-ft-days-9efd64c210d1",
       "postedAt": "2026-12-15T06:43:00.000Z",
       "updatedAt": "2026-12-15T06:43:00.000Z"
-    },
-    {
-      "id": "8e0322ce-19f1-417b-9b62-7c95ef90fa9c",
-      "company": "RBC",
-      "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000195011",
-      "url": "https://trueinterview.io/jobs/rbc-summer-2027-student-data-analyst-commercial-banking-8e0322ce19f1",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "2f0ca437-52ca-4f80-ae63-63500a91ffae",
-      "company": "RBC",
-      "title": "Summer 2027 Student – Data Analyst, Personal Banking",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194713",
-      "url": "https://trueinterview.io/jobs/rbc-summer-2027-student-data-analyst-personal-banking-2f0ca43752ca",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "bb4b4ae8-fec6-4ec2-9d13-e9e7e40cfe45",
-      "company": "SAIC",
-      "title": "Entry-Level Java Developer",
-      "locations": [
-        "Ashburn, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501417889/",
-      "url": "https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6",
-      "postedAt": "2026-12-15T05:27:00.000Z",
-      "updatedAt": "2026-12-15T05:27:00.000Z"
     },
     {
       "id": "1ff8f2d3-bbc9-4147-aeea-bcb2a0291fba",
@@ -939,31 +910,6 @@
       "updatedAt": "2026-12-14T15:46:00.000Z"
     },
     {
-      "id": "174869c4-0107-498b-a515-0191cd3b5a26",
-      "company": "MEGlobal Canada ULC",
-      "title": "Supply Chain Data Analyst",
-      "locations": [
-        "Red Deer, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=6ff4e503cad20f65",
-      "url": "https://trueinterview.io/jobs/meglobal-canada-ulc-supply-chain-data-analyst-174869c40107",
-      "postedAt": "2026-12-14T14:45:13.000Z",
-      "updatedAt": "2026-12-14T14:45:13.000Z"
-    },
-    {
       "id": "34b18029-0198-485c-894c-a658fda6876a",
       "company": "Ladders",
       "title": "AI and Quant DevTech Engineer - New College Grad 2027",
@@ -1137,6 +1083,31 @@
       "url": "https://trueinterview.io/jobs/galt-aerospace-entry-level-software-engineer-31cc72f39ec0",
       "postedAt": "2026-12-14T07:00:00.000Z",
       "updatedAt": "2026-12-14T07:00:00.000Z"
+    },
+    {
+      "id": "a7fc9e28-0dc4-4f74-ab51-d1f2c51d38fd",
+      "company": "All IT Solutions LLC",
+      "title": "Cybersecurity Network Specialist",
+      "locations": [
+        "Jackson, MS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c",
+      "url": "https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
       "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
@@ -1591,27 +1562,27 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "a0e4a3b9-ec16-48ea-99c7-c84bc5f0a51d",
+      "id": "a5c52518-98da-477c-9840-d4f3e1eec204",
       "company": "RBC",
-      "title": "2027 Insurance, Summer Business and Data Analyst (4-16 months)",
+      "title": "2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months",
       "locations": [
-        "Mississauga, Canada"
+        "Montréal, Canada"
       ],
       "cities": [],
       "countries": [
         "Canada"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194832",
-      "url": "https://trueinterview.io/jobs/rbc-2027-insurance-summer-business-and-data-analyst-4-16-months-a0e4a3b9ec16",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000195042",
+      "url": "https://trueinterview.io/jobs/rbc-2027-summer-capital-markets-qts-software-developer-montreal-4-a5c5251898da",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -4076,33 +4047,6 @@
       "source": "indeed",
       "applyUrl": "https://uscjobs.sc.edu/postings/218176",
       "url": "https://trueinterview.io/jobs/university-of-south-carolina-it-student-developer-7eb960aeb302",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "8d9c3a0b-4658-48a4-8237-20a3766695c8",
-      "company": "University of Toronto",
-      "title": "Sessional Lecturer - CSC413H1S - Neural Networks and Deep Learning",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.utoronto.ca/job/Toronto-Sessional-Lecturer-CSC413H1S-Neural-Networks-and-Deep-Learning-ON/608937517/",
-      "url": "https://trueinterview.io/jobs/university-of-toronto-sessional-lecturer-csc413h1s-neural-networks-8d9c3a0b4658",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -9201,6 +9145,32 @@
       "url": "https://trueinterview.io/jobs/sopra-steria-junior-agentic-ai-engineer-m-w-d-a47f7827b96c",
       "postedAt": "2026-12-07T16:01:45.000Z",
       "updatedAt": "2026-12-07T16:01:45.000Z"
+    },
+    {
+      "id": "18d04c79-fb4d-4912-9282-301d87afd784",
+      "company": "Tido Inc.",
+      "title": "Associate Data Engineer – Healthcare & AI",
+      "locations": [
+        "Remote, Canada",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=8c65bbf0d12fb757",
+      "url": "https://trueinterview.io/jobs/tido-inc-associate-data-engineer-healthcare-and-ai-18d04c79fb4d",
+      "postedAt": "2026-12-07T15:36:14.000Z",
+      "updatedAt": "2026-12-07T15:36:14.000Z"
     },
     {
       "id": "1f63c779-cb21-4e0b-9525-8e5091fe21c8",
@@ -43566,33 +43536,6 @@
       "updatedAt": "2026-11-17T14:06:00.000Z"
     },
     {
-      "id": "bb0a91a8-4fcd-4fd7-ae6b-433c062f613d",
-      "company": "ByteDance",
-      "title": "Backend Development Engineer Graduate (Infrastructure Platform Delivery) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475524318/",
-      "url": "https://trueinterview.io/jobs/bytedance-backend-development-engineer-graduate-infrastructure-bb0a91a84fcd",
-      "postedAt": "2026-11-17T14:05:00.000Z",
-      "updatedAt": "2026-11-17T14:05:00.000Z"
-    },
-    {
       "id": "36fbc796-4868-40fa-ad2f-cddc7aa60590",
       "company": "RTX",
       "title": "Software Engineer II",
@@ -47636,81 +47579,6 @@
       "url": "https://trueinterview.io/jobs/shook-hardy-and-bacon-l-l-p-ai-systems-administrator-3531-c365f707346c",
       "postedAt": "2026-11-15T11:59:00.000Z",
       "updatedAt": "2026-11-15T11:59:00.000Z"
-    },
-    {
-      "id": "d3f0f0b0-2157-433d-bd45-a24aa9c39043",
-      "company": "Shinkei",
-      "title": "Software Engineer - Fullstack",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4457535447/",
-      "url": "https://trueinterview.io/jobs/shinkei-software-engineer-fullstack-d3f0f0b02157",
-      "postedAt": "2026-11-15T11:42:00.000Z",
-      "updatedAt": "2026-11-15T11:42:00.000Z"
-    },
-    {
-      "id": "71bad772-3a72-4bd2-865b-35d5972b4a41",
-      "company": "Archer",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481688626/",
-      "url": "https://trueinterview.io/jobs/archer-junior-software-engineer-71bad7723a72",
-      "postedAt": "2026-11-15T11:21:00.000Z",
-      "updatedAt": "2026-11-15T11:21:00.000Z"
-    },
-    {
-      "id": "5115dcc8-578e-46d6-b487-8c1473ef2bb7",
-      "company": "Astronautics Corporation of America",
-      "title": "Data Security Engineer I",
-      "locations": [
-        "Oak Creek, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489382546/",
-      "url": "https://trueinterview.io/jobs/astronautics-corporation-of-america-data-security-engineer-i-5115dcc8578e",
-      "postedAt": "2026-11-15T10:48:00.000Z",
-      "updatedAt": "2026-11-15T10:48:00.000Z"
     },
     {
       "id": "03e875cb-a996-4be4-8fa6-02164fe8c373",
