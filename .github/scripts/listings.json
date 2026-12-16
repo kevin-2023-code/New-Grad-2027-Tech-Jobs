@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T20:07:17.878Z",
-  "count": 2070,
+  "listingsChangedAt": "2026-12-16T21:07:28.811Z",
+  "count": 2068,
   "listings": [
     {
       "id": "0b77eaa6-1ebf-4c31-9c55-42cbcba45ce9",
@@ -39,7 +39,8 @@
       "company": "Wiley",
       "title": "Associate Software Engineer - Build & Release Engineer",
       "locations": [
-        "United States"
+        "United States",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -54,35 +55,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501608126/",
+      "applyUrl": "https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602",
       "url": "https://trueinterview.io/jobs/wiley-associate-software-engineer-build-and-release-engineer-061ca60b9edf",
       "postedAt": "2026-12-16T19:12:00.000Z",
       "updatedAt": "2026-12-16T19:12:00.000Z"
-    },
-    {
-      "id": "57818e45-6505-4588-b564-894e6f1ee0d6",
-      "company": "Apex Systems",
-      "title": "Product Owner",
-      "locations": [
-        "Bolingbrook, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503244118/",
-      "url": "https://trueinterview.io/jobs/apex-systems-product-owner-57818e456505",
-      "postedAt": "2026-12-16T18:42:00.000Z",
-      "updatedAt": "2026-12-16T18:42:00.000Z"
     },
     {
       "id": "dd5c74a7-6245-4e93-b02a-67bf657eaa61",
@@ -112,29 +88,58 @@
       "updatedAt": "2026-12-16T18:42:00.000Z"
     },
     {
-      "id": "399079b9-6d96-455d-9c97-7a9e3e453728",
-      "company": "Vita Global Sciences, a Kelly Company",
-      "title": "EMR UX Specialist",
+      "id": "41ba8e18-5d5e-4154-b0e9-1b33d2e3dfb4",
+      "company": "Bloom",
+      "title": "Software Engineer (Carrot Fertility)",
       "locations": [
-        "Gaithersburg, MD"
+        "Austin, TX",
+        "United States"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501828267/",
+      "url": "https://trueinterview.io/jobs/bloom-software-engineer-carrot-fertility-41ba8e185d5e",
+      "postedAt": "2026-12-15T19:25:00.000Z",
+      "updatedAt": "2026-12-16T18:15:00.000Z"
+    },
+    {
+      "id": "a6153317-723b-4b1b-8900-f193f46981bd",
+      "company": "Leidos",
+      "title": "Software Engineer TS/SCI Polygraph",
+      "locations": [
+        "Annapolis Junction, MD",
+        "Alexandria, VA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494749297/",
-      "url": "https://trueinterview.io/jobs/vita-global-sciences-a-kelly-company-emr-ux-specialist-399079b96d96",
-      "postedAt": "2026-12-16T18:42:00.000Z",
-      "updatedAt": "2026-12-16T18:42:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501602207/",
+      "url": "https://trueinterview.io/jobs/leidos-software-engineer-ts-sci-polygraph-a6153317723b",
+      "postedAt": "2026-12-16T18:15:00.000Z",
+      "updatedAt": "2026-12-16T18:15:00.000Z"
     },
     {
       "id": "990a7e65-7369-4263-92ff-5f55aece6f02",
@@ -158,31 +163,6 @@
       "url": "https://trueinterview.io/jobs/applied-materials-ai-forward-deployment-engineer-990a7e657369",
       "postedAt": "2026-12-16T18:03:00.000Z",
       "updatedAt": "2026-12-16T18:03:00.000Z"
-    },
-    {
-      "id": "4768141d-2dfc-4393-853a-880317f4ebdc",
-      "company": "Leidos",
-      "title": "Technical Product Owner / Systems Engineer",
-      "locations": [
-        "Bethesda, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503212552/",
-      "url": "https://trueinterview.io/jobs/leidos-technical-product-owner-systems-engineer-4768141d2dfc",
-      "postedAt": "2026-12-16T17:42:00.000Z",
-      "updatedAt": "2026-12-16T17:42:00.000Z"
     },
     {
       "id": "c7ebb24d-fe8c-49ba-b5cc-02449baabe40",
@@ -892,7 +872,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501870051/",
+      "applyUrl": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1",
       "url": "https://trueinterview.io/jobs/gorbel-software-engineer-df3ca6b52e4e",
       "postedAt": "2026-12-16T00:21:00.000Z",
       "updatedAt": "2026-12-16T00:21:00.000Z"
@@ -919,7 +899,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501851834/",
+      "applyUrl": "https://careers.roblox.com/jobs/8430269",
       "url": "https://trueinterview.io/jobs/roblox-2027-frontend-software-engineer-early-career-06dd49e6ee95",
       "postedAt": "2026-12-16T00:21:00.000Z",
       "updatedAt": "2026-12-16T00:21:00.000Z"
@@ -946,7 +926,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501850769/",
+      "applyUrl": "https://careers.roblox.com/jobs/8435831",
       "url": "https://trueinterview.io/jobs/roblox-2027-engine-software-engineer-early-career-469856fe9585",
       "postedAt": "2026-12-16T00:14:00.000Z",
       "updatedAt": "2026-12-16T00:14:00.000Z"
@@ -1185,33 +1165,6 @@
       "url": "https://trueinterview.io/jobs/bloomberg-2027-bloomberg-apprenticeship-digital-technology-6cf1e735ddc0",
       "postedAt": "2026-12-15T19:26:00.000Z",
       "updatedAt": "2026-12-15T19:26:00.000Z"
-    },
-    {
-      "id": "41ba8e18-5d5e-4154-b0e9-1b33d2e3dfb4",
-      "company": "Bloom",
-      "title": "Software Engineer (Procore Technologies)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501828267/",
-      "url": "https://trueinterview.io/jobs/bloom-software-engineer-procore-technologies-41ba8e185d5e",
-      "postedAt": "2026-12-15T19:25:00.000Z",
-      "updatedAt": "2026-12-15T19:25:00.000Z"
     },
     {
       "id": "99a063fb-b0a3-4bb9-ae8c-897d7c5e56de",
