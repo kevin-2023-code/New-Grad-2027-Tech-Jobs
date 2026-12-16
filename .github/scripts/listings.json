@@ -6,15 +6,117 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T19:06:09.365Z",
-  "count": 2065,
+  "listingsChangedAt": "2026-12-16T20:07:17.878Z",
+  "count": 2070,
   "listings": [
     {
-      "id": "adb9e981-2b8e-44f6-97d2-5167f847640c",
-      "company": "Cricut",
-      "title": "UX Designer",
+      "id": "0b77eaa6-1ebf-4c31-9c55-42cbcba45ce9",
+      "company": "Anduril Industries",
+      "title": "2027 Early Career Flight Software Engineer",
       "locations": [
-        "South Jordan, UT"
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503260148/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-flight-software-engineer-0b77eaa61ebf",
+      "postedAt": "2026-12-16T19:15:00.000Z",
+      "updatedAt": "2026-12-16T19:15:00.000Z"
+    },
+    {
+      "id": "061ca60b-9edf-4a0a-b56f-465b13342b8c",
+      "company": "Wiley",
+      "title": "Associate Software Engineer - Build & Release Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501608126/",
+      "url": "https://trueinterview.io/jobs/wiley-associate-software-engineer-build-and-release-engineer-061ca60b9edf",
+      "postedAt": "2026-12-16T19:12:00.000Z",
+      "updatedAt": "2026-12-16T19:12:00.000Z"
+    },
+    {
+      "id": "57818e45-6505-4588-b564-894e6f1ee0d6",
+      "company": "Apex Systems",
+      "title": "Product Owner",
+      "locations": [
+        "Bolingbrook, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503244118/",
+      "url": "https://trueinterview.io/jobs/apex-systems-product-owner-57818e456505",
+      "postedAt": "2026-12-16T18:42:00.000Z",
+      "updatedAt": "2026-12-16T18:42:00.000Z"
+    },
+    {
+      "id": "dd5c74a7-6245-4e93-b02a-67bf657eaa61",
+      "company": "NVIDIA",
+      "title": "GPU System and Scheduling Architect – New College Grad 2026",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486339651/",
+      "url": "https://trueinterview.io/jobs/nvidia-gpu-system-and-scheduling-architect-new-college-grad-2026-dd5c74a76245",
+      "postedAt": "2026-12-16T18:42:00.000Z",
+      "updatedAt": "2026-12-16T18:42:00.000Z"
+    },
+    {
+      "id": "399079b9-6d96-455d-9c97-7a9e3e453728",
+      "company": "Vita Global Sciences, a Kelly Company",
+      "title": "EMR UX Specialist",
+      "locations": [
+        "Gaithersburg, MD"
       ],
       "cities": [],
       "countries": [
@@ -29,10 +131,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501612240/",
-      "url": "https://trueinterview.io/jobs/cricut-ux-designer-adb9e9812b8e",
-      "postedAt": "2026-12-16T18:44:00.000Z",
-      "updatedAt": "2026-12-16T18:44:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494749297/",
+      "url": "https://trueinterview.io/jobs/vita-global-sciences-a-kelly-company-emr-ux-specialist-399079b96d96",
+      "postedAt": "2026-12-16T18:42:00.000Z",
+      "updatedAt": "2026-12-16T18:42:00.000Z"
     },
     {
       "id": "990a7e65-7369-4263-92ff-5f55aece6f02",
@@ -56,6 +158,31 @@
       "url": "https://trueinterview.io/jobs/applied-materials-ai-forward-deployment-engineer-990a7e657369",
       "postedAt": "2026-12-16T18:03:00.000Z",
       "updatedAt": "2026-12-16T18:03:00.000Z"
+    },
+    {
+      "id": "4768141d-2dfc-4393-853a-880317f4ebdc",
+      "company": "Leidos",
+      "title": "Technical Product Owner / Systems Engineer",
+      "locations": [
+        "Bethesda, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503212552/",
+      "url": "https://trueinterview.io/jobs/leidos-technical-product-owner-systems-engineer-4768141d2dfc",
+      "postedAt": "2026-12-16T17:42:00.000Z",
+      "updatedAt": "2026-12-16T17:42:00.000Z"
     },
     {
       "id": "c7ebb24d-fe8c-49ba-b5cc-02449baabe40",
@@ -563,6 +690,34 @@
       "updatedAt": "2026-12-16T07:18:02.000Z"
     },
     {
+      "id": "72970d0a-5371-46d4-9b44-42bfa26a1903",
+      "company": "Nitsch Engineering",
+      "title": "IT Support Specialist",
+      "locations": [
+        "Boston, Massachusetts, United States",
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.jobvite.com/nitscheng/job/oTfeBfwH",
+      "url": "https://trueinterview.io/jobs/nitsch-engineering-it-support-specialist-72970d0a5371",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
       "id": "df8c80fb-7060-457b-8cd4-5b8b92164b12",
       "company": "ROHDE & SCHWARZ GmbH & Co. KG",
       "title": "Jr Solutions Architect",
@@ -820,33 +975,6 @@
       "url": "https://trueinterview.io/jobs/level-up-development-service-desk-associate-no-exp-be41189234b7",
       "postedAt": "2026-12-16T00:06:24.000Z",
       "updatedAt": "2026-12-16T00:06:24.000Z"
-    },
-    {
-      "id": "72970d0a-5371-46d4-9b44-42bfa26a1903",
-      "company": "Nitsch Engineering",
-      "title": "IT Support Specialist",
-      "locations": [
-        "Boston, Massachusetts, United States"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.jobvite.com/nitscheng/job/oTfeBfwH",
-      "url": "https://trueinterview.io/jobs/nitsch-engineering-it-support-specialist-72970d0a5371",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "72403a87-b282-4986-85b9-9f5b41f91ec8",
