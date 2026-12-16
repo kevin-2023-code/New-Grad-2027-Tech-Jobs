@@ -6,42 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T14:08:34.179Z",
-  "count": 2074,
+  "listingsChangedAt": "2026-12-16T15:07:21.023Z",
+  "count": 2066,
   "listings": [
     {
-      "id": "0b21d36e-4870-4c56-ba29-a04152992c61",
-      "company": "Navan",
-      "title": "Backend Software Engineer",
+      "id": "7686c303-d82e-4ca1-9cd7-f3e50f2ed66c",
+      "company": "The Lee Company",
+      "title": "CNC Programmer",
       "locations": [
-        "Berlin, Berlin, Germany"
-      ],
-      "cities": [
-        "Berlin"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486413519/",
-      "url": "https://trueinterview.io/jobs/navan-backend-software-engineer-0b21d36e4870",
-      "postedAt": "2026-12-16T13:44:00.000Z",
-      "updatedAt": "2026-12-16T13:44:00.000Z"
-    },
-    {
-      "id": "a730a5a3-185e-473b-89a6-253647979d19",
-      "company": "Zelis",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "Athens, OH"
+        "Westbrook, CT"
       ],
       "cities": [],
       "countries": [
@@ -50,93 +23,16 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Site Reliability Engineer",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501172295/",
-      "url": "https://trueinterview.io/jobs/zelis-site-reliability-engineer-a730a5a3185e",
-      "postedAt": "2026-12-16T13:39:00.000Z",
-      "updatedAt": "2026-12-16T13:39:00.000Z"
-    },
-    {
-      "id": "460863a9-e715-4502-be66-5786adc30045",
-      "company": "Archer",
-      "title": "Cybersecurity AI Forward Deployed Engineer Consultant",
-      "locations": [
-        "Morristown, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494774790/",
-      "url": "https://trueinterview.io/jobs/archer-cybersecurity-ai-forward-deployed-engineer-consultant-460863a9e715",
-      "postedAt": "2026-12-16T13:28:00.000Z",
-      "updatedAt": "2026-12-16T13:28:00.000Z"
-    },
-    {
-      "id": "43f150e0-92c3-48cd-88fd-b08415d21c71",
-      "company": "Brillio",
-      "title": "Contact Center Platform Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493063264/",
-      "url": "https://trueinterview.io/jobs/brillio-contact-center-platform-engineer-43f150e092c3",
-      "postedAt": "2026-12-16T13:16:00.000Z",
-      "updatedAt": "2026-12-16T13:16:00.000Z"
-    },
-    {
-      "id": "5aff99bd-a604-4e7f-9a4a-d7acbfec8408",
-      "company": "Nscale",
-      "title": "Infrastructure Engineer - Operations and Reliability",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494139845/",
-      "url": "https://trueinterview.io/jobs/nscale-infrastructure-engineer-operations-and-reliability-5aff99bda604",
-      "postedAt": "2026-12-16T13:13:00.000Z",
-      "updatedAt": "2026-12-16T13:13:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503216049/",
+      "url": "https://trueinterview.io/jobs/the-lee-company-cnc-programmer-7686c303d82e",
+      "postedAt": "2026-12-16T14:38:00.000Z",
+      "updatedAt": "2026-12-16T14:38:00.000Z"
     },
     {
       "id": "dc608c57-f788-4f16-99ef-7243f9bab57f",
@@ -162,31 +58,6 @@
       "url": "https://trueinterview.io/jobs/sap-working-student-f-m-d-sap-btp-development-and-ai-engineering-dc608c57f788",
       "postedAt": "2026-12-16T12:51:00.000Z",
       "updatedAt": "2026-12-16T12:51:00.000Z"
-    },
-    {
-      "id": "c658a1a3-16f3-47ce-ae25-1daff6c29880",
-      "company": "AgileGrid Solutions",
-      "title": "AWS DevOps Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503083372/",
-      "url": "https://trueinterview.io/jobs/agilegrid-solutions-aws-devops-engineer-c658a1a316f3",
-      "postedAt": "2026-12-16T12:45:00.000Z",
-      "updatedAt": "2026-12-16T12:45:00.000Z"
     },
     {
       "id": "39b672af-09a4-48f1-b580-5c6c869eba70",
@@ -266,29 +137,46 @@
       "updatedAt": "2026-12-16T11:29:00.000Z"
     },
     {
-      "id": "6fc4b531-7bea-47f8-8120-3a7bbd66c2ac",
-      "company": "Seamless Migration LLC",
-      "title": "DevOps Engineer (TS/SCI Full Scope Poly)",
+      "id": "b43bd3f3-d199-4267-89b7-e738041e759e",
+      "company": "Atos",
+      "title": "1st Line Service Desk Apprentice",
       "locations": [
-        "Chantilly, VA"
+        "Aberdeen",
+        "Aberystwyth",
+        "Andover",
+        "Armagh",
+        "Ashford",
+        "Aylesbury",
+        "Ayr",
+        "B'mouth",
+        "Balham",
+        "Ballymena",
+        "Banbury",
+        "Banff",
+        "Bangor",
+        "Barking",
+        "Barnsley",
+        "Barnstaple",
+        "Barnwood",
+        "Barrow",
+        "Beeston",
+        "Belfast"
       ],
       "cities": [],
-      "countries": [
-        "United States"
-      ],
+      "countries": [],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502106630/",
-      "url": "https://trueinterview.io/jobs/seamless-migration-llc-devops-engineer-ts-sci-full-scope-poly-6fc4b5317bea",
-      "postedAt": "2026-12-16T10:45:00.000Z",
-      "updatedAt": "2026-12-16T10:45:00.000Z"
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&rcm_site_locale=en_US&career_job_req_id=551946",
+      "url": "https://trueinterview.io/jobs/atos-1st-line-service-desk-apprentice-b43bd3f3d199",
+      "postedAt": "2026-12-16T10:24:20.000Z",
+      "updatedAt": "2026-12-16T10:24:20.000Z"
     },
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
@@ -394,6 +282,31 @@
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hardware-engineer-next-gen-tech-65fa3e2f4a49",
       "postedAt": "2026-12-16T07:25:00.000Z",
       "updatedAt": "2026-12-16T07:25:00.000Z"
+    },
+    {
+      "id": "e27fa7c6-68d4-44e3-b9ef-97d2f4c8b40d",
+      "company": "Wipro Limited",
+      "title": "Developer Fullstack MERN - AI - L1",
+      "locations": [
+        "Milford, USA-CT, USA, 1757"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career55.sapsf.eu/career?career_ns=job_listing&company=wiprolimitP2&rcm_site_locale=en_US&career_job_req_id=226660",
+      "url": "https://trueinterview.io/jobs/wipro-limited-developer-fullstack-mern-ai-l1-e27fa7c668d4",
+      "postedAt": "2026-12-16T07:18:02.000Z",
+      "updatedAt": "2026-12-16T07:18:02.000Z"
     },
     {
       "id": "df8c80fb-7060-457b-8cd4-5b8b92164b12",
@@ -653,6 +566,58 @@
       "url": "https://trueinterview.io/jobs/level-up-development-service-desk-associate-no-exp-be41189234b7",
       "postedAt": "2026-12-16T00:06:24.000Z",
       "updatedAt": "2026-12-16T00:06:24.000Z"
+    },
+    {
+      "id": "72970d0a-5371-46d4-9b44-42bfa26a1903",
+      "company": "Nitsch Engineering",
+      "title": "IT Support Specialist",
+      "locations": [
+        "Boston, Massachusetts, United States"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.jobvite.com/nitscheng/job/oTfeBfwH",
+      "url": "https://trueinterview.io/jobs/nitsch-engineering-it-support-specialist-72970d0a5371",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "id": "72403a87-b282-4986-85b9-9f5b41f91ec8",
+      "company": "Northside Auto Group",
+      "title": "ASSISTANT IT TECHNICIAN",
+      "locations": [
+        "San Antonio, TX, 78216"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=74906c3d-be78-4df5-8956-11e3cd423578&jobId=591906",
+      "url": "https://trueinterview.io/jobs/northside-auto-group-assistant-it-technician-72403a87b282",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "855a7ebd-44d3-44d8-80b3-716a8723198e",
@@ -1389,32 +1354,6 @@
       "url": "https://trueinterview.io/jobs/memorial-healthcare-system-associate-analyst-cybersecurity-ft-days-9efd64c210d1",
       "postedAt": "2026-12-15T06:43:00.000Z",
       "updatedAt": "2026-12-15T06:43:00.000Z"
-    },
-    {
-      "id": "d562c9f2-2de8-45df-b5f2-4669274cf364",
-      "company": "3500 Square LLC",
-      "title": "Help Desk Technician- Apprenticeship Program",
-      "locations": [
-        "Utuado, PR, 00641",
-        "Utuado, PR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=483094",
-      "url": "https://trueinterview.io/jobs/3500-square-llc-help-desk-technician-apprenticeship-program-d562c9f22de8",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
       "id": "67369cec-79c9-4535-816f-9df41b237ff2",
@@ -16511,35 +16450,6 @@
       "updatedAt": "2026-12-02T22:13:34.000Z"
     },
     {
-      "id": "31dfea69-9aa3-4718-9e00-e8ab3276d285",
-      "company": "Capgemini",
-      "title": "Junior Data & AI Engineer",
-      "locations": [
-        "New York, NY, US",
-        "New York, NY",
-        "New York City Metropolitan Area"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US&career_job_req_id=603325",
-      "url": "https://trueinterview.io/jobs/capgemini-junior-data-and-ai-engineer-31dfea699aa3",
-      "postedAt": "2026-12-02T16:22:58.000Z",
-      "updatedAt": "2026-12-02T21:56:00.000Z"
-    },
-    {
       "id": "06d32b12-3657-418d-9ba6-2bb220c6244b",
       "company": "TalentWay Partners",
       "title": "Junior Cybersecurity Analyst – 2026/2027 Graduates",
@@ -28426,31 +28336,6 @@
       "source": "indeed",
       "applyUrl": "https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Galway-Flexible/Associate-AI-ML-Engineer_JR113173",
       "url": "https://trueinterview.io/jobs/genesys-associate-ai-ml-engineer-b91f06f7f47c",
-      "postedAt": "2026-11-25T06:00:00.000Z",
-      "updatedAt": "2026-11-25T06:00:00.000Z"
-    },
-    {
-      "id": "186963da-7d19-4355-a496-856c225722b3",
-      "company": "HCLTech",
-      "title": "SAP ABAP S4 Hana Developer",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=198188&lang=en_US&jobPipeline=Indeed",
-      "url": "https://trueinterview.io/jobs/hcltech-sap-abap-s4-hana-developer-186963da7d19",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -46810,85 +46695,6 @@
       "url": "https://trueinterview.io/jobs/centraprise-java-developer-24cccbefa6e0",
       "postedAt": "2026-11-16T15:09:00.000Z",
       "updatedAt": "2026-11-16T15:09:00.000Z"
-    },
-    {
-      "id": "896a015a-249d-47a2-9968-fa8c0315ca85",
-      "company": "MCKIM & CREED",
-      "title": "Engineering Designer - Electrical",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.ultipro.com/MCK1004MCKI/JobBoard/f29e8f64-6bcd-4988-8fad-851c4970ffe4/OpportunityDetail?opportunityId=b74e8f3e-de33-44d2-a65d-265645ab4027&postingId=a1bd6213-5c9a-4096-b34c-d71f4651f101",
-      "url": "https://trueinterview.io/jobs/mckim-and-creed-engineering-designer-electrical-896a015a249d",
-      "postedAt": "2026-11-16T14:24:55.000Z",
-      "updatedAt": "2026-11-16T14:24:55.000Z"
-    },
-    {
-      "id": "a722ce10-7ff6-4813-8dda-974effe7a792",
-      "company": "NLB Services",
-      "title": "Security Engineer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490647836/",
-      "url": "https://trueinterview.io/jobs/nlb-services-security-engineer-a722ce107ff6",
-      "postedAt": "2026-11-16T14:08:00.000Z",
-      "updatedAt": "2026-11-16T14:08:00.000Z"
-    },
-    {
-      "id": "f6c6e230-9f54-4625-9358-0fb86a8248b2",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Software Engineer - Block Storage UK",
-      "locations": [
-        "Bristol, England, United Kingdom"
-      ],
-      "cities": [
-        "Bristol"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490616051/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-software-engineer-block-storage-uk-f6c6e2309f54",
-      "postedAt": "2026-11-16T13:54:00.000Z",
-      "updatedAt": "2026-11-16T13:54:00.000Z"
     },
     {
       "id": "400f8469-c4d8-4e3e-96f1-8a074d932883",
