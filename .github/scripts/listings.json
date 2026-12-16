@@ -6,15 +6,40 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T15:07:21.023Z",
-  "count": 2066,
+  "listingsChangedAt": "2026-12-16T16:07:29.473Z",
+  "count": 2063,
   "listings": [
     {
-      "id": "7686c303-d82e-4ca1-9cd7-f3e50f2ed66c",
-      "company": "The Lee Company",
-      "title": "CNC Programmer",
+      "id": "3d6686cb-2e7f-4d2e-b64f-9be0fa71fe21",
+      "company": "Divine Talent",
+      "title": ".NET Developer - Entry Level",
       "locations": [
-        "Westbrook, CT"
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502138387/",
+      "url": "https://trueinterview.io/jobs/divine-talent-net-developer-entry-level-3d6686cb2e7f",
+      "postedAt": "2026-12-16T15:13:00.000Z",
+      "updatedAt": "2026-12-16T15:13:00.000Z"
+    },
+    {
+      "id": "752309a2-223d-48aa-93c0-3af630ae5d7b",
+      "company": "Bridgetown Consulting Group",
+      "title": "DevOps Engineer - W2 Only For Marketing ( Only Recent Graduates December 2026 )",
+      "locations": [
+        "Piscataway, NJ"
       ],
       "cities": [],
       "countries": [
@@ -23,16 +48,16 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "DevOps Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503216049/",
-      "url": "https://trueinterview.io/jobs/the-lee-company-cnc-programmer-7686c303d82e",
-      "postedAt": "2026-12-16T14:38:00.000Z",
-      "updatedAt": "2026-12-16T14:38:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501169831/",
+      "url": "https://trueinterview.io/jobs/bridgetown-consulting-group-devops-engineer-w2-only-for-marketing-752309a2223d",
+      "postedAt": "2026-12-16T14:26:00.000Z",
+      "updatedAt": "2026-12-16T14:26:00.000Z"
     },
     {
       "id": "dc608c57-f788-4f16-99ef-7243f9bab57f",
@@ -46593,108 +46618,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-werkstudent-w-m-d-cloud-developer-for-sap-394454b87f66",
       "postedAt": "2026-11-16T09:40:25.000Z",
       "updatedAt": "2026-11-16T15:32:38.000Z"
-    },
-    {
-      "id": "8709fb65-e37f-43a4-8d12-7a62c301fc1a",
-      "company": "Global Connect Technologies",
-      "title": "Mobile developer - MAUI",
-      "locations": [
-        "Fond du Lac, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490673080/",
-      "url": "https://trueinterview.io/jobs/global-connect-technologies-mobile-developer-maui-8709fb65e37f",
-      "postedAt": "2026-11-16T15:27:00.000Z",
-      "updatedAt": "2026-11-16T15:27:00.000Z"
-    },
-    {
-      "id": "b1e3b99e-abb5-4347-8164-a49e64e68329",
-      "company": "BioPharma Consulting JAD Group",
-      "title": "Product Engineer I - Project Support (Medical Device)",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/B2B95E4078",
-      "url": "https://trueinterview.io/jobs/biopharma-consulting-jad-group-product-engineer-i-project-support-b1e3b99eabb5",
-      "postedAt": "2026-11-16T15:16:55.000Z",
-      "updatedAt": "2026-11-16T15:16:55.000Z"
-    },
-    {
-      "id": "52078992-10d9-41dd-8279-b0d51a33c5f2",
-      "company": "Teambuilderz LLC",
-      "title": "AI/ML Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490660423/",
-      "url": "https://trueinterview.io/jobs/teambuilderz-llc-ai-ml-developer-5207899210d9",
-      "postedAt": "2026-11-16T15:16:00.000Z",
-      "updatedAt": "2026-11-16T15:16:00.000Z"
-    },
-    {
-      "id": "24cccbef-a6e0-41bb-ae3a-4800ea4f6a75",
-      "company": "Centraprise",
-      "title": "Java Developer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490652815/",
-      "url": "https://trueinterview.io/jobs/centraprise-java-developer-24cccbefa6e0",
-      "postedAt": "2026-11-16T15:09:00.000Z",
-      "updatedAt": "2026-11-16T15:09:00.000Z"
     },
     {
       "id": "400f8469-c4d8-4e3e-96f1-8a074d932883",
