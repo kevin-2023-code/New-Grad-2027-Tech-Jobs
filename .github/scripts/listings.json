@@ -6,33 +6,58 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T03:08:22.122Z",
+  "listingsChangedAt": "2026-12-16T04:08:21.664Z",
   "count": 2105,
   "listings": [
     {
-      "id": "fad8e0e3-ac44-497e-b856-c3ffc988253e",
-      "company": "Cartwright School District",
-      "title": "Network and Data Automation Engineer",
+      "id": "78003e01-ae86-4b3c-89ec-42e0d68313a4",
+      "company": "Brooksource",
+      "title": "Data Security Analyst",
       "locations": [
-        "Phoenix, AZ"
+        "Louisville Metropolitan Area"
       ],
       "cities": [],
-      "countries": [
-        "United States"
-      ],
+      "countries": [],
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Engineer",
+      "role": "Data Analyst",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503025254/",
-      "url": "https://trueinterview.io/jobs/cartwright-school-district-network-and-data-automation-engineer-fad8e0e3ac44",
-      "postedAt": "2026-12-16T02:37:00.000Z",
-      "updatedAt": "2026-12-16T02:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501864655/",
+      "url": "https://trueinterview.io/jobs/brooksource-data-security-analyst-78003e01ae86",
+      "postedAt": "2026-12-16T03:34:00.000Z",
+      "updatedAt": "2026-12-16T03:34:00.000Z"
+    },
+    {
+      "id": "6c0c34ae-78dc-4609-b3aa-ea762d998f16",
+      "company": "Roblox",
+      "title": "[2027] Software Engineer, Rendering - Early Career",
+      "locations": [
+        "Vancouver, British Columbia, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501855540/",
+      "url": "https://trueinterview.io/jobs/roblox-2027-software-engineer-rendering-early-career-6c0c34ae78dc",
+      "postedAt": "2026-12-16T03:07:00.000Z",
+      "updatedAt": "2026-12-16T03:07:00.000Z"
     },
     {
       "id": "a451e492-580d-4fe2-9937-61dc88d08ef7",
@@ -166,6 +191,31 @@
       "updatedAt": "2026-12-16T00:14:00.000Z"
     },
     {
+      "id": "be411892-34b7-40a0-a7c5-7e9f9b6cb698",
+      "company": "Level Up Development",
+      "title": "Service Desk Associate– (No Exp.)",
+      "locations": [
+        "Indianapolis, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=748b729d4a33f019",
+      "url": "https://trueinterview.io/jobs/level-up-development-service-desk-associate-no-exp-be41189234b7",
+      "postedAt": "2026-12-16T00:06:24.000Z",
+      "updatedAt": "2026-12-16T00:06:24.000Z"
+    },
+    {
       "id": "f32e69a2-9fd4-4e2e-9f04-e5649304dc55",
       "company": "MissionStaff",
       "title": "Front End Developer",
@@ -243,31 +293,6 @@
       "url": "https://trueinterview.io/jobs/tesla-electrical-hardware-validation-engineer-optimus-b1d5f9827455",
       "postedAt": "2026-12-15T21:23:00.000Z",
       "updatedAt": "2026-12-15T21:23:00.000Z"
-    },
-    {
-      "id": "3aecce5d-af69-4da8-9cad-2ab4a320548c",
-      "company": "City of Westminster, CO",
-      "title": "Help Desk Technician",
-      "locations": [
-        "Westminster, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=132c8e4528e62ab4",
-      "url": "https://trueinterview.io/jobs/city-of-westminster-co-help-desk-technician-3aecce5daf69",
-      "postedAt": "2026-12-15T20:53:10.000Z",
-      "updatedAt": "2026-12-15T20:53:10.000Z"
     },
     {
       "id": "6cf1e735-ddc0-407b-8ac5-124d261064c8",
@@ -971,30 +996,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1220209EXTERNALENUS/Software-Engineer-Next-Gen-Tech-Accelerator-Program",
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-software-engineer-next-gen-tech-8afc8414b129",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "171de026-ff62-4844-9889-3fbca7f701a8",
-      "company": "KPMG",
-      "title": "Resource Management Data Product Owner (Certinia) (contract)",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://us.kpmg.talentnet.community/jobs/06c777af-ea91-4401-b38c-d17bb1b900c2",
-      "url": "https://trueinterview.io/jobs/kpmg-resource-management-data-product-owner-certinia-contract-171de026ff62",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
