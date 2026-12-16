@@ -6,9 +6,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T16:07:29.473Z",
-  "count": 2063,
+  "listingsChangedAt": "2026-12-16T17:06:26.174Z",
+  "count": 2064,
   "listings": [
+    {
+      "id": "1aa9a1b1-60ae-4d3a-bfd3-0fc333156adb",
+      "company": "KGS Technology Group, Inc",
+      "title": "UX/UI Developer",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502149401/",
+      "url": "https://trueinterview.io/jobs/kgs-technology-group-inc-ux-ui-developer-1aa9a1b160ae",
+      "postedAt": "2026-12-16T16:17:00.000Z",
+      "updatedAt": "2026-12-16T16:17:00.000Z"
+    },
     {
       "id": "3d6686cb-2e7f-4d2e-b64f-9be0fa71fe21",
       "company": "Divine Talent",
@@ -355,6 +382,31 @@
       "source": "indeed",
       "applyUrl": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/jr-solutions-architect_251563-1735488.html",
       "url": "https://trueinterview.io/jobs/rohde-and-schwarz-gmbh-and-co-kg-jr-solutions-architect-df8c80fb7060",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "24a4b11a-a237-454f-b995-6fc8be11ffe4",
+      "company": "Siemens",
+      "title": "Advanced Information Developer",
+      "locations": [
+        "Boulder, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.siemens.com/externaljobs/JobDetail/532915",
+      "url": "https://trueinterview.io/jobs/siemens-advanced-information-developer-24a4b11aa237",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -1485,6 +1537,31 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "7e3a4392-a72b-4ebe-87e3-2f5b6a9e7c50",
+      "company": "Dyck-O'Neal, Inc.",
+      "title": "SQL Report Writer and Database Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.paycomdfw.net/v4/ats/web.php/portal/FBAE25E4294C81ABD5F10D18D5FD1241/jobs/265117",
+      "url": "https://trueinterview.io/jobs/dyck-o-neal-inc-sql-report-writer-and-database-developer-7e3a4392a72b",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "703b5bf1-35fc-455f-8b55-f8e6a2a89925",
       "company": "Hewlett Packard Enterprise | HPE",
       "title": "Hardware Engineer Next-Gen Tech Accelerator Program",
@@ -1686,6 +1763,31 @@
       "source": "indeed",
       "applyUrl": "https://app.eightfold.ai/careers/job/446722648310?domain=qualcomm.com",
       "url": "https://trueinterview.io/jobs/qualcomm-software-engineer-eda-automation-and-machine-learning-6c404c9c13ac",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "ffbb3786-8d5d-40f5-bcb6-b80d792a703c",
+      "company": "Terex Corporation",
+      "title": "Engineering Production Specialist - Work Instruction Writer",
+      "locations": [
+        "Moses Lake, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-WA-Moses-Lake/Engineering-Production-Specialist---Work-Instruction-Writer_REQ-14084",
+      "url": "https://trueinterview.io/jobs/terex-corporation-engineering-production-specialist-work-ffbb37868d5d",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -29363,33 +29465,6 @@
       "updatedAt": "2026-11-24T20:40:56.000Z"
     },
     {
-      "id": "ef3c76eb-7cf1-4851-8560-7d0905a55e9d",
-      "company": "Rubrik",
-      "title": "Software Engineer - Data Protection",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058",
-      "url": "https://trueinterview.io/jobs/rubrik-software-engineer-data-protection-ef3c76eb7cf1",
-      "postedAt": "2026-11-24T19:37:58.000Z",
-      "updatedAt": "2026-11-24T19:37:58.000Z"
-    },
-    {
       "id": "7de9d00d-4021-4569-9ea6-0aa6b0c85367",
       "company": "Relativity Space",
       "title": "New Grad 2027 - GNC Mission Design Engineer I",
@@ -46543,56 +46618,6 @@
       "url": "https://trueinterview.io/jobs/aecom-electrical-engineering-apprentice-water-glasgow-summer-2027-e89581de0f72",
       "postedAt": "2026-11-16T17:03:18.000Z",
       "updatedAt": "2026-11-16T17:03:18.000Z"
-    },
-    {
-      "id": "31d564bc-d08c-497d-88a5-64da69883dc3",
-      "company": "XCAL Shooting Sports and Fitness",
-      "title": "Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490644806/",
-      "url": "https://trueinterview.io/jobs/xcal-shooting-sports-and-fitness-software-engineer-31d564bcd08c",
-      "postedAt": "2026-11-16T15:48:00.000Z",
-      "updatedAt": "2026-11-16T15:48:00.000Z"
-    },
-    {
-      "id": "868e1223-5f29-4dac-acf4-8d9feb3114ac",
-      "company": "GCS",
-      "title": "C++ Developer",
-      "locations": [
-        "Glendale, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490677227/",
-      "url": "https://trueinterview.io/jobs/gcs-cpp-developer-868e12235f29",
-      "postedAt": "2026-11-16T15:46:00.000Z",
-      "updatedAt": "2026-11-16T15:46:00.000Z"
     },
     {
       "id": "394454b8-7f66-4774-b241-43d0924419f1",
