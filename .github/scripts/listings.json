@@ -6,37 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T09:08:33.834Z",
-  "count": 2077,
+  "listingsChangedAt": "2026-12-16T10:08:02.170Z",
+  "count": 2072,
   "listings": [
-    {
-      "id": "8d6297aa-449f-4e41-a5d5-3920836cabb8",
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer - Product Infra - Performance",
-      "locations": [
-        "Canada",
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501872983/",
-      "url": "https://trueinterview.io/jobs/cohere-forward-deployed-engineer-product-infra-performance-8d6297aa449f",
-      "postedAt": "2026-12-16T08:50:00.000Z",
-      "updatedAt": "2026-12-16T08:50:00.000Z"
-    },
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
       "company": "Subsense Inc.",
@@ -90,31 +62,6 @@
       "updatedAt": "2026-12-16T08:06:00.000Z"
     },
     {
-      "id": "9dcbc570-35ba-42b5-9529-6a9f5d306e2a",
-      "company": "Anduril Industries",
-      "title": "Integration & Test Engineer, Mechanical",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503050019/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-integration-and-test-engineer-mechanical-9dcbc57035ba",
-      "postedAt": "2026-12-16T08:04:00.000Z",
-      "updatedAt": "2026-12-16T08:04:00.000Z"
-    },
-    {
       "id": "48cb6efb-2e92-4d35-a544-74ffcbfa5b3f",
       "company": "NVIDIA",
       "title": "Systems Software Engineer - New College Grad 2026",
@@ -141,31 +88,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-systems-software-engineer-new-college-grad-2026-48cb6efb2e92",
       "postedAt": "2026-12-16T07:07:00.000Z",
       "updatedAt": "2026-12-16T07:56:00.000Z"
-    },
-    {
-      "id": "cf67240f-f8e7-4bd6-bcbf-84e95d870621",
-      "company": "Anduril Industries",
-      "title": "Manufacturing Engineer, Radar Systems",
-      "locations": [
-        "Fort Collins, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503039374/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-manufacturing-engineer-radar-systems-cf67240ff8e7",
-      "postedAt": "2026-12-16T05:51:00.000Z",
-      "updatedAt": "2026-12-16T05:51:00.000Z"
     },
     {
       "id": "15e881f7-8e9c-4965-8507-9de78cd9e4f4",
@@ -1030,31 +952,6 @@
       "url": "https://trueinterview.io/jobs/susquehanna-international-group-associate-network-engineer-new-grad-eb99df7f11a4",
       "postedAt": "2026-12-15T09:32:00.000Z",
       "updatedAt": "2026-12-15T09:32:00.000Z"
-    },
-    {
-      "id": "ecabfb26-80ab-463b-b9bf-7e7f01d7f103",
-      "company": "Remote Hunter",
-      "title": "Associate Cloud Support Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501264710/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-associate-cloud-support-engineer-ecabfb2680ab",
-      "postedAt": "2026-12-14T19:04:00.000Z",
-      "updatedAt": "2026-12-15T09:16:00.000Z"
     },
     {
       "id": "49ef4d67-3730-4f89-ac6e-026d279ec6d1",
@@ -46979,31 +46876,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-llm-backend-engineer-graduate-applied-machine-learning-e5bb72bc4b4d",
       "postedAt": "2026-11-16T11:01:00.000Z",
       "updatedAt": "2026-11-16T11:01:00.000Z"
-    },
-    {
-      "id": "d849a3b0-5f63-4428-a5a3-a40228bc5bc7",
-      "company": "OpenTrain AI",
-      "title": "Backend Software Engineer, Part-Time AI Coding Task Evaluation - Remote (United States)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490257519/",
-      "url": "https://trueinterview.io/jobs/opentrain-ai-backend-software-engineer-part-time-ai-coding-task-d849a3b05f63",
-      "postedAt": "2026-11-16T08:50:00.000Z",
-      "updatedAt": "2026-11-16T08:50:00.000Z"
     },
     {
       "id": "fc67ec69-3634-43dc-b51a-0303023b791b",
