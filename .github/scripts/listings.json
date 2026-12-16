@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T10:08:02.170Z",
-  "count": 2072,
+  "listingsChangedAt": "2026-12-16T11:07:28.831Z",
+  "count": 2073,
   "listings": [
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
@@ -88,6 +88,31 @@
       "url": "https://trueinterview.io/jobs/nvidia-systems-software-engineer-new-college-grad-2026-48cb6efb2e92",
       "postedAt": "2026-12-16T07:07:00.000Z",
       "updatedAt": "2026-12-16T07:56:00.000Z"
+    },
+    {
+      "id": "65fa3e2f-4a49-4707-8aa5-a679b1047767",
+      "company": "Hewlett Packard Enterprise",
+      "title": "Hardware Engineer Next-Gen Tech Accelerator Program",
+      "locations": [
+        "Aguadilla, Puerto Rico"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502789912/",
+      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hardware-engineer-next-gen-tech-65fa3e2f4a49",
+      "postedAt": "2026-12-16T07:25:00.000Z",
+      "updatedAt": "2026-12-16T07:25:00.000Z"
     },
     {
       "id": "15e881f7-8e9c-4965-8507-9de78cd9e4f4",
