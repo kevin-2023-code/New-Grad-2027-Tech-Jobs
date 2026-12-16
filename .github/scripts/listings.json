@@ -6,31 +6,58 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T04:08:21.664Z",
-  "count": 2105,
+  "listingsChangedAt": "2026-12-16T05:07:42.615Z",
+  "count": 2106,
   "listings": [
     {
-      "id": "78003e01-ae86-4b3c-89ec-42e0d68313a4",
-      "company": "Brooksource",
-      "title": "Data Security Analyst",
+      "id": "b965b78c-84e6-485a-805c-615aafdecc82",
+      "company": "SpaceX",
+      "title": "Industrial Engineer (Starship)",
       "locations": [
-        "Louisville Metropolitan Area"
+        "Texas, United States"
       ],
       "cities": [],
-      "countries": [],
+      "countries": [
+        "United States"
+      ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501864655/",
-      "url": "https://trueinterview.io/jobs/brooksource-data-security-analyst-78003e01ae86",
-      "postedAt": "2026-12-16T03:34:00.000Z",
-      "updatedAt": "2026-12-16T03:34:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503028714/",
+      "url": "https://trueinterview.io/jobs/spacex-industrial-engineer-starship-b965b78c84e6",
+      "postedAt": "2026-12-16T04:42:00.000Z",
+      "updatedAt": "2026-12-16T04:42:00.000Z"
+    },
+    {
+      "id": "f7177978-ecd5-4840-9ce2-2b1164055ef6",
+      "company": "City of Philadelphia",
+      "title": "Programmer Analyst I",
+      "locations": [
+        "Philadelphia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503017865/",
+      "url": "https://trueinterview.io/jobs/city-of-philadelphia-programmer-analyst-i-f7177978ecd5",
+      "postedAt": "2026-12-16T04:16:00.000Z",
+      "updatedAt": "2026-12-16T04:16:00.000Z"
     },
     {
       "id": "6c0c34ae-78dc-4609-b3aa-ea762d998f16",
@@ -7580,6 +7607,31 @@
       "source": "indeed",
       "applyUrl": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Missouri/ServiceNow-ITOM-Engineer_R121940",
       "url": "https://trueinterview.io/jobs/lexisnexis-risk-solutions-servicenow-itom-engineer-657cde7b3684",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "id": "9fa698a6-1917-480a-966d-51ac45caf6c9",
+      "company": "Lockheed Martin",
+      "title": "Modeling and Simulation Asc. Engineer",
+      "locations": [
+        "Uniondale, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996478386480?domain=lockheedmartin.com",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-modeling-and-simulation-asc-engineer-9fa698a61917",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -47726,31 +47778,6 @@
       "url": "https://trueinterview.io/jobs/sandtech-service-desk-technician-must-have-security-clearance-b8d1248b520b",
       "postedAt": "2026-11-16T05:00:00.000Z",
       "updatedAt": "2026-11-16T05:00:00.000Z"
-    },
-    {
-      "id": "2745c097-1b13-4b63-aab1-dbf901e0dbdf",
-      "company": "Fluor Corporation",
-      "title": "Infrastructure Construction Engineer",
-      "locations": [
-        "Buda, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491290320/",
-      "url": "https://trueinterview.io/jobs/fluor-corporation-infrastructure-construction-engineer-2745c0971b13",
-      "postedAt": "2026-11-16T04:34:00.000Z",
-      "updatedAt": "2026-11-16T04:34:00.000Z"
     },
     {
       "id": "d3c424fc-9d6a-4c21-886b-08fc90d14275",
