@@ -6,9 +6,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T11:07:28.831Z",
-  "count": 2073,
+  "listingsChangedAt": "2026-12-16T12:10:09.841Z",
+  "count": 2074,
   "listings": [
+    {
+      "id": "5bdd4926-f539-4278-af59-4cfa6eb9e83f",
+      "company": "AI21 Labs",
+      "title": "AI Platform Engineer",
+      "locations": [
+        "Tel Aviv-Yafo, Tel Aviv District, Israel"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502111871/",
+      "url": "https://trueinterview.io/jobs/ai21-labs-ai-platform-engineer-5bdd4926f539",
+      "postedAt": "2026-12-16T11:42:00.000Z",
+      "updatedAt": "2026-12-16T11:42:00.000Z"
+    },
+    {
+      "id": "0ae469ea-a138-4926-b185-5166970e6265",
+      "company": "Nuvo",
+      "title": "New Grad Product Engineer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4461288859/",
+      "url": "https://trueinterview.io/jobs/nuvo-new-grad-product-engineer-0ae469eaa138",
+      "postedAt": "2026-12-16T11:34:00.000Z",
+      "updatedAt": "2026-12-16T11:34:00.000Z"
+    },
+    {
+      "id": "593879bd-3c95-45d9-9458-6e3317241c9e",
+      "company": "ATC",
+      "title": "AI Product Owner – Entry Level",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502120373/",
+      "url": "https://trueinterview.io/jobs/atc-ai-product-owner-entry-level-593879bd3c95",
+      "postedAt": "2026-12-16T11:29:00.000Z",
+      "updatedAt": "2026-12-16T11:29:00.000Z"
+    },
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
       "company": "Subsense Inc.",
@@ -346,6 +423,33 @@
       "url": "https://trueinterview.io/jobs/level-up-development-service-desk-associate-no-exp-be41189234b7",
       "postedAt": "2026-12-16T00:06:24.000Z",
       "updatedAt": "2026-12-16T00:06:24.000Z"
+    },
+    {
+      "id": "855a7ebd-44d3-44d8-80b3-716a8723198e",
+      "company": "Nuvo",
+      "title": "New Grad Forward Deployed Engineer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4461285885/",
+      "url": "https://trueinterview.io/jobs/nuvo-new-grad-forward-deployed-engineer-855a7ebd44d3",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "f32e69a2-9fd4-4e2e-9f04-e5649304dc55",
@@ -46816,91 +46920,6 @@
       "url": "https://trueinterview.io/jobs/nextech-hypergroup-solution-marketing-data-analyst-06030a7ca020",
       "postedAt": "2026-11-16T11:54:00.000Z",
       "updatedAt": "2026-11-16T11:54:00.000Z"
-    },
-    {
-      "id": "c5323718-1cd3-4e71-99e2-274fc5f36b34",
-      "company": "IBM",
-      "title": "webMethods Developer",
-      "locations": [
-        "Leicester, England, United Kingdom",
-        "Manchester, England, United Kingdom",
-        "London, England, United Kingdom",
-        "Hursley, England, United Kingdom"
-      ],
-      "cities": [
-        "Manchester",
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489733865/",
-      "url": "https://trueinterview.io/jobs/ibm-webmethods-developer-c53237181cd3",
-      "postedAt": "2026-11-16T11:44:00.000Z",
-      "updatedAt": "2026-11-16T11:44:00.000Z"
-    },
-    {
-      "id": "cb28c0a3-df94-456f-bdef-e579f827952c",
-      "company": "ByteDance",
-      "title": "Android Engineer Graduate (Global Payment) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475524311/",
-      "url": "https://trueinterview.io/jobs/bytedance-android-engineer-graduate-global-payment-2027-start-cb28c0a3df94",
-      "postedAt": "2026-11-16T11:15:00.000Z",
-      "updatedAt": "2026-11-16T11:15:00.000Z"
-    },
-    {
-      "id": "e5bb72bc-4b4d-4b9b-9e44-b0399927b828",
-      "company": "ByteDance",
-      "title": "LLM Backend Engineer Graduate (Applied Machine Learning) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475510888/",
-      "url": "https://trueinterview.io/jobs/bytedance-llm-backend-engineer-graduate-applied-machine-learning-e5bb72bc4b4d",
-      "postedAt": "2026-11-16T11:01:00.000Z",
-      "updatedAt": "2026-11-16T11:01:00.000Z"
     },
     {
       "id": "fc67ec69-3634-43dc-b51a-0303023b791b",
