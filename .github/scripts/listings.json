@@ -6,9 +6,140 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T17:06:26.174Z",
-  "count": 2064,
+  "listingsChangedAt": "2026-12-16T18:08:53.689Z",
+  "count": 2066,
   "listings": [
+    {
+      "id": "b417d600-d217-4556-b601-e4ce94532652",
+      "company": "Rakuten Kobo Inc.",
+      "title": "Software Engineer III Java/Kotlin (12 month contract)",
+      "locations": [
+        "Toronto, Ontario, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503225901/",
+      "url": "https://trueinterview.io/jobs/rakuten-kobo-inc-software-engineer-iii-java-kotlin-12-month-b417d600d217",
+      "postedAt": "2026-12-16T17:51:00.000Z",
+      "updatedAt": "2026-12-16T17:51:00.000Z"
+    },
+    {
+      "id": "2703d4a5-f27f-41c4-9c8b-29f8c2db8525",
+      "company": "SeaCast, Inc.",
+      "title": "Product Development Engineer",
+      "locations": [
+        "Marysville, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502160780/",
+      "url": "https://trueinterview.io/jobs/seacast-inc-product-development-engineer-2703d4a5f27f",
+      "postedAt": "2026-12-16T17:40:00.000Z",
+      "updatedAt": "2026-12-16T17:40:00.000Z"
+    },
+    {
+      "id": "c7ebb24d-fe8c-49ba-b5cc-02449baabe40",
+      "company": "EngRadar",
+      "title": "[2027] Engine Software Engineer, Early Career",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "cities": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503220694/",
+      "url": "https://trueinterview.io/jobs/engradar-2027-engine-software-engineer-early-career-c7ebb24dfe8c",
+      "postedAt": "2026-12-16T17:04:00.000Z",
+      "updatedAt": "2026-12-16T17:04:00.000Z"
+    },
+    {
+      "id": "c823cc7f-3d63-40e7-96cb-e839b2925062",
+      "company": "F1 Talent Connect",
+      "title": "Junior Data Analyst – 2026/2027 Master's Graduates",
+      "locations": [
+        "Dallas County, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500748308/",
+      "url": "https://trueinterview.io/jobs/f1-talent-connect-junior-data-analyst-2026-2027-master-s-graduates-c823cc7f3d63",
+      "postedAt": "2026-12-16T17:02:00.000Z",
+      "updatedAt": "2026-12-16T17:02:00.000Z"
+    },
+    {
+      "id": "deb03ceb-c603-42cf-abb4-c95b13d2c15d",
+      "company": "US Tech Solutions",
+      "title": "Data Scientist IV- #26-31568",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502154017/",
+      "url": "https://trueinterview.io/jobs/us-tech-solutions-data-scientist-iv-26-31568-deb03cebc603",
+      "postedAt": "2026-12-16T16:41:00.000Z",
+      "updatedAt": "2026-12-16T16:41:00.000Z"
+    },
     {
       "id": "1aa9a1b1-60ae-4d3a-bfd3-0fc333156adb",
       "company": "KGS Technology Group, Inc",
@@ -35,6 +166,56 @@
       "url": "https://trueinterview.io/jobs/kgs-technology-group-inc-ux-ui-developer-1aa9a1b160ae",
       "postedAt": "2026-12-16T16:17:00.000Z",
       "updatedAt": "2026-12-16T16:17:00.000Z"
+    },
+    {
+      "id": "9187c60d-4be1-4fd2-a9dc-e12dcbabb15d",
+      "company": "Lockheed Martin",
+      "title": "Radio Frequency Engineer Asc - E1",
+      "locations": [
+        "Fort Worth, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501198035/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-radio-frequency-engineer-asc-e1-9187c60d4be1",
+      "postedAt": "2026-12-16T16:07:00.000Z",
+      "updatedAt": "2026-12-16T16:07:00.000Z"
+    },
+    {
+      "id": "274d4447-8b4a-44df-88bc-2fa44a97c9f5",
+      "company": "Codoxo",
+      "title": "Data Scientist I – Atlanta Office",
+      "locations": [
+        "Atlanta Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501183272/",
+      "url": "https://trueinterview.io/jobs/codoxo-data-scientist-i-atlanta-office-274d44478b4a",
+      "postedAt": "2026-12-16T16:05:00.000Z",
+      "updatedAt": "2026-12-16T16:05:00.000Z"
     },
     {
       "id": "3d6686cb-2e7f-4d2e-b64f-9be0fa71fe21",
@@ -382,31 +563,6 @@
       "source": "indeed",
       "applyUrl": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/jr-solutions-architect_251563-1735488.html",
       "url": "https://trueinterview.io/jobs/rohde-and-schwarz-gmbh-and-co-kg-jr-solutions-architect-df8c80fb7060",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "24a4b11a-a237-454f-b995-6fc8be11ffe4",
-      "company": "Siemens",
-      "title": "Advanced Information Developer",
-      "locations": [
-        "Boulder, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.siemens.com/externaljobs/JobDetail/532915",
-      "url": "https://trueinterview.io/jobs/siemens-advanced-information-developer-24a4b11aa237",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -1036,31 +1192,6 @@
       "updatedAt": "2026-12-15T17:28:00.000Z"
     },
     {
-      "id": "a95cb173-8903-48f7-91b7-29b12d318ba8",
-      "company": "TRAX International Corporation",
-      "title": "Software Engineer",
-      "locations": [
-        "Yuma Proving Ground, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.traxintl.com/careers/Careers.aspx?req=2026%3a0402-221&type=JOBDESCR",
-      "url": "https://trueinterview.io/jobs/trax-international-corporation-software-engineer-a95cb1738903",
-      "postedAt": "2026-12-15T16:21:00.000Z",
-      "updatedAt": "2026-12-15T16:21:00.000Z"
-    },
-    {
       "id": "3d84d8d9-5c80-4c7d-aae2-33b60a862a77",
       "company": "Liongate AG",
       "title": "Junior Software Developer – Java & Cloud",
@@ -1537,31 +1668,6 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
-      "id": "7e3a4392-a72b-4ebe-87e3-2f5b6a9e7c50",
-      "company": "Dyck-O'Neal, Inc.",
-      "title": "SQL Report Writer and Database Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomdfw.net/v4/ats/web.php/portal/FBAE25E4294C81ABD5F10D18D5FD1241/jobs/265117",
-      "url": "https://trueinterview.io/jobs/dyck-o-neal-inc-sql-report-writer-and-database-developer-7e3a4392a72b",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
       "id": "703b5bf1-35fc-455f-8b55-f8e6a2a89925",
       "company": "Hewlett Packard Enterprise | HPE",
       "title": "Hardware Engineer Next-Gen Tech Accelerator Program",
@@ -1738,56 +1844,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ucevfb92teu",
       "url": "https://trueinterview.io/jobs/public-library-of-science-software-engineer-18-month-ftc-7f8f7725a037",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "6c404c9c-13ac-4d8f-9c75-5a7dd33c7308",
-      "company": "Qualcomm",
-      "title": "#Software Engineer – EDA Automation and Machine Learning",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446722648310?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-software-engineer-eda-automation-and-machine-learning-6c404c9c13ac",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "ffbb3786-8d5d-40f5-bcb6-b80d792a703c",
-      "company": "Terex Corporation",
-      "title": "Engineering Production Specialist - Work Instruction Writer",
-      "locations": [
-        "Moses Lake, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://terex.wd1.myworkdayjobs.com/en-US/terexcareers/job/US-WA-Moses-Lake/Engineering-Production-Specialist---Work-Instruction-Writer_REQ-14084",
-      "url": "https://trueinterview.io/jobs/terex-corporation-engineering-production-specialist-work-ffbb37868d5d",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
