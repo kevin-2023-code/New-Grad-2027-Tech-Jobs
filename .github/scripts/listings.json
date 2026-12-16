@@ -6,33 +6,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T05:07:42.615Z",
-  "count": 2106,
+  "listingsChangedAt": "2026-12-16T06:11:31.985Z",
+  "count": 2107,
   "listings": [
     {
-      "id": "b965b78c-84e6-485a-805c-615aafdecc82",
-      "company": "SpaceX",
-      "title": "Industrial Engineer (Starship)",
+      "id": "15e881f7-8e9c-4965-8507-9de78cd9e4f4",
+      "company": "MANTECH",
+      "title": "Associate Software Engineer",
       "locations": [
-        "Texas, United States"
+        "Fort Meade, MD"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503028714/",
-      "url": "https://trueinterview.io/jobs/spacex-industrial-engineer-starship-b965b78c84e6",
-      "postedAt": "2026-12-16T04:42:00.000Z",
-      "updatedAt": "2026-12-16T04:42:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501116674/",
+      "url": "https://trueinterview.io/jobs/mantech-associate-software-engineer-15e881f78e9c",
+      "postedAt": "2026-12-16T05:35:00.000Z",
+      "updatedAt": "2026-12-16T05:41:00.000Z"
     },
     {
       "id": "f7177978-ecd5-4840-9ce2-2b1164055ef6",
@@ -133,7 +133,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501848893/",
+      "applyUrl": "https://careers.roblox.com/jobs/8486186",
       "url": "https://trueinterview.io/jobs/roblox-2027-machine-learning-engineer-early-career-b7624063598a",
       "postedAt": "2026-12-16T00:23:00.000Z",
       "updatedAt": "2026-12-16T00:23:00.000Z"
@@ -268,6 +268,33 @@
       "updatedAt": "2026-12-15T23:55:00.000Z"
     },
     {
+      "id": "975345ec-0e0b-45d3-b323-7a775741be29",
+      "company": "Wolverine Trading",
+      "title": "Entry-Level Floor Trader",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Trader",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501856075/",
+      "url": "https://trueinterview.io/jobs/wolverine-trading-entry-level-floor-trader-975345ec0e0b",
+      "postedAt": "2026-12-15T23:32:00.000Z",
+      "updatedAt": "2026-12-15T23:32:00.000Z"
+    },
+    {
       "id": "0153f724-89bf-495c-b32d-cf2f66536977",
       "company": "Veridian Tech Solutions, Inc.",
       "title": "AI/ML Engineer",
@@ -320,6 +347,31 @@
       "url": "https://trueinterview.io/jobs/tesla-electrical-hardware-validation-engineer-optimus-b1d5f9827455",
       "postedAt": "2026-12-15T21:23:00.000Z",
       "updatedAt": "2026-12-15T21:23:00.000Z"
+    },
+    {
+      "id": "f54abf0a-d9aa-4e93-82cd-a05c9d0b63cb",
+      "company": "Albers Aerospace",
+      "title": "Engineer I",
+      "locations": [
+        "McKinney, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/albers-aersopace/jobs/b30a320d-908a-4547-9894-e8f088a1f6cc?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/albers-aerospace-engineer-i-f54abf0ad9aa",
+      "postedAt": "2026-12-15T20:19:00.000Z",
+      "updatedAt": "2026-12-15T20:19:00.000Z"
     },
     {
       "id": "6cf1e735-ddc0-407b-8ac5-124d261064c8",
@@ -1002,6 +1054,33 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "e82ded4f-f319-4364-8b11-5e41fe3eb5c8",
+      "company": "Anduril",
+      "title": "Software Engineer",
+      "locations": [
+        "Denver, CO"
+      ],
+      "cities": [
+        "Denver, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/v9cq851q7us",
+      "url": "https://trueinterview.io/jobs/anduril-software-engineer-e82ded4ff319",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "8afc8414-b129-4c2b-b333-323c10e9e1f1",
       "company": "Hewlett Packard Enterprise | HPE",
       "title": "Software Engineer Next-Gen Tech Accelerator Program",
@@ -1023,6 +1102,56 @@
       "source": "indeed",
       "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1220209EXTERNALENUS/Software-Engineer-Next-Gen-Tech-Accelerator-Program",
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-software-engineer-next-gen-tech-8afc8414b129",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "a7aea047-1af1-4743-ba60-261a5cd86ad0",
+      "company": "HII",
+      "title": "ENGINEER INDUSTRIAL 1",
+      "locations": [
+        "Pascagoula, MS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.huntingtoningalls.com/job/Pascagoula-ENGINEER-INDUSTRIAL-1-FIELD-ENGINEERING-Miss/1458789100/",
+      "url": "https://trueinterview.io/jobs/hii-engineer-industrial-1-a7aea0471af1",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "9595ea8c-f443-4731-86c4-5a00f694df3d",
+      "company": "NatureWorks LLC",
+      "title": "PLA Plant Process Engineer 1",
+      "locations": [
+        "Blair, NE"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://secure7.saashr.com/ta/6183928.careers?ShowJob=654816616",
+      "url": "https://trueinterview.io/jobs/natureworks-llc-pla-plant-process-engineer-1-9595ea8cf443",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -1051,6 +1180,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ucevfb92teu",
       "url": "https://trueinterview.io/jobs/public-library-of-science-software-engineer-18-month-ftc-7f8f7725a037",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "6c404c9c-13ac-4d8f-9c75-5a7dd33c7308",
+      "company": "Qualcomm",
+      "title": "#Software Engineer – EDA Automation and Machine Learning",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.eightfold.ai/careers/job/446722648310?domain=qualcomm.com",
+      "url": "https://trueinterview.io/jobs/qualcomm-software-engineer-eda-automation-and-machine-learning-6c404c9c13ac",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -6492,32 +6646,6 @@
       "url": "https://trueinterview.io/jobs/tandem-diabetes-care-analytics-engineer-i-07cecb99c593",
       "postedAt": "2026-12-10T04:21:00.000Z",
       "updatedAt": "2026-12-10T04:21:00.000Z"
-    },
-    {
-      "id": "4de4cc11-316a-45f9-91d0-27dc306351e0",
-      "company": "Strive Solutions",
-      "title": "Data Engineer",
-      "locations": [
-        "Foster City, CA",
-        "Reston, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498330958/",
-      "url": "https://trueinterview.io/jobs/strive-solutions-data-engineer-4de4cc11316a",
-      "postedAt": "2026-12-10T02:52:00.000Z",
-      "updatedAt": "2026-12-10T03:02:00.000Z"
     },
     {
       "id": "ecc9d8d1-a82f-430a-933b-0b7c7269615c",
@@ -14264,31 +14392,6 @@
       "url": "https://trueinterview.io/jobs/siemens-werkstudent-w-m-d-software-testing-915ff0de43df",
       "postedAt": "2026-12-03T18:59:00.000Z",
       "updatedAt": "2026-12-03T18:59:00.000Z"
-    },
-    {
-      "id": "ba420f57-79a5-4b1c-b067-829b9439e524",
-      "company": "Sapiens",
-      "title": "L2 Support Engineer (AI) / L2 palaikymo inžinierius (-ė)",
-      "locations": [
-        "Vilnius, Vilniaus, Lithuania"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "IT & Support",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498186050/",
-      "url": "https://trueinterview.io/jobs/sapiens-l2-support-engineer-ai-l2-palaikymo-inzinierius-e-ba420f5779a5",
-      "postedAt": "2026-12-03T18:57:00.000Z",
-      "updatedAt": "2026-12-03T18:57:00.000Z"
     },
     {
       "id": "165549d1-cb0e-48ec-8b5a-51da6f96b23b",
@@ -47702,82 +47805,6 @@
       "url": "https://trueinterview.io/jobs/xcel-energy-power-systems-modeling-engineer-distribution-entry-321ca7e677c6",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "e8b85557-bc17-43c1-a24a-1c8aadaf32da",
-      "company": "Imagine360",
-      "title": "Analyst I",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://imagine360.isolvedhire.com/jobs/1906626-17242.html",
-      "url": "https://trueinterview.io/jobs/imagine360-analyst-i-e8b85557bc17",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "updatedAt": "2026-11-16T05:00:00.000Z"
-    },
-    {
-      "id": "c13de48b-9bb4-4edc-a0bd-30fbad34feb8",
-      "company": "KaylaTek",
-      "title": "Service Desk Technician",
-      "locations": [
-        "Andrews AFB, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://kaylatek.isolvedhire.com/jobs/1906344-35446.html",
-      "url": "https://trueinterview.io/jobs/kaylatek-service-desk-technician-c13de48b9bb4",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "updatedAt": "2026-11-16T05:00:00.000Z"
-    },
-    {
-      "id": "b8d1248b-520b-4982-9c95-33241343b6ea",
-      "company": "SandTech",
-      "title": "Service Desk Technician (MUST HAVE Security Clearance)",
-      "locations": [
-        "Andrews AFB, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.readypayonline.com/Proliant/Career/CareerApply.aspx?CID=611e3a90-d33b-4237-ada3-487a485be571&JID=0a30f717-dce1-f111-ac45-b026284a2e90&CSID=7C375D8D-E9B5-42C4-8E4E-0ECD7F8CBBD2",
-      "url": "https://trueinterview.io/jobs/sandtech-service-desk-technician-must-have-security-clearance-b8d1248b520b",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "updatedAt": "2026-11-16T05:00:00.000Z"
     },
     {
       "id": "d3c424fc-9d6a-4c21-886b-08fc90d14275",
