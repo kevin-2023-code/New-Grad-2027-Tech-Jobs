@@ -6,33 +6,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T02:09:33.447Z",
-  "count": 2107,
+  "listingsChangedAt": "2026-12-16T03:08:22.122Z",
+  "count": 2105,
   "listings": [
     {
-      "id": "3170af2a-8ad9-43cc-b09f-85e67cee87ed",
-      "company": "Nightwing",
-      "title": "Distributed Systems Engineer (NATS.io",
+      "id": "fad8e0e3-ac44-497e-b856-c3ffc988253e",
+      "company": "Cartwright School District",
+      "title": "Network and Data Automation Engineer",
       "locations": [
-        "Fort George G. Meade, MD"
+        "Phoenix, AZ"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502799948/",
-      "url": "https://trueinterview.io/jobs/nightwing-distributed-systems-engineer-nats-io-3170af2a8ad9",
-      "postedAt": "2026-12-16T00:56:00.000Z",
-      "updatedAt": "2026-12-16T00:56:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503025254/",
+      "url": "https://trueinterview.io/jobs/cartwright-school-district-network-and-data-automation-engineer-fad8e0e3ac44",
+      "postedAt": "2026-12-16T02:37:00.000Z",
+      "updatedAt": "2026-12-16T02:37:00.000Z"
     },
     {
       "id": "a451e492-580d-4fe2-9937-61dc88d08ef7",
@@ -189,81 +189,6 @@
       "url": "https://trueinterview.io/jobs/missionstaff-front-end-developer-f32e69a29fd4",
       "postedAt": "2026-12-15T23:55:00.000Z",
       "updatedAt": "2026-12-15T23:55:00.000Z"
-    },
-    {
-      "id": "7e156337-ac0c-4e5a-a4ff-31a045a99c27",
-      "company": "Amtex Systems Inc",
-      "title": "Network Infrastructure Engineer",
-      "locations": [
-        "San Antonio, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502776470/",
-      "url": "https://trueinterview.io/jobs/amtex-systems-inc-network-infrastructure-engineer-7e156337ac0c",
-      "postedAt": "2026-12-15T22:46:00.000Z",
-      "updatedAt": "2026-12-15T22:46:00.000Z"
-    },
-    {
-      "id": "a458cb46-0cc7-4c98-954d-a2737bea628b",
-      "company": "DMI",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502777036/",
-      "url": "https://trueinterview.io/jobs/dmi-site-reliability-engineer-a458cb460cc7",
-      "postedAt": "2026-12-15T22:46:00.000Z",
-      "updatedAt": "2026-12-15T22:46:00.000Z"
-    },
-    {
-      "id": "01c211cd-e092-423d-842b-1ef107505881",
-      "company": "Enexus Global Inc.",
-      "title": "DevSecops or IaC Security Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500790337/",
-      "url": "https://trueinterview.io/jobs/enexus-global-inc-devsecops-or-iac-security-engineer-01c211cde092",
-      "postedAt": "2026-12-15T22:46:00.000Z",
-      "updatedAt": "2026-12-15T22:46:00.000Z"
     },
     {
       "id": "0153f724-89bf-495c-b32d-cf2f66536977",
@@ -1046,6 +971,30 @@
       "source": "indeed",
       "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1220209EXTERNALENUS/Software-Engineer-Next-Gen-Tech-Accelerator-Program",
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-software-engineer-next-gen-tech-8afc8414b129",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "171de026-ff62-4844-9889-3fbca7f701a8",
+      "company": "KPMG",
+      "title": "Resource Management Data Product Owner (Certinia) (contract)",
+      "locations": [
+        "Remote",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "remote",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://us.kpmg.talentnet.community/jobs/06c777af-ea91-4401-b38c-d17bb1b900c2",
+      "url": "https://trueinterview.io/jobs/kpmg-resource-management-data-product-owner-certinia-contract-171de026ff62",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
