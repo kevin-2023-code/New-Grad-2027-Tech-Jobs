@@ -6,19 +6,148 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T13:07:33.873Z",
+  "listingsChangedAt": "2026-12-16T14:08:34.179Z",
   "count": 2074,
   "listings": [
     {
-      "id": "9d054924-de39-436a-b99f-a4c721db1a31",
-      "company": "Vagaro",
-      "title": "Software Engineer",
+      "id": "0b21d36e-4870-4c56-ba29-a04152992c61",
+      "company": "Navan",
+      "title": "Backend Software Engineer",
       "locations": [
-        "Pleasanton, CA"
+        "Berlin, Berlin, Germany"
+      ],
+      "cities": [
+        "Berlin"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486413519/",
+      "url": "https://trueinterview.io/jobs/navan-backend-software-engineer-0b21d36e4870",
+      "postedAt": "2026-12-16T13:44:00.000Z",
+      "updatedAt": "2026-12-16T13:44:00.000Z"
+    },
+    {
+      "id": "a730a5a3-185e-473b-89a6-253647979d19",
+      "company": "Zelis",
+      "title": "Site Reliability Engineer",
+      "locations": [
+        "Athens, OH"
       ],
       "cities": [],
       "countries": [
         "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501172295/",
+      "url": "https://trueinterview.io/jobs/zelis-site-reliability-engineer-a730a5a3185e",
+      "postedAt": "2026-12-16T13:39:00.000Z",
+      "updatedAt": "2026-12-16T13:39:00.000Z"
+    },
+    {
+      "id": "460863a9-e715-4502-be66-5786adc30045",
+      "company": "Archer",
+      "title": "Cybersecurity AI Forward Deployed Engineer Consultant",
+      "locations": [
+        "Morristown, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494774790/",
+      "url": "https://trueinterview.io/jobs/archer-cybersecurity-ai-forward-deployed-engineer-consultant-460863a9e715",
+      "postedAt": "2026-12-16T13:28:00.000Z",
+      "updatedAt": "2026-12-16T13:28:00.000Z"
+    },
+    {
+      "id": "43f150e0-92c3-48cd-88fd-b08415d21c71",
+      "company": "Brillio",
+      "title": "Contact Center Platform Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493063264/",
+      "url": "https://trueinterview.io/jobs/brillio-contact-center-platform-engineer-43f150e092c3",
+      "postedAt": "2026-12-16T13:16:00.000Z",
+      "updatedAt": "2026-12-16T13:16:00.000Z"
+    },
+    {
+      "id": "5aff99bd-a604-4e7f-9a4a-d7acbfec8408",
+      "company": "Nscale",
+      "title": "Infrastructure Engineer - Operations and Reliability",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494139845/",
+      "url": "https://trueinterview.io/jobs/nscale-infrastructure-engineer-operations-and-reliability-5aff99bda604",
+      "postedAt": "2026-12-16T13:13:00.000Z",
+      "updatedAt": "2026-12-16T13:13:00.000Z"
+    },
+    {
+      "id": "dc608c57-f788-4f16-99ef-7243f9bab57f",
+      "company": "SAP",
+      "title": "SAP Working Student (f/m/d) – SAP BTP Development & AI Engineering",
+      "locations": [
+        "Walldorf, Baden-Württemberg, Germany"
+      ],
+      "cities": [],
+      "countries": [
+        "Germany"
       ],
       "remote": "onsite",
       "category": "Software",
@@ -29,10 +158,60 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493031741/",
-      "url": "https://trueinterview.io/jobs/vagaro-software-engineer-9d054924de39",
-      "postedAt": "2026-12-16T12:31:00.000Z",
-      "updatedAt": "2026-12-16T12:31:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501145977/",
+      "url": "https://trueinterview.io/jobs/sap-working-student-f-m-d-sap-btp-development-and-ai-engineering-dc608c57f788",
+      "postedAt": "2026-12-16T12:51:00.000Z",
+      "updatedAt": "2026-12-16T12:51:00.000Z"
+    },
+    {
+      "id": "c658a1a3-16f3-47ce-ae25-1daff6c29880",
+      "company": "AgileGrid Solutions",
+      "title": "AWS DevOps Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503083372/",
+      "url": "https://trueinterview.io/jobs/agilegrid-solutions-aws-devops-engineer-c658a1a316f3",
+      "postedAt": "2026-12-16T12:45:00.000Z",
+      "updatedAt": "2026-12-16T12:45:00.000Z"
+    },
+    {
+      "id": "39b672af-09a4-48f1-b580-5c6c869eba70",
+      "company": "Siemens",
+      "title": "Part-Time Working Student (Software Engineering) for Talents with Disabilities",
+      "locations": [
+        "Istanbul, Istanbul, Türkiye"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494700435/",
+      "url": "https://trueinterview.io/jobs/siemens-part-time-working-student-software-engineering-for-talents-39b672af09a4",
+      "postedAt": "2026-12-16T12:38:00.000Z",
+      "updatedAt": "2026-12-16T12:38:00.000Z"
     },
     {
       "id": "0ae469ea-a138-4926-b185-5166970e6265",
@@ -85,6 +264,31 @@
       "url": "https://trueinterview.io/jobs/atc-ai-product-owner-entry-level-593879bd3c95",
       "postedAt": "2026-12-16T11:29:00.000Z",
       "updatedAt": "2026-12-16T11:29:00.000Z"
+    },
+    {
+      "id": "6fc4b531-7bea-47f8-8120-3a7bbd66c2ac",
+      "company": "Seamless Migration LLC",
+      "title": "DevOps Engineer (TS/SCI Full Scope Poly)",
+      "locations": [
+        "Chantilly, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502106630/",
+      "url": "https://trueinterview.io/jobs/seamless-migration-llc-devops-engineer-ts-sci-full-scope-poly-6fc4b5317bea",
+      "postedAt": "2026-12-16T10:45:00.000Z",
+      "updatedAt": "2026-12-16T10:45:00.000Z"
     },
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
@@ -221,7 +425,8 @@
       "company": "MANTECH",
       "title": "Associate Software Engineer",
       "locations": [
-        "Fort Meade, MD"
+        "Fort Meade, MD",
+        "USA-MD-Fort Meade"
       ],
       "cities": [],
       "countries": [
@@ -236,7 +441,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501116674/",
+      "applyUrl": "https://careers.mantech.com/en_US/careers/JobDetail/Associate-Software-Engineer/67589",
       "url": "https://trueinterview.io/jobs/mantech-associate-software-engineer-15e881f78e9c",
       "postedAt": "2026-12-16T05:35:00.000Z",
       "updatedAt": "2026-12-16T05:41:00.000Z"
@@ -2897,6 +3102,31 @@
       "source": "indeed",
       "applyUrl": "https://opportunity-group-inc.careers-page.com/jobs/d8a6b377-a42f-4969-9f54-061cdb4f4142",
       "url": "https://trueinterview.io/jobs/opportunity-group-inc-electrical-engineer-power-engineering-5c4964e8cbf7",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "eb5346d5-46ed-405f-8bd6-5edc26d25a91",
+      "company": "Pratt & Whitney",
+      "title": "Mechanical Design Engineer I (Onsite)",
+      "locations": [
+        "North Berwick, ME"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.rtx.com/global/en/job/01889630",
+      "url": "https://trueinterview.io/jobs/pratt-and-whitney-mechanical-design-engineer-i-onsite-eb5346d546ed",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -31159,33 +31389,6 @@
       "updatedAt": "2026-11-24T00:00:00.000Z"
     },
     {
-      "id": "c7e535c4-1a6a-40b1-974d-a434e578aa8f",
-      "company": "Lockheed Martin",
-      "title": "Job Title: Software Engineer - Early Career",
-      "locations": [
-        "Littleton, CO, USA",
-        "Mount Laurel, NJ, USA",
-        "Moorestown, NJ, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://lockheed.jobs.hr.cloud.sap/job/Software-Engineer-Early-Career/27335-en_US",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-job-title-software-engineer-early-career-c7e535c41a6a",
-      "postedAt": "2026-11-24T00:00:00.000Z",
-      "updatedAt": "2026-11-24T00:00:00.000Z"
-    },
-    {
       "id": "0fd44680-e478-4dd1-bc3d-765f62da5601",
       "company": "Lockheed Martin",
       "title": "Job Title: Software Engineer Asc - E1",
@@ -46686,213 +46889,6 @@
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-software-engineer-block-storage-uk-f6c6e2309f54",
       "postedAt": "2026-11-16T13:54:00.000Z",
       "updatedAt": "2026-11-16T13:54:00.000Z"
-    },
-    {
-      "id": "bf073379-8289-4853-96ee-60bf662638e2",
-      "company": "Hewlett Packard Enterprise",
-      "title": "R&D Hardware Design Engineer (Graduate)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490299791/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-r-and-d-hardware-design-engineer-bf0733798289",
-      "postedAt": "2026-11-16T13:43:00.000Z",
-      "updatedAt": "2026-11-16T13:43:00.000Z"
-    },
-    {
-      "id": "ac5df596-aa92-4d3f-9d94-5dfd1d6e625c",
-      "company": "Flow Global Technology",
-      "title": "Java Developer (HIPPA)",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490644305/",
-      "url": "https://trueinterview.io/jobs/flow-global-technology-java-developer-hippa-ac5df596aa92",
-      "postedAt": "2026-11-16T13:37:00.000Z",
-      "updatedAt": "2026-11-16T13:37:00.000Z"
-    },
-    {
-      "id": "ca3d94fd-64c0-474b-ac70-a5a5c233aa0d",
-      "company": "Shakti Solutions",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489760664/",
-      "url": "https://trueinterview.io/jobs/shakti-solutions-data-analyst-ca3d94fd64c0",
-      "postedAt": "2026-11-16T13:32:00.000Z",
-      "updatedAt": "2026-11-16T13:32:00.000Z"
-    },
-    {
-      "id": "9cf4b696-e1bb-48ac-aa83-aa964de81b2c",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Project Data and Material Engineer",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490593989/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-project-data-and-material-engineer-9cf4b696e1bb",
-      "postedAt": "2026-11-16T06:52:00.000Z",
-      "updatedAt": "2026-11-16T13:28:00.000Z"
-    },
-    {
-      "id": "958b6bcf-986d-4b1b-804c-098f3c7f0a15",
-      "company": "HPE Aruba Networking",
-      "title": "Networking MBA Product Manager Graduate",
-      "locations": [
-        "Roseville, CA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490615094/",
-      "url": "https://trueinterview.io/jobs/hpe-aruba-networking-networking-mba-product-manager-graduate-958b6bcf986d",
-      "postedAt": "2026-11-16T12:44:00.000Z",
-      "updatedAt": "2026-11-16T13:20:00.000Z"
-    },
-    {
-      "id": "f33567f9-3e72-402e-a828-681da4f5055a",
-      "company": "Siemens",
-      "title": "EP R&D 初级AI算法工程师",
-      "locations": [
-        "Changzhou-Wuxi-Suzhou Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465101619/",
-      "url": "https://trueinterview.io/jobs/siemens-ep-r-and-d-ai-f33567f93e72",
-      "postedAt": "2026-11-16T13:15:00.000Z",
-      "updatedAt": "2026-11-16T13:15:00.000Z"
-    },
-    {
-      "id": "13e781da-a9e6-4294-961e-7843368815be",
-      "company": "ByteDance",
-      "title": "Big Data Engineer Graduate (Data Management Suite, Data Integration) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475525225/",
-      "url": "https://trueinterview.io/jobs/bytedance-big-data-engineer-graduate-data-management-suite-data-13e781daa9e6",
-      "postedAt": "2026-11-16T13:12:00.000Z",
-      "updatedAt": "2026-11-16T13:12:00.000Z"
-    },
-    {
-      "id": "225af3a4-a9ae-429f-a8a8-0696ead73f4a",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Software Tools & Process Automation Engineer",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490607287/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-software-tools-and-process-automation-225af3a4a9ae",
-      "postedAt": "2026-11-16T13:00:00.000Z",
-      "updatedAt": "2026-11-16T13:00:00.000Z"
     },
     {
       "id": "400f8469-c4d8-4e3e-96f1-8a074d932883",
