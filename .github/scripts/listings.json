@@ -6,42 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T01:07:50.454Z",
-  "count": 2104,
+  "listingsChangedAt": "2026-12-16T02:09:33.447Z",
+  "count": 2107,
   "listings": [
     {
-      "id": "d56f283f-49d7-44e0-9dd0-12a723a3e1c9",
-      "company": "EY",
-      "title": "Tax Technology and Transformation - Finance Transformation - Data Engineer - Analyst",
+      "id": "3170af2a-8ad9-43cc-b09f-85e67cee87ed",
+      "company": "Nightwing",
+      "title": "Distributed Systems Engineer (NATS.io",
       "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501863358/",
-      "url": "https://trueinterview.io/jobs/ey-tax-technology-and-transformation-finance-transformation-data-d56f283f49d7",
-      "postedAt": "2026-12-16T00:40:00.000Z",
-      "updatedAt": "2026-12-16T00:40:00.000Z"
-    },
-    {
-      "id": "e18b702b-0899-4f5e-97bc-dd2100396525",
-      "company": "P-1 AI",
-      "title": "Forward Deployed Engineer",
-      "locations": [
-        "United States"
+        "Fort George G. Meade, MD"
       ],
       "cities": [],
       "countries": [
@@ -56,10 +29,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496156422/",
-      "url": "https://trueinterview.io/jobs/p-1-ai-forward-deployed-engineer-e18b702b0899",
-      "postedAt": "2026-12-16T00:27:00.000Z",
-      "updatedAt": "2026-12-16T00:27:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502799948/",
+      "url": "https://trueinterview.io/jobs/nightwing-distributed-systems-engineer-nats-io-3170af2a8ad9",
+      "postedAt": "2026-12-16T00:56:00.000Z",
+      "updatedAt": "2026-12-16T00:56:00.000Z"
+    },
+    {
+      "id": "a451e492-580d-4fe2-9937-61dc88d08ef7",
+      "company": "Impiricus",
+      "title": "Software Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500789705/",
+      "url": "https://trueinterview.io/jobs/impiricus-software-engineer-a451e492580d",
+      "postedAt": "2026-12-15T23:58:00.000Z",
+      "updatedAt": "2026-12-16T00:55:00.000Z"
     },
     {
       "id": "b7624063-598a-4e13-a3b2-29cc21b75b2f",
@@ -168,31 +166,6 @@
       "updatedAt": "2026-12-16T00:14:00.000Z"
     },
     {
-      "id": "a451e492-580d-4fe2-9937-61dc88d08ef7",
-      "company": "Impiricus",
-      "title": "Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500789705/",
-      "url": "https://trueinterview.io/jobs/impiricus-software-engineer-a451e492580d",
-      "postedAt": "2026-12-15T23:58:00.000Z",
-      "updatedAt": "2026-12-15T23:58:00.000Z"
-    },
-    {
       "id": "f32e69a2-9fd4-4e2e-9f04-e5649304dc55",
       "company": "MissionStaff",
       "title": "Front End Developer",
@@ -216,6 +189,81 @@
       "url": "https://trueinterview.io/jobs/missionstaff-front-end-developer-f32e69a29fd4",
       "postedAt": "2026-12-15T23:55:00.000Z",
       "updatedAt": "2026-12-15T23:55:00.000Z"
+    },
+    {
+      "id": "7e156337-ac0c-4e5a-a4ff-31a045a99c27",
+      "company": "Amtex Systems Inc",
+      "title": "Network Infrastructure Engineer",
+      "locations": [
+        "San Antonio, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502776470/",
+      "url": "https://trueinterview.io/jobs/amtex-systems-inc-network-infrastructure-engineer-7e156337ac0c",
+      "postedAt": "2026-12-15T22:46:00.000Z",
+      "updatedAt": "2026-12-15T22:46:00.000Z"
+    },
+    {
+      "id": "a458cb46-0cc7-4c98-954d-a2737bea628b",
+      "company": "DMI",
+      "title": "Site Reliability Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502777036/",
+      "url": "https://trueinterview.io/jobs/dmi-site-reliability-engineer-a458cb460cc7",
+      "postedAt": "2026-12-15T22:46:00.000Z",
+      "updatedAt": "2026-12-15T22:46:00.000Z"
+    },
+    {
+      "id": "01c211cd-e092-423d-842b-1ef107505881",
+      "company": "Enexus Global Inc.",
+      "title": "DevSecops or IaC Security Engineer",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500790337/",
+      "url": "https://trueinterview.io/jobs/enexus-global-inc-devsecops-or-iac-security-engineer-01c211cde092",
+      "postedAt": "2026-12-15T22:46:00.000Z",
+      "updatedAt": "2026-12-15T22:46:00.000Z"
     },
     {
       "id": "0153f724-89bf-495c-b32d-cf2f66536977",
@@ -243,6 +291,33 @@
       "url": "https://trueinterview.io/jobs/veridian-tech-solutions-inc-ai-ml-engineer-0153f72489bf",
       "postedAt": "2026-12-15T22:06:00.000Z",
       "updatedAt": "2026-12-15T22:06:00.000Z"
+    },
+    {
+      "id": "b1d5f982-7455-4288-b882-c1550d79aca3",
+      "company": "Tesla",
+      "title": "Electrical Hardware Validation Engineer, Optimus",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502740846/",
+      "url": "https://trueinterview.io/jobs/tesla-electrical-hardware-validation-engineer-optimus-b1d5f9827455",
+      "postedAt": "2026-12-15T21:23:00.000Z",
+      "updatedAt": "2026-12-15T21:23:00.000Z"
     },
     {
       "id": "3aecce5d-af69-4da8-9cad-2ab4a320548c",
