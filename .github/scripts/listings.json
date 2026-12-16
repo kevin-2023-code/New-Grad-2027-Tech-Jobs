@@ -6,42 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T18:08:53.689Z",
-  "count": 2066,
+  "listingsChangedAt": "2026-12-16T19:06:09.365Z",
+  "count": 2065,
   "listings": [
     {
-      "id": "b417d600-d217-4556-b601-e4ce94532652",
-      "company": "Rakuten Kobo Inc.",
-      "title": "Software Engineer III Java/Kotlin (12 month contract)",
+      "id": "adb9e981-2b8e-44f6-97d2-5167f847640c",
+      "company": "Cricut",
+      "title": "UX Designer",
       "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503225901/",
-      "url": "https://trueinterview.io/jobs/rakuten-kobo-inc-software-engineer-iii-java-kotlin-12-month-b417d600d217",
-      "postedAt": "2026-12-16T17:51:00.000Z",
-      "updatedAt": "2026-12-16T17:51:00.000Z"
-    },
-    {
-      "id": "2703d4a5-f27f-41c4-9c8b-29f8c2db8525",
-      "company": "SeaCast, Inc.",
-      "title": "Product Development Engineer",
-      "locations": [
-        "Marysville, WA"
+        "South Jordan, UT"
       ],
       "cities": [],
       "countries": [
@@ -49,17 +22,40 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Product & Design",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502160780/",
-      "url": "https://trueinterview.io/jobs/seacast-inc-product-development-engineer-2703d4a5f27f",
-      "postedAt": "2026-12-16T17:40:00.000Z",
-      "updatedAt": "2026-12-16T17:40:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501612240/",
+      "url": "https://trueinterview.io/jobs/cricut-ux-designer-adb9e9812b8e",
+      "postedAt": "2026-12-16T18:44:00.000Z",
+      "updatedAt": "2026-12-16T18:44:00.000Z"
+    },
+    {
+      "id": "990a7e65-7369-4263-92ff-5f55aece6f02",
+      "company": "Applied Materials",
+      "title": "AI Forward Deployment Engineer",
+      "locations": [
+        "Xi'an Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501190905/",
+      "url": "https://trueinterview.io/jobs/applied-materials-ai-forward-deployment-engineer-990a7e657369",
+      "postedAt": "2026-12-16T18:03:00.000Z",
+      "updatedAt": "2026-12-16T18:03:00.000Z"
     },
     {
       "id": "c7ebb24d-fe8c-49ba-b5cc-02449baabe40",
@@ -139,6 +135,31 @@
       "url": "https://trueinterview.io/jobs/us-tech-solutions-data-scientist-iv-26-31568-deb03cebc603",
       "postedAt": "2026-12-16T16:41:00.000Z",
       "updatedAt": "2026-12-16T16:41:00.000Z"
+    },
+    {
+      "id": "32557610-0c16-4bcd-a9ce-3a7df7a348a4",
+      "company": "Analog Devices",
+      "title": "Associate Engineer, Reliability Hardware and System Engineering (Burn-in Engineering)",
+      "locations": [
+        "Cavite, Calabarzon, Philippines"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501155993/",
+      "url": "https://trueinterview.io/jobs/analog-devices-associate-engineer-reliability-hardware-and-system-325576100c16",
+      "postedAt": "2026-12-16T16:22:00.000Z",
+      "updatedAt": "2026-12-16T16:22:00.000Z"
     },
     {
       "id": "1aa9a1b1-60ae-4d3a-bfd3-0fc333156adb",
@@ -46574,56 +46595,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-working-student-sap-engagement-cloud-f-m-d-900a7dfe973c",
       "postedAt": "2026-11-16T14:35:37.000Z",
       "updatedAt": "2026-11-16T22:09:26.000Z"
-    },
-    {
-      "id": "88c60ec2-bf2f-4197-88b2-a1af1a8442df",
-      "company": "Stradit",
-      "title": "Risk Analyst",
-      "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/872D70CEB6",
-      "url": "https://trueinterview.io/jobs/stradit-risk-analyst-88c60ec2bf2f",
-      "postedAt": "2026-11-16T18:28:41.000Z",
-      "updatedAt": "2026-11-16T18:28:41.000Z"
-    },
-    {
-      "id": "5ba0ffbf-12b6-45bc-a5e7-03498546cd32",
-      "company": "West Fraser",
-      "title": "Data Scientist",
-      "locations": [
-        "Greenville, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://recruiting.ultipro.ca/WES5001WFML/JobBoard/0a498053-7ed9-e62f-75be-4ea1cdd9e382/OpportunityDetail?opportunityId=caac4138-1458-427a-ba86-c97048e27259&postingId=afaa3398-6edf-4aab-bd7c-5645d6befc48",
-      "url": "https://trueinterview.io/jobs/west-fraser-data-scientist-5ba0ffbf12b6",
-      "postedAt": "2026-11-16T17:55:00.000Z",
-      "updatedAt": "2026-11-16T17:55:00.000Z"
     },
     {
       "id": "4af61744-6afa-43dc-a1f0-ba74ec302a5f",
