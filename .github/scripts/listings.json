@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T06:11:31.985Z",
-  "count": 2107,
+  "listingsChangedAt": "2026-12-16T07:08:52.750Z",
+  "count": 2101,
   "listings": [
     {
       "id": "15e881f7-8e9c-4965-8507-9de78cd9e4f4",
@@ -1054,6 +1054,32 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
+      "company": "American Electric Power",
+      "title": "Engineer Assc- Engineer ( Station Engineer)",
+      "locations": [
+        "Muncie, IN",
+        "New Albany, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Muncie-IN/Engineer-Assc---Engineer_R21259",
+      "url": "https://trueinterview.io/jobs/american-electric-power-engineer-assc-engineer-station-engineer-ec0dc47b32ec",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "e82ded4f-f319-4364-8b11-5e41fe3eb5c8",
       "company": "Anduril",
       "title": "Software Engineer",
@@ -1077,6 +1103,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/v9cq851q7us",
       "url": "https://trueinterview.io/jobs/anduril-software-engineer-e82ded4ff319",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "703b5bf1-35fc-455f-8b55-f8e6a2a89925",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "title": "Hardware Engineer Next-Gen Tech Accelerator Program",
+      "locations": [
+        "Aguadilla, PR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1220445EXTERNALENUS/Hardware-Engineer-Next-Gen-Tech-Accelerator-Program",
+      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-hardware-engineer-next-gen-tech-703b5bf135fc",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -1127,6 +1178,58 @@
       "source": "indeed",
       "applyUrl": "https://careers.huntingtoningalls.com/job/Pascagoula-ENGINEER-INDUSTRIAL-1-FIELD-ENGINEERING-Miss/1458789100/",
       "url": "https://trueinterview.io/jobs/hii-engineer-industrial-1-a7aea0471af1",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "b37c5474-3077-49b4-a663-1cf79d14219f",
+      "company": "inversion",
+      "title": "RF Engineer I (Entry-Level)",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/0hqahh5h5us",
+      "url": "https://trueinterview.io/jobs/inversion-rf-engineer-i-entry-level-b37c54743077",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "c2c51bb9-fc97-4175-a224-ad69e3bdacc7",
+      "company": "Microchip Technology",
+      "title": "Engineer I - Layout",
+      "locations": [
+        "Allentown, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://wd5.myworkdaysite.com/en-US/recruiting/microchiphr/External/job/PA---Allentown---Winchester-Rd/Engineer-I---Layout_R5346-26",
+      "url": "https://trueinterview.io/jobs/microchip-technology-engineer-i-layout-c2c51bb9fc97",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -1307,7 +1410,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502616193/",
+      "applyUrl": "https://lbmccareers.ttcportals.com/jobs/18578670-entry-level-data-and-ai-engineer?tm_job=80&tm_event=view&tm_company=96074",
       "url": "https://trueinterview.io/jobs/lbmc-entry-level-data-and-ai-engineer-1ff6f17937fa",
       "postedAt": "2026-12-15T04:52:00.000Z",
       "updatedAt": "2026-12-15T04:52:00.000Z"
@@ -2186,31 +2289,6 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
-      "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
-      "company": "American Electric Power",
-      "title": "Engineer Assc - Engineer",
-      "locations": [
-        "Muncie, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Muncie-IN/Engineer-Assc---Engineer_R21259",
-      "url": "https://trueinterview.io/jobs/american-electric-power-engineer-assc-engineer-ec0dc47b32ec",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
       "id": "56addc1e-fe3f-4634-8b59-c53a76ecc521",
       "company": "Analog Devices",
       "title": "Analog Design Engineering",
@@ -2359,6 +2437,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.google.com/jobs/results/93417524359504582-research-engineer/",
       "url": "https://trueinterview.io/jobs/deepmind-research-engineer-polaris-deepmind-fd6ebdc894f2",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "14b205e3-426f-47fd-a631-504ccea2126f",
+      "company": "EEA Consulting Engineers",
+      "title": "Electrical Engineer-in-Training (EIT)",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/E3F6A2FBF344289A2F23430AA3500EDD/jobs/388470",
+      "url": "https://trueinterview.io/jobs/eea-consulting-engineers-electrical-engineer-in-training-eit-14b205e3426f",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2587,6 +2692,31 @@
       "source": "indeed",
       "applyUrl": "https://nuskin.wd5.myworkdayjobs.com/en-US/Rhyz/job/Provo-Utah/Desktop-Support-IT-Technician_R0011124",
       "url": "https://trueinterview.io/jobs/nu-skin-desktop-support-it-technician-b8e1fc8596f8",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "5c4964e8-cbf7-4680-8cc4-8c18b23c8e0d",
+      "company": "OPPORTUNITY GROUP, INC.",
+      "title": "Electrical Engineer - Power Engineering",
+      "locations": [
+        "Grand Rapids, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://opportunity-group-inc.careers-page.com/jobs/d8a6b377-a42f-4969-9f54-061cdb4f4142",
+      "url": "https://trueinterview.io/jobs/opportunity-group-inc-electrical-engineer-power-engineering-5c4964e8cbf7",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -46795,31 +46925,6 @@
       "updatedAt": "2026-11-16T06:05:14.000Z"
     },
     {
-      "id": "db815d3c-47a3-4ef9-9516-e87c5ea80cff",
-      "company": "Absolics Inc",
-      "title": "Production Automation Engineer",
-      "locations": [
-        "Covington, GA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/zsf3toso9us",
-      "url": "https://trueinterview.io/jobs/absolics-inc-production-automation-engineer-db815d3c47a3",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "d328fc50-d74a-45cf-b511-4724780d5384",
       "company": "Airbus",
       "title": "Cabin Systems Engineer I (Contract)",
@@ -46887,31 +46992,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319536144",
       "url": "https://trueinterview.io/jobs/applied-materials-field-service-engineer-customer-engineer-new-baaeb135b133",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "e19f0052-f08f-4b92-aa60-04bbe37517a3",
-      "company": "Axon",
-      "title": "Hardware Validation Automation Analyst I (Onsite)",
-      "locations": [
-        "Scottsdale, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/zz3p34613us",
-      "url": "https://trueinterview.io/jobs/axon-hardware-validation-automation-analyst-i-onsite-e19f0052f08f",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -46993,58 +47073,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "df86c4ea-9497-44c4-bb73-735b33f355b8",
-      "company": "DLR Group",
-      "title": "Smart Building Analyst",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/nz10a3508us",
-      "url": "https://trueinterview.io/jobs/dlr-group-smart-building-analyst-df86c4ea9497",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "de8680ee-f4e8-426d-830a-bda827d5a561",
-      "company": "Draper",
-      "title": "Early Career Engineer, Draper Capstone Cohort (2026-2027)",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Early-Career-Engineer--Draper-Capstone-Cohort--2026-2027-_JR003157",
-      "url": "https://trueinterview.io/jobs/draper-early-career-engineer-draper-capstone-cohort-2026-2027-de8680eef4e8",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "8866b847-9c0c-414c-bae8-38539cf4b6f8",
       "company": "Duke Energy",
       "title": "Engineer I OR Engineer II - Electrical Design",
@@ -47066,31 +47094,6 @@
       "source": "indeed",
       "applyUrl": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/search/job/York-SC/Engineer-I-OR-Engineer-II---Electrical-Design_R42467-1",
       "url": "https://trueinterview.io/jobs/duke-energy-engineer-i-or-engineer-ii-electrical-design-8866b8479c0c",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "89f3e784-4637-4d48-8ba6-26603825b31b",
-      "company": "EchoStar",
-      "title": "Early Career - Data Science & Analytics",
-      "locations": [
-        "Englewood, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://attract-careers1-echostar.icims.com/jobs/111546/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/echostar-early-career-data-science-and-analytics-89f3e7844637",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -47244,31 +47247,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "8712f213-fcb9-41fe-872e-b1af0c7b4dec",
-      "company": "Highmark Health",
-      "title": "Associate Technical Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Analyst_J291732",
-      "url": "https://trueinterview.io/jobs/highmark-health-associate-technical-analyst-8712f213fcb9",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "9ae38642-9536-4fa3-b427-94a8d51d768d",
       "company": "Idaho Falls Community Hospital",
       "title": "ADMINISTRATION - STRATEGIC OPERATIONS ANALYST I",
@@ -47290,31 +47268,6 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/8D4BF702804613B723703A9F973FAF62/jobs/619097",
       "url": "https://trueinterview.io/jobs/idaho-falls-community-hospital-administration-strategic-operations-9ae386429536",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "ad0f33b4-d205-4401-93b4-63376e079908",
-      "company": "Intel Corporation",
-      "title": "Electrical Failure Analysis Engineer - Nanoprobing",
-      "locations": [
-        "Hillsboro, OR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Electrical-Failure-Analysis-Engineer---Nanoprobing_JR0289232",
-      "url": "https://trueinterview.io/jobs/intel-corporation-electrical-failure-analysis-engineer-nanoprobing-ad0f33b4d205",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -47624,33 +47577,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "2d08d4d4-4767-4a29-ac7f-105c0a668723",
-      "company": "Texas Department of Transportation",
-      "title": "Artificial Intelligence Systems Analyst I - Information Technology Div.",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fa009.taleo.net/careersection/ex/jobdetail.ftl?job=2603043&tz=GMT-06%3A00&tzname=America%2FChicago",
-      "url": "https://trueinterview.io/jobs/texas-department-of-transportation-artificial-intelligence-systems-2d08d4d44767",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "4269306c-d97e-4f70-a137-046dd151ced0",
       "company": "United Launch Alliance (ULA)",
       "title": "Mechanical Engineer 1",
@@ -47697,31 +47623,6 @@
       "source": "indeed",
       "applyUrl": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/8425",
       "url": "https://trueinterview.io/jobs/ut-health-science-center-at-san-antonio-clin-health-it-supp-spec-336089902263",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "aaf8c56b-f1f8-4edc-b3a5-26e41d786130",
-      "company": "UT Southwestern Medical Center",
-      "title": "Governance Risk Compliance Analyst I",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=utsouthwestern&p=web&se_ca=indeed&se_ac=click&se_la=24137321&u=https%3A%2F%2Futsw.taleo.net%2Fcareersection%2F2%2Fjobdetail.ftl%3Fjob%3D987785%26utm_medium%3Dsymphonytalent-jobads%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DGovernance%2520Risk%2520Compliance%2520Analyst%2520I%26utm_term%3D987785%26utm_source%3DIndeed&se_pr=15f8778350621be3&se_va=7398&tr_af=organic&ti_id=2166_987785&signature=k4B4anphyWMrsVv1cuQSIiagroiTfNQaEV9Gbj-ro_M",
-      "url": "https://trueinterview.io/jobs/ut-southwestern-medical-center-governance-risk-compliance-analyst-i-aaf8c56bf1f8",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -47776,33 +47677,6 @@
       "source": "indeed",
       "applyUrl": "https://fa-exmi-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/108486",
       "url": "https://trueinterview.io/jobs/weatherford-field-engineer-nextgen-graduate-program-ab8ccaf84d2d",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "321ca7e6-77c6-4a7c-a58e-98fe812d43a1",
-      "company": "Xcel Energy",
-      "title": "Power Systems Modeling Engineer - Distribution (Entry and Staff)",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://xcelenergy.wd1.myworkdayjobs.com/External/job/Denver-CO-80205/Power-Systems-Modeling-Engineer---Distribution--Entry-and-Staff-_JR114290-1",
-      "url": "https://trueinterview.io/jobs/xcel-energy-power-systems-modeling-engineer-distribution-entry-321ca7e677c6",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -52309,35 +52183,6 @@
       "source": "ats-boards",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015861",
       "url": "https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-product-engineer-ms-11fdcdd923ca",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
-      "id": "e17a5b50-d977-48b4-96c9-c384b9004013",
-      "company": "wsp",
-      "title": "Data Center Mechanical Engineer, Assistant Consultant",
-      "locations": [
-        "Herndon, VA, United States",
-        "Herndon, VA",
-        "Tempe, AZ, United States",
-        "Troy, NY, United States",
-        "Milwaukee, WI, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98366",
-      "url": "https://trueinterview.io/jobs/wsp-data-center-mechanical-engineer-assistant-consultant-e17a5b50d977",
       "postedAt": "2026-10-28T00:00:00.000Z",
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
