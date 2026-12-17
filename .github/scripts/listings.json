@@ -6,9 +6,135 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T17:07:13.418Z",
-  "count": 2006,
+  "listingsChangedAt": "2026-12-17T18:07:44.738Z",
+  "count": 2004,
   "listings": [
+    {
+      "id": "42c8ce32-f5a9-47ce-828e-2d1b02128d5e",
+      "company": "Par Health",
+      "title": "Cybersecurity Operations Associate Analyst",
+      "locations": [
+        "Hazelwood, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503712593/",
+      "url": "https://trueinterview.io/jobs/par-health-cybersecurity-operations-associate-analyst-42c8ce32f5a9",
+      "postedAt": "2026-12-17T17:09:00.000Z",
+      "updatedAt": "2026-12-17T17:09:00.000Z"
+    },
+    {
+      "id": "19c2b367-10a3-46fd-a06e-0f0a21869622",
+      "company": "Qualcomm",
+      "title": "Baseband Hardware Design Engineer",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.eightfold.ai/careers/job/446722725826?domain=qualcomm.com",
+      "url": "https://trueinterview.io/jobs/qualcomm-baseband-hardware-design-engineer-19c2b36710a3",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T17:01:00.000Z"
+    },
+    {
+      "id": "6881fff8-573c-4bec-a742-29f87cbcbccd",
+      "company": "Bridgetown Consulting Group",
+      "title": "SQL Developer - W2 Only For Marketing ( Only Recent Graduates December 2026 )",
+      "locations": [
+        "Piscataway, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502444167/",
+      "url": "https://trueinterview.io/jobs/bridgetown-consulting-group-sql-developer-w2-only-for-marketing-6881fff8573c",
+      "postedAt": "2026-12-17T16:21:00.000Z",
+      "updatedAt": "2026-12-17T16:21:00.000Z"
+    },
+    {
+      "id": "817097ba-e4c2-44ba-a0e8-5c66e1555ea9",
+      "company": "Lockheed Martin",
+      "title": "Guidance/Navigation/Control Engineering - E2 - Aerodynamics Group",
+      "locations": [
+        "Orlando, FL",
+        "Greater Orlando"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501697806/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-guidance-navigation-control-engineering-e2-817097bae4c2",
+      "postedAt": "2026-12-17T16:10:00.000Z",
+      "updatedAt": "2026-12-17T16:10:00.000Z"
+    },
+    {
+      "id": "e1787cd1-3b94-4f9b-9271-8ebff58ec6ce",
+      "company": "Lockheed Martin",
+      "title": "Program Quality Engineer Asc - E1",
+      "locations": [
+        "Marietta, GA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501696835/",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-program-quality-engineer-asc-e1-e1787cd13b94",
+      "postedAt": "2026-12-17T16:10:00.000Z",
+      "updatedAt": "2026-12-17T16:10:00.000Z"
+    },
     {
       "id": "23e40fab-50df-46b5-bf9e-ea6b4156ab5b",
       "company": "Modern Agile Technologies",
@@ -272,31 +398,6 @@
       "url": "https://trueinterview.io/jobs/mintegral-software-engineer-ads-ai-infrastructure-new-grad-phd-7921ae396bc0",
       "postedAt": "2026-12-17T06:49:00.000Z",
       "updatedAt": "2026-12-17T06:49:00.000Z"
-    },
-    {
-      "id": "19c2b367-10a3-46fd-a06e-0f0a21869622",
-      "company": "Qualcomm",
-      "title": "Baseband Hardware Design Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446722725826?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-baseband-hardware-design-engineer-19c2b36710a3",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "ccc1f886-6165-4b44-b229-3b40a2c018fa",
@@ -2336,31 +2437,6 @@
       "url": "https://trueinterview.io/jobs/liongate-ag-junior-software-developer-java-and-cloud-3d84d8d95c80",
       "postedAt": "2026-12-15T16:17:00.000Z",
       "updatedAt": "2026-12-15T16:17:00.000Z"
-    },
-    {
-      "id": "f4f5c3e5-1fbd-4e07-bed4-6e4722cd2e05",
-      "company": "Lockheed Martin",
-      "title": "Design Engineer Asc - Early Career",
-      "locations": [
-        "Fort Worth, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500742390/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-design-engineer-asc-early-career-f4f5c3e51fbd",
-      "postedAt": "2026-12-15T16:15:00.000Z",
-      "updatedAt": "2026-12-15T16:15:00.000Z"
     },
     {
       "id": "0d73cfa2-91f1-4b87-86df-ae29a20e044d",
@@ -5693,31 +5769,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-database-engineer-asc-early-career-1188938e6cbb",
       "postedAt": "2026-12-11T16:11:00.000Z",
       "updatedAt": "2026-12-11T16:11:00.000Z"
-    },
-    {
-      "id": "bf15ecb2-1c65-489a-a7dc-004b673d986c",
-      "company": "Lockheed Martin",
-      "title": "Component Engineer Asc - Early Career",
-      "locations": [
-        "Englewood, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477914457?domain=lockheedmartin.com",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-component-engineer-asc-early-career-bf15ecb21c65",
-      "postedAt": "2026-12-11T16:10:00.000Z",
-      "updatedAt": "2026-12-11T16:10:00.000Z"
     },
     {
       "id": "f2914dfc-5e12-4803-8679-95d4177bf605",
@@ -44798,110 +44849,6 @@
       "url": "https://trueinterview.io/jobs/foreflight-jr-security-engineer-platform-security-ca40cefdc613",
       "postedAt": "2026-11-17T17:47:42.000Z",
       "updatedAt": "2026-11-17T17:47:42.000Z"
-    },
-    {
-      "id": "c4b95734-6568-43c1-98eb-bbe5aa64cafd",
-      "company": "EAG Laboratories",
-      "title": "Associate Engineer, Electrical Failure Analysis",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000162140708-associate-engineer-electrical-failure-analysis",
-      "url": "https://trueinterview.io/jobs/eag-laboratories-associate-engineer-electrical-failure-analysis-c4b957346568",
-      "postedAt": "2026-11-17T17:42:35.000Z",
-      "updatedAt": "2026-11-17T17:42:35.000Z"
-    },
-    {
-      "id": "b7c80f96-b50b-4937-9907-d6a131e3d83d",
-      "company": "mthree",
-      "title": "DevOps Engineer/ Production Support Analyst",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490488141/",
-      "url": "https://trueinterview.io/jobs/mthree-devops-engineer-production-support-analyst-b7c80f96b50b",
-      "postedAt": "2026-11-17T17:37:00.000Z",
-      "updatedAt": "2026-11-17T17:37:00.000Z"
-    },
-    {
-      "id": "311f6bc2-1d41-4710-bc88-f4e502ce7b4c",
-      "company": "Tek Tree LLC",
-      "title": "Network Solutions Developer",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491598709/",
-      "url": "https://trueinterview.io/jobs/tek-tree-llc-network-solutions-developer-311f6bc21d41",
-      "postedAt": "2026-11-17T17:24:00.000Z",
-      "updatedAt": "2026-11-17T17:24:00.000Z"
-    },
-    {
-      "id": "9152facc-a6bb-4657-8689-7d2b6d3ac116",
-      "company": "Informa Bahrain",
-      "title": "Software Tester / QA Analyst / Automation Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490441914/",
-      "url": "https://trueinterview.io/jobs/informa-bahrain-software-tester-qa-analyst-automation-engineer-9152facca6bb",
-      "postedAt": "2026-11-17T17:23:00.000Z",
-      "updatedAt": "2026-11-17T17:23:00.000Z"
     },
     {
       "id": "ddcc550e-9a81-4ba5-b925-295261c361ef",
