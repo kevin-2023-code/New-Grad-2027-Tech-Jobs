@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T18:07:44.738Z",
-  "count": 2004,
+  "listingsChangedAt": "2026-12-17T19:06:29.427Z",
+  "count": 2001,
   "listings": [
     {
       "id": "42c8ce32-f5a9-47ce-828e-2d1b02128d5e",
@@ -44771,84 +44771,6 @@
       "url": "https://trueinterview.io/jobs/parlement-des-jeunes-du-benin-software-tester-qa-analyst-automation-397aaf8577bd",
       "postedAt": "2026-11-17T18:51:00.000Z",
       "updatedAt": "2026-11-17T18:51:00.000Z"
-    },
-    {
-      "id": "60a76715-d79a-426a-8db0-e6299a4e781e",
-      "company": "FANTOM CORPORATION",
-      "title": "Software Engineer Level 0",
-      "locations": [
-        "Hanover, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491732041/",
-      "url": "https://trueinterview.io/jobs/fantom-corporation-software-engineer-level-0-60a76715d79a",
-      "postedAt": "2026-11-17T18:30:00.000Z",
-      "updatedAt": "2026-11-17T18:30:00.000Z"
-    },
-    {
-      "id": "ca894f17-62b0-4f52-b26a-58f709f06806",
-      "company": "South Carolina Department of Revenue",
-      "title": "Entry Level .Net Developer",
-      "locations": [
-        "Lexington County, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491411215/",
-      "url": "https://trueinterview.io/jobs/south-carolina-department-of-revenue-entry-level-net-developer-ca894f1762b0",
-      "postedAt": "2026-11-17T18:11:00.000Z",
-      "updatedAt": "2026-11-17T18:11:00.000Z"
-    },
-    {
-      "id": "ca40cefd-c613-438d-8f11-047a72614447",
-      "company": "ForeFlight",
-      "title": "Jr. Security Engineer- Platform Security",
-      "locations": [
-        "Austin, TX, 78702",
-        "Remote"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=9a182762-7313-4868-a44c-56f2c919ec6d",
-      "url": "https://trueinterview.io/jobs/foreflight-jr-security-engineer-platform-security-ca40cefdc613",
-      "postedAt": "2026-11-17T17:47:42.000Z",
-      "updatedAt": "2026-11-17T17:47:42.000Z"
     },
     {
       "id": "ddcc550e-9a81-4ba5-b925-295261c361ef",
