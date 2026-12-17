@@ -6,15 +6,18 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T00:17:11.197Z",
-  "count": 2075,
+  "listingsChangedAt": "2026-12-17T01:08:00.915Z",
+  "count": 2074,
   "listings": [
     {
-      "id": "8c2b0e19-20f4-4996-b254-60221e0c746b",
-      "company": "North",
-      "title": "Software Engineer, Data",
+      "id": "1263a62f-dada-42fb-9894-0794a466113f",
+      "company": "Epic",
+      "title": "Entry-Level Software Developer",
       "locations": [
-        "Brooklyn, NY"
+        "Pensacola, FL",
+        "Sarasota, FL",
+        "Lakeland, FL",
+        "West Palm Beach, FL"
       ],
       "cities": [],
       "countries": [
@@ -29,17 +32,18 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503280891/",
-      "url": "https://trueinterview.io/jobs/north-software-engineer-data-8c2b0e1920f4",
-      "postedAt": "2026-12-16T23:45:00.000Z",
-      "updatedAt": "2026-12-16T23:45:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502308254/",
+      "url": "https://trueinterview.io/jobs/epic-entry-level-software-developer-1263a62fdada",
+      "postedAt": "2026-12-16T23:41:00.000Z",
+      "updatedAt": "2026-12-16T23:41:00.000Z"
     },
     {
       "id": "c812cc93-db0f-4b23-8a22-0aaf06d2b198",
       "company": "UST",
       "title": "Junior Software Developer",
       "locations": [
-        "Aliso Viejo, CA"
+        "Aliso Viejo, CA",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -54,7 +58,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501618572/",
+      "applyUrl": "https://usource.ripplehire.com/candidate/?token=4pRNbfFEPhGVJmzE1POL&lang=en",
       "url": "https://trueinterview.io/jobs/ust-junior-software-developer-c812cc93db0f",
       "postedAt": "2026-12-16T23:15:00.000Z",
       "updatedAt": "2026-12-16T23:15:00.000Z"
@@ -79,7 +83,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501621574/",
+      "applyUrl": "https://careers.international.com/jobs/62578?lang=en-us",
       "url": "https://trueinterview.io/jobs/international-entry-level-platform-engineer-49c75829a844",
       "postedAt": "2026-12-16T23:11:00.000Z",
       "updatedAt": "2026-12-16T23:11:00.000Z"
@@ -133,6 +137,31 @@
       "url": "https://trueinterview.io/jobs/maximatek-hardware-engineer-6df17b9dace9",
       "postedAt": "2026-12-16T22:42:00.000Z",
       "updatedAt": "2026-12-16T22:42:00.000Z"
+    },
+    {
+      "id": "f7f8b9cb-4729-416a-ae5b-bce554be6474",
+      "company": "Dev10",
+      "title": "Entry Level Data Engineer",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494190880/",
+      "url": "https://trueinterview.io/jobs/dev10-entry-level-data-engineer-f7f8b9cb4729",
+      "postedAt": "2026-12-16T21:26:00.000Z",
+      "updatedAt": "2026-12-16T21:26:00.000Z"
     },
     {
       "id": "d723253e-39dd-4d1c-94f5-c7d5d71ce7ad",
@@ -34181,44 +34210,6 @@
       "updatedAt": "2026-11-20T20:53:00.000Z"
     },
     {
-      "id": "12d747b8-cb27-423b-83e9-baca2a3762aa",
-      "company": "Dev10",
-      "title": "Entry Level Software Developer",
-      "locations": [
-        "Columbus, OH",
-        "Chicago, IL",
-        "Atlanta, GA",
-        "Dallas, TX",
-        "Pittsburgh, PA",
-        "Milwaukee, WI",
-        "Minneapolis, MN",
-        "Newark, NJ",
-        "McLean, VA",
-        "New York, NY"
-      ],
-      "cities": [
-        "Chicago, IL",
-        "Atlanta, GA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492991617/",
-      "url": "https://trueinterview.io/jobs/dev10-entry-level-software-developer-12d747b8cb27",
-      "postedAt": "2026-11-20T19:39:00.000Z",
-      "updatedAt": "2026-11-20T19:41:00.000Z"
-    },
-    {
       "id": "f5c9f7bd-e0e6-4679-ae2d-601e6844dd50",
       "company": "CloudFit Software",
       "title": "Service Engineer (DevSecOps) I",
@@ -46767,31 +46758,6 @@
       "url": "https://trueinterview.io/jobs/arora-engineers-llc-special-systems-designer-7f3316c59326",
       "postedAt": "2026-11-17T02:32:00.000Z",
       "updatedAt": "2026-11-17T02:32:00.000Z"
-    },
-    {
-      "id": "720a2955-353c-412f-82f1-eaaf6ac86f33",
-      "company": "CAE USA",
-      "title": "Software Engineer with Security Clearance",
-      "locations": [
-        "Fairborn, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491550742/",
-      "url": "https://trueinterview.io/jobs/cae-usa-software-engineer-with-security-clearance-720a2955353c",
-      "postedAt": "2026-11-17T00:09:00.000Z",
-      "updatedAt": "2026-11-17T00:09:00.000Z"
     },
     {
       "id": "d1a7e617-033d-450c-8b30-5cef7cfc79e6",
