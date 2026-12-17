@@ -6,9 +6,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T13:07:16.973Z",
-  "count": 2045,
+  "listingsChangedAt": "2026-12-17T14:07:15.028Z",
+  "count": 2044,
   "listings": [
+    {
+      "id": "f0f9aad1-2285-4ce9-96be-c504399a3e10",
+      "company": "ShrinQ Consulting Group Inc",
+      "title": "Full Stack Engineer",
+      "locations": [
+        "Austin, Texas Metropolitan Area"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502395860/",
+      "url": "https://trueinterview.io/jobs/shrinq-consulting-group-inc-full-stack-engineer-f0f9aad12285",
+      "postedAt": "2026-12-17T13:02:00.000Z",
+      "updatedAt": "2026-12-17T13:02:00.000Z"
+    },
     {
       "id": "3ebec190-e644-43f7-8bc6-5fa978207d76",
       "company": "Saksoft",
@@ -529,6 +556,31 @@
       "url": "https://trueinterview.io/jobs/nabors-industries-ace-software-developer-it-ai-center-of-excellence-d723253e39dd",
       "postedAt": "2026-12-16T21:15:00.000Z",
       "updatedAt": "2026-12-16T21:15:00.000Z"
+    },
+    {
+      "id": "f5637416-4117-407a-b0ad-155954b45930",
+      "company": "McDonald's Corporation",
+      "title": "Software Engineer I",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=mcdonaldsc&rcm_site_locale=en_US&career_job_req_id=6084",
+      "url": "https://trueinterview.io/jobs/mcdonald-s-corporation-software-engineer-i-f56374164117",
+      "postedAt": "2026-12-16T20:59:37.000Z",
+      "updatedAt": "2026-12-16T20:59:37.000Z"
     },
     {
       "id": "c1d301b7-b724-4d99-a8ac-eb469add7042",
@@ -16823,31 +16875,6 @@
       "updatedAt": "2026-12-03T06:00:00.000Z"
     },
     {
-      "id": "63a7aa46-ab04-4fb2-92a0-4ef08f59ad33",
-      "company": "Eaton",
-      "title": "Early Career Leadership Development Program: Engineering Technology - Power Electronics",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=69616&lang=en_US&jobPipeline=Indeed",
-      "url": "https://trueinterview.io/jobs/eaton-early-career-leadership-development-program-engineering-63a7aa46ab04",
-      "postedAt": "2026-12-03T06:00:00.000Z",
-      "updatedAt": "2026-12-03T06:00:00.000Z"
-    },
-    {
       "id": "fe08ceac-87ec-4a93-8dd0-a0e9940f22ec",
       "company": "Intel Corporation",
       "title": "Ocotillo Technology Fabrication Module Engineer",
@@ -21108,6 +21135,31 @@
       "source": "indeed",
       "applyUrl": "https://demandsideanalytics.com/about-us/careers/",
       "url": "https://trueinterview.io/jobs/demand-side-analytics-energy-engineer-d2a16a7d3cb1",
+      "postedAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
+      "id": "7a04933e-43a7-4700-a829-3c698753002f",
+      "company": "Eagle Technologies, LLC",
+      "title": "Mechanical Engineer I",
+      "locations": [
+        "Newport News, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://eagle-technologies-llc.breezy.hr/p/cea285a653d0-mechanical-engineer-i",
+      "url": "https://trueinterview.io/jobs/eagle-technologies-llc-mechanical-engineer-i-7a04933e43a7",
       "postedAt": "2026-12-01T06:00:00.000Z",
       "updatedAt": "2026-12-01T06:00:00.000Z"
     },
@@ -45927,58 +45979,6 @@
       "updatedAt": "2026-11-17T14:06:00.000Z"
     },
     {
-      "id": "36fbc796-4868-40fa-ad2f-cddc7aa60590",
-      "company": "RTX",
-      "title": "Software Engineer II",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4429908318/",
-      "url": "https://trueinterview.io/jobs/rtx-software-engineer-ii-36fbc7964868",
-      "postedAt": "2026-11-17T13:09:00.000Z",
-      "updatedAt": "2026-11-17T13:09:00.000Z"
-    },
-    {
-      "id": "dc007fba-beef-4aae-ac8a-70a419bbc0c5",
-      "company": "Atlassian",
-      "title": "AI Researcher (PhD), 2027 Graduate U.S.",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483767260/",
-      "url": "https://trueinterview.io/jobs/atlassian-ai-researcher-phd-2027-graduate-u-s-dc007fbabeef",
-      "postedAt": "2026-11-17T13:08:00.000Z",
-      "updatedAt": "2026-11-17T13:08:00.000Z"
-    },
-    {
       "id": "90202c78-bcb2-42a5-b0a6-b82b3f2214dd",
       "company": "Inetum",
       "title": "AI Engineering and Solutions Development Services",
@@ -52019,33 +52019,6 @@
       "url": "https://trueinterview.io/jobs/tkda-graduate-design-engineer-structural-engineering-buildings-bc718142b486",
       "postedAt": "2026-10-21T14:58:39.000Z",
       "updatedAt": "2026-10-21T14:58:39.000Z"
-    },
-    {
-      "id": "b7a57aea-059c-486b-ac7d-1f3300b77487",
-      "company": "Anduril Industries",
-      "title": "2027 Early Career Test & Quality Engineer",
-      "locations": [
-        "Dublin, Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5266291007?gh_jid=5266291007",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-test-and-quality-engineer-b7a57aea059c",
-      "postedAt": "2026-10-21T13:45:21.000Z",
-      "updatedAt": "2026-10-21T13:45:21.000Z"
     },
     {
       "id": "7e35aa97-3ac0-4556-9861-e67a7b9b7bb2",
