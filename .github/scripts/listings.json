@@ -6,9 +6,240 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T01:08:00.915Z",
-  "count": 2074,
+  "listingsChangedAt": "2026-12-17T02:10:24.374Z",
+  "count": 2086,
   "listings": [
+    {
+      "id": "3d9b98fb-e72f-4782-bb05-f203f6c0faac",
+      "company": "ERGO NEXT Insurance",
+      "title": "Software Engineer, Developer Experience",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502307556/",
+      "url": "https://trueinterview.io/jobs/ergo-next-insurance-software-engineer-developer-experience-3d9b98fbe72f",
+      "postedAt": "2026-12-17T01:38:00.000Z",
+      "updatedAt": "2026-12-17T01:38:00.000Z"
+    },
+    {
+      "id": "4ea3bc73-9f75-431a-9120-698e3de6d23a",
+      "company": "1X",
+      "title": "Applied Researcher - Applied AI",
+      "locations": [
+        "San Carlos, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501631503/",
+      "url": "https://trueinterview.io/jobs/1x-applied-researcher-applied-ai-4ea3bc739f75",
+      "postedAt": "2026-12-17T01:35:00.000Z",
+      "updatedAt": "2026-12-17T01:35:00.000Z"
+    },
+    {
+      "id": "b8d5ec40-545e-4bad-90ca-7aac8ddc1c86",
+      "company": "Amazon Web Services (AWS)",
+      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
+      "locations": [
+        "Cupertino, CA",
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Cupertino, CA",
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503409231/",
+      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-software-development-engineer-aws-neuron-b8d5ec40545e",
+      "postedAt": "2026-12-17T01:20:00.000Z",
+      "updatedAt": "2026-12-17T01:20:00.000Z"
+    },
+    {
+      "id": "8342e844-5575-42a1-9a36-ae21acab7e09",
+      "company": "Systems Planning & Analysis",
+      "title": "Software Test Engineer",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503400445/",
+      "url": "https://trueinterview.io/jobs/systems-planning-and-analysis-software-test-engineer-8342e8445575",
+      "postedAt": "2026-12-17T01:18:00.000Z",
+      "updatedAt": "2026-12-17T01:18:00.000Z"
+    },
+    {
+      "id": "332a00fd-1a32-4269-80d1-f8182bb78aa4",
+      "company": "DNI (Delaware Nation Industries)",
+      "title": "Linux System Administrator/Platform Engineer 3065-51",
+      "locations": [
+        "Dahlgren, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503416143/",
+      "url": "https://trueinterview.io/jobs/dni-delaware-nation-industries-linux-system-administrator-platform-332a00fd1a32",
+      "postedAt": "2026-12-17T01:00:00.000Z",
+      "updatedAt": "2026-12-17T01:00:00.000Z"
+    },
+    {
+      "id": "c833f956-e8c9-406a-a0c9-143d47941fd8",
+      "company": "LaunchTech",
+      "title": "Cloud Engineer",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501639013/",
+      "url": "https://trueinterview.io/jobs/launchtech-cloud-engineer-c833f956e8c9",
+      "postedAt": "2026-12-17T00:48:00.000Z",
+      "updatedAt": "2026-12-17T00:48:00.000Z"
+    },
+    {
+      "id": "89d50f5a-5e7d-4762-a487-c83ec58df525",
+      "company": "Mercari, Inc.",
+      "title": "Product Engineer, Backend (Product Data) - Mercari Marketplace",
+      "locations": [
+        "Minato, Shizuoka, Japan"
+      ],
+      "cities": [],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503286673/",
+      "url": "https://trueinterview.io/jobs/mercari-inc-product-engineer-backend-product-data-mercari-89d50f5a5e7d",
+      "postedAt": "2026-12-16T23:52:00.000Z",
+      "updatedAt": "2026-12-16T23:52:00.000Z"
+    },
+    {
+      "id": "d7cd4131-3b6e-4bc8-a2a8-fe8c02258173",
+      "company": "Base-2 Solutions",
+      "title": "Platform Engineer",
+      "locations": [
+        "Bethesda, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502308247/",
+      "url": "https://trueinterview.io/jobs/base-2-solutions-platform-engineer-d7cd41313b6e",
+      "postedAt": "2026-12-16T23:48:00.000Z",
+      "updatedAt": "2026-12-16T23:48:00.000Z"
+    },
+    {
+      "id": "fc180bd0-b53a-49db-b723-b98557d6c052",
+      "company": "OhioHealth",
+      "title": "Site Reliability Engineer",
+      "locations": [
+        "Columbus, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501626279/",
+      "url": "https://trueinterview.io/jobs/ohiohealth-site-reliability-engineer-fc180bd0b53a",
+      "postedAt": "2026-12-16T23:48:00.000Z",
+      "updatedAt": "2026-12-16T23:48:00.000Z"
+    },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
       "company": "Epic",
@@ -112,6 +343,81 @@
       "url": "https://trueinterview.io/jobs/gainwell-technologies-associate-professional-programmer-analyst-a7a2669eb0a3",
       "postedAt": "2026-12-16T23:05:00.000Z",
       "updatedAt": "2026-12-16T23:05:00.000Z"
+    },
+    {
+      "id": "a60292c3-a721-4521-85aa-eb321cbee570",
+      "company": "Belay Technologies",
+      "title": "Cloud Software Engineer",
+      "locations": [
+        "Annapolis Junction, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503265947/",
+      "url": "https://trueinterview.io/jobs/belay-technologies-cloud-software-engineer-a60292c3a721",
+      "postedAt": "2026-12-16T22:48:00.000Z",
+      "updatedAt": "2026-12-16T22:48:00.000Z"
+    },
+    {
+      "id": "00d179e2-799e-4f5e-a439-23a617660479",
+      "company": "Ket Software",
+      "title": "Cybersecurity Engineer – Vulnerability Management & Automation",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502301208/",
+      "url": "https://trueinterview.io/jobs/ket-software-cybersecurity-engineer-vulnerability-management-00d179e2799e",
+      "postedAt": "2026-12-16T22:48:00.000Z",
+      "updatedAt": "2026-12-16T22:48:00.000Z"
+    },
+    {
+      "id": "26b6f2fc-a86d-43f4-ae56-8df7b4a760c0",
+      "company": "Koniag Government Services",
+      "title": "Security System Engineer Level I",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502180974/",
+      "url": "https://trueinterview.io/jobs/koniag-government-services-security-system-engineer-level-i-26b6f2fca86d",
+      "postedAt": "2026-12-16T22:48:00.000Z",
+      "updatedAt": "2026-12-16T22:48:00.000Z"
     },
     {
       "id": "6df17b9d-ace9-47a1-9705-d3c8c620842a",
@@ -903,7 +1209,8 @@
       "company": "Wipro Limited",
       "title": "Developer Fullstack MERN - AI - L1",
       "locations": [
-        "Milford, USA-CT, USA, 1757"
+        "Milford, USA-CT, USA, 1757",
+        "Milford, CT"
       ],
       "cities": [],
       "countries": [
