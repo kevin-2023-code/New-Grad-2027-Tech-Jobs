@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T06:12:14.981Z",
-  "count": 2076,
+  "listingsChangedAt": "2026-12-17T07:07:56.608Z",
+  "count": 2067,
   "listings": [
     {
       "id": "b99e147a-d011-4caa-bed8-b09119399ec8",
@@ -109,7 +109,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501636808/",
+      "applyUrl": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845",
       "url": "https://trueinterview.io/jobs/coorstek-inc-data-engineer-i-81a6f7b4afd9",
       "postedAt": "2026-12-17T04:48:00.000Z",
       "updatedAt": "2026-12-17T04:48:00.000Z"
@@ -371,6 +371,31 @@
       "updatedAt": "2026-12-16T21:15:00.000Z"
     },
     {
+      "id": "c1d301b7-b724-4d99-a8ac-eb469add7042",
+      "company": "ELM MicroGrid",
+      "title": "Power Systems Electrical Engineer",
+      "locations": [
+        "The Colony, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=99404de6239b99e8",
+      "url": "https://trueinterview.io/jobs/elm-microgrid-power-systems-electrical-engineer-c1d301b7b724",
+      "postedAt": "2026-12-16T20:51:24.000Z",
+      "updatedAt": "2026-12-16T20:51:24.000Z"
+    },
+    {
       "id": "21edb0a3-bb91-4bd5-acc5-2ba61c75d58f",
       "company": "SAP",
       "title": "Junior C/C++ and Platform Developer",
@@ -419,6 +444,31 @@
       "url": "https://trueinterview.io/jobs/sap-application-engineering-associate-ai-for-project-services-6d38b3704170",
       "postedAt": "2026-12-16T20:24:00.000Z",
       "updatedAt": "2026-12-16T20:24:00.000Z"
+    },
+    {
+      "id": "d0006a8d-5c42-4eca-ba72-0850f0e9bf73",
+      "company": "Ball Systems",
+      "title": "Electrical Project Engineer",
+      "locations": [
+        "Westfield, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ballsystems.betterteam.com/electrical-project-engineer-6",
+      "url": "https://trueinterview.io/jobs/ball-systems-electrical-project-engineer-d0006a8d5c42",
+      "postedAt": "2026-12-16T19:43:30.000Z",
+      "updatedAt": "2026-12-16T19:43:30.000Z"
     },
     {
       "id": "061ca60b-9edf-4a0a-b56f-465b13342b8c",
@@ -574,6 +624,31 @@
       "url": "https://trueinterview.io/jobs/applied-materials-ai-forward-deployment-engineer-990a7e657369",
       "postedAt": "2026-12-16T18:03:00.000Z",
       "updatedAt": "2026-12-16T18:03:00.000Z"
+    },
+    {
+      "id": "8ba5175c-bc03-47ae-87ce-b3cbfdedff96",
+      "company": "Northcloud",
+      "title": "Software Engineer, Data",
+      "locations": [
+        "Brooklyn, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Data & AI",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/north-cloud/jobs/d5475519-b23c-4c8b-9818-05b50be6f446?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/northcloud-software-engineer-data-8ba5175cbc03",
+      "postedAt": "2026-12-16T17:34:00.000Z",
+      "updatedAt": "2026-12-16T17:34:00.000Z"
     },
     {
       "id": "c7ebb24d-fe8c-49ba-b5cc-02449baabe40",
@@ -830,31 +905,6 @@
       "url": "https://trueinterview.io/jobs/bridgetown-consulting-group-devops-engineer-w2-only-for-marketing-752309a2223d",
       "postedAt": "2026-12-16T14:26:00.000Z",
       "updatedAt": "2026-12-16T14:26:00.000Z"
-    },
-    {
-      "id": "5a842b9a-4a20-47f6-b4a1-ce69def60b71",
-      "company": "Industrial Automation Systems, Inc",
-      "title": "Electrical Engineer/Systems Integrator",
-      "locations": [
-        "Metairie, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=23abaca65badc819",
-      "url": "https://trueinterview.io/jobs/industrial-automation-systems-inc-electrical-engineer-systems-5a842b9a4a20",
-      "postedAt": "2026-12-16T13:54:36.000Z",
-      "updatedAt": "2026-12-16T13:54:36.000Z"
     },
     {
       "id": "dc608c57-f788-4f16-99ef-7243f9bab57f",
@@ -1182,6 +1232,31 @@
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
+      "id": "d2f09335-8907-4829-b4cd-7c8e397272a3",
+      "company": "KBR",
+      "title": "Graduate Electrical Power Engineer",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Houston-Texas/Graduate-Electrical-Power-Engineer_R2132545-1",
+      "url": "https://trueinterview.io/jobs/kbr-graduate-electrical-power-engineer-d2f093358907",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
       "id": "72970d0a-5371-46d4-9b44-42bfa26a1903",
       "company": "Nitsch Engineering",
       "title": "IT Support Specialist",
@@ -1231,6 +1306,33 @@
       "source": "indeed",
       "applyUrl": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/jr-solutions-architect_251563-1735488.html",
       "url": "https://trueinterview.io/jobs/rohde-and-schwarz-gmbh-and-co-kg-jr-solutions-architect-df8c80fb7060",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "6cce2393-df25-49cd-951d-ed85fbca113b",
+      "company": "subsense",
+      "title": "Optoelectronics Engineer",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36",
+      "url": "https://trueinterview.io/jobs/subsense-optoelectronics-engineer-6cce2393df25",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -2201,32 +2303,6 @@
       "applyUrl": "https://grnh.se/j1s4p1w17us",
       "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
       "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "ec0dc47b-32ec-4ec7-ac85-20b0607b4dee",
-      "company": "American Electric Power",
-      "title": "Engineer Assc- Engineer ( Station Engineer)",
-      "locations": [
-        "Muncie, IN",
-        "New Albany, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Muncie-IN/Engineer-Assc---Engineer_R21259",
-      "url": "https://trueinterview.io/jobs/american-electric-power-engineer-assc-engineer-station-engineer-ec0dc47b32ec",
-      "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
@@ -46002,32 +46078,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "d5509455-fe7e-4528-aa51-43a9603aafd8",
-      "company": "Amazon.com",
-      "title": "Robotics - Hardware Development Engineer",
-      "locations": [
-        "North Reading, MA",
-        "Westborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10607546/robotics--hardware-development-engineer?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-robotics-hardware-development-engineer-d5509455fe7e",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "8291d1a4-be15-44d5-99e4-fafec8432a8c",
       "company": "Analog Devices",
       "title": "Analog Design Engineer - Summer 2027 Start",
@@ -46078,31 +46128,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "07b6a77c-f47b-4c01-b4aa-8fcd0892765e",
-      "company": "Booth and Associates",
-      "title": "Project Engineer I - Renewable Studies and Planning",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4673734/Booth-Associates-LLC/Project-Engineer-I-Renewable-Studies-and-Planning",
-      "url": "https://trueinterview.io/jobs/booth-and-associates-project-engineer-i-renewable-studies-07b6a77cf47b",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "983ca766-9a04-439f-be62-bbc25c75c1ad",
       "company": "Brunswick",
       "title": "Vibration Test Engineer",
@@ -46124,31 +46149,6 @@
       "source": "indeed",
       "applyUrl": "https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Fond-du-Lac-WI/Vibration-Test-Engineer_JR-052149",
       "url": "https://trueinterview.io/jobs/brunswick-vibration-test-engineer-983ca7669a04",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "cb5dda74-4a46-4565-a7c6-cd352bb72934",
-      "company": "Charles Schwab",
-      "title": "Desktop Support",
-      "locations": [
-        "Scottsdale, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.schwabjobs.com/job/scottsdale/desktop-support/33727/103432800512",
-      "url": "https://trueinterview.io/jobs/charles-schwab-desktop-support-cb5dda744a46",
       "postedAt": "2026-11-17T06:00:00.000Z",
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
@@ -46333,82 +46333,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "1fffe456-73e7-48dc-ac50-7ea0ee762ad2",
-      "company": "General Dynamics Electric Boat",
-      "title": "Electrical Engineer I / II",
-      "locations": [
-        "Groton, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-gdeb.icims.com/jobs/18198/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/general-dynamics-electric-boat-electrical-engineer-i-ii-1fffe45673e7",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "f05a0295-9b3d-422f-a9bc-08c49e62fe4c",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "AI Automation Engineer Graduate",
-      "locations": [
-        "Spring, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1213068EXTERNALENUS/AI-Automation-Engineer-Graduate",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-ai-automation-engineer-graduate-f05a02959b3d",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "439a5d85-5844-409d-b89f-8caa7c597486",
-      "company": "InquisIT LLC",
-      "title": "Service Desk Specialist - TIER 1",
-      "locations": [
-        "Alexandria, VA, US",
-        "Alexandria, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://apply.clearcompany.com/inquisitllc?jobId=7c1d9b73-7808-35d3-d318-1b9e42a0f9eb",
-      "url": "https://trueinterview.io/jobs/inquisit-llc-service-desk-specialist-tier-1-439a5d855844",
-      "postedAt": "2026-11-17T00:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "18d1e228-36c4-4035-b94c-19ba85763b00",
       "company": "Kanton Luzern",
       "title": "Wissenschaftliche Mitarbeiterin/Wissenschaftlicher Mitarbeiter Data Analytics (Junior Data Scientist oder Junior Data Analyst)",
@@ -46535,31 +46459,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "038d6268-2671-4e85-8516-b988f10f21d6",
-      "company": "Oceaneering",
-      "title": "Rotational Engineer",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/11982",
-      "url": "https://trueinterview.io/jobs/oceaneering-rotational-engineer-038d62682671",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "bab431e0-9d33-47a9-ba18-ef9355bdffdc",
       "company": "Quanta Power Solutions",
       "title": "Instrumentation Engineer I",
@@ -46581,31 +46480,6 @@
       "source": "indeed",
       "applyUrl": "https://careers2-quanta.icims.com/jobs/20493/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/quanta-power-solutions-instrumentation-engineer-i-bab431e09d33",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "e803fc7a-d883-4e02-aced-189a848fe580",
-      "company": "Radiance Technologies Inc.",
-      "title": "IT Data Analyst",
-      "locations": [
-        "Dayton, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "IT & Support",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://radiancetech.wd12.myworkdayjobs.com/en-US/Radiance_External/job/Dayton-Office/IT-Data-Analyst_HR102573",
-      "url": "https://trueinterview.io/jobs/radiance-technologies-inc-it-data-analyst-e803fc7ad883",
       "postedAt": "2026-11-17T06:00:00.000Z",
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
@@ -46632,35 +46506,6 @@
       "applyUrl": "https://jobs.talemetry.com/sanmina/jobs/apply?job_list_id=10303&tj_id=18492434&tm_company=96474&tm_job=201452&tm_event=view",
       "url": "https://trueinterview.io/jobs/sanmina-ai-solutions-analyst-b04d523d0f0f",
       "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "772aa043-9dba-4446-b076-4e6f6785dad8",
-      "company": "Shift4",
-      "title": "QA Engineer I",
-      "locations": [
-        "Atlanta, GA",
-        "Tampa, FL",
-        "Center Valley, PA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://shift4payments.wd108.myworkdayjobs.com/Shift4_External_CareerSite/job/Atlanta-GA-Office/QA-Engineer---SkyTab_JR0000555",
-      "url": "https://trueinterview.io/jobs/shift4-qa-engineer-i-772aa0439dba",
-      "postedAt": "2026-11-16T17:30:32.000Z",
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
@@ -46740,56 +46585,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "f73323b8-6a08-44e8-8855-d7eec4f70d31",
-      "company": "TMC Technologies",
-      "title": "Intermediate Systems Engineer",
-      "locations": [
-        "King George, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tmctechnologies.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=609&site_id=148",
-      "url": "https://trueinterview.io/jobs/tmc-technologies-intermediate-systems-engineer-f73323b86a08",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "35a557aa-fef2-4200-83d2-a2789c96e2bf",
-      "company": "Torch Technologies",
-      "title": "Entry-Level Modeling & Simulation Software Engineer",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://starfish.wd501.myworkdayjobs.com/en-US/Careers/job/Huntsville-AL/Entry-Level-Modeling---Simulation-Software-Engineer_R2206-1",
-      "url": "https://trueinterview.io/jobs/torch-technologies-entry-level-modeling-and-simulation-software-35a557aafef2",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "e52051a9-c248-49c3-be90-bc700ba030de",
       "company": "VIAVI Solutions",
       "title": "Firmware Engineer",
@@ -46813,31 +46608,6 @@
       "source": "indeed",
       "applyUrl": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Ottawa-CAN/Firmware-Engineer_260005278-1",
       "url": "https://trueinterview.io/jobs/viavi-solutions-firmware-engineer-e52051a9c248",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "511b19da-35ad-4d71-833e-a3db54c59c7a",
-      "company": "Wespath Benefits and Investments",
-      "title": "Service Desk Analyst Level 1",
-      "locations": [
-        "Glenview, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wespath.csod.com/ux/ats/careersite/4/home/requisition/388?c=wespath",
-      "url": "https://trueinterview.io/jobs/wespath-benefits-and-investments-service-desk-analyst-level-1-511b19da35ad",
       "postedAt": "2026-11-17T06:00:00.000Z",
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
