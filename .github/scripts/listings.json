@@ -6,9 +6,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T11:06:38.379Z",
-  "count": 2045,
+  "listingsChangedAt": "2026-12-17T12:09:12.594Z",
+  "count": 2046,
   "listings": [
+    {
+      "id": "d10ce4b9-3255-4597-b318-2c7840d16ff9",
+      "company": "Breva Systems, SA de CV",
+      "title": "Data Analyst",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503451955/",
+      "url": "https://trueinterview.io/jobs/breva-systems-sa-de-cv-data-analyst-d10ce4b93255",
+      "postedAt": "2026-12-17T11:30:00.000Z",
+      "updatedAt": "2026-12-17T11:30:00.000Z"
+    },
+    {
+      "id": "2bfd3fc6-a396-4785-b35e-4b1126e7312b",
+      "company": "FanThreeSixty",
+      "title": "Data Scientist",
+      "locations": [
+        "Leawood, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502357931/",
+      "url": "https://trueinterview.io/jobs/fanthreesixty-data-scientist-2bfd3fc6a396",
+      "postedAt": "2026-12-17T11:08:00.000Z",
+      "updatedAt": "2026-12-17T11:08:00.000Z"
+    },
     {
       "id": "9244da0b-e9c9-466e-94ca-1ac383621c4d",
       "company": "Disco",
@@ -298,6 +350,34 @@
       "url": "https://trueinterview.io/jobs/sap-devops-engineering-associate-cc23bc66c979",
       "postedAt": "2026-12-17T00:16:00.000Z",
       "updatedAt": "2026-12-17T00:16:00.000Z"
+    },
+    {
+      "id": "927e2c3c-6bed-42e3-8e85-466932447357",
+      "company": "Flywheel",
+      "title": "Digital Designer/Developer",
+      "locations": [
+        "Los Angeles, CA",
+        "Dallas, TX"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494934738/",
+      "url": "https://trueinterview.io/jobs/flywheel-digital-designer-developer-927e2c3c6bed",
+      "postedAt": "2026-12-17T00:00:00.000Z",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -18496,31 +18576,6 @@
       "updatedAt": "2026-12-02T11:42:00.000Z"
     },
     {
-      "id": "5fe2b088-b0eb-4ccd-a06b-c73ada25d3cc",
-      "company": "Foundation Health",
-      "title": "Software Engineer",
-      "locations": [
-        "Orlando, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476307750/",
-      "url": "https://trueinterview.io/jobs/foundation-health-software-engineer-5fe2b088b0eb",
-      "postedAt": "2026-12-02T11:08:00.000Z",
-      "updatedAt": "2026-12-02T11:08:00.000Z"
-    },
-    {
       "id": "0c19b322-89d2-4104-b300-75abe8947fc7",
       "company": "CERN",
       "title": "Mechanical Engineer in Cooling (EP-DT-DC-2026-270-GRAE)",
@@ -26863,33 +26918,6 @@
       "url": "https://trueinterview.io/jobs/up-centre-for-development-and-implementation-of-point-of-care-5722fe187b29",
       "postedAt": "2026-11-26T17:28:00.000Z",
       "updatedAt": "2026-11-26T17:28:00.000Z"
-    },
-    {
-      "id": "aaa2cd0a-898a-4ffe-873f-3cbe6457c814",
-      "company": "Scout AI",
-      "title": "AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027)",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed",
-      "url": "https://trueinterview.io/jobs/scout-ai-ai-engineer-ai-ml-and-agent-harnessing-new-grad-2027-aaa2cd0a898a",
-      "postedAt": "2026-11-26T00:30:52.000Z",
-      "updatedAt": "2026-11-26T17:27:00.000Z"
     },
     {
       "id": "420fa406-557b-4cb2-aa65-7c282cfceed2",
