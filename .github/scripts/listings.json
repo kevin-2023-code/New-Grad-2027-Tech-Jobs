@@ -6,66 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T04:08:37.684Z",
-  "count": 2078,
+  "listingsChangedAt": "2026-12-17T05:07:43.861Z",
+  "count": 2072,
   "listings": [
-    {
-      "id": "34243317-ea50-414e-afd6-78ba4da7d02a",
-      "company": "Akraya, Inc.",
-      "title": "Site Reliability Engineer: 26-02856",
-      "locations": [
-        "San Jose, CA",
-        "California, United States"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496718546/",
-      "url": "https://trueinterview.io/jobs/akraya-inc-site-reliability-engineer-26-02856-34243317ea50",
-      "postedAt": "2026-12-17T03:41:00.000Z",
-      "updatedAt": "2026-12-17T03:41:00.000Z"
-    },
-    {
-      "id": "b8d5ec40-545e-4bad-90ca-7aac8ddc1c86",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
-      "locations": [
-        "Cupertino, CA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Cupertino, CA",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503409231/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-software-development-engineer-aws-neuron-b8d5ec40545e",
-      "postedAt": "2026-12-17T01:20:00.000Z",
-      "updatedAt": "2026-12-17T01:20:00.000Z"
-    },
     {
       "id": "8342e844-5575-42a1-9a36-ae21acab7e09",
       "company": "Systems Planning & Analysis",
@@ -344,31 +287,6 @@
       "url": "https://trueinterview.io/jobs/sap-application-engineering-associate-ai-for-project-services-6d38b3704170",
       "postedAt": "2026-12-16T20:24:00.000Z",
       "updatedAt": "2026-12-16T20:24:00.000Z"
-    },
-    {
-      "id": "0b77eaa6-1ebf-4c31-9c55-42cbcba45ce9",
-      "company": "Anduril Industries",
-      "title": "2027 Early Career Flight Software Engineer",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503260148/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-early-career-flight-software-engineer-0b77eaa61ebf",
-      "postedAt": "2026-12-16T19:15:00.000Z",
-      "updatedAt": "2026-12-16T19:15:00.000Z"
     },
     {
       "id": "061ca60b-9edf-4a0a-b56f-465b13342b8c",
@@ -2383,6 +2301,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ucevfb92teu",
       "url": "https://trueinterview.io/jobs/public-library-of-science-software-engineer-18-month-ftc-7f8f7725a037",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "87da9b13-207f-4b6d-9147-3131b4435f0c",
+      "company": "RightDirection Technology Solutions",
+      "title": "System Administrator I - Cleared",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045/Careers/System-Administrator-I-Cleared",
+      "url": "https://trueinterview.io/jobs/rightdirection-technology-solutions-system-administrator-i-cleared-87da9b13207f",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -13645,33 +13590,6 @@
       "url": "https://trueinterview.io/jobs/podium-systems-private-limited-data-analyst-business-intelligence-9ac4a7508676",
       "postedAt": "2026-12-05T06:00:00.000Z",
       "updatedAt": "2026-12-05T06:00:00.000Z"
-    },
-    {
-      "id": "c6c00c06-2736-40ea-9eec-de1aa65691e2",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer, AWS Neuron Graph Compiler",
-      "locations": [
-        "Cupertino, CA"
-      ],
-      "cities": [
-        "Cupertino, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10621439/software-development-engineer-aws-neuron-graph-compiler?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-aws-neuron-graph-compiler-c6c00c062736",
-      "postedAt": "2026-12-04T06:00:00.000Z",
-      "updatedAt": "2026-12-05T00:26:00.000Z"
     },
     {
       "id": "0ccfd2ae-c7b3-4389-b3dc-4046defb1de7",
@@ -46818,56 +46736,6 @@
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
-      "id": "7bfd48b4-68ba-442a-adfd-3b8c6579ec3a",
-      "company": "CAE",
-      "title": "Software Engineer-EN",
-      "locations": [
-        "Patterson, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490164169/",
-      "url": "https://trueinterview.io/jobs/cae-software-engineer-en-7bfd48b468ba",
-      "postedAt": "2026-11-17T04:09:00.000Z",
-      "updatedAt": "2026-11-17T04:09:00.000Z"
-    },
-    {
-      "id": "ecd3e8e3-b9ef-4106-8034-7c2daae6414a",
-      "company": "OmegaHires",
-      "title": "GCP Data Engineer",
-      "locations": [
-        "Nashville, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://omegahires.applytojob.com/apply/uEQm44ATpi/GCP-Data-Engineer",
-      "url": "https://trueinterview.io/jobs/omegahires-gcp-data-engineer-ecd3e8e3b9ef",
-      "postedAt": "2026-11-17T03:44:15.000Z",
-      "updatedAt": "2026-11-17T03:44:15.000Z"
-    },
-    {
       "id": "d1a7e617-033d-450c-8b30-5cef7cfc79e6",
       "company": "Gdh",
       "title": "Graduate Process Engineer",
@@ -52034,31 +51902,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://jobs.infineon.com/careers/job/563808972163821",
       "url": "https://trueinterview.io/jobs/infineon-graduate-regional-account-manager-space-and-defense-96d17dcb0ef5",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
-      "id": "59970193-6deb-40b8-9287-c2cd7ace7518",
-      "company": "Intel",
-      "title": "WPM C4 Quality and Reliability Engineer",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/WPM-C4-Quality-and-Reliability-Engineer_JR0286323-1",
-      "url": "https://trueinterview.io/jobs/intel-wpm-c4-quality-and-reliability-engineer-599701936deb",
       "postedAt": "2026-10-26T00:00:00.000Z",
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
