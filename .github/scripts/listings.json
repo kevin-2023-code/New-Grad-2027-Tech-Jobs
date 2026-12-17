@@ -6,9 +6,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T14:07:15.028Z",
-  "count": 2044,
+  "listingsChangedAt": "2026-12-17T15:06:51.440Z",
+  "count": 2043,
   "listings": [
+    {
+      "id": "42705167-467f-40dd-934a-f5d39ebb16b5",
+      "company": "MSCI Inc.",
+      "title": "Platform Engineer",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4397576175/",
+      "url": "https://trueinterview.io/jobs/msci-inc-platform-engineer-42705167467f",
+      "postedAt": "2026-12-17T14:40:00.000Z",
+      "updatedAt": "2026-12-17T14:40:00.000Z"
+    },
     {
       "id": "f0f9aad1-2285-4ce9-96be-c504399a3e10",
       "company": "ShrinQ Consulting Group Inc",
@@ -85,7 +112,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503447156/",
+      "applyUrl": "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288",
       "url": "https://trueinterview.io/jobs/disco-junior-ai-product-engineer-9244da0be9c9",
       "postedAt": "2026-12-17T07:16:00.000Z",
       "updatedAt": "2026-12-17T07:16:00.000Z"
@@ -195,6 +222,31 @@
       "url": "https://trueinterview.io/jobs/qualcomm-baseband-hardware-design-engineer-19c2b36710a3",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "ccc1f886-6165-4b44-b229-3b40a2c018fa",
+      "company": "Fairway Lawns",
+      "title": "IT Support Engineer I",
+      "locations": [
+        "1001 Technology Drive, Little Rock, AR, 72223, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740255?listingId=a0f6a33a-84ab-4568-ad0a-042ce6c0679e",
+      "url": "https://trueinterview.io/jobs/fairway-lawns-it-support-engineer-i-ccc1f8866165",
+      "postedAt": "2026-12-17T05:22:17.000Z",
+      "updatedAt": "2026-12-17T05:22:17.000Z"
     },
     {
       "id": "b99e147a-d011-4caa-bed8-b09119399ec8",
@@ -462,7 +514,8 @@
       "company": "Gainwell Technologies",
       "title": "Associate Professional Programmer Analyst",
       "locations": [
-        "Texas, United States"
+        "Texas, United States",
+        "Any city, TX, US, 99999"
       ],
       "cities": [],
       "countries": [
@@ -477,7 +530,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501630144/",
+      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=gainwellte&rcm_site_locale=en_US&career_job_req_id=38128",
       "url": "https://trueinterview.io/jobs/gainwell-technologies-associate-professional-programmer-analyst-a7a2669eb0a3",
       "postedAt": "2026-12-16T23:05:00.000Z",
       "updatedAt": "2026-12-16T23:05:00.000Z"
@@ -558,31 +611,6 @@
       "updatedAt": "2026-12-16T21:15:00.000Z"
     },
     {
-      "id": "f5637416-4117-407a-b0ad-155954b45930",
-      "company": "McDonald's Corporation",
-      "title": "Software Engineer I",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=mcdonaldsc&rcm_site_locale=en_US&career_job_req_id=6084",
-      "url": "https://trueinterview.io/jobs/mcdonald-s-corporation-software-engineer-i-f56374164117",
-      "postedAt": "2026-12-16T20:59:37.000Z",
-      "updatedAt": "2026-12-16T20:59:37.000Z"
-    },
-    {
       "id": "c1d301b7-b724-4d99-a8ac-eb469add7042",
       "company": "ELM MicroGrid",
       "title": "Power Systems Electrical Engineer",
@@ -631,6 +659,35 @@
       "url": "https://trueinterview.io/jobs/sap-junior-c-cpp-and-platform-developer-21edb0a3bb91",
       "postedAt": "2026-12-16T20:41:00.000Z",
       "updatedAt": "2026-12-16T20:41:00.000Z"
+    },
+    {
+      "id": "d1843245-5a74-41e3-8c27-dc3250fa0e39",
+      "company": "Co-operators",
+      "title": "Associate Site Reliability Specialist",
+      "locations": [
+        "Toronto, ON, CAN",
+        "Mississauga, ON, CAN",
+        "Guelph, ON, CAN"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Site Reliability Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting.ultipro.com/coo5000coop/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=38782959-87b3-4a3d-a1ed-c654f130c10b",
+      "url": "https://trueinterview.io/jobs/co-operators-associate-site-reliability-specialist-d18432455a74",
+      "postedAt": "2026-12-16T20:27:02.000Z",
+      "updatedAt": "2026-12-16T20:27:02.000Z"
     },
     {
       "id": "6d38b370-4170-4700-a42d-2b4343b4ccff",
@@ -1044,6 +1101,31 @@
       "updatedAt": "2026-12-16T16:05:00.000Z"
     },
     {
+      "id": "34c828f8-112e-4d98-a724-13f2936132d1",
+      "company": "EarthLink",
+      "title": "Technical Support Representative",
+      "locations": [
+        "Athens, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.earthlink.net/about-us/careers/job-listings/?gnk=job&gni=8a7885bca184738301a1a28e005e31ee&gns=Indeed+Free",
+      "url": "https://trueinterview.io/jobs/earthlink-technical-support-representative-34c828f8112e",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T15:53:04.000Z"
+    },
+    {
       "id": "3d6686cb-2e7f-4d2e-b64f-9be0fa71fe21",
       "company": "Divine Talent",
       "title": ".NET Developer - Entry Level",
@@ -1219,48 +1301,6 @@
       "url": "https://trueinterview.io/jobs/atc-ai-product-owner-entry-level-593879bd3c95",
       "postedAt": "2026-12-16T11:29:00.000Z",
       "updatedAt": "2026-12-16T11:29:00.000Z"
-    },
-    {
-      "id": "b43bd3f3-d199-4267-89b7-e738041e759e",
-      "company": "Atos",
-      "title": "1st Line Service Desk Apprentice",
-      "locations": [
-        "Aberdeen",
-        "Aberystwyth",
-        "Andover",
-        "Armagh",
-        "Ashford",
-        "Aylesbury",
-        "Ayr",
-        "B'mouth",
-        "Balham",
-        "Ballymena",
-        "Banbury",
-        "Banff",
-        "Bangor",
-        "Barking",
-        "Barnsley",
-        "Barnstaple",
-        "Barnwood",
-        "Barrow",
-        "Beeston",
-        "Belfast"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&rcm_site_locale=en_US&career_job_req_id=551946",
-      "url": "https://trueinterview.io/jobs/atos-1st-line-service-desk-apprentice-b43bd3f3d199",
-      "postedAt": "2026-12-16T10:24:20.000Z",
-      "updatedAt": "2026-12-16T10:24:20.000Z"
     },
     {
       "id": "d1b20900-3cd3-4a13-9006-c7187e06ed6b",
@@ -1442,31 +1482,6 @@
       "source": "indeed",
       "applyUrl": "https://www.asm.com/open-vacancies/asm-global-early-careers-engineering-technology-5082183101?gh_jid=5082183101",
       "url": "https://trueinterview.io/jobs/asm-global-early-careers-engineering-and-technology-d58c9261462d",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "34c828f8-112e-4d98-a724-13f2936132d1",
-      "company": "EarthLink",
-      "title": "Technical Support Representative",
-      "locations": [
-        "Athens, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.earthlink.net/about-us/careers/job-listings/?gnk=job&gni=8a7885bca184738301a1a28e005e31ee&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/earthlink-technical-support-representative-34c828f8112e",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -6464,6 +6479,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/2r8f7lnf8us",
       "url": "https://trueinterview.io/jobs/jensen-hughes-graduate-fire-safety-engineer-979548f34659",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "43d70f9c-1272-42d2-9de1-3ec38b4b4e3b",
+      "company": "John Deere",
+      "title": "Part-Time Student - Quality Engineer - Ankeny, IA",
+      "locations": [
+        "Ankeny, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.deere.com/careers/job/137485003578?domain=johndeere.com",
+      "url": "https://trueinterview.io/jobs/john-deere-part-time-student-quality-engineer-ankeny-ia-43d70f9c1272",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -13886,31 +13926,6 @@
       "updatedAt": "2026-12-05T13:49:00.000Z"
     },
     {
-      "id": "36ae6b3d-8aa4-4706-bee8-8eedba8a5d19",
-      "company": "GE Vernova",
-      "title": "GE Vernova Product Definition Engineer Electrical & Instrumentation",
-      "locations": [
-        "Greenville, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489596772/",
-      "url": "https://trueinterview.io/jobs/ge-vernova-product-definition-engineer-electrical-36ae6b3d8aa4",
-      "postedAt": "2026-12-05T13:42:00.000Z",
-      "updatedAt": "2026-12-05T13:42:00.000Z"
-    },
-    {
       "id": "594d59d8-6856-44d3-bf0c-a1262dd8f0c1",
       "company": "Techlyntra",
       "title": "Junior Software Engineer",
@@ -17559,6 +17574,35 @@
       "url": "https://trueinterview.io/jobs/foth-civil-engineer-transportation-structural-4c14d5a1ae43",
       "postedAt": "2026-12-02T22:13:34.000Z",
       "updatedAt": "2026-12-02T22:13:34.000Z"
+    },
+    {
+      "id": "31dfea69-9aa3-4718-9e00-e8ab3276d285",
+      "company": "Capgemini",
+      "title": "Junior Data & AI Engineer",
+      "locations": [
+        "New York, NY, US",
+        "New York, NY",
+        "New York City Metropolitan Area"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US&career_job_req_id=603325",
+      "url": "https://trueinterview.io/jobs/capgemini-junior-data-and-ai-engineer-31dfea699aa3",
+      "postedAt": "2026-12-02T16:22:58.000Z",
+      "updatedAt": "2026-12-02T21:56:00.000Z"
     },
     {
       "id": "06d32b12-3657-418d-9ba6-2bb220c6244b",
@@ -45902,81 +45946,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-ai-vision-research-engineer-graduate-pico-2026-start-phd-1b4e2ead1e76",
       "postedAt": "2026-11-17T15:05:00.000Z",
       "updatedAt": "2026-11-17T15:05:00.000Z"
-    },
-    {
-      "id": "bd2f74f6-c0f0-4813-9359-1378d0b6f114",
-      "company": "J RAM IT Consulting",
-      "title": "Ghost Draft Developer",
-      "locations": [
-        "Farmington, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490149116/",
-      "url": "https://trueinterview.io/jobs/j-ram-it-consulting-ghost-draft-developer-bd2f74f6c0f0",
-      "postedAt": "2026-11-17T14:22:00.000Z",
-      "updatedAt": "2026-11-17T14:22:00.000Z"
-    },
-    {
-      "id": "92b40977-259e-4cd6-b08b-10b5307c51e2",
-      "company": "Siemens",
-      "title": "Data Analyst- Technology and Finance Audit",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483235494/",
-      "url": "https://trueinterview.io/jobs/siemens-data-analyst-technology-and-finance-audit-92b40977259e",
-      "postedAt": "2026-11-17T14:09:00.000Z",
-      "updatedAt": "2026-11-17T14:09:00.000Z"
-    },
-    {
-      "id": "ebab6999-0e07-4b7f-a94f-54a8d1f9b502",
-      "company": "G2i",
-      "title": "Remote Developer | G2i Talent Pool",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481835726/",
-      "url": "https://trueinterview.io/jobs/g2i-remote-developer-g2i-talent-pool-ebab69990e07",
-      "postedAt": "2026-11-17T14:06:00.000Z",
-      "updatedAt": "2026-11-17T14:06:00.000Z"
     },
     {
       "id": "90202c78-bcb2-42a5-b0a6-b82b3f2214dd",
