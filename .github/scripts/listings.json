@@ -6,312 +6,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T22:06:20.812Z",
-  "count": 2019,
+  "listingsChangedAt": "2026-12-17T23:06:34.454Z",
+  "count": 2003,
   "listings": [
     {
-      "id": "a77607f4-5c1e-4193-b3b9-281b78519259",
-      "company": "J RAM IT Consulting",
-      "title": "AI Automation Engineer, Code Security & Remediation",
+      "id": "303e2a7b-b5b2-41b9-a5d2-96a347188a08",
+      "company": "Velaura AI",
+      "title": "Design Verification Engineer - Power Management",
       "locations": [
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503769603/",
-      "url": "https://trueinterview.io/jobs/j-ram-it-consulting-ai-automation-engineer-code-security-a77607f45c1e",
-      "postedAt": "2026-12-17T21:41:00.000Z",
-      "updatedAt": "2026-12-17T21:41:00.000Z"
-    },
-    {
-      "id": "64c94118-abde-4029-be08-55f3726b2bf5",
-      "company": "Collabera",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "Louisiana, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502022728/",
-      "url": "https://trueinterview.io/jobs/collabera-site-reliability-engineer-64c94118abde",
-      "postedAt": "2026-12-17T21:40:00.000Z",
-      "updatedAt": "2026-12-17T21:40:00.000Z"
-    },
-    {
-      "id": "5e481603-9cd9-4c58-acaf-a150c53b93ff",
-      "company": "Synergy Business Consulting, Inc.",
-      "title": "AI Security Engineer",
-      "locations": [
-        "Washington DC-Baltimore Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502409966/",
-      "url": "https://trueinterview.io/jobs/synergy-business-consulting-inc-ai-security-engineer-5e4816039cd9",
-      "postedAt": "2026-12-17T21:33:00.000Z",
-      "updatedAt": "2026-12-17T21:33:00.000Z"
-    },
-    {
-      "id": "f63f0b06-a1d2-4945-baa8-5a85eb2a0869",
-      "company": "TikTok",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer",
-      "locations": [
-        "San Jose, CA"
+        "Santa Clara, CA"
       ],
       "cities": [
-        "San Jose, CA"
+        "Santa Clara, CA"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
+      "category": "Other",
       "family": "Software",
-      "role": "Platform Engineer",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502463859/",
-      "url": "https://trueinterview.io/jobs/tiktok-multi-cloud-cdn-scheduling-platform-engineer-f63f0b06a1d2",
-      "postedAt": "2026-12-17T21:27:00.000Z",
-      "updatedAt": "2026-12-17T21:27:00.000Z"
-    },
-    {
-      "id": "ce27f276-8afc-45d9-bb37-9d477922409f",
-      "company": "Mindlance",
-      "title": "DevOps Engineer",
-      "locations": [
-        "Juno Beach, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503783024/",
-      "url": "https://trueinterview.io/jobs/mindlance-devops-engineer-ce27f2768afc",
-      "postedAt": "2026-12-17T21:17:00.000Z",
-      "updatedAt": "2026-12-17T21:17:00.000Z"
-    },
-    {
-      "id": "f882b04e-8995-4c5e-9f12-bfd2e56524c4",
-      "company": "SANS Consulting Services, Inc.",
-      "title": "Application Security Engineer or AppSec Engineer",
-      "locations": [
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502031425/",
-      "url": "https://trueinterview.io/jobs/sans-consulting-services-inc-application-security-engineer-f882b04e8995",
-      "postedAt": "2026-12-17T21:03:00.000Z",
-      "updatedAt": "2026-12-17T21:03:00.000Z"
-    },
-    {
-      "id": "e185fe86-cdd1-45ee-b942-6867b298e914",
-      "company": "GAP Solutions, Inc.",
-      "title": "Data Engineer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502026547/",
-      "url": "https://trueinterview.io/jobs/gap-solutions-inc-data-engineer-e185fe86cdd1",
-      "postedAt": "2026-12-17T21:02:00.000Z",
-      "updatedAt": "2026-12-17T21:02:00.000Z"
-    },
-    {
-      "id": "40c8f24e-3063-4f32-b152-ef3529854fad",
-      "company": "CTC",
-      "title": "Infrastructure Engineer (AI)",
-      "locations": [
-        "Moline, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502021798/",
-      "url": "https://trueinterview.io/jobs/ctc-infrastructure-engineer-ai-40c8f24e3063",
-      "postedAt": "2026-12-17T20:59:00.000Z",
-      "updatedAt": "2026-12-17T20:59:00.000Z"
-    },
-    {
-      "id": "36ef02a6-b8b0-49f7-b8fd-486f2e79ffcb",
-      "company": "Johnson Technology Systems Inc",
-      "title": "Platform Network Engineer",
-      "locations": [
-        "Radford, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502461827/",
-      "url": "https://trueinterview.io/jobs/johnson-technology-systems-inc-platform-network-engineer-36ef02a6b8b0",
-      "postedAt": "2026-12-17T20:42:00.000Z",
-      "updatedAt": "2026-12-17T20:42:00.000Z"
-    },
-    {
-      "id": "35cecaa9-22a7-4361-a6c6-1fa04823ec25",
-      "company": "Network Designs, Inc.",
-      "title": "Cybersecurity & Vulnerability Management Analyst",
-      "locations": [
-        "McLean, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503762569/",
-      "url": "https://trueinterview.io/jobs/network-designs-inc-cybersecurity-and-vulnerability-management-35cecaa922a7",
-      "postedAt": "2026-12-17T20:42:00.000Z",
-      "updatedAt": "2026-12-17T20:42:00.000Z"
-    },
-    {
-      "id": "e1c873ef-a1a8-4494-b55c-c040b3dd4409",
-      "company": "TraceLock Security LLC",
-      "title": "Penetration Tester & Vulnerability Assessment Consultant",
-      "locations": [
-        "South Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503778078/",
-      "url": "https://trueinterview.io/jobs/tracelock-security-llc-penetration-tester-and-vulnerability-e1c873efa1a8",
-      "postedAt": "2026-12-17T20:42:00.000Z",
-      "updatedAt": "2026-12-17T20:42:00.000Z"
-    },
-    {
-      "id": "8d3fef7d-0dc9-4e76-89b9-c07d9dfe74e4",
-      "company": "University of Virginia",
-      "title": "Cybersecurity and Risk Analyst",
-      "locations": [
-        "Charlottesville, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503750556/",
-      "url": "https://trueinterview.io/jobs/university-of-virginia-cybersecurity-and-risk-analyst-8d3fef7d0dc9",
-      "postedAt": "2026-12-17T20:42:00.000Z",
-      "updatedAt": "2026-12-17T20:42:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502484370/",
+      "url": "https://trueinterview.io/jobs/velaura-ai-design-verification-engineer-power-management-303e2a7bb5b2",
+      "postedAt": "2026-12-17T22:43:00.000Z",
+      "updatedAt": "2026-12-17T22:43:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -370,112 +93,6 @@
       "url": "https://trueinterview.io/jobs/jobot-product-engineer-e99b177b04b6",
       "postedAt": "2026-12-17T20:15:00.000Z",
       "updatedAt": "2026-12-17T20:15:00.000Z"
-    },
-    {
-      "id": "a8348ca0-1462-4084-b88f-9208abe73158",
-      "company": "Ekcel Technologies Inc",
-      "title": "GCP GKE (Google Kubernetes Engine) Engineer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503761510/",
-      "url": "https://trueinterview.io/jobs/ekcel-technologies-inc-gcp-gke-google-kubernetes-engine-engineer-a8348ca01462",
-      "postedAt": "2026-12-17T19:42:00.000Z",
-      "updatedAt": "2026-12-17T19:42:00.000Z"
-    },
-    {
-      "id": "3451f2ad-7d0f-438f-9808-a47c64f3796d",
-      "company": "Little Caesars Pizza",
-      "title": "Cybersecurity Risk and Compliance Engineer",
-      "locations": [
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503741513/",
-      "url": "https://trueinterview.io/jobs/little-caesars-pizza-cybersecurity-risk-and-compliance-engineer-3451f2ad7d0f",
-      "postedAt": "2026-12-17T19:42:00.000Z",
-      "updatedAt": "2026-12-17T19:42:00.000Z"
-    },
-    {
-      "id": "24351f1b-3601-4694-a7cb-14105e9f8f55",
-      "company": "Staffing Spot, Inc.",
-      "title": "KUBERNETES ENGINEER WITH NETWORK SKILLS",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502460332/",
-      "url": "https://trueinterview.io/jobs/staffing-spot-inc-kubernetes-engineer-with-network-skills-24351f1b3601",
-      "postedAt": "2026-12-17T19:42:00.000Z",
-      "updatedAt": "2026-12-17T19:42:00.000Z"
-    },
-    {
-      "id": "f3e3cb41-1581-4337-823a-afb21c848b82",
-      "company": "TikTok USDS Joint Venture",
-      "title": "Site Reliability Engineer, Applied Machine Learning (Night-Shift)",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503755505/",
-      "url": "https://trueinterview.io/jobs/tiktok-usds-joint-venture-site-reliability-engineer-applied-machine-f3e3cb411581",
-      "postedAt": "2026-12-17T19:42:00.000Z",
-      "updatedAt": "2026-12-17T19:42:00.000Z"
     },
     {
       "id": "5c660789-8407-4abb-b272-3cbc575b1ab0",
@@ -1074,7 +691,8 @@
       "company": "Fairway Lawns",
       "title": "IT Support Engineer I",
       "locations": [
-        "1001 Technology Drive, Little Rock, AR, 72223, US"
+        "1001 Technology Drive, Little Rock, AR, 72223, US",
+        "Little Rock, AR"
       ],
       "cities": [],
       "countries": [
@@ -45187,31 +44805,6 @@
       "url": "https://trueinterview.io/jobs/the-ame-group-it-desktop-support-service-technician-654e989c42c6",
       "postedAt": "2026-11-17T06:00:00.000Z",
       "updatedAt": "2026-11-17T23:39:21.000Z"
-    },
-    {
-      "id": "94677165-52dd-45b7-bd0d-80465df878f5",
-      "company": "CoServ",
-      "title": "System Planning Engineer 1",
-      "locations": [
-        "Corinth, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=8a2d3817-024b-4417-a5e3-e80eb3703c0f&postingId=fc85f181-7dd7-45cd-91f2-60dd3d5947d5",
-      "url": "https://trueinterview.io/jobs/coserv-system-planning-engineer-1-9467716552dd",
-      "postedAt": "2026-11-17T22:20:55.000Z",
-      "updatedAt": "2026-11-17T22:20:55.000Z"
     },
     {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
