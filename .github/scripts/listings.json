@@ -6,9 +6,117 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T20:07:36.497Z",
-  "count": 2002,
+  "listingsChangedAt": "2026-12-17T21:06:37.333Z",
+  "count": 2004,
   "listings": [
+    {
+      "id": "a96ab8ec-faac-4c83-b6b4-e58ef4ef49f4",
+      "company": "Pavago",
+      "title": "AI Product Engineer (Full Stack)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503716983/",
+      "url": "https://trueinterview.io/jobs/pavago-ai-product-engineer-full-stack-a96ab8ecfaac",
+      "postedAt": "2026-12-17T20:40:00.000Z",
+      "updatedAt": "2026-12-17T20:40:00.000Z"
+    },
+    {
+      "id": "1263a62f-dada-42fb-9894-0794a466113f",
+      "company": "Epic",
+      "title": "Entry-Level Software Developer",
+      "locations": [
+        "Pensacola, FL",
+        "Sarasota, FL",
+        "Lakeland, FL",
+        "West Palm Beach, FL",
+        "Eau Claire, WI",
+        "Peoria, IL",
+        "Scranton, PA",
+        "West Lafayette, IN",
+        "Tyler, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502308254/",
+      "url": "https://trueinterview.io/jobs/epic-entry-level-software-developer-1263a62fdada",
+      "postedAt": "2026-12-16T23:41:00.000Z",
+      "updatedAt": "2026-12-17T20:17:00.000Z"
+    },
+    {
+      "id": "e99b177b-04b6-454f-b858-2a4b08389ad8",
+      "company": "Jobot",
+      "title": "Product Engineer",
+      "locations": [
+        "Elyria, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502039014/",
+      "url": "https://trueinterview.io/jobs/jobot-product-engineer-e99b177b04b6",
+      "postedAt": "2026-12-17T20:15:00.000Z",
+      "updatedAt": "2026-12-17T20:15:00.000Z"
+    },
+    {
+      "id": "5c660789-8407-4abb-b272-3cbc575b1ab0",
+      "company": "Vaspire Technologies Inc.",
+      "title": "Data Engineer",
+      "locations": [
+        "Rocklin, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502461193/",
+      "url": "https://trueinterview.io/jobs/vaspire-technologies-inc-data-engineer-5c6607898407",
+      "postedAt": "2026-12-17T19:37:00.000Z",
+      "updatedAt": "2026-12-17T19:37:00.000Z"
+    },
     {
       "id": "2ac1150c-c8c2-4a5b-a58a-37138b1fa2b5",
       "company": "Evio",
@@ -315,6 +423,31 @@
       "updatedAt": "2026-12-17T16:00:00.000Z"
     },
     {
+      "id": "86a2a0bc-63b3-440a-a55b-9e4ebc7a2984",
+      "company": "Onboardworks",
+      "title": "Web Developer- fresher",
+      "locations": [
+        "Texas City, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=830bb663e2e44196",
+      "url": "https://trueinterview.io/jobs/onboardworks-web-developer-fresher-86a2a0bc63b3",
+      "postedAt": "2026-12-17T15:21:07.000Z",
+      "updatedAt": "2026-12-17T15:21:07.000Z"
+    },
+    {
       "id": "34be32ea-244b-494e-aea5-61d4fdf938ac",
       "company": "Laiba technology",
       "title": "Hardware Design Engineer",
@@ -502,6 +635,56 @@
       "updatedAt": "2026-12-17T06:49:00.000Z"
     },
     {
+      "id": "417c5df9-745f-4bcb-a5c0-d8e7f5a0dd97",
+      "company": "BAE Systems USA",
+      "title": "Software Engineer I",
+      "locations": [
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.baesystems.com/global/en/job/134073BR",
+      "url": "https://trueinterview.io/jobs/bae-systems-usa-software-engineer-i-417c5df9745f",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "dc101c5a-dbd8-4f29-98dc-aaa616f0c5a5",
+      "company": "NVIDIA",
+      "title": "Software Verification Engineer - New College Grad 2027",
+      "locations": [
+        "Westford, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657",
+      "url": "https://trueinterview.io/jobs/nvidia-software-verification-engineer-new-college-grad-2027-dc101c5adbd8",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "ccc1f886-6165-4b44-b229-3b40a2c018fa",
       "company": "Fairway Lawns",
       "title": "IT Support Engineer I",
@@ -632,31 +815,6 @@
       "updatedAt": "2026-12-17T04:48:00.000Z"
     },
     {
-      "id": "8342e844-5575-42a1-9a36-ae21acab7e09",
-      "company": "Systems Planning & Analysis",
-      "title": "Software Test Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503400445/",
-      "url": "https://trueinterview.io/jobs/systems-planning-and-analysis-software-test-engineer-8342e8445575",
-      "postedAt": "2026-12-17T01:18:00.000Z",
-      "updatedAt": "2026-12-17T01:18:00.000Z"
-    },
-    {
       "id": "d628aba3-1e63-4936-93e4-3423f333019c",
       "company": "Hewlett Packard Enterprise",
       "title": "Software Engineer Next-Gen Tech Accelerator Program",
@@ -707,34 +865,6 @@
       "url": "https://trueinterview.io/jobs/sap-devops-engineering-associate-cc23bc66c979",
       "postedAt": "2026-12-17T00:16:00.000Z",
       "updatedAt": "2026-12-17T00:16:00.000Z"
-    },
-    {
-      "id": "1263a62f-dada-42fb-9894-0794a466113f",
-      "company": "Epic",
-      "title": "Entry-Level Software Developer",
-      "locations": [
-        "Pensacola, FL",
-        "Sarasota, FL",
-        "Lakeland, FL",
-        "West Palm Beach, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502308254/",
-      "url": "https://trueinterview.io/jobs/epic-entry-level-software-developer-1263a62fdada",
-      "postedAt": "2026-12-16T23:41:00.000Z",
-      "updatedAt": "2026-12-16T23:41:00.000Z"
     },
     {
       "id": "c812cc93-db0f-4b23-8a22-0aaf06d2b198",
@@ -883,35 +1013,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501614447/",
+      "applyUrl": "https://jobs.nabors.com/en/sites/nabors-careers/job/1002085",
       "url": "https://trueinterview.io/jobs/nabors-industries-ace-software-developer-it-ai-center-of-excellence-d723253e39dd",
       "postedAt": "2026-12-16T21:15:00.000Z",
       "updatedAt": "2026-12-16T21:15:00.000Z"
-    },
-    {
-      "id": "c1d301b7-b724-4d99-a8ac-eb469add7042",
-      "company": "ELM MicroGrid",
-      "title": "Power Systems Electrical Engineer",
-      "locations": [
-        "The Colony, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=99404de6239b99e8",
-      "url": "https://trueinterview.io/jobs/elm-microgrid-power-systems-electrical-engineer-c1d301b7b724",
-      "postedAt": "2026-12-16T20:51:24.000Z",
-      "updatedAt": "2026-12-16T20:51:24.000Z"
     },
     {
       "id": "21edb0a3-bb91-4bd5-acc5-2ba61c75d58f",
@@ -1787,6 +1892,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1214043EXTERNALENUS/AIOps-Product-Manager-Graduate",
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-aiops-product-manager-graduate-796cbfe9689f",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "e2c9b2a6-c6b0-467c-9c7f-64feed89d1bf",
+      "company": "J.F. Taylor, Inc.",
+      "title": "Software Developer",
+      "locations": [
+        "Great Mills, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.appone.com/applinkportal.asp?r_id=7234130&AdCode=Indeed11267",
+      "url": "https://trueinterview.io/jobs/j-f-taylor-inc-software-developer-e2c9b2a6c6b0",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -31660,31 +31790,6 @@
       "updatedAt": "2026-11-24T06:00:00.000Z"
     },
     {
-      "id": "5fd1dd1b-be74-42ec-bc30-3b5c6846a4e4",
-      "company": "J.F. Taylor, Inc.",
-      "title": "Software/Data Scientist",
-      "locations": [
-        "Great Mills, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.appone.com/applinkportal.asp?r_id=7229650&AdCode=Indeed11267",
-      "url": "https://trueinterview.io/jobs/j-f-taylor-inc-software-data-scientist-5fd1dd1bbe74",
-      "postedAt": "2026-11-24T06:00:00.000Z",
-      "updatedAt": "2026-11-24T06:00:00.000Z"
-    },
-    {
       "id": "ed9d65a0-3c13-49ce-8b98-9936b17bc11d",
       "company": "Kiewit Corporation",
       "title": "Welding Engineer - 1Kiewit Quality",
@@ -44747,56 +44852,6 @@
       "url": "https://trueinterview.io/jobs/university-of-notre-dame-on-call-security-monitor-ndpd-5449edce4982",
       "postedAt": "2026-11-17T20:54:42.000Z",
       "updatedAt": "2026-11-17T20:54:42.000Z"
-    },
-    {
-      "id": "417d44cd-7a40-4e98-8ae0-bf5ea2525ba3",
-      "company": "Torentify",
-      "title": "Mobile Applications Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491587805/",
-      "url": "https://trueinterview.io/jobs/torentify-mobile-applications-developer-417d44cd7a40",
-      "postedAt": "2026-11-17T20:23:00.000Z",
-      "updatedAt": "2026-11-17T20:23:00.000Z"
-    },
-    {
-      "id": "0a23850e-1759-46ad-b931-1f9c8833b2bf",
-      "company": "TekWissen India",
-      "title": "Software Engineer - IT",
-      "locations": [
-        "Lexington, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491742040/",
-      "url": "https://trueinterview.io/jobs/tekwissen-india-software-engineer-it-0a23850e1759",
-      "postedAt": "2026-11-17T19:51:00.000Z",
-      "updatedAt": "2026-11-17T19:51:00.000Z"
     },
     {
       "id": "bbfcd2ea-ab2f-4e79-ba2d-cff75436e362",
