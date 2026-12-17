@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T10:07:18.483Z",
-  "count": 2051,
+  "listingsChangedAt": "2026-12-17T11:06:38.379Z",
+  "count": 2045,
   "listings": [
     {
       "id": "9244da0b-e9c9-466e-94ca-1ac383621c4d",
@@ -1392,31 +1392,6 @@
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
-      "id": "c0ac4d3a-684c-41cb-abe4-a7814bf569de",
-      "company": "Larridin",
-      "title": "GTM Engineer",
-      "locations": [
-        "Hamilton, MT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/larridin/b254c837-44d4-44f8-b1a4-ae23613823c9",
-      "url": "https://trueinterview.io/jobs/larridin-gtm-engineer-c0ac4d3a684c",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
       "id": "d8d08700-6e5c-4a22-b6b7-65fbc89a5af6",
       "company": "MITRE",
       "title": "Modeling and Simulation Engineer, Associate",
@@ -2512,6 +2487,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/j1s4p1w17us",
       "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "a77d2e64-6ddb-478a-a40b-eb303920cc7d",
+      "company": "Amazon.com",
+      "title": "Security Engineer I, RTA Security Engineering",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10631544/security-engineer-i-rta-security-engineering?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-security-engineer-i-rta-security-engineering-a77d2e646ddb",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -46004,135 +46004,6 @@
       "updatedAt": "2026-11-17T12:09:00.000Z"
     },
     {
-      "id": "bc4e162b-52cd-4ea2-92a0-cdfd9897da7d",
-      "company": "佳期投资 (JQ Investments)",
-      "title": "Quantitative Researcher",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491136001/",
-      "url": "https://trueinterview.io/jobs/jq-investments-quantitative-researcher-bc4e162b52cd",
-      "postedAt": "2026-11-17T10:09:00.000Z",
-      "updatedAt": "2026-11-17T10:09:00.000Z"
-    },
-    {
-      "id": "c97840d8-bdfd-4d6c-8873-2e45f9edd76b",
-      "company": "Atlassian",
-      "title": "AI Researcher (PhD), 2027 Graduate Canada",
-      "locations": [
-        "Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483753984/",
-      "url": "https://trueinterview.io/jobs/atlassian-ai-researcher-phd-2027-graduate-canada-c97840d8bdfd",
-      "postedAt": "2026-11-17T10:08:00.000Z",
-      "updatedAt": "2026-11-17T10:08:00.000Z"
-    },
-    {
-      "id": "316d6b28-7407-4af5-a8f8-bd8ba1297e6c",
-      "company": "TSMC",
-      "title": "[2026 TSMC US Fall Campus Recruitment] Design and Technology Platform Engineer (DTP)",
-      "locations": [
-        "Hsinchu City, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447286461/",
-      "url": "https://trueinterview.io/jobs/tsmc-2026-tsmc-us-fall-campus-recruitment-design-and-technology-316d6b287407",
-      "postedAt": "2026-11-17T10:08:00.000Z",
-      "updatedAt": "2026-11-17T10:08:00.000Z"
-    },
-    {
-      "id": "d53771fb-2507-4efa-acb2-bdb3d68f9651",
-      "company": "TSMC",
-      "title": "[2026 TSMC US Fall Campus Recruitment] Quality & Reliability Engineer (Q&R)",
-      "locations": [
-        "Hsinchu City, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447500275/",
-      "url": "https://trueinterview.io/jobs/tsmc-2026-tsmc-us-fall-campus-recruitment-quality-and-reliability-d53771fb2507",
-      "postedAt": "2026-11-17T10:08:00.000Z",
-      "updatedAt": "2026-11-17T10:08:00.000Z"
-    },
-    {
-      "id": "7b3aee53-1c4d-4765-b893-d26ab263c735",
-      "company": "ByteDance",
-      "title": "Applied Scientist - LLM Training System as a Service - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475524309/",
-      "url": "https://trueinterview.io/jobs/bytedance-applied-scientist-llm-training-system-as-a-service-global-7b3aee531c4d",
-      "postedAt": "2026-11-17T10:05:00.000Z",
-      "updatedAt": "2026-11-17T10:05:00.000Z"
-    },
-    {
       "id": "ab61563f-1452-44a0-a257-c3159a759500",
       "company": "CERN",
       "title": "Database Software Engineer (BE-CSS-IDE-2026-260-GRAE)",
@@ -52121,31 +51992,6 @@
       "source": "trueinterview",
       "applyUrl": "https://job-boards.greenhouse.io/canonical/jobs/2925180",
       "url": "https://trueinterview.io/jobs/canonical-ubuntu-security-engineer-0b850b13be84",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "6109d8d8-2fc3-4a6f-88f9-d7bfdca0cd2e",
-      "company": "Samsung",
-      "title": "Photo Equipment Engineer",
-      "locations": [
-        "12100 Samsung Blvd, Austin, TX, USA, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Photo-Equipment-Engineer_R121561",
-      "url": "https://trueinterview.io/jobs/samsung-photo-equipment-engineer-6109d8d82fc3",
       "postedAt": "2026-10-22T00:00:00.000Z",
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
