@@ -6,19 +6,17 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T23:06:14.251Z",
-  "count": 2074,
+  "listingsChangedAt": "2026-12-17T00:17:11.197Z",
+  "count": 2075,
   "listings": [
     {
-      "id": "770744a9-7610-4de8-a444-cd5db15cb817",
-      "company": "Numeral",
-      "title": "Software Engineer, Infrastructure",
+      "id": "8c2b0e19-20f4-4996-b254-60221e0c746b",
+      "company": "North",
+      "title": "Software Engineer, Data",
       "locations": [
-        "San Francisco, CA"
+        "Brooklyn, NY"
       ],
-      "cities": [
-        "San Francisco, CA"
-      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
@@ -31,10 +29,110 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503291099/",
-      "url": "https://trueinterview.io/jobs/numeral-software-engineer-infrastructure-770744a97610",
-      "postedAt": "2026-12-16T22:37:00.000Z",
-      "updatedAt": "2026-12-16T22:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503280891/",
+      "url": "https://trueinterview.io/jobs/north-software-engineer-data-8c2b0e1920f4",
+      "postedAt": "2026-12-16T23:45:00.000Z",
+      "updatedAt": "2026-12-16T23:45:00.000Z"
+    },
+    {
+      "id": "c812cc93-db0f-4b23-8a22-0aaf06d2b198",
+      "company": "UST",
+      "title": "Junior Software Developer",
+      "locations": [
+        "Aliso Viejo, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501618572/",
+      "url": "https://trueinterview.io/jobs/ust-junior-software-developer-c812cc93db0f",
+      "postedAt": "2026-12-16T23:15:00.000Z",
+      "updatedAt": "2026-12-16T23:15:00.000Z"
+    },
+    {
+      "id": "49c75829-a844-4c9e-a0b5-56ff837463ed",
+      "company": "International",
+      "title": "Entry-Level Platform Engineer",
+      "locations": [
+        "Lisle, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501621574/",
+      "url": "https://trueinterview.io/jobs/international-entry-level-platform-engineer-49c75829a844",
+      "postedAt": "2026-12-16T23:11:00.000Z",
+      "updatedAt": "2026-12-16T23:11:00.000Z"
+    },
+    {
+      "id": "a7a2669e-b0a3-4472-bf2d-9a09b59b13e3",
+      "company": "Gainwell Technologies",
+      "title": "Associate Professional Programmer Analyst",
+      "locations": [
+        "Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501630144/",
+      "url": "https://trueinterview.io/jobs/gainwell-technologies-associate-professional-programmer-analyst-a7a2669eb0a3",
+      "postedAt": "2026-12-16T23:05:00.000Z",
+      "updatedAt": "2026-12-16T23:05:00.000Z"
+    },
+    {
+      "id": "6df17b9d-ace9-47a1-9705-d3c8c620842a",
+      "company": "MaximaTek",
+      "title": "Hardware Engineer",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503264831/",
+      "url": "https://trueinterview.io/jobs/maximatek-hardware-engineer-6df17b9dace9",
+      "postedAt": "2026-12-16T22:42:00.000Z",
+      "updatedAt": "2026-12-16T22:42:00.000Z"
     },
     {
       "id": "d723253e-39dd-4d1c-94f5-c7d5d71ce7ad",
@@ -9628,31 +9726,6 @@
       "url": "https://trueinterview.io/jobs/qualcomm-engineer-full-stack-platform-development-abd795a8a159",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T17:09:00.000Z"
-    },
-    {
-      "id": "bdfd30e3-c595-4a0e-ae04-bd862f6fff9e",
-      "company": "Horace Mann",
-      "title": "Software Engineer I",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499022062/",
-      "url": "https://trueinterview.io/jobs/horace-mann-software-engineer-i-bdfd30e3c595",
-      "postedAt": "2026-12-08T17:07:00.000Z",
-      "updatedAt": "2026-12-08T17:07:00.000Z"
     },
     {
       "id": "1d48e64f-8c5d-434b-8ce0-d298290286fc",
@@ -46780,31 +46853,6 @@
       "updatedAt": "2026-11-17T00:00:00.000Z"
     },
     {
-      "id": "be6d65b6-dc8b-4baf-bbb2-837cac1ca022",
-      "company": "General Atomics Aeronautical Systems",
-      "title": "Aerospace Tools & Software Engineer",
-      "locations": [
-        "Poway, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491518819/",
-      "url": "https://trueinterview.io/jobs/general-atomics-aeronautical-systems-aerospace-tools-and-software-be6d65b6dc8b",
-      "postedAt": "2026-11-16T23:09:00.000Z",
-      "updatedAt": "2026-11-16T23:09:00.000Z"
-    },
-    {
       "id": "efa8ae29-af25-401d-9a11-9f4b3dca6707",
       "company": "Egis Group",
       "title": "Entry Structural | Rail Bridge Engineer",
@@ -53115,31 +53163,6 @@
       "url": "https://trueinterview.io/jobs/j-d-irving-limited-engineer-in-training-combat-systems-d4ce8a8f7938",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "791a6ba7-71c6-4267-8fa2-4b683dcf27ef",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Technology Consultant Graduate",
-      "locations": [
-        "Spring, Texas, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Technology-Consultant-Graduate_1217412-1",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-technology-consultant-graduate-791a6ba771c6",
-      "postedAt": "2026-10-18T00:00:00.000Z",
-      "updatedAt": "2026-10-18T00:00:00.000Z"
     }
   ]
 }
