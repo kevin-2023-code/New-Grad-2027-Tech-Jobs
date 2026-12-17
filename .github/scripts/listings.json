@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T09:07:57.625Z",
-  "count": 2053,
+  "listingsChangedAt": "2026-12-17T10:07:18.483Z",
+  "count": 2051,
   "listings": [
-    {
-      "id": "c6e8201b-4844-4817-b445-7846fe5f8f5f",
-      "company": "SoTalent",
-      "title": "Strategic Data Scientist",
-      "locations": [
-        "Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501653924/",
-      "url": "https://trueinterview.io/jobs/sotalent-strategic-data-scientist-c6e8201b4844",
-      "postedAt": "2026-12-17T08:50:00.000Z",
-      "updatedAt": "2026-12-17T08:50:00.000Z"
-    },
     {
       "id": "9244da0b-e9c9-466e-94ca-1ac383621c4d",
       "company": "Disco",
@@ -87,87 +62,6 @@
       "url": "https://trueinterview.io/jobs/sambanova-machine-learning-engineer-new-grad-940da007aa84",
       "postedAt": "2026-12-17T07:15:00.000Z",
       "updatedAt": "2026-12-17T07:15:00.000Z"
-    },
-    {
-      "id": "deebed15-6e96-4edf-b685-4738781a36c6",
-      "company": "Pro Integrate",
-      "title": "Machine Learning Engineer",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502335655/",
-      "url": "https://trueinterview.io/jobs/pro-integrate-machine-learning-engineer-deebed156e96",
-      "postedAt": "2026-12-17T06:55:00.000Z",
-      "updatedAt": "2026-12-17T06:55:00.000Z"
-    },
-    {
-      "id": "04d4511f-34a3-434f-8fff-2391cf797534",
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer - Product Infra",
-      "locations": [
-        "Montreal, Quebec, Canada"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502346032/",
-      "url": "https://trueinterview.io/jobs/cohere-forward-deployed-engineer-product-infra-04d4511f34a3",
-      "postedAt": "2026-12-17T06:52:00.000Z",
-      "updatedAt": "2026-12-17T06:52:00.000Z"
-    },
-    {
-      "id": "9850faa6-5adf-496a-b863-1d73014a945a",
-      "company": "OpenAI",
-      "title": "Manufacturing & Quality Engineer, PCBA",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502341329/",
-      "url": "https://trueinterview.io/jobs/openai-manufacturing-and-quality-engineer-pcba-9850faa65adf",
-      "postedAt": "2026-12-17T06:52:00.000Z",
-      "updatedAt": "2026-12-17T06:52:00.000Z"
     },
     {
       "id": "69a38e15-cc6c-4b7e-8217-05f17d9a5a13",
@@ -1494,6 +1388,81 @@
       "source": "indeed",
       "applyUrl": "https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Houston-Texas/Graduate-Electrical-Power-Engineer_R2132545-1",
       "url": "https://trueinterview.io/jobs/kbr-graduate-electrical-power-engineer-d2f093358907",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "c0ac4d3a-684c-41cb-abe4-a7814bf569de",
+      "company": "Larridin",
+      "title": "GTM Engineer",
+      "locations": [
+        "Hamilton, MT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/larridin/b254c837-44d4-44f8-b1a4-ae23613823c9",
+      "url": "https://trueinterview.io/jobs/larridin-gtm-engineer-c0ac4d3a684c",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "d8d08700-6e5c-4a22-b6b7-65fbc89a5af6",
+      "company": "MITRE",
+      "title": "Modeling and Simulation Engineer, Associate",
+      "locations": [
+        "McLean, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.mitre.org/us/en/job/MITRUSR118190EXTERNALENUS/Modeling-and-Simulation-Engineer-Associate",
+      "url": "https://trueinterview.io/jobs/mitre-modeling-and-simulation-engineer-associate-d8d087006e5c",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "7883d8b9-773c-405e-9919-f00cbd1dd397",
+      "company": "Nabors Industries",
+      "title": "ACE - Mechanical Engineer (RZR)",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.nabors.com/en/sites/nabors-careers/job/1002087",
+      "url": "https://trueinterview.io/jobs/nabors-industries-ace-mechanical-engineer-rzr-7883d8b9773c",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -52130,33 +52099,6 @@
       "url": "https://trueinterview.io/jobs/egis-group-junior-engineer-0affa110fa2a",
       "postedAt": "2026-10-22T03:21:29.000Z",
       "updatedAt": "2026-10-22T03:21:29.000Z"
-    },
-    {
-      "id": "5fdca038-b4eb-4a90-bc22-26c1acd0fdbb",
-      "company": "AMD",
-      "title": "System Design Engineer",
-      "locations": [
-        "Austin, Texas, United States"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.amd.com/careers-home/jobs/94235?lang=en-us",
-      "url": "https://trueinterview.io/jobs/amd-system-design-engineer-5fdca038b4eb",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
     },
     {
       "id": "0b850b13-be84-4f11-92d0-9610f9803777",
