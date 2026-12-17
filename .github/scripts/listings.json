@@ -6,9 +6,114 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T05:07:43.861Z",
-  "count": 2072,
+  "listingsChangedAt": "2026-12-17T06:12:14.981Z",
+  "count": 2076,
   "listings": [
+    {
+      "id": "b99e147a-d011-4caa-bed8-b09119399ec8",
+      "company": "SAP",
+      "title": "Associate AI-Driven Platform Engineer for SAP HANA Cloud SQL Optimizer",
+      "locations": [
+        "Seoul, Seoul, South Korea"
+      ],
+      "cities": [
+        "Seoul"
+      ],
+      "countries": [
+        "South Korea"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Data & AI",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501643576/",
+      "url": "https://trueinterview.io/jobs/sap-associate-ai-driven-platform-engineer-for-sap-hana-cloud-sql-b99e147ad011",
+      "postedAt": "2026-12-17T05:10:00.000Z",
+      "updatedAt": "2026-12-17T05:10:00.000Z"
+    },
+    {
+      "id": "4687dfe1-fb1d-4319-8146-9d660c4bdcaf",
+      "company": "SAP",
+      "title": "Developer Associate for SAP HANA Cloud Database — AI-Based Data Integration",
+      "locations": [
+        "Seoul, Seoul, South Korea"
+      ],
+      "cities": [
+        "Seoul"
+      ],
+      "countries": [
+        "South Korea"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501633946/",
+      "url": "https://trueinterview.io/jobs/sap-developer-associate-for-sap-hana-cloud-database-ai-based-data-4687dfe1fb1d",
+      "postedAt": "2026-12-17T05:10:00.000Z",
+      "updatedAt": "2026-12-17T05:10:00.000Z"
+    },
+    {
+      "id": "5c3d5e3e-c818-40e5-a442-3d1b87251c25",
+      "company": "CGI",
+      "title": "Software Developer – AI Forward Team - Entry Level",
+      "locations": [
+        "New Brunswick, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1644&BRID=1359167&sbdid=936",
+      "url": "https://trueinterview.io/jobs/cgi-software-developer-ai-forward-team-entry-level-5c3d5e3ec818",
+      "postedAt": "2026-12-17T04:55:00.000Z",
+      "updatedAt": "2026-12-17T04:55:00.000Z"
+    },
+    {
+      "id": "81a6f7b4-afd9-4354-8c05-e44d0804dbba",
+      "company": "CoorsTek, Inc.",
+      "title": "Data Engineer I",
+      "locations": [
+        "Golden, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501636808/",
+      "url": "https://trueinterview.io/jobs/coorstek-inc-data-engineer-i-81a6f7b4afd9",
+      "postedAt": "2026-12-17T04:48:00.000Z",
+      "updatedAt": "2026-12-17T04:48:00.000Z"
+    },
     {
       "id": "8342e844-5575-42a1-9a36-ae21acab7e09",
       "company": "Systems Planning & Analysis",
@@ -58,6 +163,33 @@
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-software-engineer-next-gen-tech-d628aba31e63",
       "postedAt": "2026-12-17T00:27:00.000Z",
       "updatedAt": "2026-12-17T00:27:00.000Z"
+    },
+    {
+      "id": "cc23bc66-c979-4450-859e-c36e67cdc2fa",
+      "company": "SAP",
+      "title": "DevOps Engineering Associate",
+      "locations": [
+        "Monterrey, Nuevo León, Mexico"
+      ],
+      "cities": [
+        "Monterrey"
+      ],
+      "countries": [
+        "Mexico"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501630221/",
+      "url": "https://trueinterview.io/jobs/sap-devops-engineering-associate-cc23bc66c979",
+      "postedAt": "2026-12-17T00:16:00.000Z",
+      "updatedAt": "2026-12-17T00:16:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -700,6 +832,31 @@
       "updatedAt": "2026-12-16T14:26:00.000Z"
     },
     {
+      "id": "5a842b9a-4a20-47f6-b4a1-ce69def60b71",
+      "company": "Industrial Automation Systems, Inc",
+      "title": "Electrical Engineer/Systems Integrator",
+      "locations": [
+        "Metairie, LA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=23abaca65badc819",
+      "url": "https://trueinterview.io/jobs/industrial-automation-systems-inc-electrical-engineer-systems-5a842b9a4a20",
+      "postedAt": "2026-12-16T13:54:36.000Z",
+      "updatedAt": "2026-12-16T13:54:36.000Z"
+    },
+    {
       "id": "dc608c57-f788-4f16-99ef-7243f9bab57f",
       "company": "SAP",
       "title": "SAP Working Student (f/m/d) – SAP BTP Development & AI Engineering",
@@ -973,6 +1130,31 @@
       "url": "https://trueinterview.io/jobs/wipro-limited-developer-fullstack-mern-ai-l1-e27fa7c668d4",
       "postedAt": "2026-12-16T07:18:02.000Z",
       "updatedAt": "2026-12-16T07:18:02.000Z"
+    },
+    {
+      "id": "d58c9261-462d-42a3-a3ce-b2463aec1edd",
+      "company": "ASM",
+      "title": "ASM Global Early Careers | Engineering & Technology",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.asm.com/open-vacancies/asm-global-early-careers-engineering-technology-5082183101?gh_jid=5082183101",
+      "url": "https://trueinterview.io/jobs/asm-global-early-careers-engineering-and-technology-d58c9261462d",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
       "id": "34c828f8-112e-4d98-a724-13f2936132d1",
@@ -1260,31 +1442,6 @@
       "url": "https://trueinterview.io/jobs/roblox-2027-engine-software-engineer-early-career-469856fe9585",
       "postedAt": "2026-12-16T00:14:00.000Z",
       "updatedAt": "2026-12-16T00:14:00.000Z"
-    },
-    {
-      "id": "be411892-34b7-40a0-a7c5-7e9f9b6cb698",
-      "company": "Level Up Development",
-      "title": "Service Desk Associate– (No Exp.)",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=748b729d4a33f019",
-      "url": "https://trueinterview.io/jobs/level-up-development-service-desk-associate-no-exp-be41189234b7",
-      "postedAt": "2026-12-16T00:06:24.000Z",
-      "updatedAt": "2026-12-16T00:06:24.000Z"
     },
     {
       "id": "72403a87-b282-4986-85b9-9f5b41f91ec8",
@@ -2301,33 +2458,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ucevfb92teu",
       "url": "https://trueinterview.io/jobs/public-library-of-science-software-engineer-18-month-ftc-7f8f7725a037",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "87da9b13-207f-4b6d-9147-3131b4435f0c",
-      "company": "RightDirection Technology Solutions",
-      "title": "System Administrator I - Cleared",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045/Careers/System-Administrator-I-Cleared",
-      "url": "https://trueinterview.io/jobs/rightdirection-technology-solutions-system-administrator-i-cleared-87da9b13207f",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -3463,7 +3593,8 @@
       "company": "ELUTIONS Inc",
       "title": "Systems and Control Integration Engineer",
       "locations": [
-        "Tampa, FL"
+        "Tampa, FL",
+        "Delafield, WI"
       ],
       "cities": [],
       "countries": [
@@ -42985,31 +43116,6 @@
       "source": "indeed",
       "applyUrl": "https://cameramatics-1639649453.teamtailor.com/jobs/8763360-customer-support-specialist-on-site",
       "url": "https://trueinterview.io/jobs/cameramatics-customer-support-specialist-on-site-a23d890d8249",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "2e07e91b-1b1a-469b-9d70-b90d4538ad21",
-      "company": "CGI",
-      "title": "Operations Analyst (SRE) - Entry Level",
-      "locations": [
-        "Lafayette, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-1327&BRID=1350150&sbdid=936",
-      "url": "https://trueinterview.io/jobs/cgi-operations-analyst-sre-entry-level-2e07e91b1b1a",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T06:00:00.000Z"
     },
