@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T08:10:22.728Z",
-  "count": 2061,
+  "listingsChangedAt": "2026-12-17T09:07:57.625Z",
+  "count": 2053,
   "listings": [
+    {
+      "id": "c6e8201b-4844-4817-b445-7846fe5f8f5f",
+      "company": "SoTalent",
+      "title": "Strategic Data Scientist",
+      "locations": [
+        "Ohio, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501653924/",
+      "url": "https://trueinterview.io/jobs/sotalent-strategic-data-scientist-c6e8201b4844",
+      "postedAt": "2026-12-17T08:50:00.000Z",
+      "updatedAt": "2026-12-17T08:50:00.000Z"
+    },
     {
       "id": "9244da0b-e9c9-466e-94ca-1ac383621c4d",
       "company": "Disco",
@@ -64,6 +89,87 @@
       "updatedAt": "2026-12-17T07:15:00.000Z"
     },
     {
+      "id": "deebed15-6e96-4edf-b685-4738781a36c6",
+      "company": "Pro Integrate",
+      "title": "Machine Learning Engineer",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502335655/",
+      "url": "https://trueinterview.io/jobs/pro-integrate-machine-learning-engineer-deebed156e96",
+      "postedAt": "2026-12-17T06:55:00.000Z",
+      "updatedAt": "2026-12-17T06:55:00.000Z"
+    },
+    {
+      "id": "04d4511f-34a3-434f-8fff-2391cf797534",
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer - Product Infra",
+      "locations": [
+        "Montreal, Quebec, Canada"
+      ],
+      "cities": [
+        "Montreal, QC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502346032/",
+      "url": "https://trueinterview.io/jobs/cohere-forward-deployed-engineer-product-infra-04d4511f34a3",
+      "postedAt": "2026-12-17T06:52:00.000Z",
+      "updatedAt": "2026-12-17T06:52:00.000Z"
+    },
+    {
+      "id": "9850faa6-5adf-496a-b863-1d73014a945a",
+      "company": "OpenAI",
+      "title": "Manufacturing & Quality Engineer, PCBA",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502341329/",
+      "url": "https://trueinterview.io/jobs/openai-manufacturing-and-quality-engineer-pcba-9850faa65adf",
+      "postedAt": "2026-12-17T06:52:00.000Z",
+      "updatedAt": "2026-12-17T06:52:00.000Z"
+    },
+    {
       "id": "69a38e15-cc6c-4b7e-8217-05f17d9a5a13",
       "company": "Mintegral",
       "title": "Machine Learning Engineer – Ads Ranking, Recommendation & Optimization (New Grad / PhD Welcome)",
@@ -116,34 +222,6 @@
       "url": "https://trueinterview.io/jobs/mintegral-software-engineer-ads-ai-infrastructure-new-grad-phd-7921ae396bc0",
       "postedAt": "2026-12-17T06:49:00.000Z",
       "updatedAt": "2026-12-17T06:49:00.000Z"
-    },
-    {
-      "id": "67aa880d-9243-46d7-952e-c57e67084bf9",
-      "company": "Concentrix",
-      "title": "Software Engineer – AI Engineering",
-      "locations": [
-        "Austin, TX",
-        "Remote"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cnx.wd1.myworkdayjobs.com/external_global/job/USA-TX-Work-at-Home/Software-Engineer---AI-Engineering_R1791100",
-      "url": "https://trueinterview.io/jobs/concentrix-software-engineer-ai-engineering-67aa880d9243",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "b99e147a-d011-4caa-bed8-b09119399ec8",
@@ -457,30 +535,6 @@
       "updatedAt": "2026-12-16T22:42:00.000Z"
     },
     {
-      "id": "f0abcdd9-5e84-4128-a8ec-a3ae7b65cbb1",
-      "company": "Biobot Analytics",
-      "title": "Design Verification Engineer",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=83565384f702afd0",
-      "url": "https://trueinterview.io/jobs/biobot-analytics-design-verification-engineer-f0abcdd95e84",
-      "postedAt": "2026-12-16T22:14:14.000Z",
-      "updatedAt": "2026-12-16T22:14:14.000Z"
-    },
-    {
       "id": "f7f8b9cb-4729-416a-ae5b-bce554be6474",
       "company": "Dev10",
       "title": "Entry Level Data Engineer",
@@ -529,6 +583,31 @@
       "url": "https://trueinterview.io/jobs/nabors-industries-ace-software-developer-it-ai-center-of-excellence-d723253e39dd",
       "postedAt": "2026-12-16T21:15:00.000Z",
       "updatedAt": "2026-12-16T21:15:00.000Z"
+    },
+    {
+      "id": "c1d301b7-b724-4d99-a8ac-eb469add7042",
+      "company": "ELM MicroGrid",
+      "title": "Power Systems Electrical Engineer",
+      "locations": [
+        "The Colony, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=99404de6239b99e8",
+      "url": "https://trueinterview.io/jobs/elm-microgrid-power-systems-electrical-engineer-c1d301b7b724",
+      "postedAt": "2026-12-16T20:51:24.000Z",
+      "updatedAt": "2026-12-16T20:51:24.000Z"
     },
     {
       "id": "21edb0a3-bb91-4bd5-acc5-2ba61c75d58f",
@@ -1419,56 +1498,6 @@
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
-      "id": "5b1a5b33-d211-4bce-bec9-f8322494b1c8",
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "Electrical Controls Engineer",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017497446",
-      "url": "https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-electrical-controls-engineer-5b1a5b33d211",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "9544391e-963a-4bad-93a0-8a16d6f36958",
-      "company": "Mirion",
-      "title": "Electrical Engineer",
-      "locations": [
-        "Melbourne, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/mirion/CANDIDATEPORTAL/jobs/2513",
-      "url": "https://trueinterview.io/jobs/mirion-electrical-engineer-9544391e963a",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
       "id": "72970d0a-5371-46d4-9b44-42bfa26a1903",
       "company": "Nitsch Engineering",
       "title": "IT Support Specialist",
@@ -1494,57 +1523,6 @@
       "applyUrl": "https://jobs.jobvite.com/nitscheng/job/oTfeBfwH",
       "url": "https://trueinterview.io/jobs/nitsch-engineering-it-support-specialist-72970d0a5371",
       "postedAt": "2026-12-16T00:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "ceea09f9-9268-44a2-9a7d-5964af2fcd75",
-      "company": "PIMCO",
-      "title": "AI Enablement & Solutions Engineer",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/New-York-NY-USA/AI-Enablement---Solutions-Engineer_R107147",
-      "url": "https://trueinterview.io/jobs/pimco-ai-enablement-and-solutions-engineer-ceea09f99268",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "a528ba8b-a537-4584-bf02-9753de0285cb",
-      "company": "Red Hawk Technologies",
-      "title": "AI Engineer (Entry Level)",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://redhawktechnologies.applytojob.com/apply/uZB7hQfY5F/AI-Engineer-Entry-Level?%7E=",
-      "url": "https://trueinterview.io/jobs/red-hawk-technologies-ai-engineer-entry-level-a528ba8ba537",
-      "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
@@ -1596,31 +1574,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36",
       "url": "https://trueinterview.io/jobs/subsense-optoelectronics-engineer-6cce2393df25",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "20bee373-21f7-4313-ba9c-bf89358a2b6d",
-      "company": "The Aerospace Corporation",
-      "title": "Digital Transformation (DT) Consulting Engineer",
-      "locations": [
-        "Chantilly, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/Chantilly-VA/Digital-Transformation--DT--Consulting-Engineer_R017467",
-      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-digital-transformation-dt-consulting-20bee37321f7",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -4153,31 +4106,6 @@
       "source": "indeed",
       "applyUrl": "https://nextlinkinternet.wd503.myworkdayjobs.com/en-US/Telecom-Jobs/job/Hudson-Oaks-TX/Technical-Support-Agent_JR100846",
       "url": "https://trueinterview.io/jobs/nextlink-internet-technical-support-agent-94cc1986b435",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "4dee7ee1-2e68-4694-a05c-66b0cc5d5ea7",
-      "company": "Northrop Grumman",
-      "title": "Software Engineer - Embedded FPGA",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075924940?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-software-engineer-embedded-fpga-4dee7ee12e68",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -46264,31 +46192,6 @@
       "updatedAt": "2026-11-17T08:41:47.000Z"
     },
     {
-      "id": "f70f4080-7861-4eff-a188-2eed667a97fa",
-      "company": "Illumina",
-      "title": "Software Development Test Engineer 1",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---California---San-Diego/Software-Development-Test-Engineer-1_43752-JOB",
-      "url": "https://trueinterview.io/jobs/illumina-software-development-test-engineer-1-f70f40807861",
-      "postedAt": "2026-11-17T08:09:00.000Z",
-      "updatedAt": "2026-11-17T08:09:00.000Z"
-    },
-    {
       "id": "b5d5f062-cf25-4877-9870-39571d0d41d1",
       "company": "Wabtec",
       "title": "Software Development Trainee",
@@ -46341,33 +46244,6 @@
       "updatedAt": "2026-11-17T06:21:19.000Z"
     },
     {
-      "id": "24759457-5733-4931-a0c5-f294759bf803",
-      "company": "Cisco",
-      "title": "Technical Product Management Specialist I (Full Time) United States",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.cisco.com/global/en/job/2031557",
-      "url": "https://trueinterview.io/jobs/cisco-technical-product-management-specialist-i-full-time-united-247594575733",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
       "id": "a1ef2268-f3d3-4b3e-9511-93790d19f90c",
       "company": "Egis Group",
       "title": "Pre-graduate Electrical Engineer - Site (UAE National)",
@@ -46393,84 +46269,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000161997239-pre-graduate-electrical-engineer-site-uae-national-",
       "url": "https://trueinterview.io/jobs/egis-group-pre-graduate-electrical-engineer-site-uae-national-a1ef2268f3d3",
       "postedAt": "2026-11-17T05:31:51.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "ed2220a0-c880-4e26-a0a9-97bf7136d822",
-      "company": "Leidos",
-      "title": "Energy Market Analyst",
-      "locations": [
-        "Framingham, MA",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.leidos.com/jobs/18491827-energy-market-analyst?tm_job=R-00197190-OTHLOC-PL-2D0968&tm_event=view&tm_company=2502",
-      "url": "https://trueinterview.io/jobs/leidos-energy-market-analyst-ed2220a0c880",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "ffd2b2ca-f368-4ffa-91a0-970a101ececb",
-      "company": "Sony Pictures Entertainment",
-      "title": "Infrastructure - Développeur(euse) de logiciel/ Infrastructure - Associate Software Developer",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/a71105zr3us",
-      "url": "https://trueinterview.io/jobs/sony-pictures-entertainment-infrastructure-developpeur-euse-de-ffd2b2caf368",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "e52051a9-c248-49c3-be90-bc700ba030de",
-      "company": "VIAVI Solutions",
-      "title": "Firmware Engineer",
-      "locations": [
-        "Ottawa, Canada"
-      ],
-      "cities": [
-        "Ottawa, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Ottawa-CAN/Firmware-Engineer_260005278-1",
-      "url": "https://trueinterview.io/jobs/viavi-solutions-firmware-engineer-e52051a9c248",
-      "postedAt": "2026-11-17T06:00:00.000Z",
       "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
