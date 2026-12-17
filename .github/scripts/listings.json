@@ -6,21 +6,19 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T15:06:51.440Z",
-  "count": 2043,
+  "listingsChangedAt": "2026-12-17T16:07:58.257Z",
+  "count": 2035,
   "listings": [
     {
-      "id": "42705167-467f-40dd-934a-f5d39ebb16b5",
-      "company": "MSCI Inc.",
-      "title": "Platform Engineer",
+      "id": "d85bc5e2-96f2-424c-9170-4850b28149b3",
+      "company": "Siemens",
+      "title": "Agentic AI Software Backend & Platform Developer",
       "locations": [
-        "New York, United States"
+        "Kitchener, Ontario, Canada"
       ],
-      "cities": [
-        "New York, NY"
-      ],
+      "cities": [],
       "countries": [
-        "United States"
+        "Canada"
       ],
       "remote": "onsite",
       "category": "Software",
@@ -31,10 +29,87 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4397576175/",
-      "url": "https://trueinterview.io/jobs/msci-inc-platform-engineer-42705167467f",
-      "postedAt": "2026-12-17T14:40:00.000Z",
-      "updatedAt": "2026-12-17T14:40:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502322986/",
+      "url": "https://trueinterview.io/jobs/siemens-agentic-ai-software-backend-and-platform-developer-d85bc5e296f2",
+      "postedAt": "2026-12-17T15:31:00.000Z",
+      "updatedAt": "2026-12-17T15:31:00.000Z"
+    },
+    {
+      "id": "7b50031a-f526-49fe-9c95-94e4c6ed6843",
+      "company": "Tenth Revolution Group",
+      "title": "DevOps/Platform Engineer",
+      "locations": [
+        "London Area, United Kingdom"
+      ],
+      "cities": [],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501697198/",
+      "url": "https://trueinterview.io/jobs/tenth-revolution-group-devops-platform-engineer-7b50031af526",
+      "postedAt": "2026-12-17T15:01:00.000Z",
+      "updatedAt": "2026-12-17T15:01:00.000Z"
+    },
+    {
+      "id": "34be32ea-244b-494e-aea5-61d4fdf938ac",
+      "company": "Laiba technology",
+      "title": "Hardware Design Engineer",
+      "locations": [
+        "Cedar Rapids, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502434107/",
+      "url": "https://trueinterview.io/jobs/laiba-technology-hardware-design-engineer-34be32ea244b",
+      "postedAt": "2026-12-17T14:48:00.000Z",
+      "updatedAt": "2026-12-17T14:48:00.000Z"
+    },
+    {
+      "id": "55bdb7f7-4dc5-4f06-baaf-40bda3e479e2",
+      "company": "Rippling",
+      "title": "Software Engineer I ( Workplace Management)",
+      "locations": [
+        "Bengaluru, Karnataka, India"
+      ],
+      "cities": [
+        "Bengaluru"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503468783/",
+      "url": "https://trueinterview.io/jobs/rippling-software-engineer-i-workplace-management-55bdb7f74dc5",
+      "postedAt": "2026-12-17T13:53:00.000Z",
+      "updatedAt": "2026-12-17T13:53:00.000Z"
     },
     {
       "id": "f0f9aad1-2285-4ce9-96be-c504399a3e10",
@@ -429,6 +504,31 @@
       "url": "https://trueinterview.io/jobs/sap-devops-engineering-associate-cc23bc66c979",
       "postedAt": "2026-12-17T00:16:00.000Z",
       "updatedAt": "2026-12-17T00:16:00.000Z"
+    },
+    {
+      "id": "464d6c6c-595a-451f-ada6-fa6ac8cec44e",
+      "company": "Celonis",
+      "title": "Analytics Engineer",
+      "locations": [
+        "Greater Bengaluru Area"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493446561/",
+      "url": "https://trueinterview.io/jobs/celonis-analytics-engineer-464d6c6c595a",
+      "postedAt": "2026-12-17T00:00:00.000Z",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -1482,6 +1582,33 @@
       "source": "indeed",
       "applyUrl": "https://www.asm.com/open-vacancies/asm-global-early-careers-engineering-technology-5082183101?gh_jid=5082183101",
       "url": "https://trueinterview.io/jobs/asm-global-early-careers-engineering-and-technology-d58c9261462d",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "796cbfe9-689f-48ff-8976-65cbc70cc40c",
+      "company": "Hewlett Packard Enterprise | HPE",
+      "title": "AIOps Product Manager Graduate",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1214043EXTERNALENUS/AIOps-Product-Manager-Graduate",
+      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-aiops-product-manager-graduate-796cbfe9689f",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -10344,31 +10471,6 @@
       "url": "https://trueinterview.io/jobs/aecom-entry-level-transportation-engineer-b8ee9e94ee11",
       "postedAt": "2026-12-08T17:52:23.000Z",
       "updatedAt": "2026-12-08T17:52:23.000Z"
-    },
-    {
-      "id": "7a60601e-b6c8-46a3-b1f8-b4f63eb3bd7a",
-      "company": "Tata Consultancy Services",
-      "title": "Forward Deployed Engineer",
-      "locations": [
-        "Edison, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499006684/",
-      "url": "https://trueinterview.io/jobs/tata-consultancy-services-forward-deployed-engineer-7a60601eb6c8",
-      "postedAt": "2026-12-08T17:15:00.000Z",
-      "updatedAt": "2026-12-08T17:15:00.000Z"
     },
     {
       "id": "abd795a8-a159-48d7-a943-235a74fc89c1",
@@ -45568,113 +45670,6 @@
       "updatedAt": "2026-11-17T15:46:00.000Z"
     },
     {
-      "id": "375628b9-15fc-41d5-b4d1-2cb16c8b7e43",
-      "company": "Talent Groups",
-      "title": "AWS DevOps Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491586074/",
-      "url": "https://trueinterview.io/jobs/talent-groups-aws-devops-engineer-375628b915fc",
-      "postedAt": "2026-11-17T15:39:00.000Z",
-      "updatedAt": "2026-11-17T15:39:00.000Z"
-    },
-    {
-      "id": "4bbc89f8-d22c-4775-a373-3c14925e9620",
-      "company": "Mayzax Solutions",
-      "title": "Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490136869/",
-      "url": "https://trueinterview.io/jobs/mayzax-solutions-software-engineer-4bbc89f8d22c",
-      "postedAt": "2026-11-17T15:23:00.000Z",
-      "updatedAt": "2026-11-17T15:23:00.000Z"
-    },
-    {
-      "id": "200eb8b6-5379-46f8-8f0b-a3f57659e47f",
-      "company": "EchoStar Corporation",
-      "title": "Early Career - UX/UI Designer",
-      "locations": [
-        "Englewood, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://attract-careers1-echostar.icims.com/jobs/111711/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/echostar-corporation-early-career-ux-ui-designer-200eb8b65379",
-      "postedAt": "2026-11-17T15:22:00.000Z",
-      "updatedAt": "2026-11-17T15:22:00.000Z"
-    },
-    {
-      "id": "7c914da8-12ad-4f73-bc3e-88ab57068592",
-      "company": "Cisco",
-      "title": "Software Developer Full Stack / Backend II (Full Time) - Canada",
-      "locations": [
-        "Calgary, Alberta, Canada",
-        "Vancouver, British Columbia, Canada",
-        "Kanata, Ontario, Canada",
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Calgary, AB",
-        "Vancouver, BC",
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483156623/",
-      "url": "https://trueinterview.io/jobs/cisco-software-developer-full-stack-backend-ii-full-time-canada-7c914da812ad",
-      "postedAt": "2026-11-17T15:21:00.000Z",
-      "updatedAt": "2026-11-17T15:21:00.000Z"
-    },
-    {
       "id": "ae4a7dd3-309d-4796-a7e5-e948c036e74f",
       "company": "Rws Trainai",
       "title": "AI Data Specialist - Bengali (Singapore)",
@@ -45714,33 +45709,6 @@
       "updatedAt": "2026-11-17T15:16:44.000Z"
     },
     {
-      "id": "6a063ce4-377c-4f6b-aecd-f9bb0e2b7a78",
-      "company": "Hirevantis LLC",
-      "title": "Data Scientist",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491166834/",
-      "url": "https://trueinterview.io/jobs/hirevantis-llc-data-scientist-6a063ce4377c",
-      "postedAt": "2026-11-17T15:14:00.000Z",
-      "updatedAt": "2026-11-17T15:14:00.000Z"
-    },
-    {
       "id": "868a2e50-94fe-448a-a513-72b02b16c536",
       "company": "SAP IT Business Systeme",
       "title": "Junior Machine Learning Engineer - Cloud ERP Core Finance team",
@@ -45764,188 +45732,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-junior-machine-learning-engineer-cloud-erp-868a2e5094fe",
       "postedAt": "2026-11-17T15:14:00.000Z",
       "updatedAt": "2026-11-17T15:14:00.000Z"
-    },
-    {
-      "id": "dfc86942-e29e-4d61-a74c-aa7e8e60c5c0",
-      "company": "Jobgether",
-      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490402782/",
-      "url": "https://trueinterview.io/jobs/jobgether-graduate-software-engineer-open-source-and-linux-dfc86942e29e",
-      "postedAt": "2026-11-17T15:13:00.000Z",
-      "updatedAt": "2026-11-17T15:13:00.000Z"
-    },
-    {
-      "id": "64e0b26a-ca26-4318-a575-1cd31465bdd9",
-      "company": "Smart IT Frame LLC",
-      "title": "GCP DevSecOps Engineer",
-      "locations": [
-        "Remote, OR",
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490686292/",
-      "url": "https://trueinterview.io/jobs/smart-it-frame-llc-gcp-devsecops-engineer-64e0b26aca26",
-      "postedAt": "2026-11-16T16:08:00.000Z",
-      "updatedAt": "2026-11-17T15:10:00.000Z"
-    },
-    {
-      "id": "a9b711c1-7bbf-456c-94d7-fe2ba084b29e",
-      "company": "MI Softech Inc",
-      "title": "FULLSTACK UI ENGINEER",
-      "locations": [
-        "Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490684769/",
-      "url": "https://trueinterview.io/jobs/mi-softech-inc-fullstack-ui-engineer-a9b711c17bbf",
-      "postedAt": "2026-11-17T15:09:00.000Z",
-      "updatedAt": "2026-11-17T15:09:00.000Z"
-    },
-    {
-      "id": "1ac464b0-6c72-422f-b7fd-27207e32d927",
-      "company": "Siemens",
-      "title": "Siemens Graduate Program - Agentic AI Architect 西门子管理培训生 - AI架构师方向",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466105135/",
-      "url": "https://trueinterview.io/jobs/siemens-graduate-program-agentic-ai-architect-ai-1ac464b06c72",
-      "postedAt": "2026-11-17T15:09:00.000Z",
-      "updatedAt": "2026-11-17T15:09:00.000Z"
-    },
-    {
-      "id": "71a96df5-5173-41f2-8483-c6c20a9ff8f1",
-      "company": "ByteDance",
-      "title": "Software Engineer - AI Agent Infra Graduate (Security Engineering) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475511804/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-engineer-ai-agent-infra-graduate-security-71a96df55173",
-      "postedAt": "2026-11-17T15:08:00.000Z",
-      "updatedAt": "2026-11-17T15:08:00.000Z"
-    },
-    {
-      "id": "7c5635ec-9a78-4e7c-a411-4b4ad019c847",
-      "company": "Stripe",
-      "title": "Software Engineer, New Grad - Frontend",
-      "locations": [
-        "Barcelona, Catalonia, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4461536634/",
-      "url": "https://trueinterview.io/jobs/stripe-software-engineer-new-grad-frontend-7c5635ec9a78",
-      "postedAt": "2026-11-17T15:07:00.000Z",
-      "updatedAt": "2026-11-17T15:07:00.000Z"
-    },
-    {
-      "id": "1b4e2ead-1e76-4f8c-b8bd-5edea450d924",
-      "company": "ByteDance",
-      "title": "AI Vision Research Engineer Graduate- Pico 2026 Start (PHD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475518409/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-vision-research-engineer-graduate-pico-2026-start-phd-1b4e2ead1e76",
-      "postedAt": "2026-11-17T15:05:00.000Z",
-      "updatedAt": "2026-11-17T15:05:00.000Z"
     },
     {
       "id": "90202c78-bcb2-42a5-b0a6-b82b3f2214dd",
