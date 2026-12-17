@@ -6,9 +6,138 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T19:06:29.427Z",
-  "count": 2001,
+  "listingsChangedAt": "2026-12-17T20:07:36.497Z",
+  "count": 2002,
   "listings": [
+    {
+      "id": "2ac1150c-c8c2-4a5b-a58a-37138b1fa2b5",
+      "company": "Evio",
+      "title": "Associate AI Software Engineer",
+      "locations": [
+        "Denver, CO"
+      ],
+      "cities": [
+        "Denver, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503759789/",
+      "url": "https://trueinterview.io/jobs/evio-associate-ai-software-engineer-2ac1150cc8c2",
+      "postedAt": "2026-12-17T19:33:00.000Z",
+      "updatedAt": "2026-12-17T19:33:00.000Z"
+    },
+    {
+      "id": "907e57d5-e259-4b26-8e19-7eab86d4a90f",
+      "company": "Gauntlet",
+      "title": "Software Engineer (Early Career)",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503758273/",
+      "url": "https://trueinterview.io/jobs/gauntlet-software-engineer-early-career-907e57d5e259",
+      "postedAt": "2026-12-17T19:21:00.000Z",
+      "updatedAt": "2026-12-17T19:21:00.000Z"
+    },
+    {
+      "id": "913c6920-ad55-483c-a6d7-67817c32455a",
+      "company": "Leader Bank",
+      "title": "AI & Automation Engineer",
+      "locations": [
+        "Arlington, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503748246/",
+      "url": "https://trueinterview.io/jobs/leader-bank-ai-and-automation-engineer-913c6920ad55",
+      "postedAt": "2026-12-17T19:19:00.000Z",
+      "updatedAt": "2026-12-17T19:19:00.000Z"
+    },
+    {
+      "id": "e05e3f76-680e-4516-988b-7374dd4b7f7e",
+      "company": "Farooq77 AI",
+      "title": "Software Engineer, New Grad",
+      "locations": [
+        "Early, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502014811/",
+      "url": "https://trueinterview.io/jobs/farooq77-ai-software-engineer-new-grad-e05e3f76680e",
+      "postedAt": "2026-12-17T19:18:00.000Z",
+      "updatedAt": "2026-12-17T19:18:00.000Z"
+    },
+    {
+      "id": "dff0dc61-4f62-4c4f-b5df-d4ce6968cf27",
+      "company": "Applied Materials",
+      "title": "Service Product Line Manager New College Grad- Master's (Santa Clara, CA)",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Hardware & Engineering",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502017516/",
+      "url": "https://trueinterview.io/jobs/applied-materials-service-product-line-manager-new-college-grad-dff0dc614f62",
+      "postedAt": "2026-12-17T18:22:00.000Z",
+      "updatedAt": "2026-12-17T18:22:00.000Z"
+    },
     {
       "id": "42c8ce32-f5a9-47ce-828e-2d1b02128d5e",
       "company": "Par Health",
@@ -317,33 +446,6 @@
       "url": "https://trueinterview.io/jobs/disco-junior-ai-product-engineer-9244da0be9c9",
       "postedAt": "2026-12-17T07:16:00.000Z",
       "updatedAt": "2026-12-17T07:16:00.000Z"
-    },
-    {
-      "id": "940da007-aa84-4c34-a4c6-64649bc81fa6",
-      "company": "sambanova",
-      "title": "Machine Learning Engineer - New Grad",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502350190/",
-      "url": "https://trueinterview.io/jobs/sambanova-machine-learning-engineer-new-grad-940da007aa84",
-      "postedAt": "2026-12-17T07:15:00.000Z",
-      "updatedAt": "2026-12-17T07:15:00.000Z"
     },
     {
       "id": "69a38e15-cc6c-4b7e-8217-05f17d9a5a13",
@@ -44697,31 +44799,6 @@
       "updatedAt": "2026-11-17T19:51:00.000Z"
     },
     {
-      "id": "dcf4a151-b544-4d6f-b99b-5b640d6228f7",
-      "company": "RNWBL",
-      "title": "Field Engineer",
-      "locations": [
-        "Tempe, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/rnwbl/jobs/61b2c45d-650a-45ed-9633-ced2ce86c5c9?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/rnwbl-field-engineer-dcf4a151b544",
-      "postedAt": "2026-11-17T19:20:00.000Z",
-      "updatedAt": "2026-11-17T19:20:00.000Z"
-    },
-    {
       "id": "bbfcd2ea-ab2f-4e79-ba2d-cff75436e362",
       "company": "Crestoperations",
       "title": "Substation Engineer",
@@ -44746,31 +44823,6 @@
       "url": "https://trueinterview.io/jobs/crestoperations-substation-engineer-bbfcd2eaab2f",
       "postedAt": "2026-11-17T18:58:56.000Z",
       "updatedAt": "2026-11-17T18:58:56.000Z"
-    },
-    {
-      "id": "397aaf85-77bd-4480-b2ff-039590e72cf6",
-      "company": "Parlement des Jeunes du Bénin",
-      "title": "Software Tester / QA Analyst / Automation Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490488909/",
-      "url": "https://trueinterview.io/jobs/parlement-des-jeunes-du-benin-software-tester-qa-analyst-automation-397aaf8577bd",
-      "postedAt": "2026-11-17T18:51:00.000Z",
-      "updatedAt": "2026-11-17T18:51:00.000Z"
     },
     {
       "id": "ddcc550e-9a81-4ba5-b925-295261c361ef",
@@ -50087,32 +50139,6 @@
       "url": "https://trueinterview.io/jobs/openai-software-engineer-physical-engineering-d3958b952603",
       "postedAt": "2026-10-27T00:00:00.000Z",
       "updatedAt": "2026-10-27T00:00:00.000Z"
-    },
-    {
-      "id": "6cbf85de-e971-4941-ac59-7f973d5de70f",
-      "company": "Atlassian",
-      "title": "AI Researcher, 2027 Graduate U.S.",
-      "locations": [
-        "San Francisco - United States - San Francisco, California 94104 United States",
-        "Remote - Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://campus-americas.icims.com/jobs/26246/ai-researcher%2c-2027-graduate-u.s./job?mode=apply",
-      "url": "https://trueinterview.io/jobs/atlassian-ai-researcher-2027-graduate-u-s-6cbf85dee971",
-      "postedAt": "2026-10-26T17:43:40.000Z",
-      "updatedAt": "2026-10-26T17:43:40.000Z"
     },
     {
       "id": "43fa85be-62b7-4671-9e0a-0568fa483b6e",
