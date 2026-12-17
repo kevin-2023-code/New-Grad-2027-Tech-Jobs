@@ -6,60 +6,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T12:09:12.594Z",
-  "count": 2046,
+  "listingsChangedAt": "2026-12-17T13:07:16.973Z",
+  "count": 2045,
   "listings": [
     {
-      "id": "d10ce4b9-3255-4597-b318-2c7840d16ff9",
-      "company": "Breva Systems, SA de CV",
-      "title": "Data Analyst",
+      "id": "3ebec190-e644-43f7-8bc6-5fa978207d76",
+      "company": "Saksoft",
+      "title": "AI Engineer with React",
       "locations": [
-        "Chicago, IL"
+        "Washington, DC"
       ],
       "cities": [
-        "Chicago, IL"
+        "Washington, DC"
       ],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Analyst",
+      "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503451955/",
-      "url": "https://trueinterview.io/jobs/breva-systems-sa-de-cv-data-analyst-d10ce4b93255",
-      "postedAt": "2026-12-17T11:30:00.000Z",
-      "updatedAt": "2026-12-17T11:30:00.000Z"
-    },
-    {
-      "id": "2bfd3fc6-a396-4785-b35e-4b1126e7312b",
-      "company": "FanThreeSixty",
-      "title": "Data Scientist",
-      "locations": [
-        "Leawood, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502357931/",
-      "url": "https://trueinterview.io/jobs/fanthreesixty-data-scientist-2bfd3fc6a396",
-      "postedAt": "2026-12-17T11:08:00.000Z",
-      "updatedAt": "2026-12-17T11:08:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501666905/",
+      "url": "https://trueinterview.io/jobs/saksoft-ai-engineer-with-react-3ebec190e644",
+      "postedAt": "2026-12-17T12:17:00.000Z",
+      "updatedAt": "2026-12-17T12:17:00.000Z"
     },
     {
       "id": "9244da0b-e9c9-466e-94ca-1ac383621c4d",
@@ -168,6 +143,31 @@
       "url": "https://trueinterview.io/jobs/mintegral-software-engineer-ads-ai-infrastructure-new-grad-phd-7921ae396bc0",
       "postedAt": "2026-12-17T06:49:00.000Z",
       "updatedAt": "2026-12-17T06:49:00.000Z"
+    },
+    {
+      "id": "19c2b367-10a3-46fd-a06e-0f0a21869622",
+      "company": "Qualcomm",
+      "title": "Baseband Hardware Design Engineer",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.eightfold.ai/careers/job/446722725826?domain=qualcomm.com",
+      "url": "https://trueinterview.io/jobs/qualcomm-baseband-hardware-design-engineer-19c2b36710a3",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "b99e147a-d011-4caa-bed8-b09119399ec8",
@@ -350,34 +350,6 @@
       "url": "https://trueinterview.io/jobs/sap-devops-engineering-associate-cc23bc66c979",
       "postedAt": "2026-12-17T00:16:00.000Z",
       "updatedAt": "2026-12-17T00:16:00.000Z"
-    },
-    {
-      "id": "927e2c3c-6bed-42e3-8e85-466932447357",
-      "company": "Flywheel",
-      "title": "Digital Designer/Developer",
-      "locations": [
-        "Los Angeles, CA",
-        "Dallas, TX"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494934738/",
-      "url": "https://trueinterview.io/jobs/flywheel-digital-designer-developer-927e2c3c6bed",
-      "postedAt": "2026-12-17T00:00:00.000Z",
-      "updatedAt": "2026-12-17T00:00:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -19035,6 +19007,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.gf.com/careers/job/563980770506143",
       "url": "https://trueinterview.io/jobs/globalfoundries-power-gan-td-integration-engineer-2027-new-college-8c01aa2e3754",
+      "postedAt": "2026-12-02T06:00:00.000Z",
+      "updatedAt": "2026-12-02T06:00:00.000Z"
+    },
+    {
+      "id": "e0efe83e-c58f-4c85-8d88-e52d1fbaf004",
+      "company": "Harman",
+      "title": "Junior In-car Test Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobsearch.harman.com/en_US/careers/JobDetail/Junior-In-car-Test-Engineer/33452",
+      "url": "https://trueinterview.io/jobs/harman-junior-in-car-test-engineer-e0efe83ec58f",
       "postedAt": "2026-12-02T06:00:00.000Z",
       "updatedAt": "2026-12-02T06:00:00.000Z"
     },
@@ -46005,31 +46002,6 @@
       "url": "https://trueinterview.io/jobs/inetum-ai-engineering-and-solutions-development-services-90202c78bcb2",
       "postedAt": "2026-11-17T12:50:28.000Z",
       "updatedAt": "2026-11-17T12:50:28.000Z"
-    },
-    {
-      "id": "a2486c58-834c-4397-8856-e25f2ec8e203",
-      "company": "SAP Fioneer",
-      "title": "Developer Graduates - ABAP Backend Developer - Banking",
-      "locations": [
-        "Belgrade, Serbia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490433587/",
-      "url": "https://trueinterview.io/jobs/sap-fioneer-developer-graduates-abap-backend-developer-banking-a2486c58834c",
-      "postedAt": "2026-11-17T12:09:00.000Z",
-      "updatedAt": "2026-11-17T12:09:00.000Z"
     },
     {
       "id": "ab61563f-1452-44a0-a257-c3159a759500",
