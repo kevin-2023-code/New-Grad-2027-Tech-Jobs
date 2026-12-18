@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T01:08:37.303Z",
-  "count": 2007,
+  "listingsChangedAt": "2026-12-18T02:09:45.088Z",
+  "count": 2006,
   "listings": [
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
@@ -685,31 +685,6 @@
       "url": "https://trueinterview.io/jobs/shrinq-consulting-group-inc-full-stack-engineer-f0f9aad12285",
       "postedAt": "2026-12-17T13:02:00.000Z",
       "updatedAt": "2026-12-17T13:02:00.000Z"
-    },
-    {
-      "id": "e6413579-3b65-4fc9-89f8-a1fd020920aa",
-      "company": "KLA",
-      "title": "KLAS LS Product Installation Engineer (신입가능)",
-      "locations": [
-        "Pyeongtaek, Gyeonggi, South Korea"
-      ],
-      "cities": [],
-      "countries": [
-        "South Korea"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485072721/",
-      "url": "https://trueinterview.io/jobs/kla-klas-ls-product-installation-engineer-e64135793b65",
-      "postedAt": "2026-12-17T12:35:00.000Z",
-      "updatedAt": "2026-12-17T12:35:00.000Z"
     },
     {
       "id": "3ebec190-e644-43f7-8bc6-5fa978207d76",
