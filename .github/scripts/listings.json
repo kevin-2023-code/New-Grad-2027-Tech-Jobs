@@ -6,15 +6,90 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T04:08:36.137Z",
+  "listingsChangedAt": "2026-12-18T05:07:50.242Z",
   "count": 2004,
   "listings": [
     {
-      "id": "2d60d640-6f74-400c-813e-d6faa9c8326b",
-      "company": "Planning Pod",
-      "title": "Forward Deployed Engineer",
+      "id": "afe068d6-6ab9-4e1f-a3cb-a2d52167d671",
+      "company": "Anthropic",
+      "title": "OT Security Engineer, Physical Security and Building Systems",
       "locations": [
-        "Raleigh, NC"
+        "Friendly, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503939000/",
+      "url": "https://trueinterview.io/jobs/anthropic-ot-security-engineer-physical-security-and-building-afe068d66ab9",
+      "postedAt": "2026-12-18T04:35:00.000Z",
+      "updatedAt": "2026-12-18T04:35:00.000Z"
+    },
+    {
+      "id": "62b39a97-5c1a-45fd-a6c9-89928c71618c",
+      "company": "Piper Companies",
+      "title": "AV Tech Programmer",
+      "locations": [
+        "McLean, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502062283/",
+      "url": "https://trueinterview.io/jobs/piper-companies-av-tech-programmer-62b39a975c1a",
+      "postedAt": "2026-12-18T04:35:00.000Z",
+      "updatedAt": "2026-12-18T04:35:00.000Z"
+    },
+    {
+      "id": "373aee08-4292-42bf-8ccd-2821a5a0be63",
+      "company": "Preferred Utilities Manufacturing Corporation",
+      "title": "CNC Machinist/ operator/ programmer",
+      "locations": [
+        "Danbury, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502067286/",
+      "url": "https://trueinterview.io/jobs/preferred-utilities-manufacturing-corporation-cnc-machinist-373aee084292",
+      "postedAt": "2026-12-18T04:33:00.000Z",
+      "updatedAt": "2026-12-18T04:33:00.000Z"
+    },
+    {
+      "id": "114aed2e-d992-4d1f-84a7-ef3a6dda811f",
+      "company": "Avid Technology Professionals",
+      "title": "Cloud System Architect 0",
+      "locations": [
+        "Laurel, MD"
       ],
       "cities": [],
       "countries": [
@@ -22,40 +97,17 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503932123/",
-      "url": "https://trueinterview.io/jobs/planning-pod-forward-deployed-engineer-2d60d6406f74",
-      "postedAt": "2026-12-18T03:41:00.000Z",
-      "updatedAt": "2026-12-18T03:41:00.000Z"
-    },
-    {
-      "id": "f222a1a7-490b-4d75-955f-7ec0e8965769",
-      "company": "Stealth Startup",
-      "title": "AI Startup - Advisors - Pharma/Med Dev",
-      "locations": [
-        "Detroit Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503913909/",
-      "url": "https://trueinterview.io/jobs/stealth-startup-ai-startup-advisors-pharma-med-dev-f222a1a7490b",
-      "postedAt": "2026-12-18T03:23:00.000Z",
-      "updatedAt": "2026-12-18T03:23:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502048359/",
+      "url": "https://trueinterview.io/jobs/avid-technology-professionals-cloud-system-architect-0-114aed2ed992",
+      "postedAt": "2026-12-18T03:46:00.000Z",
+      "updatedAt": "2026-12-18T03:46:00.000Z"
     },
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
@@ -889,6 +941,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.gevernova.com/controls-engineer/job/R5061339",
       "url": "https://trueinterview.io/jobs/ge-vernova-controls-engineer-b2fd8abd3c7c",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "88740ca0-93bc-4157-9898-d9d2ebf0f7ec",
+      "company": "Micron Technology",
+      "title": "New College Grad - AI Engineer",
+      "locations": [
+        "Boise, ID"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/44053598",
+      "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-ai-engineer-88740ca093bc",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44860,81 +44937,6 @@
       "url": "https://trueinterview.io/jobs/wyetech-swe0-software-engineer-16d2a7f583f9",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "a1f6eedd-058a-49c5-8c6d-0b34df73f81c",
-      "company": "Tritium Power Solutions AU",
-      "title": "Workshop and Assembly Technician (Casual)",
-      "locations": [
-        "Murarrie, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.employmenthero.com/application_jobs/2b21bf13-917b-468b-87e6-ae57211b20d5/view",
-      "url": "https://trueinterview.io/jobs/tritium-power-solutions-au-workshop-and-assembly-technician-casual-a1f6eedd058a",
-      "postedAt": "2026-11-18T04:28:38.000Z",
-      "updatedAt": "2026-11-18T04:28:38.000Z"
-    },
-    {
-      "id": "f04c4239-dbbb-4f39-ba61-dff66dba7489",
-      "company": "Tritium Power Solutions AU",
-      "title": "Harness Manufacturing Technician (Casual)",
-      "locations": [
-        "Murarrie, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.employmenthero.com/application_jobs/dfe375eb-aabc-45b2-a9d8-37282060fae0/view",
-      "url": "https://trueinterview.io/jobs/tritium-power-solutions-au-harness-manufacturing-technician-casual-f04c4239dbbb",
-      "postedAt": "2026-11-18T04:26:24.000Z",
-      "updatedAt": "2026-11-18T04:26:24.000Z"
-    },
-    {
-      "id": "b44903c6-2105-4ee7-ad98-c44db15f4473",
-      "company": "Tritium Power Solutions AU",
-      "title": "Graduate Mechanical Engineer (Casual)",
-      "locations": [
-        "Murarrie, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.employmenthero.com/application_jobs/94d2f0a4-18b3-42d8-819f-857459716256/view",
-      "url": "https://trueinterview.io/jobs/tritium-power-solutions-au-graduate-mechanical-engineer-casual-b44903c62105",
-      "postedAt": "2026-11-18T04:24:20.000Z",
-      "updatedAt": "2026-11-18T04:24:20.000Z"
     },
     {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
