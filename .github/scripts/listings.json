@@ -6,62 +6,137 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T11:06:43.777Z",
-  "count": 1969,
+  "listingsChangedAt": "2026-12-18T12:10:14.358Z",
+  "count": 1970,
   "listings": [
     {
-      "id": "4eeb4a3e-c5eb-4d44-9dbe-2aee3a74f224",
-      "company": "Composio",
-      "title": "Product Engineer",
+      "id": "ed1b704e-bbd3-41a2-8613-84f8e38df2a3",
+      "company": "Ford Motor Company",
+      "title": "Electronics Hardware Engineer – Failure Analysis",
       "locations": [
-        "San Francisco, CA"
+        "Long Beach, CA"
       ],
-      "cities": [
-        "San Francisco, CA"
-      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503972849/",
+      "url": "https://trueinterview.io/jobs/ford-motor-company-electronics-hardware-engineer-failure-analysis-ed1b704ebbd3",
+      "postedAt": "2026-12-18T11:35:00.000Z",
+      "updatedAt": "2026-12-18T11:35:00.000Z"
+    },
+    {
+      "id": "50ed612e-1bfe-46bd-aff0-77a22551f4f2",
+      "company": "Westinghouse Electric Company",
+      "title": "Supplier Performance Engineer",
+      "locations": [
+        "Cranberry Township, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503974391/",
-      "url": "https://trueinterview.io/jobs/composio-product-engineer-4eeb4a3ec5eb",
-      "postedAt": "2026-12-18T10:32:00.000Z",
-      "updatedAt": "2026-12-18T10:32:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4469489044/",
+      "url": "https://trueinterview.io/jobs/westinghouse-electric-company-supplier-performance-engineer-50ed612e1bfe",
+      "postedAt": "2026-12-18T11:01:00.000Z",
+      "updatedAt": "2026-12-18T11:01:00.000Z"
     },
     {
-      "id": "d116b6f3-3de0-487c-8ae1-9dd0d3ecfe47",
-      "company": "Amazon Science",
-      "title": "Applied Scientist, AGI Web Search",
+      "id": "9bc79ca9-4109-4707-a945-f9bf2dae78a2",
+      "company": "Optiver",
+      "title": "Graduate ASIC Front-End Design Engineer",
       "locations": [
-        "Sunnyvale, CA"
+        "Amsterdam, North Holland, Netherlands"
       ],
       "cities": [
-        "Sunnyvale, CA"
+        "Amsterdam"
       ],
       "countries": [
-        "United States"
+        "Netherlands"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Frontend Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502513329/",
-      "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-agi-web-search-d116b6f33de0",
-      "postedAt": "2026-12-18T10:31:00.000Z",
-      "updatedAt": "2026-12-18T10:31:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502518091/",
+      "url": "https://trueinterview.io/jobs/optiver-graduate-asic-front-end-design-engineer-9bc79ca94109",
+      "postedAt": "2026-12-18T10:32:00.000Z",
+      "updatedAt": "2026-12-18T10:32:00.000Z"
+    },
+    {
+      "id": "c527c4e2-82b6-4f6c-98a5-316e6be9343d",
+      "company": "Optiver",
+      "title": "Graduate ASIC Physical Design Engineer",
+      "locations": [
+        "Amsterdam, North Holland, Netherlands"
+      ],
+      "cities": [
+        "Amsterdam"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502515144/",
+      "url": "https://trueinterview.io/jobs/optiver-graduate-asic-physical-design-engineer-c527c4e282b6",
+      "postedAt": "2026-12-18T10:32:00.000Z",
+      "updatedAt": "2026-12-18T10:32:00.000Z"
+    },
+    {
+      "id": "de3f49ba-1582-4412-a5d5-cd7b7b0a6f7d",
+      "company": "FUJIFILM Electronic Materials U.S.A., Inc.",
+      "title": "New Product Introduction Engineer",
+      "locations": [
+        "Mesa, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4460629715/",
+      "url": "https://trueinterview.io/jobs/fujifilm-electronic-materials-u-s-a-inc-new-product-introduction-de3f49ba1582",
+      "postedAt": "2026-12-18T10:20:00.000Z",
+      "updatedAt": "2026-12-18T10:20:00.000Z"
     },
     {
       "id": "39882bc0-cdee-4d24-a7eb-20388bd0c309",
@@ -3815,35 +3890,6 @@
       "source": "indeed",
       "applyUrl": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Technical-Support-Specialist-I_R122090",
       "url": "https://trueinterview.io/jobs/lexisnexis-risk-solutions-technical-support-specialist-i-3e91367cc8e8",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "2244f00a-e3c2-43a2-bf1c-8139e812c836",
-      "company": "Meta",
-      "title": "ASIC Design Engineer",
-      "locations": [
-        "Austin, TX",
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.metacareers.com/jobs/3031316750552440/",
-      "url": "https://trueinterview.io/jobs/meta-asic-design-engineer-2244f00ae3c2",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -44076,31 +44122,6 @@
       "url": "https://trueinterview.io/jobs/nxp-semiconductors-design-verification-engineer-819dfe9bfd96",
       "postedAt": "2026-11-17T15:18:00.000Z",
       "updatedAt": "2026-11-18T14:33:00.000Z"
-    },
-    {
-      "id": "33184848-0007-4244-8ee5-f6ff77e8d78f",
-      "company": "Jobgether",
-      "title": "Cloud and DevOps Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490853806/",
-      "url": "https://trueinterview.io/jobs/jobgether-cloud-and-devops-engineer-331848480007",
-      "postedAt": "2026-11-18T11:35:00.000Z",
-      "updatedAt": "2026-11-18T11:35:00.000Z"
     },
     {
       "id": "b008a35b-1f7e-45bf-8883-c77db4533f0e",
