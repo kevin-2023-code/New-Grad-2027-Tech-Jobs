@@ -6,40 +6,124 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T05:07:50.242Z",
-  "count": 2004,
+  "listingsChangedAt": "2026-12-18T06:11:36.022Z",
+  "count": 2007,
   "listings": [
     {
-      "id": "afe068d6-6ab9-4e1f-a3cb-a2d52167d671",
-      "company": "Anthropic",
-      "title": "OT Security Engineer, Physical Security and Building Systems",
+      "id": "60033d93-7730-4ddf-99f6-3f99105b34c4",
+      "company": "DuPont",
+      "title": "Reliability Engineer",
       "locations": [
-        "Friendly, MD"
+        "Moncks Corner, SC"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503939000/",
-      "url": "https://trueinterview.io/jobs/anthropic-ot-security-engineer-physical-security-and-building-afe068d66ab9",
-      "postedAt": "2026-12-18T04:35:00.000Z",
-      "updatedAt": "2026-12-18T04:35:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4466237637/",
+      "url": "https://trueinterview.io/jobs/dupont-reliability-engineer-60033d937730",
+      "postedAt": "2026-12-18T05:51:00.000Z",
+      "updatedAt": "2026-12-18T05:51:00.000Z"
     },
     {
-      "id": "62b39a97-5c1a-45fd-a6c9-89928c71618c",
-      "company": "Piper Companies",
-      "title": "AV Tech Programmer",
+      "id": "44935fb1-0bc7-4e16-961b-bd714a27f2b2",
+      "company": "Northrop Grumman",
+      "title": "Engineer Software - Simulation (Melbourne FL)",
       "locations": [
-        "McLean, VA"
+        "Melbourne, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502074689/",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-engineer-software-simulation-melbourne-fl-44935fb10bc7",
+      "postedAt": "2026-12-18T05:49:00.000Z",
+      "updatedAt": "2026-12-18T05:49:00.000Z"
+    },
+    {
+      "id": "4d74decb-a310-440a-9c95-b9626c782eeb",
+      "company": "ClickHouse",
+      "title": "Technical Support Engineer - EMEA",
+      "locations": [
+        "Rome, Latium, Italy",
+        "Berlin, Berlin, Germany",
+        "Madrid, Community of Madrid, Spain",
+        "Amsterdam, North Holland, Netherlands"
+      ],
+      "cities": [
+        "Berlin",
+        "Madrid",
+        "Amsterdam"
+      ],
+      "countries": [
+        "Germany",
+        "Spain",
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502482417/",
+      "url": "https://trueinterview.io/jobs/clickhouse-technical-support-engineer-emea-4d74decba310",
+      "postedAt": "2026-12-18T05:42:00.000Z",
+      "updatedAt": "2026-12-18T05:45:00.000Z"
+    },
+    {
+      "id": "cf528d64-c70f-4e55-9747-5294de1e9843",
+      "company": "University of Louisville",
+      "title": "Research Scientist - Urology",
+      "locations": [
+        "Louisville, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503941375/",
+      "url": "https://trueinterview.io/jobs/university-of-louisville-research-scientist-urology-cf528d64c70f",
+      "postedAt": "2026-12-18T05:45:00.000Z",
+      "updatedAt": "2026-12-18T05:45:00.000Z"
+    },
+    {
+      "id": "1125368b-fb0d-40ae-a1b2-e0941cb00db9",
+      "company": "HCA Healthcare",
+      "title": "Associate Software Engineer",
+      "locations": [
+        "Nashville, TN"
       ],
       "cities": [],
       "countries": [
@@ -54,35 +138,47 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502062283/",
-      "url": "https://trueinterview.io/jobs/piper-companies-av-tech-programmer-62b39a975c1a",
-      "postedAt": "2026-12-18T04:35:00.000Z",
-      "updatedAt": "2026-12-18T04:35:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503940269/",
+      "url": "https://trueinterview.io/jobs/hca-healthcare-associate-software-engineer-1125368bfb0d",
+      "postedAt": "2026-12-18T05:13:00.000Z",
+      "updatedAt": "2026-12-18T05:13:00.000Z"
     },
     {
-      "id": "373aee08-4292-42bf-8ccd-2821a5a0be63",
-      "company": "Preferred Utilities Manufacturing Corporation",
-      "title": "CNC Machinist/ operator/ programmer",
+      "id": "dc4a147a-a825-46dd-bcc0-a3d27a6c8eaa",
+      "company": "ClickHouse",
+      "title": "Cloud QA Engineer",
       "locations": [
-        "Danbury, CT"
+        "Porto, Porto, Portugal",
+        "Rome, Latium, Italy",
+        "Madrid, Community of Madrid, Spain",
+        "Paris, Île-de-France, France",
+        "Warsaw, Mazowieckie, Poland"
       ],
-      "cities": [],
+      "cities": [
+        "Porto",
+        "Madrid",
+        "Paris",
+        "Warsaw"
+      ],
       "countries": [
-        "United States"
+        "Portugal",
+        "Spain",
+        "France",
+        "Poland"
       ],
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "QA Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502067286/",
-      "url": "https://trueinterview.io/jobs/preferred-utilities-manufacturing-corporation-cnc-machinist-373aee084292",
-      "postedAt": "2026-12-18T04:33:00.000Z",
-      "updatedAt": "2026-12-18T04:33:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503928548/",
+      "url": "https://trueinterview.io/jobs/clickhouse-cloud-qa-engineer-dc4a147aa825",
+      "postedAt": "2026-12-18T04:52:00.000Z",
+      "updatedAt": "2026-12-18T04:52:00.000Z"
     },
     {
       "id": "114aed2e-d992-4d1f-84a7-ef3a6dda811f",
@@ -916,6 +1012,33 @@
       "source": "indeed",
       "applyUrl": "https://jobs.baesystems.com/global/en/job/134073BR",
       "url": "https://trueinterview.io/jobs/bae-systems-usa-software-engineer-i-417c5df9745f",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "cb03804a-a2a0-4597-9390-16a3ecdf0aac",
+      "company": "CLERA",
+      "title": "Founding Member of Technical Staff, Research Engineer (Pre-training)",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/Clera/bb38a78f-78e1-44fb-8760-ce0d4d1645da",
+      "url": "https://trueinterview.io/jobs/clera-founding-member-of-technical-staff-research-engineer-pre-cb03804aa2a0",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -51325,33 +51448,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-werkstudent-w-m-d-developer-infrastructure-4fe1f7d81b3d",
       "postedAt": "2026-10-19T07:28:01.000Z",
       "updatedAt": "2026-10-19T07:28:01.000Z"
-    },
-    {
-      "id": "9d307b64-8dea-4eee-aaed-c1338e5b9540",
-      "company": "NCS",
-      "title": "#EG Talend Developer",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/NCS3/6000000001500640--eg-talend-developer",
-      "url": "https://trueinterview.io/jobs/ncs-eg-talend-developer-9d307b648dea",
-      "postedAt": "2026-10-19T05:55:40.000Z",
-      "updatedAt": "2026-10-19T05:55:40.000Z"
     }
   ]
 }
