@@ -6,9 +6,63 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T10:06:54.548Z",
-  "count": 1967,
+  "listingsChangedAt": "2026-12-18T11:06:43.777Z",
+  "count": 1969,
   "listings": [
+    {
+      "id": "4eeb4a3e-c5eb-4d44-9dbe-2aee3a74f224",
+      "company": "Composio",
+      "title": "Product Engineer",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503974391/",
+      "url": "https://trueinterview.io/jobs/composio-product-engineer-4eeb4a3ec5eb",
+      "postedAt": "2026-12-18T10:32:00.000Z",
+      "updatedAt": "2026-12-18T10:32:00.000Z"
+    },
+    {
+      "id": "d116b6f3-3de0-487c-8ae1-9dd0d3ecfe47",
+      "company": "Amazon Science",
+      "title": "Applied Scientist, AGI Web Search",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502513329/",
+      "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-agi-web-search-d116b6f33de0",
+      "postedAt": "2026-12-18T10:31:00.000Z",
+      "updatedAt": "2026-12-18T10:31:00.000Z"
+    },
     {
       "id": "39882bc0-cdee-4d24-a7eb-20388bd0c309",
       "company": "TalentSphere Global Solution",
@@ -997,6 +1051,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ashbyhq.com/Clera/bb38a78f-78e1-44fb-8760-ce0d4d1645da",
       "url": "https://trueinterview.io/jobs/clera-founding-member-of-technical-staff-research-engineer-pre-cb03804aa2a0",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "94216079-3845-4791-95ff-8842d8eda0a1",
+      "company": "Colorado Springs Utilities",
+      "title": "Identity & Access Management Engineer (Entry Level)",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19681",
+      "url": "https://trueinterview.io/jobs/colorado-springs-utilities-identity-and-access-management-engineer-942160793845",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -21626,31 +21705,6 @@
       "url": "https://trueinterview.io/jobs/radius-graduate-csharp-developer-794bf95411fb",
       "postedAt": "2026-12-01T11:17:54.000Z",
       "updatedAt": "2026-12-01T11:17:54.000Z"
-    },
-    {
-      "id": "af1a078d-411a-4ba5-abac-5001d552205b",
-      "company": "Institute for Defense Analyses",
-      "title": "2027 – AI and Data Fellowship (AI, Data Engineering, and Data Science Tracks)",
-      "locations": [
-        "Alexandria, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=INSTITUTEDA&cws=39&rid=3861",
-      "url": "https://trueinterview.io/jobs/institute-for-defense-analyses-2027-ai-and-data-fellowship-ai-data-af1a078d411a",
-      "postedAt": "2026-12-01T11:08:00.000Z",
-      "updatedAt": "2026-12-01T11:08:00.000Z"
     },
     {
       "id": "a7e8f6c0-d660-4788-aac9-58d777bf9f9d",
