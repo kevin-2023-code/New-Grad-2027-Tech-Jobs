@@ -6,86 +6,63 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T21:06:16.155Z",
-  "count": 1972,
+  "listingsChangedAt": "2026-12-18T22:06:29.505Z",
+  "count": 1968,
   "listings": [
     {
-      "id": "e10e9c9c-f302-4a61-adbd-326fd867a921",
-      "company": "Revenova",
-      "title": "Product Owner",
+      "id": "6edde425-16a4-4c82-8d1d-007e63e1eb52",
+      "company": "Veloce Cloud System",
+      "title": "AI Automation Engineer",
       "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504165229/",
-      "url": "https://trueinterview.io/jobs/revenova-product-owner-e10e9c9cf302",
-      "postedAt": "2026-12-18T20:46:00.000Z",
-      "updatedAt": "2026-12-18T20:46:00.000Z"
-    },
-    {
-      "id": "f5e5369f-60d5-4e76-bd47-446def498c53",
-      "company": "Netrolynx AI",
-      "title": "Frontend Engineer -Angular",
-      "locations": [
-        "United States"
+        "Beverly Hills, CA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502551700/",
-      "url": "https://trueinterview.io/jobs/netrolynx-ai-frontend-engineer-angular-f5e5369f60d5",
-      "postedAt": "2026-12-18T20:42:00.000Z",
-      "updatedAt": "2026-12-18T20:42:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502984803/",
+      "url": "https://trueinterview.io/jobs/veloce-cloud-system-ai-automation-engineer-6edde42516a4",
+      "postedAt": "2026-12-18T21:28:00.000Z",
+      "updatedAt": "2026-12-18T21:28:00.000Z"
     },
     {
-      "id": "9d955e73-94bc-4edb-a94b-7d9fe9bfc04b",
-      "company": "Netrolynx AI",
-      "title": "AWS Developer -Java",
+      "id": "428a0273-4c57-49fe-8654-715478aad04e",
+      "company": "CROSwiss",
+      "title": "[2027] Data Scientist – PhD Early Career – Economy",
       "locations": [
-        "United States"
+        "San Mateo, FL"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502548920/",
-      "url": "https://trueinterview.io/jobs/netrolynx-ai-aws-developer-java-9d955e7394bc",
-      "postedAt": "2026-12-18T20:41:00.000Z",
-      "updatedAt": "2026-12-18T20:41:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502980917/",
+      "url": "https://trueinterview.io/jobs/croswiss-2027-data-scientist-phd-early-career-economy-428a02734c57",
+      "postedAt": "2026-12-18T21:27:00.000Z",
+      "updatedAt": "2026-12-18T21:27:00.000Z"
     },
     {
-      "id": "96311858-4b7c-4765-8393-3c51163a2159",
-      "company": "Netrolynx AI",
-      "title": "Flutter Mobile Developer",
+      "id": "ddb96513-0432-4b4c-a37d-511dbb8224d8",
+      "company": "iPartner Consulting",
+      "title": "Junior Cybersecurity Analyst – Ethical Hacking, Blue Team & Red Team (Entry-Level)",
       "locations": [
         "United States"
       ],
@@ -95,69 +72,17 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
+      "family": "IT & Support",
+      "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502548923/",
-      "url": "https://trueinterview.io/jobs/netrolynx-ai-flutter-mobile-developer-963118584b7c",
-      "postedAt": "2026-12-18T20:40:00.000Z",
-      "updatedAt": "2026-12-18T20:40:00.000Z"
-    },
-    {
-      "id": "9ed12014-600c-4183-bd90-72b7ddf2d3b9",
-      "company": "Odessa Separator Inc",
-      "title": "Research and Development CNC Machinist/Programmer (Non-Remote)",
-      "locations": [
-        "Odessa, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502999130/",
-      "url": "https://trueinterview.io/jobs/odessa-separator-inc-research-and-development-cnc-machinist-9ed12014600c",
-      "postedAt": "2026-12-18T20:37:00.000Z",
-      "updatedAt": "2026-12-18T20:37:00.000Z"
-    },
-    {
-      "id": "c6c96832-a400-4b4c-b1a8-b642db5c14e2",
-      "company": "Staffing Professors LLC",
-      "title": "Forward Deployed Engineer",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502561545/",
-      "url": "https://trueinterview.io/jobs/staffing-professors-llc-forward-deployed-engineer-c6c96832a400",
-      "postedAt": "2026-12-18T20:37:00.000Z",
-      "updatedAt": "2026-12-18T20:37:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502998285/",
+      "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
+      "postedAt": "2026-12-18T21:21:00.000Z",
+      "updatedAt": "2026-12-18T21:21:00.000Z"
     },
     {
       "id": "73b619ff-bac3-4ec6-887e-c2d22d7aee9e",
@@ -237,6 +162,31 @@
       "url": "https://trueinterview.io/jobs/vysystems-java-backend-developer-1437e845a421",
       "postedAt": "2026-12-18T19:16:00.000Z",
       "updatedAt": "2026-12-18T19:16:00.000Z"
+    },
+    {
+      "id": "2217dfba-9f7b-4aaf-a68c-a1974a14c092",
+      "company": "Diodes Incorporated",
+      "title": "IT Data Analyst",
+      "locations": [
+        "Plano, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504141851/",
+      "url": "https://trueinterview.io/jobs/diodes-incorporated-it-data-analyst-2217dfba9f7b",
+      "postedAt": "2026-12-18T18:57:00.000Z",
+      "updatedAt": "2026-12-18T18:57:00.000Z"
     },
     {
       "id": "f978fbc1-5b18-44a7-bdc8-588b5340d534",
@@ -44130,36 +44080,6 @@
       "updatedAt": "2026-11-18T20:57:24.000Z"
     },
     {
-      "id": "afb8801a-559f-4e96-b27e-e01107cdf50a",
-      "company": "NetApp",
-      "title": "NetApp Emerging Talent - Entry Level Software Engineer (Cloud)",
-      "locations": [
-        "San Jose, CA",
-        "San Jose, CA, USA Office",
-        "RTP, North Carolina, USA Office",
-        "San Jose, CA, USA Office (SANJOSE)"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.netapp.com/job/san-jose/netapp-emerging-talent-entry-level-software-engineer-systems/27600/103479747760",
-      "url": "https://trueinterview.io/jobs/netapp-emerging-talent-entry-level-software-engineer-cloud-afb8801a559f",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T20:47:30.000Z"
-    },
-    {
       "id": "43f571e5-34dc-4b90-805e-d2a47150871c",
       "company": "AECOM",
       "title": "Entry-Level Rail/Transit Engineer",
@@ -47289,29 +47209,6 @@
       "url": "https://trueinterview.io/jobs/dv-trading-llc-graduate-software-engineer-dv-commodities-5a539217f62b",
       "postedAt": "2026-11-05T14:06:00.000Z",
       "updatedAt": "2026-11-05T14:06:00.000Z"
-    },
-    {
-      "id": "ac2dbf4f-1adb-4407-a310-9e2dabb490f1",
-      "company": "Man Group",
-      "title": "Technology Graduate Programme – Software Engineer (Python)",
-      "locations": [
-        "Sofia"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978867101",
-      "url": "https://trueinterview.io/jobs/man-group-technology-graduate-programme-software-engineer-python-ac2dbf4f1adb",
-      "postedAt": "2026-11-05T11:54:06.000Z",
-      "updatedAt": "2026-11-05T12:35:33.000Z"
     },
     {
       "id": "57b341b7-3fb1-4da8-9617-b7a1e87801c8",
