@@ -6,9 +6,57 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T03:08:37.789Z",
-  "count": 2007,
+  "listingsChangedAt": "2026-12-18T04:08:36.137Z",
+  "count": 2004,
   "listings": [
+    {
+      "id": "2d60d640-6f74-400c-813e-d6faa9c8326b",
+      "company": "Planning Pod",
+      "title": "Forward Deployed Engineer",
+      "locations": [
+        "Raleigh, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503932123/",
+      "url": "https://trueinterview.io/jobs/planning-pod-forward-deployed-engineer-2d60d6406f74",
+      "postedAt": "2026-12-18T03:41:00.000Z",
+      "updatedAt": "2026-12-18T03:41:00.000Z"
+    },
+    {
+      "id": "f222a1a7-490b-4d75-955f-7ec0e8965769",
+      "company": "Stealth Startup",
+      "title": "AI Startup - Advisors - Pharma/Med Dev",
+      "locations": [
+        "Detroit Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503913909/",
+      "url": "https://trueinterview.io/jobs/stealth-startup-ai-startup-advisors-pharma-med-dev-f222a1a7490b",
+      "postedAt": "2026-12-18T03:23:00.000Z",
+      "updatedAt": "2026-12-18T03:23:00.000Z"
+    },
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
       "company": "Corgi",
@@ -166,33 +214,6 @@
       "url": "https://trueinterview.io/jobs/applied-materials-taiwan-product-manager-aa6baf0573fa",
       "postedAt": "2026-12-17T22:35:00.000Z",
       "updatedAt": "2026-12-17T22:35:00.000Z"
-    },
-    {
-      "id": "f85e7884-a434-423d-82aa-30a143af63c0",
-      "company": "Weyerhaeuser",
-      "title": "Product Owner IT II",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://weyerhaeuser.rec.pro.ukg.net/WEY1001WEYE/JobBoard/29f87a50-a2b7-400b-9a35-308261dedb42/OpportunityDetail?opportunityId=1c6bc05a-6a52-41f7-878f-90ebcecdb65c&postingId=0b3c9be4-35c6-4d51-bb93-b0fb4cc22b7e",
-      "url": "https://trueinterview.io/jobs/weyerhaeuser-product-owner-it-ii-f85e7884a434",
-      "postedAt": "2026-12-17T20:42:29.000Z",
-      "updatedAt": "2026-12-17T20:42:29.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -868,31 +889,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.gevernova.com/controls-engineer/job/R5061339",
       "url": "https://trueinterview.io/jobs/ge-vernova-controls-engineer-b2fd8abd3c7c",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "7d7de7a9-15ae-400b-8119-b58d76c6e352",
-      "company": "Markel Corporation",
-      "title": "Product Owner - Operations",
-      "locations": [
-        "Wauwatosa, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Milwaukee-WI/Product-Owner---Operations_R0024506-1",
-      "url": "https://trueinterview.io/jobs/markel-corporation-product-owner-operations-7d7de7a915ae",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44941,31 +44937,6 @@
       "updatedAt": "2026-11-18T04:24:20.000Z"
     },
     {
-      "id": "1790ee4b-e4c9-4d81-ab45-d90434a6c4e5",
-      "company": "ACE Thermal Systems",
-      "title": "Configuration Specialist (Engineering Document Control)",
-      "locations": [
-        "Seminole, OK, 74868, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672361?listingId=d1d0d1ae-6063-460c-b906-e628236aecd3",
-      "url": "https://trueinterview.io/jobs/ace-thermal-systems-configuration-specialist-engineering-document-1790ee4be4c9",
-      "postedAt": "2026-11-18T03:18:59.000Z",
-      "updatedAt": "2026-11-18T03:18:59.000Z"
-    },
-    {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
       "company": "University of Notre Dame",
       "title": "On-call Security Monitor | NDPD",
@@ -50436,33 +50407,6 @@
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
     {
-      "id": "76896a4a-0e92-4417-8707-ad8269ef2c67",
-      "company": "RBC",
-      "title": "Data Engineer, RBC Amplify 2027, Calgary",
-      "locations": [
-        "CALGARY, Alberta, Canada"
-      ],
-      "cities": [
-        "Calgary, AB"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/CALGARY-Alberta-Canada/Data-Engineer--RBC-Amplify-2027--Calgary_R-0000191201-2",
-      "url": "https://trueinterview.io/jobs/rbc-data-engineer-rbc-amplify-2027-calgary-76896a4a0e92",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
       "id": "88c35fde-a790-4a5d-a7ba-fb81ae70bf86",
       "company": "RBC",
       "title": "Developer, RBC Amplify 2027, Vancouver",
@@ -51247,31 +51191,6 @@
       "source": "ats-boards",
       "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28162",
       "url": "https://trueinterview.io/jobs/gdh-graduate-water-wastewater-engineer-8d5ccedd3c2f",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "76907f60-05b6-430f-ac92-90e767b5c0f9",
-      "company": "Intel",
-      "title": "Memory Signal Integrity Engineer",
-      "locations": [
-        "Costa Rica, San Jose"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Memory-Signal-Integrity-Engineer_JR0288317",
-      "url": "https://trueinterview.io/jobs/intel-memory-signal-integrity-engineer-76907f6005b6",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
