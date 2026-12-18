@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T18:09:19.298Z",
-  "count": 1965,
+  "listingsChangedAt": "2026-12-18T19:06:32.878Z",
+  "count": 1962,
   "listings": [
     {
       "id": "377f56bd-fb31-4386-854c-b4bfaef36dfd",
@@ -164,33 +164,6 @@
       "url": "https://trueinterview.io/jobs/nixtla-research-scientist-tabular-foundation-models-8dc287e95453",
       "postedAt": "2026-12-18T15:58:00.000Z",
       "updatedAt": "2026-12-18T15:58:00.000Z"
-    },
-    {
-      "id": "01c8d3f1-2b6a-42b5-8e13-5ad99d30fef1",
-      "company": "Shopee",
-      "title": "AI & Trust Intelligence Algorithm Engineer, MPID Team",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502909757/",
-      "url": "https://trueinterview.io/jobs/shopee-ai-and-trust-intelligence-algorithm-engineer-mpid-team-01c8d3f12b6a",
-      "postedAt": "2026-12-18T15:54:00.000Z",
-      "updatedAt": "2026-12-18T15:54:00.000Z"
     },
     {
       "id": "a6f7bb78-676f-4580-9bd9-57338f1f1deb",
@@ -43982,31 +43955,6 @@
       "updatedAt": "2026-11-18T18:48:32.000Z"
     },
     {
-      "id": "32004d12-4ddd-48cc-a6a3-6f292e835fe6",
-      "company": "Siemens Energy",
-      "title": "SCADA-/Software-ingeniør",
-      "locations": [
-        "Bergen, Vestland, Norway"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491877239/",
-      "url": "https://trueinterview.io/jobs/siemens-energy-scada-software-ingeni-r-32004d124ddd",
-      "postedAt": "2026-11-18T18:19:00.000Z",
-      "updatedAt": "2026-11-18T18:19:00.000Z"
-    },
-    {
       "id": "8e3f0adf-538f-4fe8-b111-d7e53f66bb97",
       "company": "Steerbridge",
       "title": "Security Engineer - Security Operations",
@@ -49550,33 +49498,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41464",
       "url": "https://trueinterview.io/jobs/nokia-customer-engineering-associate-93af0e394a90",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
-      "id": "88c35fde-a790-4a5d-a7ba-fb81ae70bf86",
-      "company": "RBC",
-      "title": "Developer, RBC Amplify 2027, Vancouver",
-      "locations": [
-        "VANCOUVER, British Columbia, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://rbc.wd3.myworkdayjobs.com/RBCGLOBAL1/job/VANCOUVER-British-Columbia-Canada/Developer--RBC-Amplify-2027--Vancouver_R-0000191199-2",
-      "url": "https://trueinterview.io/jobs/rbc-developer-rbc-amplify-2027-vancouver-88c35fdea790",
       "postedAt": "2026-10-26T00:00:00.000Z",
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
