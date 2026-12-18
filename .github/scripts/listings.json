@@ -6,9 +6,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T00:17:54.531Z",
-  "count": 2003,
+  "listingsChangedAt": "2026-12-18T01:08:37.303Z",
+  "count": 2007,
   "listings": [
+    {
+      "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
+      "company": "Corgi",
+      "title": "Full Stack Engineer - New Product Line",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503795868/",
+      "url": "https://trueinterview.io/jobs/corgi-full-stack-engineer-new-product-line-9e806129bb04",
+      "postedAt": "2026-12-18T00:22:00.000Z",
+      "updatedAt": "2026-12-18T00:22:00.000Z"
+    },
     {
       "id": "d42ab964-ff2c-4b54-b616-7135a0ba3963",
       "company": "VetJobs",
@@ -114,6 +141,31 @@
       "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-delivery-experience-dex-science-96a96e3d084d",
       "postedAt": "2026-12-17T22:50:00.000Z",
       "updatedAt": "2026-12-17T22:50:00.000Z"
+    },
+    {
+      "id": "aa6baf05-73fa-440b-bb70-bb2ad3867553",
+      "company": "Applied Materials Taiwan",
+      "title": "Product Manager",
+      "locations": [
+        "Hsinchu City, Taiwan, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502030000/",
+      "url": "https://trueinterview.io/jobs/applied-materials-taiwan-product-manager-aa6baf0573fa",
+      "postedAt": "2026-12-17T22:35:00.000Z",
+      "updatedAt": "2026-12-17T22:35:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -529,6 +581,33 @@
       "updatedAt": "2026-12-17T15:21:07.000Z"
     },
     {
+      "id": "83444e09-6a3a-4e47-825f-7bc8c2be8278",
+      "company": "AECOM",
+      "title": "Entry-Level Track Engineer",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000167696469-entry-level-track-engineer",
+      "url": "https://trueinterview.io/jobs/aecom-entry-level-track-engineer-83444e096a3a",
+      "postedAt": "2026-12-17T15:05:35.000Z",
+      "updatedAt": "2026-12-17T15:05:35.000Z"
+    },
+    {
       "id": "34be32ea-244b-494e-aea5-61d4fdf938ac",
       "company": "Laiba technology",
       "title": "Hardware Design Engineer",
@@ -606,6 +685,31 @@
       "url": "https://trueinterview.io/jobs/shrinq-consulting-group-inc-full-stack-engineer-f0f9aad12285",
       "postedAt": "2026-12-17T13:02:00.000Z",
       "updatedAt": "2026-12-17T13:02:00.000Z"
+    },
+    {
+      "id": "e6413579-3b65-4fc9-89f8-a1fd020920aa",
+      "company": "KLA",
+      "title": "KLAS LS Product Installation Engineer (신입가능)",
+      "locations": [
+        "Pyeongtaek, Gyeonggi, South Korea"
+      ],
+      "cities": [],
+      "countries": [
+        "South Korea"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485072721/",
+      "url": "https://trueinterview.io/jobs/kla-klas-ls-product-installation-engineer-e64135793b65",
+      "postedAt": "2026-12-17T12:35:00.000Z",
+      "updatedAt": "2026-12-17T12:35:00.000Z"
     },
     {
       "id": "3ebec190-e644-43f7-8bc6-5fa978207d76",
@@ -737,6 +841,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.baesystems.com/global/en/job/134073BR",
       "url": "https://trueinterview.io/jobs/bae-systems-usa-software-engineer-i-417c5df9745f",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "b2fd8abd-3c7c-4e18-9a0f-7431854bb75a",
+      "company": "GE Vernova",
+      "title": "Controls Engineer",
+      "locations": [
+        "Greenville, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.gevernova.com/controls-engineer/job/R5061339",
+      "url": "https://trueinterview.io/jobs/ge-vernova-controls-engineer-b2fd8abd3c7c",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44833,31 +44962,6 @@
       "url": "https://trueinterview.io/jobs/ace-thermal-systems-configuration-specialist-engineering-document-1790ee4be4c9",
       "postedAt": "2026-11-18T03:18:59.000Z",
       "updatedAt": "2026-11-18T03:18:59.000Z"
-    },
-    {
-      "id": "e8f2774f-a727-461d-98d3-7792ece056dc",
-      "company": "BIT Official",
-      "title": "Graduate Software Engineer (Entry-Level)",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468192721/",
-      "url": "https://trueinterview.io/jobs/bit-official-graduate-software-engineer-entry-level-e8f2774fa727",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
     },
     {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
