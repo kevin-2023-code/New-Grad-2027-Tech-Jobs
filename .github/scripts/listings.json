@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T02:09:45.088Z",
-  "count": 2006,
+  "listingsChangedAt": "2026-12-18T03:08:37.789Z",
+  "count": 2007,
   "listings": [
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
@@ -166,6 +166,33 @@
       "url": "https://trueinterview.io/jobs/applied-materials-taiwan-product-manager-aa6baf0573fa",
       "postedAt": "2026-12-17T22:35:00.000Z",
       "updatedAt": "2026-12-17T22:35:00.000Z"
+    },
+    {
+      "id": "f85e7884-a434-423d-82aa-30a143af63c0",
+      "company": "Weyerhaeuser",
+      "title": "Product Owner IT II",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://weyerhaeuser.rec.pro.ukg.net/WEY1001WEYE/JobBoard/29f87a50-a2b7-400b-9a35-308261dedb42/OpportunityDetail?opportunityId=1c6bc05a-6a52-41f7-878f-90ebcecdb65c&postingId=0b3c9be4-35c6-4d51-bb93-b0fb4cc22b7e",
+      "url": "https://trueinterview.io/jobs/weyerhaeuser-product-owner-it-ii-f85e7884a434",
+      "postedAt": "2026-12-17T20:42:29.000Z",
+      "updatedAt": "2026-12-17T20:42:29.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -845,6 +872,31 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "7d7de7a9-15ae-400b-8119-b58d76c6e352",
+      "company": "Markel Corporation",
+      "title": "Product Owner - Operations",
+      "locations": [
+        "Wauwatosa, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Milwaukee-WI/Product-Owner---Operations_R0024506-1",
+      "url": "https://trueinterview.io/jobs/markel-corporation-product-owner-operations-7d7de7a915ae",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "dc101c5a-dbd8-4f29-98dc-aaa616f0c5a5",
       "company": "NVIDIA",
       "title": "Software Verification Engineer - New College Grad 2027",
@@ -1307,6 +1359,33 @@
       "url": "https://trueinterview.io/jobs/ball-systems-electrical-project-engineer-d0006a8d5c42",
       "postedAt": "2026-12-16T19:43:30.000Z",
       "updatedAt": "2026-12-16T19:43:30.000Z"
+    },
+    {
+      "id": "fab29a1b-2bad-4da8-a449-61210a55dc8c",
+      "company": "Anduril Industries",
+      "title": "2027 New Grad Product Manager",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/o0qoayb47us",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-new-grad-product-manager-fab29a1b2bad",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T19:15:00.000Z"
     },
     {
       "id": "061ca60b-9edf-4a0a-b56f-465b13342b8c",
@@ -2001,33 +2080,6 @@
       "url": "https://trueinterview.io/jobs/wipro-limited-developer-fullstack-mern-ai-l1-e27fa7c668d4",
       "postedAt": "2026-12-16T07:18:02.000Z",
       "updatedAt": "2026-12-16T07:18:02.000Z"
-    },
-    {
-      "id": "fab29a1b-2bad-4da8-a449-61210a55dc8c",
-      "company": "Anduril",
-      "title": "2027 New Grad Product Manager",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/o0qoayb47us",
-      "url": "https://trueinterview.io/jobs/anduril-2027-new-grad-product-manager-fab29a1b2bad",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
       "id": "d58c9261-462d-42a3-a3ce-b2463aec1edd",
@@ -3226,31 +3278,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/j1s4p1w17us",
       "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "a77d2e64-6ddb-478a-a40b-eb303920cc7d",
-      "company": "Amazon.com",
-      "title": "Security Engineer I, RTA Security Engineering",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10631544/security-engineer-i-rta-security-engineering?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-security-engineer-i-rta-security-engineering-a77d2e646ddb",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
