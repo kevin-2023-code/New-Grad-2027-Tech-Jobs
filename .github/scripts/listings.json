@@ -6,40 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T08:09:34.240Z",
-  "count": 1989,
+  "listingsChangedAt": "2026-12-18T09:08:13.906Z",
+  "count": 1970,
   "listings": [
     {
-      "id": "4a929cbe-6a85-4135-a9d8-44d8f9c48ccc",
-      "company": "Farooq77 AI",
-      "title": "Software Developer",
+      "id": "03aa84e7-746e-4696-ad87-88a9759a1201",
+      "company": "Google",
+      "title": "Quantum Device Design Engineer, Quantum AI",
       "locations": [
-        "Indiana, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503961012/",
-      "url": "https://trueinterview.io/jobs/farooq77-ai-software-developer-4a929cbe6a85",
-      "postedAt": "2026-12-18T07:10:00.000Z",
-      "updatedAt": "2026-12-18T07:10:00.000Z"
-    },
-    {
-      "id": "e2248bcd-e5aa-4bbd-8bad-051bbc9b489d",
-      "company": "BioSpace",
-      "title": "Postdoctoral Scientist, AI Enabled Design & DMTA Workflows",
-      "locations": [
-        "Louisville, CO"
+        "Goleta, CA"
       ],
       "cities": [],
       "countries": [
@@ -54,35 +29,35 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503937750/",
-      "url": "https://trueinterview.io/jobs/biospace-postdoctoral-scientist-ai-enabled-design-and-dmta-e2248bcde5aa",
-      "postedAt": "2026-12-18T06:55:00.000Z",
-      "updatedAt": "2026-12-18T06:55:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502502121/",
+      "url": "https://trueinterview.io/jobs/google-quantum-device-design-engineer-quantum-ai-03aa84e7746e",
+      "postedAt": "2026-12-18T08:29:00.000Z",
+      "updatedAt": "2026-12-18T08:29:00.000Z"
     },
     {
-      "id": "6c1dd5a2-f427-4b41-8e14-35d06dc73604",
-      "company": "BioSpace",
-      "title": "Postdoctoral Scientist, AI Enabled Mechanistic Modeling",
+      "id": "39882bc0-cdee-4d24-a7eb-20388bd0c309",
+      "company": "TalentSphere Global Solution",
+      "title": "Data Analyst – F-1 OPT / STEM OPT | USA candidates",
       "locations": [
-        "Louisville, CO"
+        "Dallas, TX"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "AI Engineer",
+      "role": "Data Analyst",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503935756/",
-      "url": "https://trueinterview.io/jobs/biospace-postdoctoral-scientist-ai-enabled-mechanistic-modeling-6c1dd5a2f427",
-      "postedAt": "2026-12-18T06:55:00.000Z",
-      "updatedAt": "2026-12-18T06:55:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502033525/",
+      "url": "https://trueinterview.io/jobs/talentsphere-global-solution-data-analyst-f-1-opt-stem-opt-usa-39882bc0cdee",
+      "postedAt": "2026-12-18T08:08:00.000Z",
+      "updatedAt": "2026-12-18T08:08:00.000Z"
     },
     {
       "id": "1125368b-fb0d-40ae-a1b2-e0941cb00db9",
@@ -110,31 +85,6 @@
       "updatedAt": "2026-12-18T05:13:00.000Z"
     },
     {
-      "id": "f1648839-cf33-4148-880a-ac3c5c8205ac",
-      "company": "UT-Battelle",
-      "title": "Research Scientist, HPC/AI Research",
-      "locations": [
-        "Oak Ridge, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502051779/",
-      "url": "https://trueinterview.io/jobs/ut-battelle-research-scientist-hpc-ai-research-f1648839cf33",
-      "postedAt": "2026-12-18T03:55:00.000Z",
-      "updatedAt": "2026-12-18T03:55:00.000Z"
-    },
-    {
       "id": "114aed2e-d992-4d1f-84a7-ef3a6dda811f",
       "company": "Avid Technology Professionals",
       "title": "Cloud System Architect 0",
@@ -160,54 +110,29 @@
       "updatedAt": "2026-12-18T03:46:00.000Z"
     },
     {
-      "id": "87be2015-6741-4db1-966e-efe9ae453841",
-      "company": "Wily Fox Technologies",
-      "title": "AWS Cloud and AI Engineer",
+      "id": "5219d528-8f69-43a0-8cf3-ef716e851e76",
+      "company": "ASC Process Systems",
+      "title": "Engineer",
       "locations": [
-        "W Sacramento, CA"
+        "Valencia, CA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=7e81dffe83cbd24b",
-      "url": "https://trueinterview.io/jobs/wily-fox-technologies-aws-cloud-and-ai-engineer-87be20156741",
-      "postedAt": "2026-12-18T02:10:37.000Z",
-      "updatedAt": "2026-12-18T02:10:37.000Z"
-    },
-    {
-      "id": "4502b195-8ee0-48c4-8fc1-9d1bfd1a4cc5",
-      "company": "University of Virginia",
-      "title": "Research Scientist in Materials Science",
-      "locations": [
-        "Charlottesville, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503797917/",
-      "url": "https://trueinterview.io/jobs/university-of-virginia-research-scientist-in-materials-science-4502b1958ee0",
-      "postedAt": "2026-12-18T00:55:00.000Z",
-      "updatedAt": "2026-12-18T00:55:00.000Z"
+      "applyUrl": "https://www.indeed.com/viewjob?jk=9e2e1d9b1e436602",
+      "url": "https://trueinterview.io/jobs/asc-process-systems-engineer-5219d5288f69",
+      "postedAt": "2026-12-18T00:22:44.000Z",
+      "updatedAt": "2026-12-18T00:22:44.000Z"
     },
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
@@ -1201,83 +1126,6 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
-      "id": "c259aed5-e63d-48ca-81b8-5c6d1579a34a",
-      "company": "Inabia Software & Consulting Inc.",
-      "title": "AI Engineer-Only on W2",
-      "locations": [
-        "Fort Worth, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://inabia.applytojob.com/apply/rwfvNmnx4Y/AI-EngineerOnly-On-W2-?%7E=",
-      "url": "https://trueinterview.io/jobs/inabia-software-and-consulting-inc-ai-engineer-only-on-w2-c259aed5e63d",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "e4fdd089-cb0a-4f12-9855-4f8ea20e84b4",
-      "company": "Intel Corporation",
-      "title": "AI Solutions Engineer",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/AI-Solutions-Engineer_JR0290172-1",
-      "url": "https://trueinterview.io/jobs/intel-corporation-ai-solutions-engineer-e4fdd089cb0a",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "fdc812aa-8912-42c8-860f-7229ef95b784",
-      "company": "Long Island University",
-      "title": "Adjunct Faculty in Computer Science, Artificial Intelligence, and Digital Engineering",
-      "locations": [
-        "Brooklyn, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.liu.edu/job_details/5091",
-      "url": "https://trueinterview.io/jobs/long-island-university-adjunct-faculty-in-computer-science-fdc812aa8912",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
       "id": "88740ca0-93bc-4157-9898-d9d2ebf0f7ec",
       "company": "Micron Technology",
       "title": "New College Grad - AI Engineer",
@@ -1353,31 +1201,6 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
-      "id": "044b9043-d20c-470f-92b8-6ddf017c79b8",
-      "company": "Peraton",
-      "title": "AI/ML Software Engineer",
-      "locations": [
-        "Fort Meade, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.careers.peraton.com/jobs/ai-ml-software-engineer-fort-meade-maryland-184867-jobs--information-technology--",
-      "url": "https://trueinterview.io/jobs/peraton-ai-ml-software-engineer-044b9043d20c",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
       "id": "2be797cb-13ba-4600-99dc-6316a75e6931",
       "company": "Saab",
       "title": "Associate Integration & Test Engineer",
@@ -1399,33 +1222,6 @@
       "source": "indeed",
       "applyUrl": "https://www.saab.com/career/job-opportunities/associate-integration--test-engineer",
       "url": "https://trueinterview.io/jobs/saab-associate-integration-and-test-engineer-2be797cb13ba",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "b5fd8412-2418-4cff-a1d5-b7fd492adbc8",
-      "company": "Velaura",
-      "title": "Design Verification Engineer - IO Subsystem",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/velaura/01d6d7fd-57b7-4208-b822-5631ff382a61",
-      "url": "https://trueinterview.io/jobs/velaura-design-verification-engineer-io-subsystem-b5fd84122418",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -2611,31 +2407,6 @@
       "source": "indeed",
       "applyUrl": "https://www.asm.com/open-vacancies/asm-global-early-careers-engineering-technology-5082183101?gh_jid=5082183101",
       "url": "https://trueinterview.io/jobs/asm-global-early-careers-engineering-and-technology-d58c9261462d",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "2e6d375c-ced7-463e-be7e-d477a79fc988",
-      "company": "CNH Industrial",
-      "title": "Research Engineer I",
-      "locations": [
-        "Tempe, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://join.cnh.com/job/Research-Engineer-I/6677-en_US",
-      "url": "https://trueinterview.io/jobs/cnh-industrial-research-engineer-i-2e6d375cced7",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -44382,239 +44153,6 @@
       "updatedAt": "2026-11-18T07:15:39.000Z"
     },
     {
-      "id": "a23d890d-8249-4889-91c7-55e610fcbc67",
-      "company": "CameraMatics",
-      "title": "Customer Support Specialist (On-Site)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cameramatics-1639649453.teamtailor.com/jobs/8763360-customer-support-specialist-on-site",
-      "url": "https://trueinterview.io/jobs/cameramatics-customer-support-specialist-on-site-a23d890d8249",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "35818060-628a-4bc4-9aee-7bb976bd111e",
-      "company": "Cummins",
-      "title": "EATON - Electronic Systems Product Engineer",
-      "locations": [
-        "Galesburg, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cummins.jobs/4F14BFC116C342B6833B70725E3AD944/job/",
-      "url": "https://trueinterview.io/jobs/cummins-eaton-electronic-systems-product-engineer-35818060628a",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "38571170-0d75-48ba-a9f8-643597932704",
-      "company": "Georgia Tech",
-      "title": "Software Analyst - CIPHER - Open Rank",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gtri.gatech.edu/jobs/software-analyst-cipher-open-rank-atlanta-georgia-united-states",
-      "url": "https://trueinterview.io/jobs/georgia-tech-software-analyst-cipher-open-rank-385711700d75",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "a6fc0593-d2c7-4fe6-a03e-69c59b58932b",
-      "company": "IMEG",
-      "title": "Mechanical Engineering New Graduate | Melbourne, FL",
-      "locations": [
-        "Melbourne, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Melbourne-FL/Mechanical-Engineering-New-Graduate---Melbourne--FL_R-17019-1",
-      "url": "https://trueinterview.io/jobs/imeg-mechanical-engineering-new-graduate-melbourne-fl-a6fc0593d2c7",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "802e425b-8131-418d-ac3b-99d6a30dc280",
-      "company": "Lenovo",
-      "title": "Engineer, Services Delivery",
-      "locations": [
-        "Hong Kong"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lenovo.com/en_US/careers/JobDetail/Engineer-Services-Delivery/84131",
-      "url": "https://trueinterview.io/jobs/lenovo-engineer-services-delivery-802e425b8131",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "d124dd6a-8bd7-4c54-8960-2ef541291a7a",
-      "company": "Metropolitan Community College",
-      "title": "Part Time Staff: Computer Support Specialist",
-      "locations": [
-        "Kansas City, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.schooljobs.com/careers/mcckc/jobs/5554998/part-time-staff-computer-support-specialist",
-      "url": "https://trueinterview.io/jobs/metropolitan-community-college-part-time-staff-computer-support-d124dd6a8bd7",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "dcc39377-130e-4876-bf2b-52fedf9e5aef",
-      "company": "Pacific Gas and Electric",
-      "title": "Associate Project Engineer, Electric Transmission Line",
-      "locations": [
-        "Oakland, CA"
-      ],
-      "cities": [
-        "Oakland, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.pge.com/job/-/-/29673/103488172784",
-      "url": "https://trueinterview.io/jobs/pacific-gas-and-electric-associate-project-engineer-electric-dcc39377130e",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "7d208c6b-4c20-411e-aeba-93ccc7fdc353",
-      "company": "Rendr",
-      "title": "Marketing Analyst",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ht-jobs.net/3upq6t5?s=in",
-      "url": "https://trueinterview.io/jobs/rendr-marketing-analyst-7d208c6b4c20",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "ea0a3049-e581-4199-9f4d-94f43c3ad740",
-      "company": "SAIC",
-      "title": "Enterprise Applications and Collaboration",
-      "locations": [
-        "Springfield, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.saic.com/jobs/18496971-enterprise-applications-and-collaboration?bid=336&tm_company=2520&tm_event=view&tm_job=2619289",
-      "url": "https://trueinterview.io/jobs/saic-enterprise-applications-and-collaboration-ea0a3049e581",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
       "company": "University of Notre Dame",
       "title": "On-call Security Monitor | NDPD",
@@ -50949,33 +50487,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-working-student-f-m-d-software-engineering-54264d7908cb",
       "postedAt": "2026-10-19T12:32:08.000Z",
       "updatedAt": "2026-10-19T12:32:08.000Z"
-    },
-    {
-      "id": "d20eca54-80d1-4696-9b88-cfa5cf4fd18f",
-      "company": "NCS",
-      "title": "Junior DevOps Engineer, Video Intelligence",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/NCS3/6000000001501388-junior-devops-engineer-video-intelligence",
-      "url": "https://trueinterview.io/jobs/ncs-junior-devops-engineer-video-intelligence-d20eca5480d1",
-      "postedAt": "2026-10-19T08:50:01.000Z",
-      "updatedAt": "2026-10-19T08:50:01.000Z"
     }
   ]
 }
