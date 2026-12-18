@@ -6,9 +6,111 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T13:07:02.569Z",
-  "count": 1970,
+  "listingsChangedAt": "2026-12-18T14:07:31.871Z",
+  "count": 1974,
   "listings": [
+    {
+      "id": "b3c67320-999b-4947-92a7-52c87818d7eb",
+      "company": "Yaskawa America, Inc. - Drives & Motion Division",
+      "title": "Product Engineer",
+      "locations": [
+        "Franklin, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4462086164/",
+      "url": "https://trueinterview.io/jobs/yaskawa-america-inc-drives-and-motion-division-product-engineer-b3c67320999b",
+      "postedAt": "2026-12-18T13:47:53.000Z",
+      "updatedAt": "2026-12-18T13:47:53.000Z"
+    },
+    {
+      "id": "6e7082aa-f13c-4cfa-bf24-ea42e31127dc",
+      "company": "Torentify",
+      "title": "Software Engineer, AI Tooling",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503993733/",
+      "url": "https://trueinterview.io/jobs/torentify-software-engineer-ai-tooling-6e7082aaf13c",
+      "postedAt": "2026-12-18T13:34:00.000Z",
+      "updatedAt": "2026-12-18T13:34:00.000Z"
+    },
+    {
+      "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
+      "company": "KowiKan",
+      "title": "Quantitative Analyst / Quantitative Researcher",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503990417/",
+      "url": "https://trueinterview.io/jobs/kowikan-quantitative-analyst-quantitative-researcher-0ecb56aa9660",
+      "postedAt": "2026-12-18T13:20:00.000Z",
+      "updatedAt": "2026-12-18T13:20:00.000Z"
+    },
+    {
+      "id": "89210baa-1d48-4a4f-8f51-c5fef0681ded",
+      "company": "SAP",
+      "title": "Associate Platform Engineer – IBD & Ontology",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502518355/",
+      "url": "https://trueinterview.io/jobs/sap-associate-platform-engineer-ibd-and-ontology-89210baa1d48",
+      "postedAt": "2026-12-18T12:27:00.000Z",
+      "updatedAt": "2026-12-18T12:27:00.000Z"
+    },
     {
       "id": "ed1b704e-bbd3-41a2-8613-84f8e38df2a3",
       "company": "Ford Motor Company",
@@ -29,7 +131,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503972849/",
+      "applyUrl": "https://www.careers.ford.com/en/job/long-beach/electronics-hardware-engineer-failure-analysis/48560/104726679776",
       "url": "https://trueinterview.io/jobs/ford-motor-company-electronics-hardware-engineer-failure-analysis-ed1b704ebbd3",
       "postedAt": "2026-12-18T11:35:00.000Z",
       "updatedAt": "2026-12-18T11:35:00.000Z"
@@ -297,7 +399,8 @@
       "company": "VetJobs",
       "title": "Software Engineer I - Fort Wayne IN",
       "locations": [
-        "Fort Wayne, IN"
+        "Fort Wayne, IN",
+        "Fort Wayne, Indiana"
       ],
       "cities": [],
       "countries": [
@@ -312,7 +415,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502467962/",
+      "applyUrl": "https://sjobs.brassring.com/TGnewUI/Search/Home/HomeWithPreLoad?partnerid=16030&siteid=6090&PageType=JobDetails&jobid=3404097",
       "url": "https://trueinterview.io/jobs/vetjobs-software-engineer-i-fort-wayne-d42ab964ff2c",
       "postedAt": "2026-12-17T23:14:00.000Z",
       "updatedAt": "2026-12-17T23:14:00.000Z"
@@ -1207,6 +1310,31 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "e0df2523-fa69-4dd3-bf57-2b24542223a2",
+      "company": "ENDO INTERNATIONAL PLC",
+      "title": "Cybersecurity Operations Associate Analyst",
+      "locations": [
+        "Hazelwood, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://endo.wd1.myworkdayjobs.com/en-US/External/job/Hazelwood-MO-675---USA037---Hybrid/Cybersecurity-Operations-Associate-Analyst_R003538",
+      "url": "https://trueinterview.io/jobs/endo-international-plc-cybersecurity-operations-associate-analyst-e0df2523fa69",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "b2fd8abd-3c7c-4e18-9a0f-7431854bb75a",
       "company": "GE Vernova",
       "title": "Controls Engineer",
@@ -1278,31 +1406,6 @@
       "source": "indeed",
       "applyUrl": "http://gpdgroup.com/careers/?gnk=job&gni=8a78859fa2397f4601a28574e1805e8e&gns=Indeed+Free",
       "url": "https://trueinterview.io/jobs/gpd-group-entry-level-engineer-substation-design-b2cfffcd1e1b",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "88740ca0-93bc-4157-9898-d9d2ebf0f7ec",
-      "company": "Micron Technology",
-      "title": "New College Grad - AI Engineer",
-      "locations": [
-        "Boise, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.micron.com/careers/job/44053598",
-      "url": "https://trueinterview.io/jobs/micron-technology-new-college-grad-ai-engineer-88740ca093bc",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -5784,31 +5887,6 @@
       "url": "https://trueinterview.io/jobs/oyacyber-cybersecurity-pre-sales-specialist-854b6f4f3f8a",
       "postedAt": "2026-12-13T21:04:00.000Z",
       "updatedAt": "2026-12-13T21:04:00.000Z"
-    },
-    {
-      "id": "6693328d-4d15-4c53-93bd-9feb55c008e2",
-      "company": "VetJobs",
-      "title": "Engineer I - Cranberry, PA",
-      "locations": [
-        "Cranberry Twp, Pennsylvania"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://sjobs.brassring.com/TGnewUI/Search/Home/HomeWithPreLoad?partnerid=16030&siteid=6090&PageType=JobDetails&jobid=3403311",
-      "url": "https://trueinterview.io/jobs/vetjobs-engineer-i-cranberry-pa-6693328d4d15",
-      "postedAt": "2026-12-13T20:39:13.000Z",
-      "updatedAt": "2026-12-13T20:39:13.000Z"
     },
     {
       "id": "e03f5d89-f721-4850-bf88-e208a9708499",
@@ -18069,6 +18147,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.leidos.com/jobs/18541078-design-engineer?tm_job=R-00198246&tm_event=view&tm_company=2502",
       "url": "https://trueinterview.io/jobs/leidos-design-engineer-5f9558ce8214",
+      "postedAt": "2026-12-03T06:00:00.000Z",
+      "updatedAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "13c5fdf7-8689-4938-9969-d7af7d19a20c",
+      "company": "Northrop Grumman",
+      "title": "Associate Engineer Manufacturing",
+      "locations": [
+        "Iuka, MS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075714086?code=JB-17946&domain=ngc.com",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-associate-engineer-manufacturing-13c5fdf78689",
       "postedAt": "2026-12-03T06:00:00.000Z",
       "updatedAt": "2026-12-03T06:00:00.000Z"
     },
