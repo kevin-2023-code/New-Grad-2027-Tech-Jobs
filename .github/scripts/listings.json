@@ -6,9 +6,288 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T19:06:32.878Z",
-  "count": 1962,
+  "listingsChangedAt": "2026-12-18T21:06:16.155Z",
+  "count": 1972,
   "listings": [
+    {
+      "id": "e10e9c9c-f302-4a61-adbd-326fd867a921",
+      "company": "Revenova",
+      "title": "Product Owner",
+      "locations": [
+        "Miami-Fort Lauderdale Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504165229/",
+      "url": "https://trueinterview.io/jobs/revenova-product-owner-e10e9c9cf302",
+      "postedAt": "2026-12-18T20:46:00.000Z",
+      "updatedAt": "2026-12-18T20:46:00.000Z"
+    },
+    {
+      "id": "f5e5369f-60d5-4e76-bd47-446def498c53",
+      "company": "Netrolynx AI",
+      "title": "Frontend Engineer -Angular",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502551700/",
+      "url": "https://trueinterview.io/jobs/netrolynx-ai-frontend-engineer-angular-f5e5369f60d5",
+      "postedAt": "2026-12-18T20:42:00.000Z",
+      "updatedAt": "2026-12-18T20:42:00.000Z"
+    },
+    {
+      "id": "9d955e73-94bc-4edb-a94b-7d9fe9bfc04b",
+      "company": "Netrolynx AI",
+      "title": "AWS Developer -Java",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502548920/",
+      "url": "https://trueinterview.io/jobs/netrolynx-ai-aws-developer-java-9d955e7394bc",
+      "postedAt": "2026-12-18T20:41:00.000Z",
+      "updatedAt": "2026-12-18T20:41:00.000Z"
+    },
+    {
+      "id": "96311858-4b7c-4765-8393-3c51163a2159",
+      "company": "Netrolynx AI",
+      "title": "Flutter Mobile Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Mobile Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502548923/",
+      "url": "https://trueinterview.io/jobs/netrolynx-ai-flutter-mobile-developer-963118584b7c",
+      "postedAt": "2026-12-18T20:40:00.000Z",
+      "updatedAt": "2026-12-18T20:40:00.000Z"
+    },
+    {
+      "id": "9ed12014-600c-4183-bd90-72b7ddf2d3b9",
+      "company": "Odessa Separator Inc",
+      "title": "Research and Development CNC Machinist/Programmer (Non-Remote)",
+      "locations": [
+        "Odessa, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502999130/",
+      "url": "https://trueinterview.io/jobs/odessa-separator-inc-research-and-development-cnc-machinist-9ed12014600c",
+      "postedAt": "2026-12-18T20:37:00.000Z",
+      "updatedAt": "2026-12-18T20:37:00.000Z"
+    },
+    {
+      "id": "c6c96832-a400-4b4c-b1a8-b642db5c14e2",
+      "company": "Staffing Professors LLC",
+      "title": "Forward Deployed Engineer",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502561545/",
+      "url": "https://trueinterview.io/jobs/staffing-professors-llc-forward-deployed-engineer-c6c96832a400",
+      "postedAt": "2026-12-18T20:37:00.000Z",
+      "updatedAt": "2026-12-18T20:37:00.000Z"
+    },
+    {
+      "id": "73b619ff-bac3-4ec6-887e-c2d22d7aee9e",
+      "company": "gNucleus AI",
+      "title": "AI/ML Core Modeling Engineer, New PHD Grad",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502971579/",
+      "url": "https://trueinterview.io/jobs/gnucleus-ai-ai-ml-core-modeling-engineer-new-phd-grad-73b619ffbac3",
+      "postedAt": "2026-12-18T19:51:00.000Z",
+      "updatedAt": "2026-12-18T19:51:00.000Z"
+    },
+    {
+      "id": "7c4c6d6e-ad22-4ee8-b135-66cde1526f44",
+      "company": "Fuku",
+      "title": "Software Engineer / Member of Technical Staff",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504159255/",
+      "url": "https://trueinterview.io/jobs/fuku-software-engineer-member-of-technical-staff-7c4c6d6ead22",
+      "postedAt": "2026-12-18T19:17:00.000Z",
+      "updatedAt": "2026-12-18T19:17:00.000Z"
+    },
+    {
+      "id": "1437e845-a421-4cdb-a178-d293ee1f77bd",
+      "company": "VySystems",
+      "title": "Java Backend Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504150272/",
+      "url": "https://trueinterview.io/jobs/vysystems-java-backend-developer-1437e845a421",
+      "postedAt": "2026-12-18T19:16:00.000Z",
+      "updatedAt": "2026-12-18T19:16:00.000Z"
+    },
+    {
+      "id": "f978fbc1-5b18-44a7-bdc8-588b5340d534",
+      "company": "Torentify",
+      "title": "Python Programmer (Remote)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504140417/",
+      "url": "https://trueinterview.io/jobs/torentify-python-programmer-remote-f978fbc15b18",
+      "postedAt": "2026-12-18T18:53:00.000Z",
+      "updatedAt": "2026-12-18T18:53:00.000Z"
+    },
+    {
+      "id": "a97737a9-a782-4abd-89a2-eadd597d803d",
+      "company": "Torentify",
+      "title": "Data/Business Analyst - Remote Opportunity",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504136476/",
+      "url": "https://trueinterview.io/jobs/torentify-data-business-analyst-remote-opportunity-a97737a9a782",
+      "postedAt": "2026-12-18T18:19:00.000Z",
+      "updatedAt": "2026-12-18T18:19:00.000Z"
+    },
     {
       "id": "377f56bd-fb31-4386-854c-b4bfaef36dfd",
       "company": "Hunter Bond",
@@ -468,7 +747,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503940269/",
+      "applyUrl": "https://careers.hcahealthcare.com/en/jobs/18591848-associate-software-engineer?tm_job=1-INFOR-5245293&tm_event=view&tm_company=2537",
       "url": "https://trueinterview.io/jobs/hca-healthcare-associate-software-engineer-1125368bfb0d",
       "postedAt": "2026-12-18T05:13:00.000Z",
       "updatedAt": "2026-12-18T05:13:00.000Z"
@@ -797,7 +1076,8 @@
       "company": "Evio",
       "title": "Associate AI Software Engineer",
       "locations": [
-        "Denver, CO"
+        "Denver, CO",
+        "Remote, United States"
       ],
       "cities": [
         "Denver, CO"
@@ -814,7 +1094,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503759789/",
+      "applyUrl": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
       "url": "https://trueinterview.io/jobs/evio-associate-ai-software-engineer-2ac1150cc8c2",
       "postedAt": "2026-12-17T19:33:00.000Z",
       "updatedAt": "2026-12-17T19:33:00.000Z"
@@ -1714,6 +1994,31 @@
       "source": "indeed",
       "applyUrl": "https://www.saab.com/career/job-opportunities/associate-integration--test-engineer",
       "url": "https://trueinterview.io/jobs/saab-associate-integration-and-test-engineer-2be797cb13ba",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "fa5a6e72-9d0a-4cde-b820-f74398e8f434",
+      "company": "USAA",
+      "title": "Entry-Level Full-Stack Software Engineer",
+      "locations": [
+        "San Antonio, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.usaajobs.com/careers/job/1133917526483",
+      "url": "https://trueinterview.io/jobs/usaa-entry-level-full-stack-software-engineer-fa5a6e729d0a",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -43855,31 +44160,6 @@
       "updatedAt": "2026-11-18T20:47:30.000Z"
     },
     {
-      "id": "cf136b55-9ded-49f9-a9bb-692a5553b41c",
-      "company": "Mayville Engineering Company",
-      "title": "Quality Engineer",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://mayvl.rec.pro.ukg.net/MAY1501MECC/JobBoard/4707dbed-b053-4cd9-bd94-c6274dac480a/OpportunityDetail?opportunityId=8afabddd-69b7-4604-87ab-9207e07be204&postingId=ffcbbb5a-8dd7-4948-aaf6-e37ec8b8f3b2",
-      "url": "https://trueinterview.io/jobs/mayville-engineering-company-quality-engineer-cf136b559ded",
-      "postedAt": "2026-11-18T20:09:03.000Z",
-      "updatedAt": "2026-11-18T20:09:03.000Z"
-    },
-    {
       "id": "43f571e5-34dc-4b90-805e-d2a47150871c",
       "company": "AECOM",
       "title": "Entry-Level Rail/Transit Engineer",
@@ -43903,31 +44183,6 @@
       "url": "https://trueinterview.io/jobs/aecom-entry-level-rail-transit-engineer-43f571e534dc",
       "postedAt": "2026-11-18T19:46:17.000Z",
       "updatedAt": "2026-11-18T19:46:17.000Z"
-    },
-    {
-      "id": "983fac2d-654c-49bf-8a99-570a2bf46735",
-      "company": "Riddell Sports",
-      "title": "Associate Product Engineer",
-      "locations": [
-        "Des Plaines, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=14e5c2ee-03e7-462d-9362-9919f6d7ea8d&postingId=1a7c2393-e03e-4ecb-af1b-7abf8a65b12a",
-      "url": "https://trueinterview.io/jobs/riddell-sports-associate-product-engineer-983fac2d654c",
-      "postedAt": "2026-11-18T18:59:42.000Z",
-      "updatedAt": "2026-11-18T18:59:42.000Z"
     },
     {
       "id": "b69d3bc3-29c9-4ba0-8722-0a6eb6744b76",
