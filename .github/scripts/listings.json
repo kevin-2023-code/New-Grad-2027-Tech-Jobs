@@ -6,7 +6,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T12:10:14.358Z",
+  "listingsChangedAt": "2026-12-18T13:07:02.569Z",
   "count": 1970,
   "listings": [
     {
@@ -58,6 +58,33 @@
       "url": "https://trueinterview.io/jobs/westinghouse-electric-company-supplier-performance-engineer-50ed612e1bfe",
       "postedAt": "2026-12-18T11:01:00.000Z",
       "updatedAt": "2026-12-18T11:01:00.000Z"
+    },
+    {
+      "id": "0eeaa2e9-c9af-4ebf-9221-c3fef9633a03",
+      "company": "Micron Technology",
+      "title": "ENGINEER - PROBE SOFTWARE & ANALYTICAL",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4434111114/",
+      "url": "https://trueinterview.io/jobs/micron-technology-engineer-probe-software-and-analytical-0eeaa2e9c9af",
+      "postedAt": "2026-12-18T10:32:00.000Z",
+      "updatedAt": "2026-12-18T10:32:00.000Z"
     },
     {
       "id": "9bc79ca9-4109-4707-a945-f9bf2dae78a2",
@@ -1326,6 +1353,31 @@
       "source": "indeed",
       "applyUrl": "https://navair.yellogov.com/jobs/bDxqggjB5Bm5TQZc9_JEhg?job_board_id=mdxt8VG0qqvc7z8xHhZztg",
       "url": "https://trueinterview.io/jobs/navair-general-engineer-computer-engineer-afeb07a6ab14",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "6c5e4ad4-50e1-48ba-b5e5-921572e2b460",
+      "company": "NEDERMAN",
+      "title": "Solutions Engineer",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.dayforcehcm.com/en-US/nss/NEDERMAN/jobs/3933",
+      "url": "https://trueinterview.io/jobs/nederman-solutions-engineer-6c5e4ad450e1",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -8900,31 +8952,6 @@
       "url": "https://trueinterview.io/jobs/sinclair-inc-associate-engineer-software-development-80d8e76bee27",
       "postedAt": "2026-12-10T07:15:00.000Z",
       "updatedAt": "2026-12-10T07:15:00.000Z"
-    },
-    {
-      "id": "18f6a5d0-d033-41ee-85d4-0fdd8f498ca8",
-      "company": "HTD Resources, LLC",
-      "title": "Generative AI Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498378652/",
-      "url": "https://trueinterview.io/jobs/htd-resources-llc-generative-ai-engineer-18f6a5d0d033",
-      "postedAt": "2026-12-10T07:07:00.000Z",
-      "updatedAt": "2026-12-10T07:07:00.000Z"
     },
     {
       "id": "d5111588-db96-4483-b61b-eecc7f1397e9",
@@ -50460,31 +50487,6 @@
       "url": "https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-manufacturing-product-a91bbddea330",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "54264d79-08cb-453d-942a-f15a52321798",
-      "company": "SAP IT Business Systeme",
-      "title": "Working Student (f/m/d) – Software Engineering for ABAP Cloud Tooling",
-      "locations": [
-        "Walldorf, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000156308579-working-student-f-m-d-software-engineering-for-abap-cloud-tooling",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-working-student-f-m-d-software-engineering-54264d7908cb",
-      "postedAt": "2026-10-19T12:32:08.000Z",
-      "updatedAt": "2026-10-19T12:32:08.000Z"
     }
   ]
 }
