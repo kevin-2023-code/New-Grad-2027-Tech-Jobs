@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T15:06:50.132Z",
-  "count": 1974,
+  "listingsChangedAt": "2026-12-18T16:07:50.442Z",
+  "count": 1973,
   "listings": [
     {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
@@ -1955,7 +1955,8 @@
       "company": "Anduril Industries",
       "title": "2027 New Grad Product Manager",
       "locations": [
-        "Washington, DC"
+        "Washington, DC",
+        "Costa Mesa, CA"
       ],
       "cities": [
         "Washington, DC"
@@ -44231,29 +44232,6 @@
       "url": "https://trueinterview.io/jobs/university-of-winnipeg-research-assistant-drone-enabled-ml-powered-b6425988196e",
       "postedAt": "2026-11-18T15:45:23.000Z",
       "updatedAt": "2026-11-18T15:45:23.000Z"
-    },
-    {
-      "id": "6d46d6d4-f9c4-4580-80f3-fd99faa96385",
-      "company": "WIZ.AI",
-      "title": "AI Builder",
-      "locations": [
-        "Greater Kuala Lumpur"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458151562/",
-      "url": "https://trueinterview.io/jobs/wiz-ai-ai-builder-6d46d6d4f9c4",
-      "postedAt": "2026-11-18T15:27:00.000Z",
-      "updatedAt": "2026-11-18T15:27:00.000Z"
     },
     {
       "id": "b008a35b-1f7e-45bf-8883-c77db4533f0e",
