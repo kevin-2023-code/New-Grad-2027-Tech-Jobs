@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T16:07:50.442Z",
-  "count": 1973,
+  "listingsChangedAt": "2026-12-18T17:06:36.316Z",
+  "count": 1972,
   "listings": [
+    {
+      "id": "a6f7bb78-676f-4580-9bd9-57338f1f1deb",
+      "company": "Yochana",
+      "title": "Application Developer - Azure Cloud Full Stack",
+      "locations": [
+        "Philadelphia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502937703/",
+      "url": "https://trueinterview.io/jobs/yochana-application-developer-azure-cloud-full-stack-a6f7bb78676f",
+      "postedAt": "2026-12-18T15:37:00.000Z",
+      "updatedAt": "2026-12-18T15:37:00.000Z"
+    },
     {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
       "company": "KowiKan",
@@ -1256,6 +1281,30 @@
       "source": "indeed",
       "applyUrl": "https://careers.bv.com/job/Ann-Arbor-Graduate-Engineer%2C-Mechanical-Data-Centers-MI-48103/1467371133/",
       "url": "https://trueinterview.io/jobs/black-and-veatch-graduate-engineer-mechanical-data-centers-87f56bf16aa8",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "7f9b214b-32f6-44c3-9a75-83825f32b156",
+      "company": "CACI International",
+      "title": "Cybersecurity Technical Writer / Editor",
+      "locations": [
+        "Remote",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://searchcareers.caci.com/careers/job/1443155196613",
+      "url": "https://trueinterview.io/jobs/caci-international-cybersecurity-technical-writer-editor-7f9b214b32f6",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44132,58 +44181,6 @@
       "updatedAt": "2026-11-18T16:47:00.000Z"
     },
     {
-      "id": "e1bb04e1-2098-413d-82f2-7820616a4924",
-      "company": "WD",
-      "title": "Staff Engineer - Machine Learning",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "staff-plus",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474014713/",
-      "url": "https://trueinterview.io/jobs/wd-staff-engineer-machine-learning-e1bb04e12098",
-      "postedAt": "2026-11-18T16:45:00.000Z",
-      "updatedAt": "2026-11-18T16:45:00.000Z"
-    },
-    {
-      "id": "e1c09160-d861-47c7-a441-ffaedbe2f65b",
-      "company": "CONCO, INC.",
-      "title": "Quality Engineer",
-      "locations": [
-        "Okolona, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/conco-louisville/jobs/04cc4359-c4e8-486a-954a-50bc0bab79fc?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/conco-inc-quality-engineer-e1c09160d861",
-      "postedAt": "2026-11-18T16:42:00.000Z",
-      "updatedAt": "2026-11-18T16:42:00.000Z"
-    },
-    {
       "id": "8e3f0adf-538f-4fe8-b111-d7e53f66bb97",
       "company": "Steerbridge",
       "title": "Security Engineer - Security Operations",
@@ -44207,31 +44204,6 @@
       "url": "https://trueinterview.io/jobs/steerbridge-security-engineer-security-operations-8e3f0adf538f",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T16:40:19.000Z"
-    },
-    {
-      "id": "b6425988-196e-4352-80a0-f244c98d2a79",
-      "company": "University of Winnipeg",
-      "title": "Research Assistant, Drone-enabled, ML-powered Crop Health Visualization for Agribusiness Decision-making",
-      "locations": [
-        "Winnipeg, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://plus.avanti.ca/job-board/5da7a070-4efb-4f6e-b846-5d1e55cc2abe/3dac10c8-e5a8-4dfa-a872-73bdf477e7ea/view?LOCALE=en-CA",
-      "url": "https://trueinterview.io/jobs/university-of-winnipeg-research-assistant-drone-enabled-ml-powered-b6425988196e",
-      "postedAt": "2026-11-18T15:45:23.000Z",
-      "updatedAt": "2026-11-18T15:45:23.000Z"
     },
     {
       "id": "b008a35b-1f7e-45bf-8883-c77db4533f0e",
