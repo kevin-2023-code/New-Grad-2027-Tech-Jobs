@@ -6,33 +6,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T22:06:29.505Z",
-  "count": 1968,
+  "listingsChangedAt": "2026-12-18T23:05:56.282Z",
+  "count": 1969,
   "listings": [
     {
-      "id": "6edde425-16a4-4c82-8d1d-007e63e1eb52",
-      "company": "Veloce Cloud System",
-      "title": "AI Automation Engineer",
+      "id": "3d406f06-93a5-418b-87e5-44c255252b9b",
+      "company": "Hedge Specialty | Better, faster, & cheaper insurance",
+      "title": "Software Engineer, New Grad",
       "locations": [
-        "Beverly Hills, CA"
+        "San Francisco, CA"
       ],
-      "cities": [],
+      "cities": [
+        "San Francisco, CA"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502984803/",
-      "url": "https://trueinterview.io/jobs/veloce-cloud-system-ai-automation-engineer-6edde42516a4",
-      "postedAt": "2026-12-18T21:28:00.000Z",
-      "updatedAt": "2026-12-18T21:28:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504183194/",
+      "url": "https://trueinterview.io/jobs/hedge-specialty-better-faster-and-cheaper-insurance-software-3d406f0693a5",
+      "postedAt": "2026-12-18T22:35:00.000Z",
+      "updatedAt": "2026-12-18T22:35:00.000Z"
     },
     {
       "id": "428a0273-4c57-49fe-8654-715478aad04e",
@@ -83,6 +85,31 @@
       "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
       "postedAt": "2026-12-18T21:21:00.000Z",
       "updatedAt": "2026-12-18T21:21:00.000Z"
+    },
+    {
+      "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
+      "company": "CARING HANDS HOME HEALTH",
+      "title": "Help Desk Representative– No Exp./",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=ead380af405a4994",
+      "url": "https://trueinterview.io/jobs/caring-hands-home-health-help-desk-representative-no-exp-da42b1fc7a65",
+      "postedAt": "2026-12-18T20:06:38.000Z",
+      "updatedAt": "2026-12-18T20:06:38.000Z"
     },
     {
       "id": "73b619ff-bac3-4ec6-887e-c2d22d7aee9e",
@@ -726,31 +753,6 @@
       "url": "https://trueinterview.io/jobs/avid-technology-professionals-cloud-system-architect-0-114aed2ed992",
       "postedAt": "2026-12-18T03:46:00.000Z",
       "updatedAt": "2026-12-18T03:46:00.000Z"
-    },
-    {
-      "id": "5219d528-8f69-43a0-8cf3-ef716e851e76",
-      "company": "ASC Process Systems",
-      "title": "Engineer",
-      "locations": [
-        "Valencia, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=9e2e1d9b1e436602",
-      "url": "https://trueinterview.io/jobs/asc-process-systems-engineer-5219d5288f69",
-      "postedAt": "2026-12-18T00:22:44.000Z",
-      "updatedAt": "2026-12-18T00:22:44.000Z"
     },
     {
       "id": "9e806129-bb04-4fd3-a90e-11b3b1066c62",
@@ -3363,6 +3365,31 @@
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
+      "id": "8b07e964-0ce6-40a4-ab20-6d6606aa34fa",
+      "company": "SMS Data Products Group, Inc",
+      "title": "Service Desk Technician",
+      "locations": [
+        "Andrews AFB, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/sms?jobId=e2569d3e-fe34-0af3-97a6-22bb8af32861",
+      "url": "https://trueinterview.io/jobs/sms-data-products-group-inc-service-desk-technician-8b07e9640ce6",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
       "id": "6cce2393-df25-49cd-951d-ed85fbca113b",
       "company": "subsense",
       "title": "Optoelectronics Engineer",
@@ -3497,9 +3524,12 @@
       "company": "Impiricus",
       "title": "Software Engineer",
       "locations": [
-        "United States"
+        "United States",
+        "Atlanta, GA, New York, NY, or Remote, USA"
       ],
-      "cities": [],
+      "cities": [
+        "Atlanta, GA"
+      ],
       "countries": [
         "United States"
       ],
@@ -3512,7 +3542,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500789705/",
+      "applyUrl": "https://job-boards.greenhouse.io/impiricus/jobs/5511994008",
       "url": "https://trueinterview.io/jobs/impiricus-software-engineer-a451e492580d",
       "postedAt": "2026-12-15T23:58:00.000Z",
       "updatedAt": "2026-12-16T00:55:00.000Z"
