@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 713 new-grad roles by category
+### Browse 712 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (215)
 
@@ -16,7 +16,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Engineering](#-hardware--engineering)** (406)
+🔧 **[Hardware & Engineering](#-hardware--engineering)** (405)
 
 📱 **[Product & Design](#-product--design)** (9)
 
@@ -785,7 +785,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 <tr><td><strong>Arista</strong></td><td>Thermal Test Engineer</td><td>Santa Clara, California, United States</td><td><a href="https://jobs.smartrecruiters.com/AristaNetworks/744000157230186-thermal-test-engineer"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/arista-thermal-test-engineer-939e89a4d842?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>WSP</strong></td><td>Early Career Civil/Structural Transmission Line Engineer</td><td>Overland Park, KS, United States</td><td><a href="https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98138"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/wsp-early-career-civil-structural-transmission-line-engineer-642d07bc69fd?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Intuitive Surgical</strong></td><td>Manufacturing Engineer - Systems</td><td>Sunnyvale, California, United States</td><td><a href="https://jobs.smartrecruiters.com/Intuitive/744000157230097-manufacturing-engineer-systems"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/intuitive-surgical-manufacturing-engineer-systems-21056bfa2925?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
-<tr><td><strong>Applied Materials</strong></td><td>Process Engineer, III New College Grad (Doctorate) Albany, NY 🔥 🎓</td><td>Albany, NY, US</td><td><a href="https://careers.appliedmaterials.com/careers/job/790318430509"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/applied-materials-process-engineer-iii-new-college-grad-doctorate-7e35aa973ac0?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Tkda</strong></td><td>Graduate Design Engineer, Structural Engineering - Buildings &amp; Facilities</td><td>Bloomington, Minnesota (hybrid)</td><td><a href="https://jobs.lever.co/tkda/0f130ca0-bdca-4533-8de1-28dbd47f5e19"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/tkda-graduate-design-engineer-structural-engineering-buildings-bc718142b486?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 <tr><td><strong>Gdh</strong></td><td>Graduate Water/Wastewater Engineer</td><td>BUFFALO, NY, United States<br>HARRISBURG, PA, United States (hybrid)</td><td><a href="https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28162"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/gdh-graduate-water-wastewater-engineer-8d5ccedd3c2f?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1mo</td></tr>
 </tbody>

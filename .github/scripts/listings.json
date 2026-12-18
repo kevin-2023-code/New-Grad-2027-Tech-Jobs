@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T09:08:13.906Z",
-  "count": 1970,
+  "listingsChangedAt": "2026-12-18T10:06:54.548Z",
+  "count": 1967,
   "listings": [
-    {
-      "id": "03aa84e7-746e-4696-ad87-88a9759a1201",
-      "company": "Google",
-      "title": "Quantum Device Design Engineer, Quantum AI",
-      "locations": [
-        "Goleta, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502502121/",
-      "url": "https://trueinterview.io/jobs/google-quantum-device-design-engineer-quantum-ai-03aa84e7746e",
-      "postedAt": "2026-12-18T08:29:00.000Z",
-      "updatedAt": "2026-12-18T08:29:00.000Z"
-    },
     {
       "id": "39882bc0-cdee-4d24-a7eb-20388bd0c309",
       "company": "TalentSphere Global Solution",
@@ -44074,33 +44049,6 @@
       "updatedAt": "2026-11-18T11:35:00.000Z"
     },
     {
-      "id": "86e1c0ab-41a7-4253-bec9-56c8c7f8dbc3",
-      "company": "Ericsson",
-      "title": "Master Thesis: Learned Evidence Ranking for ASIC Verification Quality and Debug using AI ML",
-      "locations": [
-        "Stockholm, Stockholm County, Sweden"
-      ],
-      "cities": [
-        "Stockholm"
-      ],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491192891/",
-      "url": "https://trueinterview.io/jobs/ericsson-master-thesis-learned-evidence-ranking-for-asic-86e1c0ab41a7",
-      "postedAt": "2026-11-18T09:36:00.000Z",
-      "updatedAt": "2026-11-18T09:36:00.000Z"
-    },
-    {
       "id": "b008a35b-1f7e-45bf-8883-c77db4533f0e",
       "company": "Ekimetrics",
       "title": "Stage 2027 - IA/ML Engineer 50% R&D 50% Produit - Statistiques Bayésiennes",
@@ -50283,31 +50231,6 @@
       "url": "https://trueinterview.io/jobs/tkda-graduate-design-engineer-structural-engineering-buildings-bc718142b486",
       "postedAt": "2026-10-21T14:58:39.000Z",
       "updatedAt": "2026-10-21T14:58:39.000Z"
-    },
-    {
-      "id": "7e35aa97-3ac0-4556-9861-e67a7b9b7bb2",
-      "company": "Applied Materials",
-      "title": "Process Engineer, III New College Grad (Doctorate) Albany, NY",
-      "locations": [
-        "Albany, NY, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790318430509",
-      "url": "https://trueinterview.io/jobs/applied-materials-process-engineer-iii-new-college-grad-doctorate-7e35aa973ac0",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
       "id": "b865a052-d14d-4a15-a15d-b052d7caeb62",
