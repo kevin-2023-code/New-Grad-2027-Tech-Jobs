@@ -6,35 +6,114 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T23:06:34.454Z",
+  "listingsChangedAt": "2026-12-18T00:17:54.531Z",
   "count": 2003,
   "listings": [
     {
-      "id": "303e2a7b-b5b2-41b9-a5d2-96a347188a08",
-      "company": "Velaura AI",
-      "title": "Design Verification Engineer - Power Management",
+      "id": "d42ab964-ff2c-4b54-b616-7135a0ba3963",
+      "company": "VetJobs",
+      "title": "Software Engineer I - Fort Wayne IN",
       "locations": [
-        "Santa Clara, CA"
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502467962/",
+      "url": "https://trueinterview.io/jobs/vetjobs-software-engineer-i-fort-wayne-d42ab964ff2c",
+      "postedAt": "2026-12-17T23:14:00.000Z",
+      "updatedAt": "2026-12-17T23:14:00.000Z"
+    },
+    {
+      "id": "c5d44cd3-89a8-4008-bf18-a21e5e28d48b",
+      "company": "Rho",
+      "title": "Associate Product Designer",
+      "locations": [
+        "New York, NY"
       ],
       "cities": [
-        "Santa Clara, CA"
+        "New York, NY"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Product & Design",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502484370/",
-      "url": "https://trueinterview.io/jobs/velaura-ai-design-verification-engineer-power-management-303e2a7bb5b2",
-      "postedAt": "2026-12-17T22:43:00.000Z",
-      "updatedAt": "2026-12-17T22:43:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502048057/",
+      "url": "https://trueinterview.io/jobs/rho-associate-product-designer-c5d44cd389a8",
+      "postedAt": "2026-12-17T23:12:00.000Z",
+      "updatedAt": "2026-12-17T23:12:00.000Z"
+    },
+    {
+      "id": "fc768688-1f3b-48f8-8119-fbcddb6382a6",
+      "company": "Goaly AI",
+      "title": "AI Infra Engineer -- Early Career",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503783576/",
+      "url": "https://trueinterview.io/jobs/goaly-ai-ai-infra-engineer-early-career-fc7686881f3b",
+      "postedAt": "2026-12-17T22:51:00.000Z",
+      "updatedAt": "2026-12-17T22:51:00.000Z"
+    },
+    {
+      "id": "96a96e3d-084d-4175-8365-1e4bc4953ef5",
+      "company": "Amazon Science",
+      "title": "Applied Scientist - Delivery Experience, DEX Science",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502027826/",
+      "url": "https://trueinterview.io/jobs/amazon-science-applied-scientist-delivery-experience-dex-science-96a96e3d084d",
+      "postedAt": "2026-12-17T22:50:00.000Z",
+      "updatedAt": "2026-12-17T22:50:00.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -44781,32 +44860,6 @@
       "updatedAt": "2026-11-18T00:00:00.000Z"
     },
     {
-      "id": "654e989c-42c6-44d8-b481-a0484da2f5cb",
-      "company": "The AME Group",
-      "title": "IT Desktop Support Service Technician",
-      "locations": [
-        "Indianapolis, IN",
-        "1400 N Meridian St, Indianapolis, IN, 46202-2305, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672116/The-AME-Group/IT-Desktop-Support-Service-Technician",
-      "url": "https://trueinterview.io/jobs/the-ame-group-it-desktop-support-service-technician-654e989c42c6",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T23:39:21.000Z"
-    },
-    {
       "id": "5449edce-4982-4f19-9998-09bf0028014c",
       "company": "University of Notre Dame",
       "title": "On-call Security Monitor | NDPD",
@@ -51272,56 +51325,6 @@
       "url": "https://trueinterview.io/jobs/ncs-eg-talend-developer-9d307b648dea",
       "postedAt": "2026-10-19T05:55:40.000Z",
       "updatedAt": "2026-10-19T05:55:40.000Z"
-    },
-    {
-      "id": "1d848427-dce5-46be-95fe-06542cb75343",
-      "company": "Dell Technologies",
-      "title": "2027 Software Engineer Campus Hire",
-      "locations": [
-        "Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299350",
-      "url": "https://trueinterview.io/jobs/dell-technologies-2027-software-engineer-campus-hire-1d848427dce5",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "d4ce8a8f-7938-4479-b6dd-4ae56be6757c",
-      "company": "J.D. Irving, Limited",
-      "title": "Engineer-in-Training, Combat Systems",
-      "locations": [
-        "Dartmouth, NS, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12828",
-      "url": "https://trueinterview.io/jobs/j-d-irving-limited-engineer-in-training-combat-systems-d4ce8a8f7938",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
     }
   ]
 }
