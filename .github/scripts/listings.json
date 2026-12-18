@@ -6,59 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T14:07:31.871Z",
+  "listingsChangedAt": "2026-12-18T15:06:50.132Z",
   "count": 1974,
   "listings": [
-    {
-      "id": "b3c67320-999b-4947-92a7-52c87818d7eb",
-      "company": "Yaskawa America, Inc. - Drives & Motion Division",
-      "title": "Product Engineer",
-      "locations": [
-        "Franklin, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462086164/",
-      "url": "https://trueinterview.io/jobs/yaskawa-america-inc-drives-and-motion-division-product-engineer-b3c67320999b",
-      "postedAt": "2026-12-18T13:47:53.000Z",
-      "updatedAt": "2026-12-18T13:47:53.000Z"
-    },
-    {
-      "id": "6e7082aa-f13c-4cfa-bf24-ea42e31127dc",
-      "company": "Torentify",
-      "title": "Software Engineer, AI Tooling",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503993733/",
-      "url": "https://trueinterview.io/jobs/torentify-software-engineer-ai-tooling-6e7082aaf13c",
-      "postedAt": "2026-12-18T13:34:00.000Z",
-      "updatedAt": "2026-12-18T13:34:00.000Z"
-    },
     {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
       "company": "KowiKan",
@@ -293,6 +243,31 @@
       "updatedAt": "2026-12-18T08:08:00.000Z"
     },
     {
+      "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
+      "company": "Beta Soft System Inc.",
+      "title": "Entry Level Software Tester/QA Engineer",
+      "locations": [
+        "Jersey City, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.asq.org/job/entry-level-software-tester-qa-engineer-jersey-city-nj-6731827856b1f7be8c53b080f5268b07b",
+      "url": "https://trueinterview.io/jobs/beta-soft-system-inc-entry-level-software-tester-qa-engineer-da90eddd10e1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "1125368b-fb0d-40ae-a1b2-e0941cb00db9",
       "company": "HCA Healthcare",
       "title": "Associate Software Engineer",
@@ -525,6 +500,33 @@
       "url": "https://trueinterview.io/jobs/applied-materials-taiwan-product-manager-aa6baf0573fa",
       "postedAt": "2026-12-17T22:35:00.000Z",
       "updatedAt": "2026-12-17T22:35:00.000Z"
+    },
+    {
+      "id": "c6ea25d3-a02d-4457-8c02-187fc40ab3dd",
+      "company": "Passion Leadership Experience",
+      "title": "Passion Residency: IT Support Resident",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://passion-leadership-experience.breezy.hr/p/979bf25cad1e-passion-residency-it-support-resident",
+      "url": "https://trueinterview.io/jobs/passion-leadership-experience-passion-residency-it-support-resident-c6ea25d3a02d",
+      "postedAt": "2026-12-17T21:43:14.000Z",
+      "updatedAt": "2026-12-17T21:43:14.000Z"
     },
     {
       "id": "1263a62f-dada-42fb-9894-0794a466113f",
@@ -859,7 +861,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501696835/",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996478571304?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-program-quality-engineer-asc-e1-e1787cd13b94",
       "postedAt": "2026-12-17T16:10:00.000Z",
       "updatedAt": "2026-12-17T16:10:00.000Z"
@@ -940,6 +942,31 @@
       "url": "https://trueinterview.io/jobs/aecom-entry-level-track-engineer-83444e096a3a",
       "postedAt": "2026-12-17T15:05:35.000Z",
       "updatedAt": "2026-12-17T15:05:35.000Z"
+    },
+    {
+      "id": "60f06c2f-4325-461d-9932-7764ec153b8d",
+      "company": "Black & Veatch Family of Companies",
+      "title": "Graduate Engineer, Mechanical - Data Centers",
+      "locations": [
+        "Ann Arbor, MI, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=blackveatch2&rcm_site_locale=en_US&career_job_req_id=118364",
+      "url": "https://trueinterview.io/jobs/black-and-veatch-family-of-companies-graduate-engineer-mechanical-60f06c2f4325",
+      "postedAt": "2026-12-17T15:00:16.000Z",
+      "updatedAt": "2026-12-17T15:00:16.000Z"
     },
     {
       "id": "34be32ea-244b-494e-aea5-61d4fdf938ac",
@@ -3395,6 +3422,31 @@
       "updatedAt": "2026-12-15T19:14:00.000Z"
     },
     {
+      "id": "29dfdda1-0718-4bf9-b5b5-3cfc00a9be41",
+      "company": "AECOM",
+      "title": "Commissioning Engineer",
+      "locations": [
+        "Tampa, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000167291128-commissioning-engineer",
+      "url": "https://trueinterview.io/jobs/aecom-commissioning-engineer-29dfdda10718",
+      "postedAt": "2026-12-15T19:12:23.000Z",
+      "updatedAt": "2026-12-15T19:12:23.000Z"
+    },
+    {
       "id": "45141c90-aa5a-4aab-b5c2-35256d006402",
       "company": "Genentech",
       "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
@@ -4539,31 +4591,6 @@
       "url": "https://trueinterview.io/jobs/maybell-quantum-associate-product-engineer-2278d017b36c",
       "postedAt": "2026-12-14T21:02:00.000Z",
       "updatedAt": "2026-12-14T21:02:00.000Z"
-    },
-    {
-      "id": "972d27df-30f9-4da5-9916-c07eea2ab865",
-      "company": "Huntington Ingalls",
-      "title": "ENGINEER SYSTEMS 1",
-      "locations": [
-        "Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=huntingt01P2&rcm_site_locale=en_US&career_job_req_id=50496",
-      "url": "https://trueinterview.io/jobs/huntington-ingalls-engineer-systems-1-972d27df30f9",
-      "postedAt": "2026-12-14T20:38:09.000Z",
-      "updatedAt": "2026-12-14T20:38:09.000Z"
     },
     {
       "id": "817a47d9-98cf-4399-b063-c007fb376dce",
@@ -44227,31 +44254,6 @@
       "url": "https://trueinterview.io/jobs/wiz-ai-ai-builder-6d46d6d4f9c4",
       "postedAt": "2026-11-18T15:27:00.000Z",
       "updatedAt": "2026-11-18T15:27:00.000Z"
-    },
-    {
-      "id": "819dfe9b-fd96-4e76-be67-e955f89f82b1",
-      "company": "NXP Semiconductors",
-      "title": "Design Verification Engineer",
-      "locations": [
-        "Pune Division, Maharashtra, India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491179179/",
-      "url": "https://trueinterview.io/jobs/nxp-semiconductors-design-verification-engineer-819dfe9bfd96",
-      "postedAt": "2026-11-17T15:18:00.000Z",
-      "updatedAt": "2026-11-18T14:33:00.000Z"
     },
     {
       "id": "b008a35b-1f7e-45bf-8883-c77db4533f0e",
