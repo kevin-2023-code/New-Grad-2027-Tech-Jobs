@@ -6,9 +6,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T22:06:18.709Z",
-  "count": 1786,
+  "listingsChangedAt": "2026-12-19T23:05:48.983Z",
+  "count": 1788,
   "listings": [
+    {
+      "id": "8994d829-3b97-4828-b1de-97e5cbd29ce5",
+      "company": "VetJobs",
+      "title": "Supplier Performance Engineer - Early Career - Cranberry, PA",
+      "locations": [
+        "Cranberry, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503381570/",
+      "url": "https://trueinterview.io/jobs/vetjobs-supplier-performance-engineer-early-career-cranberry-pa-8994d8293b97",
+      "postedAt": "2026-12-19T22:16:00.000Z",
+      "updatedAt": "2026-12-19T22:16:00.000Z"
+    },
+    {
+      "id": "fd70cce4-8019-496e-8bbd-082542c1db4e",
+      "company": "TaskVerse",
+      "title": "Business Integration Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504371771/",
+      "url": "https://trueinterview.io/jobs/taskverse-business-integration-developer-fd70cce48019",
+      "postedAt": "2026-12-19T22:13:00.000Z",
+      "updatedAt": "2026-12-19T22:13:00.000Z"
+    },
+    {
+      "id": "17c5fce2-16ca-4963-b639-652b46192477",
+      "company": "TaskVerse",
+      "title": "Cloud Network Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504368849/",
+      "url": "https://trueinterview.io/jobs/taskverse-cloud-network-engineer-17c5fce216ca",
+      "postedAt": "2026-12-19T22:13:00.000Z",
+      "updatedAt": "2026-12-19T22:13:00.000Z"
+    },
     {
       "id": "611dd936-bdcb-44a1-886d-261971fde961",
       "company": "Torentify",
@@ -39278,31 +39353,6 @@
       "url": "https://trueinterview.io/jobs/tkc-holdings-security-engineer-7ec6f386e638",
       "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "63a5133d-ba83-4c05-b622-f263b230de52",
-      "company": "Novex",
-      "title": "Mechatronics Engineer I - Automation & Robotics",
-      "locations": [
-        "Bellingham, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/CB28551820",
-      "url": "https://trueinterview.io/jobs/novex-mechatronics-engineer-i-automation-and-robotics-63a5133dba83",
-      "postedAt": "2026-11-19T21:18:00.000Z",
-      "updatedAt": "2026-11-19T21:18:00.000Z"
     },
     {
       "id": "d215b558-73ff-40eb-9b54-f6e0f459acf8",
