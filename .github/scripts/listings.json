@@ -6,9 +6,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T06:11:16.116Z",
-  "count": 1909,
+  "listingsChangedAt": "2026-12-19T07:07:17.859Z",
+  "count": 1908,
   "listings": [
+    {
+      "id": "fff3f61e-47d4-4de6-9697-d2add019fa70",
+      "company": "Farooq77 AI",
+      "title": "Product Owner",
+      "locations": [
+        "Enterprise, NV"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503358030/",
+      "url": "https://trueinterview.io/jobs/farooq77-ai-product-owner-fff3f61e47d4",
+      "postedAt": "2026-12-19T06:18:00.000Z",
+      "updatedAt": "2026-12-19T06:18:00.000Z"
+    },
+    {
+      "id": "d87ad0f1-ab78-4690-844b-7869a1f6fe9c",
+      "company": "Serval",
+      "title": "Software Engineer, Infrastructure, Public Sector",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504324518/",
+      "url": "https://trueinterview.io/jobs/serval-software-engineer-infrastructure-public-sector-d87ad0f1ab78",
+      "postedAt": "2026-12-19T06:18:00.000Z",
+      "updatedAt": "2026-12-19T06:18:00.000Z"
+    },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
       "company": "B4Corp",
@@ -77,35 +129,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502563715/",
+      "applyUrl": "https://www.pgcareers.com/global/en/job/R000165031",
       "url": "https://trueinterview.io/jobs/procter-and-gamble-data-engineer-b24ea098e8a5",
       "postedAt": "2026-12-19T00:12:00.000Z",
       "updatedAt": "2026-12-19T00:12:00.000Z"
-    },
-    {
-      "id": "da2e32bc-8032-40a1-9c15-72cf27847946",
-      "company": "Hadrian",
-      "title": "CAM Programmer, Execution",
-      "locations": [
-        "Mesa, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502568673/",
-      "url": "https://trueinterview.io/jobs/hadrian-cam-programmer-execution-da2e32bc8032",
-      "postedAt": "2026-12-18T23:51:00.000Z",
-      "updatedAt": "2026-12-18T23:51:00.000Z"
     },
     {
       "id": "27eab929-f1dd-44a5-9b4a-86a564224aa7",
@@ -699,6 +726,31 @@
       "updatedAt": "2026-12-18T15:37:00.000Z"
     },
     {
+      "id": "ce4321bc-1f9b-4db6-8f31-0da66cefea1c",
+      "company": "AECOM",
+      "title": "Entry-Level Electrical Engineering",
+      "locations": [
+        "Chelmsford, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000167898659-entry-level-electrical-engineering",
+      "url": "https://trueinterview.io/jobs/aecom-entry-level-electrical-engineering-ce4321bc1f9b",
+      "postedAt": "2026-12-18T14:27:34.000Z",
+      "updatedAt": "2026-12-18T14:27:34.000Z"
+    },
+    {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
       "company": "KowiKan",
       "title": "Quantitative Analyst / Quantitative Researcher",
@@ -932,56 +984,6 @@
       "updatedAt": "2026-12-18T08:08:00.000Z"
     },
     {
-      "id": "0108571d-2cf5-4322-82a1-2fc40cf57c9c",
-      "company": "American Cruise Lines",
-      "title": "Information Systems Engineer",
-      "locations": [
-        "New Orleans, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.aclcareers.com/apply?gnk=job&gni=8a78879ea2397f4701a289ebcb602098&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/american-cruise-lines-information-systems-engineer-0108571d2cf5",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "02676aca-c90a-41fa-a1fa-3d0fbb4704c9",
-      "company": "Base-2 Solutions, LLC",
-      "title": "Systems Engineer",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5812",
-      "url": "https://trueinterview.io/jobs/base-2-solutions-llc-systems-engineer-02676acac90a",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1078,6 +1080,85 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "4b835075-98a6-443c-a19a-5b31b6f24496",
+      "company": "Qualcomm",
+      "title": "Data Center Emulation Engineer",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.eightfold.ai/careers/job/446722779702?domain=qualcomm.com",
+      "url": "https://trueinterview.io/jobs/qualcomm-data-center-emulation-engineer-4b83507598a6",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "e466f134-6a64-46d8-88d6-8047f017d287",
+      "company": "RK",
+      "title": "Electrical Project Engineer",
+      "locations": [
+        "Denver, CO"
+      ],
+      "cities": [
+        "Denver, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=o0ffBfwP&s=Indeed",
+      "url": "https://trueinterview.io/jobs/rk-electrical-project-engineer-e466f1346a64",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "d46af9db-20e0-49d8-b887-ba80e9da7482",
+      "company": "The Aerospace Corporation",
+      "title": "2027 Analog Circuit Electrical Engineer",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536",
+      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-analog-circuit-electrical-engineer-d46af9db20e0",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -2077,6 +2158,31 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "94216079-3845-4791-95ff-8842d8eda0a1",
+      "company": "Colorado Springs Utilities",
+      "title": "Identity & Access Management Engineer (Entry Level)",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19681",
+      "url": "https://trueinterview.io/jobs/colorado-springs-utilities-identity-and-access-management-engineer-942160793845",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "81a6f7b4-afd9-4354-8c05-e44d0804dbba",
       "company": "CoorsTek",
       "title": "Data Engineer I",
@@ -2202,31 +2308,6 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
-      "id": "d12468fc-fa41-4708-9b94-3907055862be",
-      "company": "Mini-Circuits",
-      "title": "RF Design Engineer I",
-      "locations": [
-        "Carlsbad, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=o6aeBfwP&s=Indeed",
-      "url": "https://trueinterview.io/jobs/mini-circuits-rf-design-engineer-i-d12468fcfa41",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
       "id": "afeb07a6-ab14-46ee-981b-779ee6bb316c",
       "company": "NAVAIR",
       "title": "GENERAL ENGINEER/COMPUTER ENGINEER",
@@ -2273,6 +2354,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.dayforcehcm.com/en-US/nss/NEDERMAN/jobs/3933",
       "url": "https://trueinterview.io/jobs/nederman-solutions-engineer-6c5e4ad450e1",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "b891bfb2-7a9f-4285-ab31-978b8e3f12df",
+      "company": "Quest Global",
+      "title": "Liaison Engineer",
+      "locations": [
+        "Longmont, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125559EXTERNALENGLOBAL/Liaison-Engineer",
+      "url": "https://trueinterview.io/jobs/quest-global-liaison-engineer-b891bfb27a9f",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -4966,31 +5072,6 @@
       "source": "indeed",
       "applyUrl": "https://secure7.saashr.com/ta/6183928.careers?ShowJob=654816616",
       "url": "https://trueinterview.io/jobs/natureworks-llc-pla-plant-process-engineer-1-9595ea8cf443",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "0a393990-31c2-47e9-8718-304eecd19316",
-      "company": "Northrop Grumman",
-      "title": "Systems Test Engineer - Level 2 or 3 - Space AHT",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075955536?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-systems-test-engineer-level-2-or-3-space-aht-0a39399031c2",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -41967,33 +42048,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "18516e3e-1f09-4071-81c1-60e015e62361",
-      "company": "Logic, Inc.",
-      "title": "Entry Level Technology Development Program - Full-Time AI Native Analyst - NAELFY27",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.accenture.com/us-en/careers/jobdetails?id=R00372691_en&title=Entry+Level+Technology+Development+Program+-+Full-Time+AI+Native+Analyst+-+NAELFY27",
-      "url": "https://trueinterview.io/jobs/logic-inc-entry-level-technology-development-program-full-time-ai-18516e3e1f09",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "2d4eabfe-e149-4aac-ad22-0099f9956a10",
       "company": "Medtronic",
       "title": "Quality Engineer I - Design Quality (Surgical)",
@@ -42015,31 +42069,6 @@
       "source": "indeed",
       "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-I---Design-Quality--Surgical-_R82018-1",
       "url": "https://trueinterview.io/jobs/medtronic-quality-engineer-i-design-quality-surgical-2d4eabfee149",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "1c90c8a4-7f38-4119-bf3d-24e3c62712dc",
-      "company": "Medtronic",
-      "title": "Reliability Engineer I",
-      "locations": [
-        "Mounds View, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/Reliability-Engineer-I_R81611",
-      "url": "https://trueinterview.io/jobs/medtronic-reliability-engineer-i-1c90c8a47f38",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42169,31 +42198,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.rtx.com/global/en/job/01865455",
       "url": "https://trueinterview.io/jobs/pratt-and-whitney-engineer-i-hot-section-durability-onsite-7e2116a4358b",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "3e2ea782-49ad-482f-be4d-d7b7fd4a8bb3",
-      "company": "Quest Diagnostics",
-      "title": "Technology Associate",
-      "locations": [
-        "Schaumburg, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/job/73962",
-      "url": "https://trueinterview.io/jobs/quest-diagnostics-technology-associate-3e2ea78249ad",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42583,33 +42587,6 @@
       "url": "https://trueinterview.io/jobs/and-28e5be944593",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "f0be1036-48af-456e-86fa-e963127bff84",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Boston, MA (38)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491347917/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-boston-ma-38-f0be103648af",
-      "postedAt": "2026-11-19T05:15:00.000Z",
-      "updatedAt": "2026-11-19T05:15:00.000Z"
     },
     {
       "id": "38c8698d-1757-499f-a2d8-aa7f3f02f760",
