@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T20:07:14.736Z",
-  "count": 1794,
+  "listingsChangedAt": "2026-12-19T21:05:47.368Z",
+  "count": 1795,
   "listings": [
     {
-      "id": "41c35d2e-68f1-4848-bde2-dabefd38a648",
-      "company": "Cardinal McCloskey Community Services",
-      "title": "Child Welfare Quality Improvement & Data Analyst – Power BI-Valhalla, NY",
+      "id": "611dd936-bdcb-44a1-886d-261971fde961",
+      "company": "Torentify",
+      "title": "Data Analyst - AI Trainer",
       "locations": [
-        "Valhalla, NY"
+        "United States"
       ],
       "cities": [],
       "countries": [
@@ -29,17 +29,42 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504379290/",
-      "url": "https://trueinterview.io/jobs/cardinal-mccloskey-community-services-child-welfare-quality-41c35d2e68f1",
-      "postedAt": "2026-12-19T19:25:00.000Z",
-      "updatedAt": "2026-12-19T19:25:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504382252/",
+      "url": "https://trueinterview.io/jobs/torentify-data-analyst-ai-trainer-611dd936bdcb",
+      "postedAt": "2026-12-19T20:19:00.000Z",
+      "updatedAt": "2026-12-19T20:19:00.000Z"
     },
     {
-      "id": "d95c2d85-2853-466a-b166-333168dece4a",
-      "company": "Erias Ventures",
-      "title": "Enterprise - Cloud Software Engineer - AWS, Python, Java",
+      "id": "dec2a5c2-fea5-45a4-8e96-23d59b4bb39c",
+      "company": "Gov Services Hub",
+      "title": "Data Governance Analyst",
       "locations": [
-        "Annapolis Junction, MD"
+        "Colorado, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503381504/",
+      "url": "https://trueinterview.io/jobs/gov-services-hub-data-governance-analyst-dec2a5c2fea5",
+      "postedAt": "2026-12-19T20:17:00.000Z",
+      "updatedAt": "2026-12-19T20:17:00.000Z"
+    },
+    {
+      "id": "abbb2686-c6bf-43d3-979d-c3d04c7212a7",
+      "company": "Greycell Labs Inc",
+      "title": "QA Automation Engineer - HBITS-08-15165",
+      "locations": [
+        "Albany, NY"
       ],
       "cities": [],
       "countries": [
@@ -48,23 +73,73 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "QA Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504369640/",
-      "url": "https://trueinterview.io/jobs/erias-ventures-enterprise-cloud-software-engineer-aws-python-java-d95c2d852853",
-      "postedAt": "2026-12-19T19:23:00.000Z",
-      "updatedAt": "2026-12-19T19:23:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503386421/",
+      "url": "https://trueinterview.io/jobs/greycell-labs-inc-qa-automation-engineer-hbits-08-15165-abbb2686c6bf",
+      "postedAt": "2026-12-19T20:17:00.000Z",
+      "updatedAt": "2026-12-19T20:17:00.000Z"
     },
     {
-      "id": "04600cbb-63e6-4010-8401-80961b38ac68",
-      "company": "Fulgent Genetics",
-      "title": "Software Development Engineer",
+      "id": "e7cf5700-5314-4f65-aca2-0073c28ea804",
+      "company": "Hexplora",
+      "title": "Salesforce Platform Developer",
       "locations": [
-        "El Monte, CA"
+        "Greater Lansing"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503388373/",
+      "url": "https://trueinterview.io/jobs/hexplora-salesforce-platform-developer-e7cf57005314",
+      "postedAt": "2026-12-19T20:17:00.000Z",
+      "updatedAt": "2026-12-19T20:17:00.000Z"
+    },
+    {
+      "id": "867b1387-7404-499d-977a-08df8d6a3b68",
+      "company": "JSM Consulting Inc.",
+      "title": "Cybersecurity SME",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503394102/",
+      "url": "https://trueinterview.io/jobs/jsm-consulting-inc-cybersecurity-sme-867b13877404",
+      "postedAt": "2026-12-19T20:17:00.000Z",
+      "updatedAt": "2026-12-19T20:17:00.000Z"
+    },
+    {
+      "id": "95412b11-ceb5-497d-8b99-35ca218c8ef6",
+      "company": "TekPillar®",
+      "title": "Cybersecurity Researcher",
+      "locations": [
+        "California, United States"
       ],
       "cities": [],
       "countries": [
@@ -73,16 +148,16 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Security Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504371595/",
-      "url": "https://trueinterview.io/jobs/fulgent-genetics-software-development-engineer-04600cbb63e6",
-      "postedAt": "2026-12-19T19:19:00.000Z",
-      "updatedAt": "2026-12-19T19:19:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502808130/",
+      "url": "https://trueinterview.io/jobs/tekpillar-cybersecurity-researcher-95412b11ceb5",
+      "postedAt": "2026-12-19T20:12:00.000Z",
+      "updatedAt": "2026-12-19T20:12:00.000Z"
     },
     {
       "id": "136115a5-3a5e-435a-bc7f-581ade0c2a65",
@@ -1158,6 +1233,33 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "dde7a247-94a9-4921-a19e-0572cbf11766",
+      "company": "Amazon.com",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10633738/software-engineer-i-product-engineering--discovery--recommendations?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-software-engineer-i-product-engineering-discovery-dde7a24794a9",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1279,6 +1381,31 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "d3b598f2-a343-4450-be56-dfe87f5d9d9a",
+      "company": "Nintendo",
+      "title": "Assoc Engineer (NTD)",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/1ekcchio9us",
+      "url": "https://trueinterview.io/jobs/nintendo-assoc-engineer-ntd-d3b598f2a343",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -6295,6 +6422,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c",
       "url": "https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "ccd389b2-2de9-4e44-866a-424a7f772086",
+      "company": "Amazon.com",
+      "title": "Software Dev Engineer, Product Knowledge Store",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10633785/software-dev-engineer-product-knowledge-store?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-software-dev-engineer-product-knowledge-store-ccd389b22de9",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -39378,133 +39532,6 @@
       "url": "https://trueinterview.io/jobs/cybercoders-cmm-programmer-aerospace-manufacturing-bf6b492f2993",
       "postedAt": "2026-11-19T20:21:00.000Z",
       "updatedAt": "2026-11-19T20:21:00.000Z"
-    },
-    {
-      "id": "b45b75be-77cc-482f-a821-93cec45ceccf",
-      "company": "Vaspire Technologies Inc.",
-      "title": ".net developer (LOCAL ONLY)",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492508049/",
-      "url": "https://trueinterview.io/jobs/vaspire-technologies-inc-net-developer-local-only-b45b75be77cc",
-      "postedAt": "2026-11-19T19:33:00.000Z",
-      "updatedAt": "2026-11-19T19:33:00.000Z"
-    },
-    {
-      "id": "6a7c367a-2539-4a29-8c0d-46981fe544e0",
-      "company": "BAE Systems, Inc.",
-      "title": "Software Engineer II – Low Level Embedded Software",
-      "locations": [
-        "Merrimack, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491642405/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineer-ii-low-level-embedded-software-6a7c367a2539",
-      "postedAt": "2026-11-19T19:25:00.000Z",
-      "updatedAt": "2026-11-19T19:25:00.000Z"
-    },
-    {
-      "id": "dbb5174f-b0e9-492f-b12b-e641e8153957",
-      "company": "Infinite Computer Solutions",
-      "title": "UI Developer",
-      "locations": [
-        "San Antonio, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492704714/",
-      "url": "https://trueinterview.io/jobs/infinite-computer-solutions-ui-developer-dbb5174fb0e9",
-      "postedAt": "2026-11-19T19:25:00.000Z",
-      "updatedAt": "2026-11-19T19:25:00.000Z"
-    },
-    {
-      "id": "50532c96-2da9-49c8-81a6-f78715a47553",
-      "company": "Veeva Crossix",
-      "title": "Marketing Analytics - Data Analyst - July 2027 Start Date - ADP",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4439835443/",
-      "url": "https://trueinterview.io/jobs/veeva-crossix-marketing-analytics-data-analyst-july-2027-start-date-50532c962da9",
-      "postedAt": "2026-11-19T19:17:52.000Z",
-      "updatedAt": "2026-11-19T19:17:52.000Z"
-    },
-    {
-      "id": "b4b94035-bcb0-4330-9e53-785219e36d94",
-      "company": "SAP",
-      "title": "Working Student (f/m/d) – AI no-code / low-code developer for enterprise data management at SAP IT",
-      "locations": [
-        "Walldorf, Baden-Württemberg, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483076009/",
-      "url": "https://trueinterview.io/jobs/sap-working-student-f-m-d-ai-no-code-low-code-developer-b4b94035bcb0",
-      "postedAt": "2026-11-19T19:10:00.000Z",
-      "updatedAt": "2026-11-19T19:10:00.000Z"
     },
     {
       "id": "d215b558-73ff-40eb-9b54-f6e0f459acf8",
