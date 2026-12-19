@@ -6,9 +6,109 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T19:05:53.996Z",
-  "count": 1792,
+  "listingsChangedAt": "2026-12-19T20:07:14.736Z",
+  "count": 1794,
   "listings": [
+    {
+      "id": "41c35d2e-68f1-4848-bde2-dabefd38a648",
+      "company": "Cardinal McCloskey Community Services",
+      "title": "Child Welfare Quality Improvement & Data Analyst – Power BI-Valhalla, NY",
+      "locations": [
+        "Valhalla, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504379290/",
+      "url": "https://trueinterview.io/jobs/cardinal-mccloskey-community-services-child-welfare-quality-41c35d2e68f1",
+      "postedAt": "2026-12-19T19:25:00.000Z",
+      "updatedAt": "2026-12-19T19:25:00.000Z"
+    },
+    {
+      "id": "d95c2d85-2853-466a-b166-333168dece4a",
+      "company": "Erias Ventures",
+      "title": "Enterprise - Cloud Software Engineer - AWS, Python, Java",
+      "locations": [
+        "Annapolis Junction, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504369640/",
+      "url": "https://trueinterview.io/jobs/erias-ventures-enterprise-cloud-software-engineer-aws-python-java-d95c2d852853",
+      "postedAt": "2026-12-19T19:23:00.000Z",
+      "updatedAt": "2026-12-19T19:23:00.000Z"
+    },
+    {
+      "id": "04600cbb-63e6-4010-8401-80961b38ac68",
+      "company": "Fulgent Genetics",
+      "title": "Software Development Engineer",
+      "locations": [
+        "El Monte, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504371595/",
+      "url": "https://trueinterview.io/jobs/fulgent-genetics-software-development-engineer-04600cbb63e6",
+      "postedAt": "2026-12-19T19:19:00.000Z",
+      "updatedAt": "2026-12-19T19:19:00.000Z"
+    },
+    {
+      "id": "136115a5-3a5e-435a-bc7f-581ade0c2a65",
+      "company": "COP Delegates Lab",
+      "title": "AI Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504382094/",
+      "url": "https://trueinterview.io/jobs/cop-delegates-lab-ai-engineer-136115a53a5e",
+      "postedAt": "2026-12-19T19:01:00.000Z",
+      "updatedAt": "2026-12-19T19:01:00.000Z"
+    },
     {
       "id": "a17b26bc-08d1-41e7-a708-ec204fa0fee8",
       "company": "MediaTek",
@@ -1179,31 +1279,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "f7d6c658-d987-416e-988f-663e2365a0ec",
-      "company": "Prelude Therapeutics Incorporated",
-      "title": "Research Scientist - Contractor",
-      "locations": [
-        "Wilmington, DE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745539/Prelude-Therapeutics/Research-Scientist-Contractor",
-      "url": "https://trueinterview.io/jobs/prelude-therapeutics-incorporated-research-scientist-contractor-f7d6c658d987",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -19296,31 +19371,6 @@
       "url": "https://trueinterview.io/jobs/spirit-aerosystems-entry-level-material-review-engineer-4a2c5846cfb6",
       "postedAt": "2026-12-03T06:00:00.000Z",
       "updatedAt": "2026-12-03T06:00:00.000Z"
-    },
-    {
-      "id": "afe5bbbe-9bb5-4674-948d-2a76c9a11dc5",
-      "company": "Johnson Controls",
-      "title": "NextGen Software Engineer",
-      "locations": [
-        "Westford, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495451709/",
-      "url": "https://trueinterview.io/jobs/johnson-controls-nextgen-software-engineer-afe5bbbe9bb5",
-      "postedAt": "2026-12-03T05:24:00.000Z",
-      "updatedAt": "2026-12-03T05:24:00.000Z"
     },
     {
       "id": "2d641b3f-abba-4c9e-86bb-f1c1d084c7ec",
