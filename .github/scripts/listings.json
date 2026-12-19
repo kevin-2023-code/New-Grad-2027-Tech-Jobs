@@ -6,36 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T09:06:59.474Z",
-  "count": 1897,
+  "listingsChangedAt": "2026-12-19T10:06:16.968Z",
+  "count": 1885,
   "listings": [
-    {
-      "id": "d33fac39-8241-4ddd-a521-dac656d9e6b7",
-      "company": "Brilliant Infotech Inc.",
-      "title": "IT Trainer/Content Developer",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504331624/",
-      "url": "https://trueinterview.io/jobs/brilliant-infotech-inc-it-trainer-content-developer-d33fac398241",
-      "postedAt": "2026-12-19T08:15:00.000Z",
-      "updatedAt": "2026-12-19T08:15:00.000Z"
-    },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
       "company": "B4Corp",
@@ -133,34 +106,6 @@
       "url": "https://trueinterview.io/jobs/sandisk-new-college-grad-ssd-firmware-engineer-27eab929f1dd",
       "postedAt": "2026-12-18T23:47:00.000Z",
       "updatedAt": "2026-12-18T23:47:00.000Z"
-    },
-    {
-      "id": "9fdcd86a-edb4-4abd-a527-103de9e1110d",
-      "company": "DNAnexus",
-      "title": "Identity & DevOps Engineer",
-      "locations": [
-        "Mountain View, CA",
-        "Remote"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/DNAnexus/744000167976498-identity-devops-engineer",
-      "url": "https://trueinterview.io/jobs/dnanexus-identity-and-devops-engineer-9fdcd86aedb4",
-      "postedAt": "2026-12-18T23:40:10.000Z",
-      "updatedAt": "2026-12-18T23:40:10.000Z"
     },
     {
       "id": "8f7ed579-295a-4903-aa79-89c9dd40be47",
@@ -1012,31 +957,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "f1682590-b580-48a7-b9c5-49168386fa88",
-      "company": "Computer Services",
-      "title": "Infrastructure Engineer",
-      "locations": [
-        "Paducah, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://csiweb.wd1.myworkdayjobs.com/en-US/CSI_Careers/job/Paducah-KY-Corporate/Infrastructure-Engineer_R-100791",
-      "url": "https://trueinterview.io/jobs/computer-services-infrastructure-engineer-f1682590b580",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "4073268d-6813-4cef-9cab-d3cdc493df33",
       "company": "Cummins",
       "title": "RMTC Structural and Dynamic Systems Engineer",
@@ -1087,31 +1007,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "d5267477-0f77-454a-a377-2291acbb68f7",
-      "company": "Esri",
-      "title": "DevSecOps Engineer I",
-      "locations": [
-        "Redlands, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/y6u671sv7us",
-      "url": "https://trueinterview.io/jobs/esri-devsecops-engineer-i-d52674770f77",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
       "company": "Intel Corporation",
       "title": "Facilities Gas Systems Engineer",
@@ -1133,33 +1028,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "3b7d01e5-8ae3-4f8e-b725-bf9b0f90d5f0",
-      "company": "MAJUS Consulting",
-      "title": "Cloud & DevSecOps Engineer – Security Clearance Required",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://majusconsulting.bamboohr.com/careers/41?postedDate=2026-12-18",
-      "url": "https://trueinterview.io/jobs/majus-consulting-cloud-and-devsecops-engineer-security-clearance-3b7d01e58ae3",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1215,6 +1083,31 @@
       "source": "indeed",
       "applyUrl": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=o0ffBfwP&s=Indeed",
       "url": "https://trueinterview.io/jobs/rk-electrical-project-engineer-e466f1346a64",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f3eab744-c98d-4cf6-a182-9569b825ced0",
+      "company": "Sandia National Laboratories",
+      "title": "R&D Computer Science Engineer - Countering Unmanned Threats, Onsite",
+      "locations": [
+        "Albuquerque, NM"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=700129&PostingSeq=1",
+      "url": "https://trueinterview.io/jobs/sandia-national-laboratories-r-and-d-computer-science-engineer-f3eab744c98d",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -41413,33 +41306,6 @@
       "updatedAt": "2026-11-19T09:21:00.000Z"
     },
     {
-      "id": "5a115d45-d1b5-4b76-b08d-1020f46cb313",
-      "company": "CaseMark",
-      "title": "Software Engineer",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.gusto.com/postings/casemark-software-engineer-912a234f-6b4c-4a5b-91f2-17f4f9765170",
-      "url": "https://trueinterview.io/jobs/casemark-software-engineer-5a115d45d1b5",
-      "postedAt": "2026-11-19T08:37:13.000Z",
-      "updatedAt": "2026-11-19T08:37:13.000Z"
-    },
-    {
       "id": "a0396f87-d2f0-4123-aaee-506dfb4ab02c",
       "company": "Bosch",
       "title": "PreMaster im Bereich AI Enabler (w/m/div.)",
@@ -41624,31 +41490,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "bac54ebf-1b69-47ec-850d-37ab3dd59a94",
-      "company": "Boyd Corporation",
-      "title": "Junior Mechanical Engineer",
-      "locations": [
-        "Lancaster, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://boydcorp.wd12.myworkdayjobs.com/Boyd_Careers/job/Lancaster/Junior-Mechanical-Engineer_R-102991",
-      "url": "https://trueinterview.io/jobs/boyd-corporation-junior-mechanical-engineer-bac54ebf1b69",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "9c25d12b-549b-477d-ac84-e51788804baf",
       "company": "Brock Solutions",
       "title": "Database Engineer",
@@ -41671,31 +41512,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.brocksolutions.com//Careers.aspx?req=DBE-DAL-26-1&type=JOBDESCR",
       "url": "https://trueinterview.io/jobs/brock-solutions-database-engineer-9c25d12b549b",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "8eab6cf6-465a-4017-8093-27f9105d0a0a",
-      "company": "Caisse de dépôt et placement du Québec",
-      "title": "Développeur(-euse) , Solutions numériques et analytique – Marchés liquides",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cdpq.wd10.myworkdayjobs.com/fr-CA/CDPQ/job/Montral/Analyste--Analytique---Marchs-boursiers_R05211",
-      "url": "https://trueinterview.io/jobs/caisse-de-depot-et-placement-du-quebec-developpeur-euse-solutions-8eab6cf6465a",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -41873,31 +41689,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "7b029817-ebc9-49de-a8cf-82afa1750f85",
-      "company": "IMEG",
-      "title": "Electrical Engineering New Graduate | Idaho Falls, ID",
-      "locations": [
-        "Idaho Falls, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Idaho-Falls-ID/Electrical-Engineering-New-Graduate---Idaho-Falls--ID_R-17028",
-      "url": "https://trueinterview.io/jobs/imeg-electrical-engineering-new-graduate-idaho-falls-id-7b029817ebc9",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "106cc2bf-0434-4f79-9095-ee375732229b",
       "company": "L3Harris",
       "title": "Engineering Leadership Development Program - Electrical Engineer (Various Locations)",
@@ -41944,56 +41735,6 @@
       "source": "indeed",
       "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-I---Design-Quality--Surgical-_R82018-1",
       "url": "https://trueinterview.io/jobs/medtronic-quality-engineer-i-design-quality-surgical-2d4eabfee149",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "14494de3-786a-43e8-9c3d-79968cdcd308",
-      "company": "MITRE",
-      "title": "Associate Systems Engineer",
-      "locations": [
-        "Bedford, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.mitre.org/us/en/job/MITRUSR118084EXTERNALENUS/Associate-Systems-Engineer",
-      "url": "https://trueinterview.io/jobs/mitre-associate-systems-engineer-14494de3786a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "d0a8f961-2165-4b54-b288-bc4e950f0bcd",
-      "company": "Noveon Magnetics",
-      "title": "Laboratory Engineer",
-      "locations": [
-        "San Marcos, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://noveon.co/careers?gnk=job&gni=8a78859ea1ccde1401a1f498ec2b0e07&gns=Indeed+Free",
-      "url": "https://trueinterview.io/jobs/noveon-magnetics-laboratory-engineer-d0a8f9612165",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42156,31 +41897,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "596c2168-7410-4e96-a586-5fec85505788",
-      "company": "Smith Micro Software",
-      "title": "Quality Assurance Engineer",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/smithmicro/78c7b283-b802-49ab-9138-e44a28e446e0",
-      "url": "https://trueinterview.io/jobs/smith-micro-software-quality-assurance-engineer-596c21687410",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "d8b5b357-81cb-40c3-8c1f-8704854dbfa0",
       "company": "Thales",
       "title": "DevOps Engineer - F/H",
@@ -42281,31 +41997,6 @@
       "source": "indeed",
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Systems-Admin--Linux-Unix-_REF090340W",
       "url": "https://trueinterview.io/jobs/visa-systems-admin-linux-unix-ad06b75704c3",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9e21142a-4dc5-4eca-943e-6299de6ad898",
-      "company": "Zotec Partners",
-      "title": "Security Platform Engineer I – Splunk, Analytics & Automation",
-      "locations": [
-        "Carmel, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://zotecpartners.applytojob.com/apply/NN8wbulQjf/Security-Platform-Engineer-I-Splunk-Analytics-Automation?%7E=",
-      "url": "https://trueinterview.io/jobs/zotec-partners-security-platform-engineer-i-splunk-analytics-9e21142a4dc5",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
