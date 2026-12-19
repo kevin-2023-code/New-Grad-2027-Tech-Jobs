@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T05:07:04.711Z",
-  "count": 1913,
+  "listingsChangedAt": "2026-12-19T06:11:16.116Z",
+  "count": 1909,
   "listings": [
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -81,6 +81,31 @@
       "url": "https://trueinterview.io/jobs/procter-and-gamble-data-engineer-b24ea098e8a5",
       "postedAt": "2026-12-19T00:12:00.000Z",
       "updatedAt": "2026-12-19T00:12:00.000Z"
+    },
+    {
+      "id": "da2e32bc-8032-40a1-9c15-72cf27847946",
+      "company": "Hadrian",
+      "title": "CAM Programmer, Execution",
+      "locations": [
+        "Mesa, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502568673/",
+      "url": "https://trueinterview.io/jobs/hadrian-cam-programmer-execution-da2e32bc8032",
+      "postedAt": "2026-12-18T23:51:00.000Z",
+      "updatedAt": "2026-12-18T23:51:00.000Z"
     },
     {
       "id": "27eab929-f1dd-44a5-9b4a-86a564224aa7",
@@ -162,7 +187,8 @@
       "company": "General Dynamics Information Technology",
       "title": "AI Software Engineer Associate",
       "locations": [
-        "United States"
+        "United States",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -177,7 +203,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504189037/",
+      "applyUrl": "https://www.gdit.com/careers/job/8907e4ab6/ai-software-engineer-associate/",
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-software-engineer-5d3226328c13",
       "postedAt": "2026-12-18T23:03:00.000Z",
       "updatedAt": "2026-12-18T23:03:00.000Z"
@@ -414,6 +440,31 @@
       "updatedAt": "2026-12-18T18:53:00.000Z"
     },
     {
+      "id": "e636833c-6e86-4d53-9e89-5a22f1dfcc9b",
+      "company": "Pennfield Schools",
+      "title": "Network Administrator",
+      "locations": [
+        "Battle Creek, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.redroverk12.com/org/pennfieldschools/opening/222903?sourceName=Indeed",
+      "url": "https://trueinterview.io/jobs/pennfield-schools-network-administrator-e636833c6e86",
+      "postedAt": "2026-12-18T18:52:44.000Z",
+      "updatedAt": "2026-12-18T18:52:44.000Z"
+    },
+    {
       "id": "a97737a9-a782-4abd-89a2-eadd597d803d",
       "company": "Torentify",
       "title": "Data/Business Analyst - Remote Opportunity",
@@ -437,6 +488,32 @@
       "url": "https://trueinterview.io/jobs/torentify-data-business-analyst-remote-opportunity-a97737a9a782",
       "postedAt": "2026-12-18T18:19:00.000Z",
       "updatedAt": "2026-12-18T18:19:00.000Z"
+    },
+    {
+      "id": "c4bac648-1a67-4e07-90cc-a7996a7a512e",
+      "company": "US Fertility",
+      "title": "Associate Systems Administrator",
+      "locations": [
+        "United States",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.ultipro.com/SGF1000SGFS/JobBoard/8daa09e3-0c07-4497-8d06-48273e07968f/OpportunityDetail?opportunityId=20457d59-76d5-4d2c-b075-a830c9651517&postingId=9c7ef50d-a660-46c7-84b2-ef7c05b3b8ee",
+      "url": "https://trueinterview.io/jobs/us-fertility-associate-systems-administrator-c4bac6481a67",
+      "postedAt": "2026-12-18T17:07:22.000Z",
+      "updatedAt": "2026-12-18T17:07:22.000Z"
     },
     {
       "id": "377f56bd-fb31-4386-854c-b4bfaef36dfd",
@@ -510,7 +587,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502967000/",
+      "applyUrl": "https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/",
       "url": "https://trueinterview.io/jobs/scotiabank-associate-ai-engineer-cea3f9a68882",
       "postedAt": "2026-12-18T16:43:00.000Z",
       "updatedAt": "2026-12-18T16:43:00.000Z"
@@ -574,7 +651,9 @@
         "Georgia, United States",
         "North Carolina, United States",
         "Michigan, United States",
-        "Pennsylvania, United States"
+        "Pennsylvania, United States",
+        "United States",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -589,7 +668,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504114241/",
+      "applyUrl": "https://apply.workable.com/j/0ED037A26A",
       "url": "https://trueinterview.io/jobs/nixtla-research-scientist-tabular-foundation-models-8dc287e95453",
       "postedAt": "2026-12-18T15:58:00.000Z",
       "updatedAt": "2026-12-18T15:58:00.000Z"
@@ -853,6 +932,56 @@
       "updatedAt": "2026-12-18T08:08:00.000Z"
     },
     {
+      "id": "0108571d-2cf5-4322-82a1-2fc40cf57c9c",
+      "company": "American Cruise Lines",
+      "title": "Information Systems Engineer",
+      "locations": [
+        "New Orleans, LA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.aclcareers.com/apply?gnk=job&gni=8a78879ea2397f4701a289ebcb602098&gns=Indeed+Free",
+      "url": "https://trueinterview.io/jobs/american-cruise-lines-information-systems-engineer-0108571d2cf5",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "02676aca-c90a-41fa-a1fa-3d0fbb4704c9",
+      "company": "Base-2 Solutions, LLC",
+      "title": "Systems Engineer",
+      "locations": [
+        "Annapolis Junction, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=BASESOLU&cws=37&rid=5812",
+      "url": "https://trueinterview.io/jobs/base-2-solutions-llc-systems-engineer-02676acac90a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -878,27 +1007,77 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "4713cc64-12c3-41d7-874d-4163ccca33bb",
-      "company": "US Indian Health Service",
-      "title": "IT Specialist (Cybersecurity Analyst)",
+      "id": "4073268d-6813-4cef-9cab-d3cdc493df33",
+      "company": "Cummins",
+      "title": "RMTC Structural and Dynamic Systems Engineer",
       "locations": [
-        "Browning, MT"
+        "Whitakers, NC"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://www.usajobs.gov/job/897306200",
-      "url": "https://trueinterview.io/jobs/us-indian-health-service-it-specialist-cybersecurity-analyst-4713cc6412c3",
+      "applyUrl": "https://cummins.jobs/73ACE94BEF344FD0B4C1A35D1A977B1F/job/",
+      "url": "https://trueinterview.io/jobs/cummins-rmtc-structural-and-dynamic-systems-engineer-4073268d6813",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f1abb918-5ba1-4839-b497-9252726fed61",
+      "company": "Electric Power Research Institute",
+      "title": "Data Science, Machine Learning, and Nondestructive Evaluation (NDE) Research Support Student Employee",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
+      "url": "https://trueinterview.io/jobs/electric-power-research-institute-data-science-machine-learning-f1abb9185ba1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
+      "company": "Intel Corporation",
+      "title": "Facilities Gas Systems Engineer",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
+      "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1894,31 +2073,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ashbyhq.com/Clera/bb38a78f-78e1-44fb-8760-ce0d4d1645da",
       "url": "https://trueinterview.io/jobs/clera-founding-member-of-technical-staff-research-engineer-pre-cb03804aa2a0",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "94216079-3845-4791-95ff-8842d8eda0a1",
-      "company": "Colorado Springs Utilities",
-      "title": "Identity & Access Management Engineer (Entry Level)",
-      "locations": [
-        "Colorado Springs, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19681",
-      "url": "https://trueinterview.io/jobs/colorado-springs-utilities-identity-and-access-management-engineer-942160793845",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -4812,6 +4966,31 @@
       "source": "indeed",
       "applyUrl": "https://secure7.saashr.com/ta/6183928.careers?ShowJob=654816616",
       "url": "https://trueinterview.io/jobs/natureworks-llc-pla-plant-process-engineer-1-9595ea8cf443",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "0a393990-31c2-47e9-8718-304eecd19316",
+      "company": "Northrop Grumman",
+      "title": "Systems Test Engineer - Level 2 or 3 - Space AHT",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075955536?code=JB-17946&domain=ngc.com",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-systems-test-engineer-level-2-or-3-space-aht-0a39399031c2",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -14522,31 +14701,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.omni.fsu.edu/psc/sprdhr_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=63860&PostingSeq=1",
       "url": "https://trueinterview.io/jobs/florida-state-university-it-technician-part-time-ops-panama-city-c9c009b215fc",
-      "postedAt": "2026-12-07T06:00:00.000Z",
-      "updatedAt": "2026-12-07T06:00:00.000Z"
-    },
-    {
-      "id": "f302493a-b8c1-4871-bed1-af4172fde117",
-      "company": "Fluor Corp.",
-      "title": "Associate Design Engineer I - Control Systems",
-      "locations": [
-        "Greenville, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.fluor.com/careers/job/1099557441792",
-      "url": "https://trueinterview.io/jobs/fluor-corp-associate-design-engineer-i-control-systems-f302493ab8c1",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
@@ -42458,221 +42612,6 @@
       "updatedAt": "2026-11-19T05:15:00.000Z"
     },
     {
-      "id": "38695d3c-bae5-43ca-abbb-3926bc2da8d7",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Georgia (73)",
-      "locations": [
-        "Greater Macon"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491355581/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-georgia-73-38695d3cbae5",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "5d95c891-f161-4de4-a671-7cf0032ca853",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Massachusetts (111)",
-      "locations": [
-        "Springfield, Massachusetts Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491364149/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-massachusetts-111-5d95c891f161",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "7c63220c-7c31-4869-aa01-73cdc293c57e",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Minnesota (49)",
-      "locations": [
-        "Rochester-Austin, Minnesota Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491362213/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-minnesota-49-7c63220c7c31",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "00e4328d-09c7-4584-a6fa-3d553e0800f3",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Nevada (48)",
-      "locations": [
-        "Nevada, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491349780/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-nevada-48-00e4328d09c7",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "b1c9d736-7b17-404f-a7af-fbdb5b475c66",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in New Jersey (123)",
-      "locations": [
-        "New Jersey, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491366105/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-new-jersey-123-b1c9d7367b17",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "8e2f33e8-a23c-4e42-8ecb-4d7e99a50d6b",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Ohio (88)",
-      "locations": [
-        "Greater Cleveland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491346944/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-ohio-88-8e2f33e8a23c",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "4b187886-d346-4160-8489-6dbeaf49d57c",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Virginia (205)",
-      "locations": [
-        "Greater Richmond Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491364170/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-virginia-205-4b187886d346",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "2ef7cdef-1de0-41ac-9c91-a6cf369c443f",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in West Virginia (56)",
-      "locations": [
-        "Greater Morgantown Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491359302/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-west-virginia-56-2ef7cdef1de0",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
-      "id": "fde08cc2-29ba-48c4-97df-277913da3cb6",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Wisconsin (56)",
-      "locations": [
-        "Greater Madison Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491359303/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-wisconsin-56-fde08cc229ba",
-      "postedAt": "2026-11-19T04:15:00.000Z",
-      "updatedAt": "2026-11-19T04:15:00.000Z"
-    },
-    {
       "id": "38c8698d-1757-499f-a2d8-aa7f3f02f760",
       "company": "Ford Motor Company",
       "title": "Vehicle Access System Engineering - Early Career Program, Advanced EV",
@@ -48340,32 +48279,6 @@
       "url": "https://trueinterview.io/jobs/schrodinger-qa-scientist-hyderabad-43fa85be62b7",
       "postedAt": "2026-10-26T08:23:53.000Z",
       "updatedAt": "2026-10-26T08:23:53.000Z"
-    },
-    {
-      "id": "96d17dcb-0ef5-443d-97ad-09a31602c452",
-      "company": "Infineon",
-      "title": "Graduate - Regional Account Manager Space and Defense",
-      "locations": [
-        "Dallas, TX, US",
-        "Andover, MA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.infineon.com/careers/job/563808972163821",
-      "url": "https://trueinterview.io/jobs/infineon-graduate-regional-account-manager-space-and-defense-96d17dcb0ef5",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
     },
     {
       "id": "7155b8c4-a409-41ee-9aaf-f2a0258cdd71",
