@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T23:05:56.282Z",
-  "count": 1969,
+  "listingsChangedAt": "2026-12-19T00:17:00.286Z",
+  "count": 1968,
   "listings": [
+    {
+      "id": "5ddcc489-899e-4c4d-8fc2-a12f1f63fd17",
+      "company": "HCLTech",
+      "title": "Associate Software Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504166154/",
+      "url": "https://trueinterview.io/jobs/hcltech-associate-software-engineer-5ddcc489899e",
+      "postedAt": "2026-12-18T23:22:00.000Z",
+      "updatedAt": "2026-12-18T23:22:00.000Z"
+    },
+    {
+      "id": "5d322632-8c13-402e-8b4b-e3efc1014aaa",
+      "company": "General Dynamics Information Technology",
+      "title": "AI Software Engineer Associate",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504189037/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-software-engineer-5d3226328c13",
+      "postedAt": "2026-12-18T23:03:00.000Z",
+      "updatedAt": "2026-12-18T23:03:00.000Z"
+    },
     {
       "id": "3d406f06-93a5-418b-87e5-44c255252b9b",
       "company": "Hedge Specialty | Better, faster, & cheaper insurance",
@@ -85,6 +135,31 @@
       "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
       "postedAt": "2026-12-18T21:21:00.000Z",
       "updatedAt": "2026-12-18T21:21:00.000Z"
+    },
+    {
+      "id": "6865b1d4-2c8d-42a4-9418-7db2991a0334",
+      "company": "Innovative Information Technologies, Inc.",
+      "title": "Product Owner",
+      "locations": [
+        "San Francisco Bay Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503300068/",
+      "url": "https://trueinterview.io/jobs/innovative-information-technologies-inc-product-owner-6865b1d42c8d",
+      "postedAt": "2026-12-18T20:43:00.000Z",
+      "updatedAt": "2026-12-18T20:43:00.000Z"
     },
     {
       "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
@@ -36454,31 +36529,6 @@
       "updatedAt": "2026-11-20T18:26:00.000Z"
     },
     {
-      "id": "860995b6-2651-4130-bfcd-09711d8c98fb",
-      "company": "Base-2 Solutions",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://phh.tbe.taleo.net/phh01/ats/careers/requisition.jsp?org=BASESOLU&cws=37&rid=5581",
-      "url": "https://trueinterview.io/jobs/base-2-solutions-junior-software-engineer-860995b62651",
-      "postedAt": "2026-11-20T11:27:07.000Z",
-      "updatedAt": "2026-11-20T18:18:00.000Z"
-    },
-    {
       "id": "0837ce37-9b4f-4b58-ac2f-f0f024748b25",
       "company": "Applied Materials Taiwan",
       "title": "Software Engineer/ GSS Engineer",
@@ -50392,85 +50442,6 @@
       "url": "https://trueinterview.io/jobs/trading212-graduate-product-manager-d0f62c6108f6",
       "postedAt": "2026-10-20T09:04:11.000Z",
       "updatedAt": "2026-10-20T09:04:11.000Z"
-    },
-    {
-      "id": "8d5ccedd-3c2f-4248-bfb0-1b3d2dfa0c38",
-      "company": "Gdh",
-      "title": "Graduate Water/Wastewater Engineer",
-      "locations": [
-        "BUFFALO, NY, United States",
-        "HARRISBURG, PA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28162",
-      "url": "https://trueinterview.io/jobs/gdh-graduate-water-wastewater-engineer-8d5ccedd3c2f",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "81431728-d0da-4612-b358-aaf808b93bd0",
-      "company": "palantir",
-      "title": "Software Engineer, New Grad - Query Engines",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
-      "url": "https://trueinterview.io/jobs/palantir-software-engineer-new-grad-query-engines-81431728d0da",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "a91bbdde-a330-4e36-8dc5-609fc5731f8b",
-      "company": "Texas Instruments",
-      "title": "Career Accelerator Program - Manufacturing Product Engineer",
-      "locations": [
-        "Melaka, Malaysia",
-        "Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25019101",
-      "url": "https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-manufacturing-product-a91bbddea330",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
     }
   ]
 }
