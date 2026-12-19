@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T16:07:11.244Z",
-  "count": 1815,
+  "listingsChangedAt": "2026-12-19T17:05:57.301Z",
+  "count": 1810,
   "listings": [
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
@@ -39940,134 +39940,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-embedded-software-engineer-early-career-f25bda85bdc2",
       "postedAt": "2026-11-19T16:13:00.000Z",
       "updatedAt": "2026-11-19T16:13:00.000Z"
-    },
-    {
-      "id": "c32852c4-57cf-40b3-a63e-41ad819b39ec",
-      "company": "Shiny Technologies Incorporated",
-      "title": "Research Engineer",
-      "locations": [
-        "Dayton, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492162511/",
-      "url": "https://trueinterview.io/jobs/shiny-technologies-incorporated-research-engineer-c32852c457cf",
-      "postedAt": "2026-11-19T16:06:00.000Z",
-      "updatedAt": "2026-11-19T16:06:00.000Z"
-    },
-    {
-      "id": "ec4b30b7-79a0-4d32-ba25-5bfd096e4ca4",
-      "company": "Tek Leaders Inc",
-      "title": "Mobile Application Developer",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492444932/",
-      "url": "https://trueinterview.io/jobs/tek-leaders-inc-mobile-application-developer-ec4b30b779a0",
-      "postedAt": "2026-11-19T16:03:00.000Z",
-      "updatedAt": "2026-11-19T16:03:00.000Z"
-    },
-    {
-      "id": "8337a759-96f6-4c0b-a17d-8d6913bec39c",
-      "company": "BrothersTech",
-      "title": "Software Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492163780/",
-      "url": "https://trueinterview.io/jobs/brotherstech-software-engineer-8337a75996f6",
-      "postedAt": "2026-11-19T15:55:00.000Z",
-      "updatedAt": "2026-11-19T15:55:00.000Z"
-    },
-    {
-      "id": "f94b2435-9444-415e-9eda-37a6e9dc3b1e",
-      "company": "Arm",
-      "title": "Graduate ML Hardware Modelling Engineer",
-      "locations": [
-        "Lund, Skåne County, Sweden"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada",
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484120237/",
-      "url": "https://trueinterview.io/jobs/arm-graduate-ml-hardware-modelling-engineer-f94b24359444",
-      "postedAt": "2026-11-19T15:35:00.000Z",
-      "updatedAt": "2026-11-19T15:35:00.000Z"
-    },
-    {
-      "id": "b0e862c7-03bc-4837-8671-38e2797c11b8",
-      "company": "SAP",
-      "title": "Application Engineering Associate",
-      "locations": [
-        "Waterloo, Canada"
-      ],
-      "cities": [
-        "Waterloo, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000162540103-application-engineering-associate",
-      "url": "https://trueinterview.io/jobs/sap-application-engineering-associate-b0e862c703bc",
-      "postedAt": "2026-11-19T15:27:18.000Z",
-      "updatedAt": "2026-11-19T15:27:18.000Z"
     },
     {
       "id": "cdd6ebcd-6eb3-490e-bbed-5d924cb985a6",
