@@ -6,44 +6,142 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T07:07:17.859Z",
-  "count": 1908,
+  "listingsChangedAt": "2026-12-19T08:08:10.706Z",
+  "count": 1905,
   "listings": [
     {
-      "id": "fff3f61e-47d4-4de6-9697-d2add019fa70",
-      "company": "Farooq77 AI",
-      "title": "Product Owner",
+      "id": "91f33e26-a659-4c8b-aeb3-271bb262e40c",
+      "company": "Fives Intralogistics",
+      "title": "Product Engineer",
       "locations": [
-        "Enterprise, NV"
+        "Cleveland, OH"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503358030/",
-      "url": "https://trueinterview.io/jobs/farooq77-ai-product-owner-fff3f61e47d4",
-      "postedAt": "2026-12-19T06:18:00.000Z",
-      "updatedAt": "2026-12-19T06:18:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503361119/",
+      "url": "https://trueinterview.io/jobs/fives-intralogistics-product-engineer-91f33e26a659",
+      "postedAt": "2026-12-19T07:22:00.000Z",
+      "updatedAt": "2026-12-19T07:22:00.000Z"
     },
     {
-      "id": "d87ad0f1-ab78-4690-844b-7869a1f6fe9c",
-      "company": "Serval",
-      "title": "Software Engineer, Infrastructure, Public Sector",
+      "id": "5d68f333-e07a-4bc0-a2c2-1192ff1434b6",
+      "company": "Torentify",
+      "title": "Software Engineer - AI Trainer",
       "locations": [
-        "San Francisco, CA"
+        "United States"
       ],
-      "cities": [
-        "San Francisco, CA"
+      "cities": [],
+      "countries": [
+        "United States"
       ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504325680/",
+      "url": "https://trueinterview.io/jobs/torentify-software-engineer-ai-trainer-5d68f333e07a",
+      "postedAt": "2026-12-19T07:18:00.000Z",
+      "updatedAt": "2026-12-19T07:18:00.000Z"
+    },
+    {
+      "id": "69588b66-eded-4472-ba32-4fc6d946192b",
+      "company": "Torentify",
+      "title": "Platform Security Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504323823/",
+      "url": "https://trueinterview.io/jobs/torentify-platform-security-engineer-69588b66eded",
+      "postedAt": "2026-12-19T07:12:00.000Z",
+      "updatedAt": "2026-12-19T07:12:00.000Z"
+    },
+    {
+      "id": "b07e3ba7-9315-44d5-ba5a-bc9e3b7379bb",
+      "company": "VectorUSA",
+      "title": "Physical Security Engineer",
+      "locations": [
+        "Torrance, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504325256/",
+      "url": "https://trueinterview.io/jobs/vectorusa-physical-security-engineer-b07e3ba79315",
+      "postedAt": "2026-12-19T07:09:00.000Z",
+      "updatedAt": "2026-12-19T07:09:00.000Z"
+    },
+    {
+      "id": "f659b424-5925-4067-ab2c-f756f28f5aab",
+      "company": "Farooq77 AI",
+      "title": "QA Engineer",
+      "locations": [
+        "City of Washington County, DC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503352272/",
+      "url": "https://trueinterview.io/jobs/farooq77-ai-qa-engineer-f659b4245925",
+      "postedAt": "2026-12-19T07:03:00.000Z",
+      "updatedAt": "2026-12-19T07:03:00.000Z"
+    },
+    {
+      "id": "3d397c42-de48-47c7-bbaf-37d85c2a679e",
+      "company": "Farooq77 AI",
+      "title": "GPU Programming Software Engineer",
+      "locations": [
+        "High Point, NC"
+      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
@@ -56,10 +154,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504324518/",
-      "url": "https://trueinterview.io/jobs/serval-software-engineer-infrastructure-public-sector-d87ad0f1ab78",
-      "postedAt": "2026-12-19T06:18:00.000Z",
-      "updatedAt": "2026-12-19T06:18:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503350518/",
+      "url": "https://trueinterview.io/jobs/farooq77-ai-gpu-programming-software-engineer-3d397c42de48",
+      "postedAt": "2026-12-19T07:02:00.000Z",
+      "updatedAt": "2026-12-19T07:02:00.000Z"
     },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -3795,6 +3893,31 @@
       "applyUrl": "https://jobs.jobvite.com/nitscheng/job/oTfeBfwH",
       "url": "https://trueinterview.io/jobs/nitsch-engineering-it-support-specialist-72970d0a5371",
       "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "c2364e31-a9ee-4f9a-bd78-c76dec3e916e",
+      "company": "Northrop Grumman",
+      "title": "2027 Associate H/W Mechanical Engineer – Buffalo NY",
+      "locations": [
+        "Buffalo, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075983136?code=JB-17946&domain=ngc.com",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-associate-h-w-mechanical-engineer-buffalo-ny-c2364e31a9ee",
+      "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
@@ -41409,79 +41532,6 @@
       "updatedAt": "2026-11-19T07:11:36.000Z"
     },
     {
-      "id": "c6b8653a-c220-438e-9d8e-fbbf4df96530",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in New York, NY (20)",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491346938/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-new-york-ny-20-c6b8653ac220",
-      "postedAt": "2026-11-19T06:24:00.000Z",
-      "updatedAt": "2026-11-19T06:24:00.000Z"
-    },
-    {
-      "id": "d7b0efaf-e87e-4019-b42c-32b00f3bca63",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in Phoenix, AZ (13)",
-      "locations": [
-        "Greater Phoenix Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491360255/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-phoenix-az-13-d7b0efafe87e",
-      "postedAt": "2026-11-19T06:24:00.000Z",
-      "updatedAt": "2026-11-19T06:24:00.000Z"
-    },
-    {
-      "id": "402457f5-6769-4630-8c0e-3e93f8e94a04",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Pennsylvania (40)",
-      "locations": [
-        "Greater Harrisburg Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491358312/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-pennsylvania-40-402457f56769",
-      "postedAt": "2026-11-19T06:21:00.000Z",
-      "updatedAt": "2026-11-19T06:21:00.000Z"
-    },
-    {
       "id": "bf3403a8-893d-4223-bab0-261c9617fec2",
       "company": "adjoe",
       "title": "Junior Go Backend Developer (f/m/d)",
@@ -41821,31 +41871,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "656fc34d-4cfb-4cdb-a603-63e2f566688f",
-      "company": "EMTAK LLC",
-      "title": "Software Engineer - L0 - Active TS/SCI FS Poly",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://emtakllc.catsone.com/careers/83240-General/jobs/16875130-Software-Engineer--L0--Active-TSSCI-FS-Poly/",
-      "url": "https://trueinterview.io/jobs/emtak-llc-software-engineer-l0-active-ts-sci-fs-poly-656fc34d4cfb",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "bdb9b60c-1391-4edb-a2a6-6a1ea9ee5fbe",
       "company": "FujiFilm",
       "title": "Engineer I, Clean Utilities",
@@ -41940,60 +41965,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hensoldt.net/job/Pforzheim-Junior-GIS-Software-Engineer-%28mwd%29-75179/1377598355/",
       "url": "https://trueinterview.io/jobs/hensoldt-junior-gis-software-engineer-m-w-d-241d4d48cece",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "038ffd1f-273c-4df6-a5aa-eccda3f9d108",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "Systems / Software Engineer I Graduate",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1214972EXTERNALENUS/Systems-Software-Engineer-I-Graduate",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-systems-software-engineer-i-graduate-038ffd1f273c",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "340851fc-9de1-4461-9b25-f80edc9509ea",
-      "company": "Honeywell",
-      "title": "Project Engineer I - UAE Nationals Only",
-      "locations": [
-        "Abu Dhabi, UAE"
-      ],
-      "cities": [
-        "Abu Dhabi"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/162671",
-      "url": "https://trueinterview.io/jobs/honeywell-project-engineer-i-uae-nationals-only-340851fc9de1",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42458,60 +42429,6 @@
       "source": "indeed",
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Systems-Admin--Linux-Unix-_REF090340W",
       "url": "https://trueinterview.io/jobs/visa-systems-admin-linux-unix-ad06b75704c3",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "4dae3a1f-d82f-4f37-a505-18fffffa499a",
-      "company": "Wood",
-      "title": "Graduate/ Trainee Process Engineer(UAE Nationals)",
-      "locations": [
-        "Abu Dhabi, UAE"
-      ],
-      "cities": [
-        "Abu Dhabi"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33679",
-      "url": "https://trueinterview.io/jobs/wood-graduate-trainee-process-engineer-uae-nationals-4dae3a1fd82f",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9c7f45a0-0f5e-43c9-bb4c-6a62adf156b2",
-      "company": "YOBE",
-      "title": "LEAD SOFTWARE ENGINEER",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://yobeinc.com/career/lead-software-engineer/",
-      "url": "https://trueinterview.io/jobs/yobe-lead-software-engineer-9c7f45a00f5e",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
