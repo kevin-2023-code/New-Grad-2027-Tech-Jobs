@@ -6,9 +6,165 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T00:17:00.286Z",
-  "count": 1968,
+  "listingsChangedAt": "2026-12-19T01:07:36.104Z",
+  "count": 1931,
   "listings": [
+    {
+      "id": "f1e0d2f7-d6ec-43bc-b49c-87e7931b2764",
+      "company": "Trinzic",
+      "title": "Cloud Software Engineer",
+      "locations": [
+        "Beavercreek Township, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504300303/",
+      "url": "https://trueinterview.io/jobs/trinzic-cloud-software-engineer-f1e0d2f7d6ec",
+      "postedAt": "2026-12-19T00:35:00.000Z",
+      "updatedAt": "2026-12-19T00:35:00.000Z"
+    },
+    {
+      "id": "9a0cce88-5332-47d1-bcac-d8d3227460e0",
+      "company": "Hippocratic AI",
+      "title": "AI Engineer, Agents",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "cities": [
+        "Menlo Park, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504186867/",
+      "url": "https://trueinterview.io/jobs/hippocratic-ai-ai-engineer-agents-9a0cce885332",
+      "postedAt": "2026-12-19T00:33:00.000Z",
+      "updatedAt": "2026-12-19T00:33:00.000Z"
+    },
+    {
+      "id": "6ac95217-7a1e-42ed-8150-ecc17e006984",
+      "company": "Amazon",
+      "title": "Applied Scientist, Artificial General Intelligence, Frontier AI",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504300360/",
+      "url": "https://trueinterview.io/jobs/amazon-applied-scientist-artificial-general-intelligence-frontier-6ac952177a1e",
+      "postedAt": "2026-12-19T00:29:00.000Z",
+      "updatedAt": "2026-12-19T00:29:00.000Z"
+    },
+    {
+      "id": "7ab0a8c8-1db0-475a-8be2-97113ae06afd",
+      "company": "Block",
+      "title": "Software Engineer, Cloud Infrastructure — Platform Foundations",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504182881/",
+      "url": "https://trueinterview.io/jobs/block-software-engineer-cloud-infrastructure-platform-foundations-7ab0a8c81db0",
+      "postedAt": "2026-12-19T00:25:00.000Z",
+      "updatedAt": "2026-12-19T00:25:00.000Z"
+    },
+    {
+      "id": "27eab929-f1dd-44a5-9b4a-86a564224aa7",
+      "company": "Sandisk",
+      "title": "New College Grad, SSD Firmware Engineer",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504181828/",
+      "url": "https://trueinterview.io/jobs/sandisk-new-college-grad-ssd-firmware-engineer-27eab929f1dd",
+      "postedAt": "2026-12-18T23:47:00.000Z",
+      "updatedAt": "2026-12-18T23:47:00.000Z"
+    },
+    {
+      "id": "8f7ed579-295a-4903-aa79-89c9dd40be47",
+      "company": "Sunoco LP",
+      "title": "Engineer - Ops",
+      "locations": [
+        "Sinking Spring, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503301620/",
+      "url": "https://trueinterview.io/jobs/sunoco-lp-engineer-ops-8f7ed579295a",
+      "postedAt": "2026-12-18T23:33:00.000Z",
+      "updatedAt": "2026-12-18T23:33:00.000Z"
+    },
     {
       "id": "5ddcc489-899e-4c4d-8fc2-a12f1f63fd17",
       "company": "HCLTech",
@@ -135,31 +291,6 @@
       "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
       "postedAt": "2026-12-18T21:21:00.000Z",
       "updatedAt": "2026-12-18T21:21:00.000Z"
-    },
-    {
-      "id": "6865b1d4-2c8d-42a4-9418-7db2991a0334",
-      "company": "Innovative Information Technologies, Inc.",
-      "title": "Product Owner",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503300068/",
-      "url": "https://trueinterview.io/jobs/innovative-information-technologies-inc-product-owner-6865b1d42c8d",
-      "postedAt": "2026-12-18T20:43:00.000Z",
-      "updatedAt": "2026-12-18T20:43:00.000Z"
     },
     {
       "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
@@ -8308,31 +8439,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.kimley-horn.com/jobs/32658/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/kimley-horn-entry-level-mechanical-engineering-analyst-188ab326a411",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "3ba57b37-1ea6-4e1a-a8a4-0b1cba4b27d0",
-      "company": "L3Harris",
-      "title": "Associate, Mechanical Engineer",
-      "locations": [
-        "Canoga Park, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/104453075952",
-      "url": "https://trueinterview.io/jobs/l3harris-associate-mechanical-engineer-3ba57b371ea6",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -19305,35 +19411,6 @@
       "updatedAt": "2026-12-02T22:13:34.000Z"
     },
     {
-      "id": "31dfea69-9aa3-4718-9e00-e8ab3276d285",
-      "company": "Capgemini",
-      "title": "Junior Data & AI Engineer",
-      "locations": [
-        "New York, NY, US",
-        "New York, NY",
-        "New York City Metropolitan Area"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&rcm_site_locale=en_US&career_job_req_id=603325",
-      "url": "https://trueinterview.io/jobs/capgemini-junior-data-and-ai-engineer-31dfea699aa3",
-      "postedAt": "2026-12-02T16:22:58.000Z",
-      "updatedAt": "2026-12-02T21:56:00.000Z"
-    },
-    {
       "id": "06d32b12-3657-418d-9ba6-2bb220c6244b",
       "company": "TalentWay Partners",
       "title": "Junior Cybersecurity Analyst – 2026/2027 Graduates",
@@ -24985,6 +25062,31 @@
       "source": "indeed",
       "applyUrl": "https://www.mycareersfuture.gov.sg/job/67d53dcb0d74a6dd2483f4923b3708c0",
       "url": "https://trueinterview.io/jobs/akro-ai-pte-ltd-ai-engineer-c0ea9beb717a",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "68f8c591-2248-42b0-baa9-f74ba083621c",
+      "company": "Atos",
+      "title": "Stage - Ingénieur IA et développement logiciel (F/H)",
+      "locations": [
+        "Bordeaux, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Data & AI",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=Atos&navBarLevel=JOB_SEARCH&career_job_req_id=553091",
+      "url": "https://trueinterview.io/jobs/atos-stage-ingenieur-ia-et-developpement-logiciel-f-h-68f8c5912248",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -43000,993 +43102,6 @@
       "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-missouri-98-6f8bc1dc1f01",
       "postedAt": "2026-11-19T01:15:00.000Z",
       "updatedAt": "2026-11-19T01:15:00.000Z"
-    },
-    {
-      "id": "bcb38a7f-9b06-497e-8590-71e3f956f8d9",
-      "company": "Fortune Jobs AI",
-      "title": "Data Analyst jobs in Phoenix, AZ (40)",
-      "locations": [
-        "Greater Phoenix Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491348910/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-analyst-jobs-in-phoenix-az-40-bcb38a7f9b06",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "91907cee-477e-48b1-a271-2be97040d49a",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in Charlotte, NC (11)",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491363182/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-charlotte-nc-11-91907cee477e",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "177750b2-a1b5-4fdc-9b42-f3e765ec5600",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in New York (72)",
-      "locations": [
-        "Buffalo-Niagara Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491350816/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-new-york-72-177750b2a1b5",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "44190051-118d-4ec3-9c80-74fc0e75135b",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in San Francisco, CA (14)",
-      "locations": [
-        "San Francisco County, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491345927/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-san-francisco-ca-14-44190051118d",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "0cda898d-6e84-45e0-bfa0-5928f39d80db",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in Texas (77)",
-      "locations": [
-        "Brownsville Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491357461/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-texas-77-0cda898d6e84",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "c3555812-f5e8-410e-9fee-805109b4cc8a",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in California (149)",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491361222/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-california-149-c3555812f5e8",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "21b04cb4-34a4-45bb-bcd2-0a984dbc7460",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in New York (98)",
-      "locations": [
-        "Buffalo-Niagara Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491361226/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-new-york-98-21b04cb434a4",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "9da7fc4e-98d4-4ff7-a840-fda6b98e174c",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in Washington, DC (6)",
-      "locations": [
-        "Washington, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491353715/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-washington-dc-6-9da7fc4e98d4",
-      "postedAt": "2026-11-19T00:24:00.000Z",
-      "updatedAt": "2026-11-19T00:24:00.000Z"
-    },
-    {
-      "id": "562fbc6d-20da-486d-9c87-c22b6adb0fae",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Atlanta, GA (5)",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491366102/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-atlanta-ga-5-562fbc6d20da",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "8f29a70e-d000-4784-96e9-570b9e2fe447",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in California (121)",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491353710/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-california-121-8f29a70ed000",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "e9b3549d-96e3-4125-9e20-b0f867b271ff",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Charlotte, NC (13)",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491349786/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-charlotte-nc-13-e9b3549d96e3",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "95cc47bd-ca5d-4374-990b-de65c5ddc2b8",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Florida (52)",
-      "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491350801/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-florida-52-95cc47bdca5d",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "3daa4c6f-796c-4fa6-8e4e-cfa386ca0e8d",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Massachusetts (54)",
-      "locations": [
-        "Springfield, Massachusetts Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491345933/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-massachusetts-54-3daa4c6f796c",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "95ff8d10-9c3f-403a-bc59-18d70dc35ff0",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in New York (75)",
-      "locations": [
-        "Buffalo-Niagara Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491360265/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-new-york-75-95ff8d109c3f",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "9e558fe7-fa36-423d-ac5c-5febb6cb4e14",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in San Francisco, CA (36)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491366116/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-san-francisco-ca-36-9e558fe7fa36",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "29019226-203d-4225-995f-adc01975fe44",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Texas (114)",
-      "locations": [
-        "Waco Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491353730/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-texas-114-29019226203d",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "0214fe60-0786-485c-838d-597375b57c5d",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Virginia (129)",
-      "locations": [
-        "Greater Richmond Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491351733/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-virginia-129-0214fe600786",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "1181cc63-396f-4dcf-b71a-dd08ce557818",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Louisiana (49)",
-      "locations": [
-        "Houma-Thibodaux Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491354635/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-louisiana-49-1181cc63396f",
-      "postedAt": "2026-11-19T00:21:00.000Z",
-      "updatedAt": "2026-11-19T00:21:00.000Z"
-    },
-    {
-      "id": "f887ac34-8f0d-49c6-805c-844b8b1f1ec7",
-      "company": "Fortune Jobs AI",
-      "title": "Cloud Engineer jobs in Virginia (61)",
-      "locations": [
-        "Greater Richmond Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491352752/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-cloud-engineer-jobs-in-virginia-61-f887ac348f0d",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "00253a94-a754-494d-ac4b-51c76e3c5d6f",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Charlotte, NC (15)",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491349785/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-charlotte-nc-15-00253a94a754",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "61cc9e8b-32dc-46d8-81fe-6c1502b3769e",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Florida (54)",
-      "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491366101/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-florida-54-61cc9e8b32dc",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "cb7bcbbd-63ae-4d21-aaee-6c9405c48828",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Illinois (58)",
-      "locations": [
-        "Urbana-Champaign Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491360260/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-illinois-58-cb7bcbbd63ae",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "a4236819-97ec-4d4a-9d77-87ddbe70a902",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Maryland (142)",
-      "locations": [
-        "Maryland, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491356528/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-maryland-142-a423681997ec",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "80d289a7-bf20-4d10-a1de-c892bfb85c3b",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in New York (94)",
-      "locations": [
-        "Buffalo-Niagara Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491368007/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-new-york-94-80d289a7bf20",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "b856eaae-29b6-40d4-a147-647fbf8cf521",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Ohio (47)",
-      "locations": [
-        "Greater Cleveland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491363181/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-ohio-47-b856eaae29b6",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "d3de5b59-6d43-44ed-9c22-7541a6dc3412",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Phoenix, AZ (7)",
-      "locations": [
-        "Greater Phoenix Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491365145/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-phoenix-az-7-d3de5b596d43",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "c5cf1ad2-2b9f-4c65-a87a-17b561ec7197",
-      "company": "Fortune Jobs AI",
-      "title": "DevOps Engineer jobs in Raleigh, NC (9)",
-      "locations": [
-        "Raleigh-Durham-Chapel Hill Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491367029/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-devops-engineer-jobs-in-raleigh-nc-9-c5cf1ad22b9f",
-      "postedAt": "2026-11-19T00:18:00.000Z",
-      "updatedAt": "2026-11-19T00:18:00.000Z"
-    },
-    {
-      "id": "08690b7b-c78b-4624-9dec-f9914b07e97b",
-      "company": "Fortune Jobs AI",
-      "title": "Full Stack Developer jobs in Washington, DC (10)",
-      "locations": [
-        "Washington, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491366098/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-full-stack-developer-jobs-in-washington-dc-10-08690b7bc78b",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "9784e347-7515-4a4d-8040-f0d30974b559",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Alaska (40)",
-      "locations": [
-        "Greater Anchorage Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491367017/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-alaska-40-9784e3477515",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "2b9db776-9558-4a7c-800d-77327e8a9fff",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Arlington, VA (17)",
-      "locations": [
-        "Arlington, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491346953/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-arlington-va-17-2b9db7769558",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "7087bb50-0b76-40d6-b936-ee644c3ac204",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in California (970)",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491356522/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-california-970-7087bb500b76",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "49c6a5ea-545a-4479-90d0-a387a2188574",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Illinois (112)",
-      "locations": [
-        "Urbana-Champaign Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491356529/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-illinois-112-49c6a5ea545a",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "cc48dea3-c43b-48ca-ae00-2286123f38e3",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Maine (98)",
-      "locations": [
-        "Maine, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491365157/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-maine-98-cc48dea3c43b",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "73030345-b288-4e51-b461-fadf810b9969",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Montana (50)",
-      "locations": [
-        "Greater Billings Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491360264/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-montana-50-73030345b288",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "a6f5019f-8ac7-4a66-89ac-f05fb778061b",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Oklahoma (46)",
-      "locations": [
-        "Lawton Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491361229/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-oklahoma-46-a6f5019f8ac7",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "06426ead-019d-49cd-9149-e3dad3185634",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Pennsylvania (70)",
-      "locations": [
-        "State College-DuBois Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491356538/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-pennsylvania-70-06426ead019d",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "bbdf135c-60da-48e6-956b-0cfd6ddedd8e",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Rhode Island (52)",
-      "locations": [
-        "Rhode Island, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491346942/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-rhode-island-52-bbdf135c60da",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "6fa8a823-deda-4ffa-b968-6ec22c89dc7d",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in San Jose, CA (12)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491368002/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-san-jose-ca-12-6fa8a823deda",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "7788052d-4d83-4251-a0b8-5703b7abdbb0",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in South Dakota (92)",
-      "locations": [
-        "Greater Sioux Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491357460/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-south-dakota-92-7788052d4d83",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "9fc349ab-5f46-4746-8bf4-658c4c3d9b58",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Wyoming (41)",
-      "locations": [
-        "Evansville, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491358323/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-wyoming-41-9fc349ab5f46",
-      "postedAt": "2026-11-19T00:15:00.000Z",
-      "updatedAt": "2026-11-19T00:15:00.000Z"
-    },
-    {
-      "id": "d2e5647c-1e79-40ae-9232-3331080089a6",
-      "company": "Astreya",
-      "title": "Data Center Technician I",
-      "locations": [
-        "Remote, NV"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://astreya.wd5.myworkdayjobs.com/life-at-astreya-opportunities/job/Remote-NV/Data-Center-Technician-I_R0018581",
-      "url": "https://trueinterview.io/jobs/astreya-data-center-technician-i-d2e5647c1e79",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
     },
     {
       "id": "38c8698d-1757-499f-a2d8-aa7f3f02f760",
