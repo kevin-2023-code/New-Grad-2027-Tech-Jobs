@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T14:06:17.583Z",
-  "count": 1827,
+  "listingsChangedAt": "2026-12-19T15:06:07.980Z",
+  "count": 1818,
   "listings": [
-    {
-      "id": "4bc99acc-e521-4b41-a342-a660d6f5bb0a",
-      "company": "Komatsu",
-      "title": "IT Cybersecurity Compliance Analyst",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462477471/",
-      "url": "https://trueinterview.io/jobs/komatsu-it-cybersecurity-compliance-analyst-4bc99acce521",
-      "postedAt": "2026-12-19T13:15:00.000Z",
-      "updatedAt": "2026-12-19T13:15:00.000Z"
-    },
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
       "company": "MillenniumSoft Inc",
@@ -83,6 +58,29 @@
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
       "postedAt": "2026-12-19T11:08:00.000Z",
       "updatedAt": "2026-12-19T11:08:00.000Z"
+    },
+    {
+      "id": "18ee0e64-733f-4e92-a114-147235271a8f",
+      "company": "General Dynamics Information Technology",
+      "title": "QA Analyst - Mid",
+      "locations": [
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.gdit.com/careers/job/6dd4b917a/qa-analyst-mid/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-qa-analyst-mid-18ee0e64733f",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
     },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -156,33 +154,6 @@
       "url": "https://trueinterview.io/jobs/procter-and-gamble-data-engineer-b24ea098e8a5",
       "postedAt": "2026-12-19T00:12:00.000Z",
       "updatedAt": "2026-12-19T00:12:00.000Z"
-    },
-    {
-      "id": "cc005443-2751-4d17-8326-71bb40763365",
-      "company": "Cerebras",
-      "title": "ML Runtime and Kernel Engineer - Core ML",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473013395/",
-      "url": "https://trueinterview.io/jobs/cerebras-ml-runtime-and-kernel-engineer-core-ml-cc0054432751",
-      "postedAt": "2026-12-19T00:00:00.000Z",
-      "updatedAt": "2026-12-19T00:00:00.000Z"
     },
     {
       "id": "27eab929-f1dd-44a5-9b4a-86a564224aa7",
@@ -649,7 +620,8 @@
       "company": "Scotiabank",
       "title": "Associate AI Engineer",
       "locations": [
-        "Dallas, TX"
+        "Dallas, TX",
+        "Dallas, TX, US, 75219"
       ],
       "cities": [],
       "countries": [
@@ -1059,6 +1031,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "127fd37b-a22a-44c3-8afe-7b797bf7904b",
+      "company": "Bath & Body Works",
+      "title": "Quality Engineer I",
+      "locations": [
+        "New Albany, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.bathandbodyworks.com/quality-engineer-i/job/05CYR",
+      "url": "https://trueinterview.io/jobs/bath-and-body-works-quality-engineer-i-127fd37ba22a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1155,6 +1152,31 @@
       "source": "indeed",
       "applyUrl": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
       "url": "https://trueinterview.io/jobs/electric-power-research-institute-data-science-machine-learning-f1abb9185ba1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "156bfb78-9ba6-44af-8eea-bc95ed19c0a5",
+      "company": "Infinity Technology Services",
+      "title": "Software Test Engineer",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=610859&lang=en_US",
+      "url": "https://trueinterview.io/jobs/infinity-technology-services-software-test-engineer-156bfb789ba6",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1260,6 +1282,31 @@
       "source": "indeed",
       "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=700129&PostingSeq=1",
       "url": "https://trueinterview.io/jobs/sandia-national-laboratories-r-and-d-computer-science-engineer-f3eab744c98d",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "108597d6-5fe5-42e1-8ad9-fb16f8aa342a",
+      "company": "SSAB",
+      "title": "Research Engineer",
+      "locations": [
+        "Montpelier, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/3421",
+      "url": "https://trueinterview.io/jobs/ssab-research-engineer-108597d65fe5",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -4261,31 +4308,6 @@
       "url": "https://trueinterview.io/jobs/roblox-2027-engine-software-engineer-early-career-469856fe9585",
       "postedAt": "2026-12-16T00:14:00.000Z",
       "updatedAt": "2026-12-16T00:14:00.000Z"
-    },
-    {
-      "id": "72403a87-b282-4986-85b9-9f5b41f91ec8",
-      "company": "Northside Auto Group",
-      "title": "ASSISTANT IT TECHNICIAN",
-      "locations": [
-        "San Antonio, TX, 78216"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=74906c3d-be78-4df5-8956-11e3cd423578&jobId=591906",
-      "url": "https://trueinterview.io/jobs/northside-auto-group-assistant-it-technician-72403a87b282",
-      "postedAt": "2026-12-16T00:00:00.000Z",
-      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "855a7ebd-44d3-44d8-80b3-716a8723198e",
@@ -40149,254 +40171,6 @@
       "url": "https://trueinterview.io/jobs/journal-technologies-junior-data-integration-developer-5b0ea6dd2f53",
       "postedAt": "2026-11-19T14:46:00.000Z",
       "updatedAt": "2026-11-19T14:46:00.000Z"
-    },
-    {
-      "id": "08054776-92b3-4a92-b782-8a8d54e36e65",
-      "company": "RFA Engineering",
-      "title": "Entry Level Mechanical Engineer",
-      "locations": [
-        "Chattanooga, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=3c2888cc-6097-4d30-b3cf-c329639f0fee&postingId=4dbc279f-29df-4212-a609-f37f5129c449",
-      "url": "https://trueinterview.io/jobs/rfa-engineering-entry-level-mechanical-engineer-0805477692b3",
-      "postedAt": "2026-11-19T13:59:53.000Z",
-      "updatedAt": "2026-11-19T13:59:53.000Z"
-    },
-    {
-      "id": "1c551e3a-2996-44eb-8592-03ecb39448c7",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in Chicago, IL (12)",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491617188/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-chicago-il-12-1c551e3a2996",
-      "postedAt": "2026-11-19T13:19:00.000Z",
-      "updatedAt": "2026-11-19T13:19:00.000Z"
-    },
-    {
-      "id": "1f37dc96-7e7e-44e1-9276-092c10127c07",
-      "company": "Torentify",
-      "title": "Data Analyst - Entry Level (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492438501/",
-      "url": "https://trueinterview.io/jobs/torentify-data-analyst-entry-level-remote-1f37dc967e7e",
-      "postedAt": "2026-11-19T13:18:00.000Z",
-      "updatedAt": "2026-11-19T13:18:00.000Z"
-    },
-    {
-      "id": "db12b213-8974-4103-84cf-885afd8056eb",
-      "company": "Fortune Jobs AI",
-      "title": "Data Analyst jobs in New York (69)",
-      "locations": [
-        "Buffalo-Niagara Falls Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491363178/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-analyst-jobs-in-new-york-69-db12b2138974",
-      "postedAt": "2026-11-19T13:15:00.000Z",
-      "updatedAt": "2026-11-19T13:15:00.000Z"
-    },
-    {
-      "id": "562980a4-4ed8-4084-96f0-0d2b38a44afd",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Arlington, VA (9)",
-      "locations": [
-        "Arlington, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491363185/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-arlington-va-9-562980a44ed8",
-      "postedAt": "2026-11-19T13:14:00.000Z",
-      "updatedAt": "2026-11-19T13:14:00.000Z"
-    },
-    {
-      "id": "2f196c1d-33f7-43ad-80ae-80d04a355033",
-      "company": "Mission Technologies, a division of HII",
-      "title": "Early Career Software Engineer - 30877",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483823285/",
-      "url": "https://trueinterview.io/jobs/mission-technologies-a-division-of-hii-early-career-software-2f196c1d33f7",
-      "postedAt": "2026-11-19T13:13:00.000Z",
-      "updatedAt": "2026-11-19T13:13:00.000Z"
-    },
-    {
-      "id": "ce270907-9cfb-4edf-94c2-6b74eb666993",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in Massachusetts (53)",
-      "locations": [
-        "Springfield, Massachusetts Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491600956/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-massachusetts-53-ce2709079cfb",
-      "postedAt": "2026-11-19T13:10:00.000Z",
-      "updatedAt": "2026-11-19T13:10:00.000Z"
-    },
-    {
-      "id": "e72bcb70-4c4d-4517-9702-3f264845798b",
-      "company": "Insight Global",
-      "title": "Software Engineer - Secret Clearance",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491892284/",
-      "url": "https://trueinterview.io/jobs/insight-global-software-engineer-secret-clearance-e72bcb704c4d",
-      "postedAt": "2026-11-19T13:09:00.000Z",
-      "updatedAt": "2026-11-19T13:09:00.000Z"
-    },
-    {
-      "id": "4c7010bd-e733-4d12-9695-ee16e7ff8b8d",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Denver, CO (11)",
-      "locations": [
-        "Denver Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491356523/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-denver-co-11-4c7010bde733",
-      "postedAt": "2026-11-19T13:08:00.000Z",
-      "updatedAt": "2026-11-19T13:08:00.000Z"
-    },
-    {
-      "id": "dfa2835e-54e0-4ff1-bfee-56e6687316bd",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Kansas (55)",
-      "locations": [
-        "Topeka Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491364148/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-kansas-55-dfa2835e54e0",
-      "postedAt": "2026-11-19T13:08:00.000Z",
-      "updatedAt": "2026-11-19T13:08:00.000Z"
     },
     {
       "id": "5d1a525b-6ac3-45ad-83c3-98b796b57ec9",
