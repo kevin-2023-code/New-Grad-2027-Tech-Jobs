@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T12:09:27.042Z",
-  "count": 1875,
+  "listingsChangedAt": "2026-12-19T13:07:12.482Z",
+  "count": 1861,
   "listings": [
+    {
+      "id": "3826c170-f809-424a-8d92-1ef65491e2bb",
+      "company": "Vytwo Technologies Inc.",
+      "title": "Full Stack Dot NET Developer",
+      "locations": [
+        "Prosper, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502581739/",
+      "url": "https://trueinterview.io/jobs/vytwo-technologies-inc-full-stack-dot-net-developer-3826c170f809",
+      "postedAt": "2026-12-19T12:16:00.000Z",
+      "updatedAt": "2026-12-19T12:16:00.000Z"
+    },
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
       "company": "MillenniumSoft Inc",
@@ -309,31 +334,6 @@
       "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
       "postedAt": "2026-12-18T21:21:00.000Z",
       "updatedAt": "2026-12-18T21:21:00.000Z"
-    },
-    {
-      "id": "952b647b-72c7-49a8-8509-0f874b971007",
-      "company": "APTNEXUS",
-      "title": "Network Engineer",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/aptnexus/jobs/be7ad559-6053-4062-9ba8-0ae0bf7c57b3?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/aptnexus-network-engineer-952b647b72c7",
-      "postedAt": "2026-12-18T21:05:00.000Z",
-      "updatedAt": "2026-12-18T21:05:00.000Z"
     },
     {
       "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
@@ -1007,6 +1007,31 @@
       "updatedAt": "2026-12-18T08:08:00.000Z"
     },
     {
+      "id": "db02b4f2-176a-46f5-ab4b-be8a8f769857",
+      "company": "Alarm.com",
+      "title": "Device Engineer I",
+      "locations": [
+        "Tysons Corner, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/mq69c8792us",
+      "url": "https://trueinterview.io/jobs/alarm-com-device-engineer-i-db02b4f2176a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1057,6 +1082,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "2bd49a34-d0ce-4f93-9ee8-8df5f086cbe6",
+      "company": "Daimler Truck North America",
+      "title": "Vehicle Control and Upfit Engineer",
+      "locations": [
+        "Portland, OR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://dtna.wd5.myworkdayjobs.com/en-US/DTNA_external/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066-2",
+      "url": "https://trueinterview.io/jobs/daimler-truck-north-america-vehicle-control-and-upfit-engineer-2bd49a34d0ce",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "f1abb918-5ba1-4839-b497-9252726fed61",
       "company": "Electric Power Research Institute",
       "title": "Data Science, Machine Learning, and Nondestructive Evaluation (NDE) Research Support Student Employee",
@@ -1103,31 +1153,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "6c61ede7-4b3a-4cca-940e-a7fb92a0d933",
-      "company": "JSL Technologies, Inc.",
-      "title": "Network and Systems Engineer - Shipboard IT",
-      "locations": [
-        "Mayport, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/4EF2F447460E00BD0A7EFF8924D8FDF7/jobs/2103",
-      "url": "https://trueinterview.io/jobs/jsl-technologies-inc-network-and-systems-engineer-shipboard-it-6c61ede74b3a",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1212,31 +1237,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "79976543-76a2-486b-bfca-4f10d0f14dc2",
-      "company": "Shook, Hardy & Bacon LLP",
-      "title": "Business Intelligence Analyst",
-      "locations": [
-        "Kansas City, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001239139406&c=1157151&d=External&rb=INDEED&idUnique=5001239139406",
-      "url": "https://trueinterview.io/jobs/shook-hardy-and-bacon-llp-business-intelligence-analyst-7997654376a2",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "d46af9db-20e0-49d8-b887-ba80e9da7482",
       "company": "The Aerospace Corporation",
       "title": "2027 Analog Circuit Electrical Engineer",
@@ -1258,31 +1258,6 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-analog-circuit-electrical-engineer-d46af9db20e0",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "2dc59597-5b71-4ad0-a23b-02ecbee45643",
-      "company": "Washington County, MN",
-      "title": "GIS Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/washingtonmn/jobs/5585577/gis-data-analyst",
-      "url": "https://trueinterview.io/jobs/washington-county-mn-gis-data-analyst-2dc595975b71",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -3691,6 +3666,31 @@
       "url": "https://trueinterview.io/jobs/wipro-limited-developer-fullstack-mern-ai-l1-e27fa7c668d4",
       "postedAt": "2026-12-16T07:18:02.000Z",
       "updatedAt": "2026-12-16T07:18:02.000Z"
+    },
+    {
+      "id": "ea7218e0-e3f0-46f5-8f7f-d71b3cc920aa",
+      "company": "Alamo Group",
+      "title": "Electrical Engineer",
+      "locations": [
+        "Winn, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243716100&c=1054041&d=AlamoGroupCareerCenter&rb=INDEED&idUnique=5001243716100",
+      "url": "https://trueinterview.io/jobs/alamo-group-electrical-engineer-ea7218e0e3f0",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
       "id": "d58c9261-462d-42a3-a3ce-b2463aec1edd",
@@ -41250,58 +41250,6 @@
       "updatedAt": "2026-11-19T11:24:10.000Z"
     },
     {
-      "id": "09c815ad-6793-4c5f-9061-3559fe41b5d8",
-      "company": "Fortune Jobs AI",
-      "title": "Data Analyst jobs in New York, NY (21)",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491362215/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-analyst-jobs-in-new-york-ny-21-09c815ad6793",
-      "postedAt": "2026-11-19T11:24:00.000Z",
-      "updatedAt": "2026-11-19T11:24:00.000Z"
-    },
-    {
-      "id": "c8c10470-0c46-4a26-9f49-da813c413d5e",
-      "company": "Fortune Jobs AI",
-      "title": "Software Engineer jobs in Idaho (43)",
-      "locations": [
-        "Greater Idaho Falls"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491353719/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-software-engineer-jobs-in-idaho-43-c8c104700c46",
-      "postedAt": "2026-11-19T11:15:00.000Z",
-      "updatedAt": "2026-11-19T11:15:00.000Z"
-    },
-    {
       "id": "43466573-c0c3-4c2f-b9a8-ea4966f91372",
       "company": "Renesas",
       "title": "Working Student: Technical Product Management (f/m/d) Inductive Position Sensing (15h/week)",
@@ -41457,81 +41405,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "47e26935-cee4-4f0e-8931-fe07e7a0b76d",
-      "company": "Dassault Systèmes",
-      "title": "Junior Software Engineer",
-      "locations": [
-        "Den Bosch, Netherlands"
-      ],
-      "cities": [],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.3ds.com/careers/jobs/junior-software-engineer-550851",
-      "url": "https://trueinterview.io/jobs/dassault-systemes-junior-software-engineer-47e26935cee4",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "bdb9b60c-1391-4edb-a2a6-6a1ea9ee5fbe",
-      "company": "FujiFilm",
-      "title": "Engineer I, Clean Utilities",
-      "locations": [
-        "Holly Springs, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://uscareers-fujifilm.icims.com/jobs/39777/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/fujifilm-engineer-i-clean-utilities-bdb9b60c1391",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "6f66207e-b65a-41d6-9270-90d60bfdb99b",
-      "company": "General Mills",
-      "title": "Associate Analyst – Advanced Analytics, GIC SC Analytics",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Associate-Analyst---Advanced-Analytics--GIC-SC-Analytics_10131754",
-      "url": "https://trueinterview.io/jobs/general-mills-associate-analyst-advanced-analytics-gic-sc-analytics-6f66207eb65a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "241d4d48-cece-49a1-ada3-ba7485926627",
       "company": "HENSOLDT",
       "title": "Junior GIS Software Engineer (m/w/d)",
@@ -41551,214 +41424,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hensoldt.net/job/Pforzheim-Junior-GIS-Software-Engineer-%28mwd%29-75179/1377598355/",
       "url": "https://trueinterview.io/jobs/hensoldt-junior-gis-software-engineer-m-w-d-241d4d48cece",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "1d07925b-3e5b-40b5-bf49-677b631e01da",
-      "company": "Orange",
-      "title": "SOC-ingenjör till Orange Cyberdefense!",
-      "locations": [
-        "Malmö, Sweden"
-      ],
-      "cities": [
-        "Malmö"
-      ],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.orangecyberdefense.com/jobs/8766864-soc-ingenjor-till-orange-cyberdefense",
-      "url": "https://trueinterview.io/jobs/orange-soc-ingenjor-till-orange-cyberdefense-1d07925b3e5b",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "f9733eb2-e122-4788-a5d1-72eec50b2572",
-      "company": "Quest Global",
-      "title": "Python Developer",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124742EXTERNALENGLOBAL/Python-Developer",
-      "url": "https://trueinterview.io/jobs/quest-global-python-developer-f9733eb2e122",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9011d838-a438-4c82-834a-247592c9f806",
-      "company": "Rabobank",
-      "title": "Junior Data & Analytics Translator - Early Career Program",
-      "locations": [
-        "Utrecht, Netherlands"
-      ],
-      "cities": [
-        "Utrecht"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rabobank.jobs/nl/vacature/junior-data-and-analytics-translator-early-career-program/JR_00148158/",
-      "url": "https://trueinterview.io/jobs/rabobank-junior-data-and-analytics-translator-early-career-program-9011d838a438",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "437b1543-8ff9-40e9-a9fd-505683fd9079",
-      "company": "Rabobank",
-      "title": "Junior Data Scientist Transaction Monitoring - Early Career Program",
-      "locations": [
-        "Utrecht, Netherlands"
-      ],
-      "cities": [
-        "Utrecht"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rabobank.jobs/nl/vacature/junior-data-scientist-transaction-monitoring-early-career-program/JR_00148172/",
-      "url": "https://trueinterview.io/jobs/rabobank-junior-data-scientist-transaction-monitoring-early-career-437b15438ff9",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "4cb4cb5f-9e80-4b0c-bce9-25bd525ed8fe",
-      "company": "UNIWERSYTET EKONOMICZNY W KATOWICACH",
-      "title": "Associate Consultant - Entry-Level Technology Consulting (Remote)",
-      "locations": [
-        "Kraków, Poland"
-      ],
-      "cities": [
-        "Kraków"
-      ],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.ue.katowice.pl/absolwenci/oferty-rekrutacyjne/job/show/associate-consultant-entry-level-technology-consulting-remote-11003.html",
-      "url": "https://trueinterview.io/jobs/uniwersytet-ekonomiczny-w-katowicach-associate-consultant-entry-4cb4cb5f9e80",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "72f98625-4d59-49de-b98e-6cbcb6da9927",
-      "company": "UNIWERSYTET EKONOMICZNY W KATOWICACH",
-      "title": "Associate Technical Consultant - Entry-Level Consulting",
-      "locations": [
-        "Kraków, Poland"
-      ],
-      "cities": [
-        "Kraków"
-      ],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.ue.katowice.pl/absolwenci/oferty-rekrutacyjne/job/show/associate-technical-consultant-entry-level-consulting-11006.html",
-      "url": "https://trueinterview.io/jobs/uniwersytet-ekonomiczny-w-katowicach-associate-technical-consultant-72f986254d59",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "ad06b757-04c3-4d74-854f-6a515fc7f5c9",
-      "company": "Visa",
-      "title": "Systems Admin (Linux/Unix)",
-      "locations": [
-        "Warszawa, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Systems-Admin--Linux-Unix-_REF090340W",
-      "url": "https://trueinterview.io/jobs/visa-systems-admin-linux-unix-ad06b75704c3",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "28e5be94-4593-4c6f-a20c-146f673019ff",
-      "company": "楽天グループ株式会社",
-      "title": "トラベル&モビリティ事業/戦略営業部/アソシエイト・ストラテジックビジネスデベロッパー/経営企画/東京都/正社員",
-      "locations": [
-        "二子新地駅, 日本"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://mid-tenshoku.com/job/j-45837317/",
-      "url": "https://trueinterview.io/jobs/and-28e5be944593",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -48112,29 +47777,6 @@
       "url": "https://trueinterview.io/jobs/emerson-entry-r-and-d-test-engineer-b865a052d14d",
       "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "7d1a2132-6460-459d-99cf-2713c06e9c04",
-      "company": "Octopus Energy Group",
-      "title": "Graduate Hardware Engineer",
-      "locations": [
-        "Slough (GB)"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/octoenergy/e8a3afb6-dad5-4820-a601-f1a549b1f827",
-      "url": "https://trueinterview.io/jobs/octopus-energy-group-graduate-hardware-engineer-7d1a21326460",
-      "postedAt": "2026-10-20T12:19:54.000Z",
-      "updatedAt": "2026-10-20T12:19:54.000Z"
     }
   ]
 }
