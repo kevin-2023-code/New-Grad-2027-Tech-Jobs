@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T15:06:07.980Z",
-  "count": 1818,
+  "listingsChangedAt": "2026-12-19T16:07:11.244Z",
+  "count": 1815,
   "listings": [
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
@@ -58,29 +58,6 @@
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
       "postedAt": "2026-12-19T11:08:00.000Z",
       "updatedAt": "2026-12-19T11:08:00.000Z"
-    },
-    {
-      "id": "18ee0e64-733f-4e92-a114-147235271a8f",
-      "company": "General Dynamics Information Technology",
-      "title": "QA Analyst - Mid",
-      "locations": [
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.gdit.com/careers/job/6dd4b917a/qa-analyst-mid/",
-      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-qa-analyst-mid-18ee0e64733f",
-      "postedAt": "2026-12-19T06:00:00.000Z",
-      "updatedAt": "2026-12-19T06:00:00.000Z"
     },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -1031,31 +1008,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "127fd37b-a22a-44c3-8afe-7b797bf7904b",
-      "company": "Bath & Body Works",
-      "title": "Quality Engineer I",
-      "locations": [
-        "New Albany, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.bathandbodyworks.com/quality-engineer-i/job/05CYR",
-      "url": "https://trueinterview.io/jobs/bath-and-body-works-quality-engineer-i-127fd37ba22a",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1152,31 +1104,6 @@
       "source": "indeed",
       "applyUrl": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
       "url": "https://trueinterview.io/jobs/electric-power-research-institute-data-science-machine-learning-f1abb9185ba1",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "156bfb78-9ba6-44af-8eea-bc95ed19c0a5",
-      "company": "Infinity Technology Services",
-      "title": "Software Test Engineer",
-      "locations": [
-        "Colorado Springs, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=610859&lang=en_US",
-      "url": "https://trueinterview.io/jobs/infinity-technology-services-software-test-engineer-156bfb789ba6",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1282,31 +1209,6 @@
       "source": "indeed",
       "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=700129&PostingSeq=1",
       "url": "https://trueinterview.io/jobs/sandia-national-laboratories-r-and-d-computer-science-engineer-f3eab744c98d",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "108597d6-5fe5-42e1-8ad9-fb16f8aa342a",
-      "company": "SSAB",
-      "title": "Research Engineer",
-      "locations": [
-        "Montpelier, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://iaacwm.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/3421",
-      "url": "https://trueinterview.io/jobs/ssab-research-engineer-108597d65fe5",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -2531,6 +2433,31 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "6cca2601-62d0-4d3e-8082-aa96cc76b30b",
+      "company": "Parker Hannifin",
+      "title": "Process Quality Engineer",
+      "locations": [
+        "Fairburn, GA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://parkercareers.ttcportals.com/jobs/18591248-process-quality-engineer?tm_job=71392-1A&tm_event=view&tm_company=1147",
+      "url": "https://trueinterview.io/jobs/parker-hannifin-process-quality-engineer-6cca260162d0",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "b891bfb2-7a9f-4285-ab31-978b8e3f12df",
       "company": "Quest Global",
       "title": "Liaison Engineer",
@@ -2577,6 +2504,31 @@
       "source": "indeed",
       "applyUrl": "https://www.saab.com/career/job-opportunities/associate-integration--test-engineer",
       "url": "https://trueinterview.io/jobs/saab-associate-integration-and-test-engineer-2be797cb13ba",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "468bbf52-fc98-4a61-9fb4-95fae2883f5d",
+      "company": "Serco",
+      "title": "Engineer - Arlington, VA",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.serco-na.com/us/en/job/36839",
+      "url": "https://trueinterview.io/jobs/serco-engineer-arlington-va-468bbf52fc98",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -4308,6 +4260,31 @@
       "url": "https://trueinterview.io/jobs/roblox-2027-engine-software-engineer-early-career-469856fe9585",
       "postedAt": "2026-12-16T00:14:00.000Z",
       "updatedAt": "2026-12-16T00:14:00.000Z"
+    },
+    {
+      "id": "72403a87-b282-4986-85b9-9f5b41f91ec8",
+      "company": "Northside Auto Group",
+      "title": "ASSISTANT IT TECHNICIAN",
+      "locations": [
+        "San Antonio, TX, 78216"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=74906c3d-be78-4df5-8956-11e3cd423578&jobId=591906",
+      "url": "https://trueinterview.io/jobs/northside-auto-group-assistant-it-technician-72403a87b282",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "855a7ebd-44d3-44d8-80b3-716a8723198e",
@@ -40120,57 +40097,6 @@
       "url": "https://trueinterview.io/jobs/prosper-ai-excellence-fellowship-ai-product-management-cdd6ebcd6eb3",
       "postedAt": "2026-11-19T14:56:17.000Z",
       "updatedAt": "2026-11-19T14:56:17.000Z"
-    },
-    {
-      "id": "6559bed6-c58a-40b9-874b-304c3fb0e919",
-      "company": "Pentangle Tech Services | P5 Group",
-      "title": "Cybersecurity Engineer",
-      "locations": [
-        "Michigan, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492440796/",
-      "url": "https://trueinterview.io/jobs/pentangle-tech-services-p5-group-cybersecurity-engineer-6559bed6c58a",
-      "postedAt": "2026-11-19T14:54:00.000Z",
-      "updatedAt": "2026-11-19T14:54:00.000Z"
-    },
-    {
-      "id": "5b0ea6dd-2f53-48ca-bae0-0fa12018e30e",
-      "company": "JOURNAL TECHNOLOGIES",
-      "title": "Junior Data Integration Developer",
-      "locations": [
-        "Victoria, Canada",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/journaltech/jobs/c16c782e-f2e0-490a-b3fc-061a5df2fa8d?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/journal-technologies-junior-data-integration-developer-5b0ea6dd2f53",
-      "postedAt": "2026-11-19T14:46:00.000Z",
-      "updatedAt": "2026-11-19T14:46:00.000Z"
     },
     {
       "id": "5d1a525b-6ac3-45ad-83c3-98b796b57ec9",
