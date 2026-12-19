@@ -6,142 +6,19 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T08:08:10.706Z",
-  "count": 1905,
+  "listingsChangedAt": "2026-12-19T09:06:59.474Z",
+  "count": 1897,
   "listings": [
     {
-      "id": "91f33e26-a659-4c8b-aeb3-271bb262e40c",
-      "company": "Fives Intralogistics",
-      "title": "Product Engineer",
+      "id": "d33fac39-8241-4ddd-a521-dac656d9e6b7",
+      "company": "Brilliant Infotech Inc.",
+      "title": "IT Trainer/Content Developer",
       "locations": [
-        "Cleveland, OH"
+        "Atlanta, GA"
       ],
-      "cities": [],
-      "countries": [
-        "United States"
+      "cities": [
+        "Atlanta, GA"
       ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503361119/",
-      "url": "https://trueinterview.io/jobs/fives-intralogistics-product-engineer-91f33e26a659",
-      "postedAt": "2026-12-19T07:22:00.000Z",
-      "updatedAt": "2026-12-19T07:22:00.000Z"
-    },
-    {
-      "id": "5d68f333-e07a-4bc0-a2c2-1192ff1434b6",
-      "company": "Torentify",
-      "title": "Software Engineer - AI Trainer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504325680/",
-      "url": "https://trueinterview.io/jobs/torentify-software-engineer-ai-trainer-5d68f333e07a",
-      "postedAt": "2026-12-19T07:18:00.000Z",
-      "updatedAt": "2026-12-19T07:18:00.000Z"
-    },
-    {
-      "id": "69588b66-eded-4472-ba32-4fc6d946192b",
-      "company": "Torentify",
-      "title": "Platform Security Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504323823/",
-      "url": "https://trueinterview.io/jobs/torentify-platform-security-engineer-69588b66eded",
-      "postedAt": "2026-12-19T07:12:00.000Z",
-      "updatedAt": "2026-12-19T07:12:00.000Z"
-    },
-    {
-      "id": "b07e3ba7-9315-44d5-ba5a-bc9e3b7379bb",
-      "company": "VectorUSA",
-      "title": "Physical Security Engineer",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504325256/",
-      "url": "https://trueinterview.io/jobs/vectorusa-physical-security-engineer-b07e3ba79315",
-      "postedAt": "2026-12-19T07:09:00.000Z",
-      "updatedAt": "2026-12-19T07:09:00.000Z"
-    },
-    {
-      "id": "f659b424-5925-4067-ab2c-f756f28f5aab",
-      "company": "Farooq77 AI",
-      "title": "QA Engineer",
-      "locations": [
-        "City of Washington County, DC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503352272/",
-      "url": "https://trueinterview.io/jobs/farooq77-ai-qa-engineer-f659b4245925",
-      "postedAt": "2026-12-19T07:03:00.000Z",
-      "updatedAt": "2026-12-19T07:03:00.000Z"
-    },
-    {
-      "id": "3d397c42-de48-47c7-bbaf-37d85c2a679e",
-      "company": "Farooq77 AI",
-      "title": "GPU Programming Software Engineer",
-      "locations": [
-        "High Point, NC"
-      ],
-      "cities": [],
       "countries": [
         "United States"
       ],
@@ -154,10 +31,10 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503350518/",
-      "url": "https://trueinterview.io/jobs/farooq77-ai-gpu-programming-software-engineer-3d397c42de48",
-      "postedAt": "2026-12-19T07:02:00.000Z",
-      "updatedAt": "2026-12-19T07:02:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504331624/",
+      "url": "https://trueinterview.io/jobs/brilliant-infotech-inc-it-trainer-content-developer-d33fac398241",
+      "postedAt": "2026-12-19T08:15:00.000Z",
+      "updatedAt": "2026-12-19T08:15:00.000Z"
     },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -256,6 +133,34 @@
       "url": "https://trueinterview.io/jobs/sandisk-new-college-grad-ssd-firmware-engineer-27eab929f1dd",
       "postedAt": "2026-12-18T23:47:00.000Z",
       "updatedAt": "2026-12-18T23:47:00.000Z"
+    },
+    {
+      "id": "9fdcd86a-edb4-4abd-a527-103de9e1110d",
+      "company": "DNAnexus",
+      "title": "Identity & DevOps Engineer",
+      "locations": [
+        "Mountain View, CA",
+        "Remote"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/DNAnexus/744000167976498-identity-devops-engineer",
+      "url": "https://trueinterview.io/jobs/dnanexus-identity-and-devops-engineer-9fdcd86aedb4",
+      "postedAt": "2026-12-18T23:40:10.000Z",
+      "updatedAt": "2026-12-18T23:40:10.000Z"
     },
     {
       "id": "8f7ed579-295a-4903-aa79-89c9dd40be47",
@@ -1107,6 +1012,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "f1682590-b580-48a7-b9c5-49168386fa88",
+      "company": "Computer Services",
+      "title": "Infrastructure Engineer",
+      "locations": [
+        "Paducah, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://csiweb.wd1.myworkdayjobs.com/en-US/CSI_Careers/job/Paducah-KY-Corporate/Infrastructure-Engineer_R-100791",
+      "url": "https://trueinterview.io/jobs/computer-services-infrastructure-engineer-f1682590b580",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "4073268d-6813-4cef-9cab-d3cdc493df33",
       "company": "Cummins",
       "title": "RMTC Structural and Dynamic Systems Engineer",
@@ -1157,6 +1087,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "d5267477-0f77-454a-a377-2291acbb68f7",
+      "company": "Esri",
+      "title": "DevSecOps Engineer I",
+      "locations": [
+        "Redlands, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/y6u671sv7us",
+      "url": "https://trueinterview.io/jobs/esri-devsecops-engineer-i-d52674770f77",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
       "company": "Intel Corporation",
       "title": "Facilities Gas Systems Engineer",
@@ -1182,11 +1137,39 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "3b7d01e5-8ae3-4f8e-b725-bf9b0f90d5f0",
+      "company": "MAJUS Consulting",
+      "title": "Cloud & DevSecOps Engineer – Security Clearance Required",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://majusconsulting.bamboohr.com/careers/41?postedDate=2026-12-18",
+      "url": "https://trueinterview.io/jobs/majus-consulting-cloud-and-devsecops-engineer-security-clearance-3b7d01e58ae3",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "4b835075-98a6-443c-a19a-5b31b6f24496",
       "company": "Qualcomm",
       "title": "Data Center Emulation Engineer",
       "locations": [
-        "Austin, TX"
+        "Austin, TX",
+        "San Diego, CA"
       ],
       "cities": [
         "Austin, TX"
@@ -41482,31 +41465,6 @@
       "updatedAt": "2026-11-19T07:27:53.000Z"
     },
     {
-      "id": "38efe79e-4e0d-4e8b-b5d1-f1a952834197",
-      "company": "Blue Cross Blue Shield of Michigan",
-      "title": "Data Science Analyst I",
-      "locations": [
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/requisitions/preview/15067",
-      "url": "https://trueinterview.io/jobs/blue-cross-blue-shield-of-michigan-data-science-analyst-i-38efe79e4e0d",
-      "postedAt": "2026-11-19T07:21:00.000Z",
-      "updatedAt": "2026-11-19T07:21:00.000Z"
-    },
-    {
       "id": "8cbb7942-c51d-4223-9690-dfd393360f03",
       "company": "Aumovio",
       "title": "2027 YEAP Trainee - Embedded Development Engineer (Shanghai)",
@@ -41610,33 +41568,6 @@
       "source": "indeed",
       "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26016885",
       "url": "https://trueinterview.io/jobs/american-express-analyst-product-management-dc6f9a970355",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "89c6785b-47e8-456e-8256-b16a6261d511",
-      "company": "Anyware Robotics",
-      "title": "Mechatronics Engineer",
-      "locations": [
-        "Fremont, CA"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.gusto.com/postings/anyware-robotics-mechatronics-engineer-47e823fe-2824-430d-b56d-25e99184b5c4",
-      "url": "https://trueinterview.io/jobs/anyware-robotics-mechatronics-engineer-89c6785b47e8",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -41815,33 +41746,6 @@
       "source": "indeed",
       "applyUrl": "https://jobaffinity.fr/apply/fq87kugv4ygpzw3lnh/job",
       "url": "https://trueinterview.io/jobs/cpam-eure-et-loire-technicien-statistiques-h-f-d610bd625390",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "ef1a6da4-6910-4f31-9321-a8fd2fc6b454",
-      "company": "Cuckoo rental america",
-      "title": "[CUCKOO RENTAL AMERICA]Technician",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/12tsff9y9us",
-      "url": "https://trueinterview.io/jobs/cuckoo-rental-america-technician-ef1a6da46910",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42065,33 +41969,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.mitre.org/us/en/job/MITRUSR118084EXTERNALENUS/Associate-Systems-Engineer",
       "url": "https://trueinterview.io/jobs/mitre-associate-systems-engineer-14494de3786a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "1aba80b0-d807-4bfc-9546-4eebae88b350",
-      "company": "Motorola Solutions",
-      "title": "RF Engineer - Entry Level",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/RF-Engineer---Entry-Level_R68842-1",
-      "url": "https://trueinterview.io/jobs/motorola-solutions-rf-engineer-entry-level-1aba80b0d807",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -42383,31 +42260,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "499291e2-4195-40b6-b4ae-6955fe79b256",
-      "company": "Ventura Foods",
-      "title": "Associate Dev Ops Engineer",
-      "locations": [
-        "Irvine, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.venturafoods.com/job/Irvine-Associate-Dev-Ops-Engineer-CA-92618/1452425100/?feedId=275100",
-      "url": "https://trueinterview.io/jobs/ventura-foods-associate-dev-ops-engineer-499291e24195",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "ad06b757-04c3-4d74-854f-6a515fc7f5c9",
       "company": "Visa",
       "title": "Systems Admin (Linux/Unix)",
@@ -42429,31 +42281,6 @@
       "source": "indeed",
       "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa/job/PL---Warsaw-Poland/Systems-Admin--Linux-Unix-_REF090340W",
       "url": "https://trueinterview.io/jobs/visa-systems-admin-linux-unix-ad06b75704c3",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "229141fe-7c46-49f4-b575-c7e2db0ff2b9",
-      "company": "YUSA Corporation",
-      "title": "FEA Engineer",
-      "locations": [
-        "Washington Court House, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3665365/Yusa-Corporation/FEA-Engineer",
-      "url": "https://trueinterview.io/jobs/yusa-corporation-fea-engineer-229141fe7c46",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -48878,33 +48705,6 @@
       "url": "https://trueinterview.io/jobs/octopus-energy-group-graduate-hardware-engineer-7d1a21326460",
       "postedAt": "2026-10-20T12:19:54.000Z",
       "updatedAt": "2026-10-20T12:19:54.000Z"
-    },
-    {
-      "id": "d0f62c61-08f6-427d-a6f8-1f2387e01474",
-      "company": "Trading212",
-      "title": "Graduate Product Manager",
-      "locations": [
-        "London"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/trading212/46081f8b-caaa-4576-9d38-260630ba3bcc",
-      "url": "https://trueinterview.io/jobs/trading212-graduate-product-manager-d0f62c6108f6",
-      "postedAt": "2026-10-20T09:04:11.000Z",
-      "updatedAt": "2026-10-20T09:04:11.000Z"
     }
   ]
 }
