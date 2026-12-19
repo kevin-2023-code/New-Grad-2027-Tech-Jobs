@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T10:06:16.968Z",
-  "count": 1885,
+  "listingsChangedAt": "2026-12-19T11:05:54.073Z",
+  "count": 1881,
   "listings": [
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -41279,33 +41279,6 @@
       "updatedAt": "2026-11-19T10:16:00.000Z"
     },
     {
-      "id": "accb237a-b0e5-47a2-938c-357eb9e73e86",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in San Jose, CA (5)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491349776/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-san-jose-ca-5-accb237ab0e5",
-      "postedAt": "2026-11-19T09:21:00.000Z",
-      "updatedAt": "2026-11-19T09:21:00.000Z"
-    },
-    {
       "id": "a0396f87-d2f0-4123-aaee-506dfb4ab02c",
       "company": "Bosch",
       "title": "PreMaster im Bereich AI Enabler (w/m/div.)",
@@ -41411,33 +41384,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "dc6f9a97-0355-4258-87ec-492efd93f5ff",
-      "company": "American Express",
-      "title": "Analyst - Product Management",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/26016885",
-      "url": "https://trueinterview.io/jobs/american-express-analyst-product-management-dc6f9a970355",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "7b62fea6-b7d9-44bb-821d-01bc1b9e6a1b",
       "company": "Applied Technical Services LLC",
       "title": "Mechanical Integrity Engineering Consultant I (Recent Mechanical/Civil Engineering grads) - Rockvill",
@@ -41486,32 +41432,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR171901EXTERNALENGLOBAL/Rotating-Equipment-Engineer-d-f-m",
       "url": "https://trueinterview.io/jobs/baker-hughes-rotating-equipment-engineer-d-f-m-4fa6fab420fe",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9c25d12b-549b-477d-ac84-e51788804baf",
-      "company": "Brock Solutions",
-      "title": "Database Engineer",
-      "locations": [
-        "Dallas, TX",
-        "Winston-Salem, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.brocksolutions.com//Careers.aspx?req=DBE-DAL-26-1&type=JOBDESCR",
-      "url": "https://trueinterview.io/jobs/brock-solutions-database-engineer-9c25d12b549b",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -41710,31 +41630,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/103469339120",
       "url": "https://trueinterview.io/jobs/l3harris-engineering-leadership-development-program-electrical-106cc2bf0434",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "2d4eabfe-e149-4aac-ad22-0099f9956a10",
-      "company": "Medtronic",
-      "title": "Quality Engineer I - Design Quality (Surgical)",
-      "locations": [
-        "North Haven, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-I---Design-Quality--Surgical-_R82018-1",
-      "url": "https://trueinterview.io/jobs/medtronic-quality-engineer-i-design-quality-surgical-2d4eabfee149",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
