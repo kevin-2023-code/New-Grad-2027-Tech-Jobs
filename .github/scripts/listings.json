@@ -6,9 +6,82 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T03:08:05.258Z",
-  "count": 1924,
+  "listingsChangedAt": "2026-12-19T04:08:18.168Z",
+  "count": 1914,
   "listings": [
+    {
+      "id": "73b4cf83-608e-47d1-a344-ec007fda4f7a",
+      "company": "Appathon.Ai",
+      "title": "Microsoft Power Platform Developer – Enterprise Applications",
+      "locations": [
+        "Raleigh, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504197889/",
+      "url": "https://trueinterview.io/jobs/appathon-ai-microsoft-power-platform-developer-enterprise-73b4cf83608e",
+      "postedAt": "2026-12-19T03:26:00.000Z",
+      "updatedAt": "2026-12-19T03:26:00.000Z"
+    },
+    {
+      "id": "92828fd2-a064-454b-83cf-629324cb9872",
+      "company": "CAC Resource Management, LLC",
+      "title": "Software Verification Engineer",
+      "locations": [
+        "California, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503339055/",
+      "url": "https://trueinterview.io/jobs/cac-resource-management-llc-software-verification-engineer-92828fd2a064",
+      "postedAt": "2026-12-19T03:26:00.000Z",
+      "updatedAt": "2026-12-19T03:26:00.000Z"
+    },
+    {
+      "id": "794c1014-a015-4528-ae8d-ce10256f147e",
+      "company": "Hasuka Automation",
+      "title": "Web Developer",
+      "locations": [
+        "Charlotte Metro"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504304530/",
+      "url": "https://trueinterview.io/jobs/hasuka-automation-web-developer-794c1014a015",
+      "postedAt": "2026-12-19T03:09:00.000Z",
+      "updatedAt": "2026-12-19T03:09:00.000Z"
+    },
     {
       "id": "b24ea098-e8a5-4b8b-9cec-b902043cf5fa",
       "company": "Procter & Gamble",
@@ -42627,300 +42700,6 @@
       "updatedAt": "2026-11-19T04:15:00.000Z"
     },
     {
-      "id": "91769b42-03a0-4e45-a76c-7fafc376a9ab",
-      "company": "Fortune Jobs AI",
-      "title": "Data Engineer jobs in Virginia (77)",
-      "locations": [
-        "Greater Richmond Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491354645/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-engineer-jobs-in-virginia-77-91769b4203a0",
-      "postedAt": "2026-11-19T03:24:00.000Z",
-      "updatedAt": "2026-11-19T03:24:00.000Z"
-    },
-    {
-      "id": "a790d1af-a412-4c0b-ab96-fad642a687f8",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Boston, MA (27)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491367026/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-boston-ma-27-a790d1afa412",
-      "postedAt": "2026-11-19T03:24:00.000Z",
-      "updatedAt": "2026-11-19T03:24:00.000Z"
-    },
-    {
-      "id": "b875a25d-e07d-4e07-ab0c-b196040b0e21",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in Virginia (107)",
-      "locations": [
-        "Greater Richmond Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491362233/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-virginia-107-b875a25de07d",
-      "postedAt": "2026-11-19T03:24:00.000Z",
-      "updatedAt": "2026-11-19T03:24:00.000Z"
-    },
-    {
-      "id": "4533830e-e25d-4877-aac3-e79a740a84cc",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Chicago, IL (16)",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491360259/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-chicago-il-16-4533830ee25d",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "17452f82-d26f-4958-ace3-36dcc80acc75",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Illinois (57)",
-      "locations": [
-        "Urbana-Champaign Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491367022/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-illinois-57-17452f82d26f",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "26a7f96e-55e0-4577-9808-c33f23a977b7",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Maryland (75)",
-      "locations": [
-        "Maryland, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491363175/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-maryland-75-26a7f96e55e0",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "b6f17f84-5962-4f58-b16c-490fbe1e29e7",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in New York, NY (40)",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491352749/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-new-york-ny-40-b6f17f845962",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "c11b4c5e-b774-4e26-9330-93c87e72fd34",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in North Carolina (58)",
-      "locations": [
-        "Greater Wilmington Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491349782/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-north-carolina-58-c11b4c5eb774",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "a77eac68-f5d5-400e-a161-2ad71cb0c519",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Ohio (49)",
-      "locations": [
-        "Greater Cleveland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491347923/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-ohio-49-a77eac68f5d5",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "17f901d3-d20c-4ff5-ab94-38e9065599ba",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Phoenix, AZ (16)",
-      "locations": [
-        "Greater Phoenix Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491362202/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-phoenix-az-16-17f901d3d20c",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "a35af0dd-efdc-4948-9dbd-110e763504ba",
-      "company": "Fortune Jobs AI",
-      "title": "Data Scientist jobs in Washington, DC (20)",
-      "locations": [
-        "Washington, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491365152/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-data-scientist-jobs-in-washington-dc-20-a35af0ddefdc",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
-      "id": "e9505ad3-dcd0-454a-bc5b-1d58bb81954a",
-      "company": "Fortune Jobs AI",
-      "title": "Machine Learning Engineer jobs in Atlanta, GA (16)",
-      "locations": [
-        "Atlanta Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491368003/",
-      "url": "https://trueinterview.io/jobs/fortune-jobs-ai-machine-learning-engineer-jobs-in-atlanta-ga-16-e9505ad3dcd0",
-      "postedAt": "2026-11-19T03:21:00.000Z",
-      "updatedAt": "2026-11-19T03:21:00.000Z"
-    },
-    {
       "id": "38c8698d-1757-499f-a2d8-aa7f3f02f760",
       "company": "Ford Motor Company",
       "title": "Vehicle Access System Engineering - Early Career Program, Advanced EV",
@@ -49010,34 +48789,6 @@
       "applyUrl": "https://jobs.lever.co/agile-defense/f62d2e45-63d8-47f6-a508-b8a996525633/apply",
       "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-omaha-f2a5daac4339",
       "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "939e89a4-d842-481e-8a2b-54a75e72828c",
-      "company": "arista",
-      "title": "Thermal Test Engineer",
-      "locations": [
-        "Santa Clara, California, United States",
-        "Santa Clara, CA, United States"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.smartrecruiters.com/AristaNetworks/744000157230186-thermal-test-engineer",
-      "url": "https://trueinterview.io/jobs/arista-thermal-test-engineer-939e89a4d842",
-      "postedAt": "2026-10-22T21:10:08.000Z",
       "updatedAt": "2026-10-23T00:00:00.000Z"
     },
     {
