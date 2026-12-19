@@ -6,58 +6,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T04:08:18.168Z",
-  "count": 1914,
+  "listingsChangedAt": "2026-12-19T05:07:04.711Z",
+  "count": 1913,
   "listings": [
     {
-      "id": "73b4cf83-608e-47d1-a344-ec007fda4f7a",
-      "company": "Appathon.Ai",
-      "title": "Microsoft Power Platform Developer – Enterprise Applications",
+      "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
+      "company": "B4Corp",
+      "title": "812365 Data Scientist $280,000.00",
       "locations": [
-        "Raleigh, NC"
+        "Herndon, VA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504197889/",
-      "url": "https://trueinterview.io/jobs/appathon-ai-microsoft-power-platform-developer-enterprise-73b4cf83608e",
-      "postedAt": "2026-12-19T03:26:00.000Z",
-      "updatedAt": "2026-12-19T03:26:00.000Z"
-    },
-    {
-      "id": "92828fd2-a064-454b-83cf-629324cb9872",
-      "company": "CAC Resource Management, LLC",
-      "title": "Software Verification Engineer",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503339055/",
-      "url": "https://trueinterview.io/jobs/cac-resource-management-llc-software-verification-engineer-92828fd2a064",
-      "postedAt": "2026-12-19T03:26:00.000Z",
-      "updatedAt": "2026-12-19T03:26:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504197770/",
+      "url": "https://trueinterview.io/jobs/b4corp-812365-data-scientist-280-000-00-89ba75abcd46",
+      "postedAt": "2026-12-19T03:28:00.000Z",
+      "updatedAt": "2026-12-19T03:28:00.000Z"
     },
     {
       "id": "794c1014-a015-4528-ae8d-ce10256f147e",
@@ -899,6 +874,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.asq.org/job/entry-level-software-tester-qa-engineer-jersey-city-nj-6731827856b1f7be8c53b080f5268b07b",
       "url": "https://trueinterview.io/jobs/beta-soft-system-inc-entry-level-software-tester-qa-engineer-da90eddd10e1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "4713cc64-12c3-41d7-874d-4163ccca33bb",
+      "company": "US Indian Health Service",
+      "title": "IT Specialist (Cybersecurity Analyst)",
+      "locations": [
+        "Browning, MT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.usajobs.gov/job/897306200",
+      "url": "https://trueinterview.io/jobs/us-indian-health-service-it-specialist-cybersecurity-analyst-4713cc6412c3",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -15699,33 +15699,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-systems-integration-and-test-engineer-grand-prairie-e29160031c7a",
       "postedAt": "2026-12-05T16:05:00.000Z",
       "updatedAt": "2026-12-05T16:05:00.000Z"
-    },
-    {
-      "id": "5ec567b1-6f26-4666-8fc6-fb741dbf8b90",
-      "company": "Career Launch Tech Initiative",
-      "title": "Software Engineer(Volunteer Position)",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497562414/",
-      "url": "https://trueinterview.io/jobs/career-launch-tech-initiative-software-engineer-volunteer-position-5ec567b16f26",
-      "postedAt": "2026-12-05T15:21:00.000Z",
-      "updatedAt": "2026-12-05T15:21:00.000Z"
     },
     {
       "id": "c303d3e9-3f9a-459f-9429-1d68ab71541f",
