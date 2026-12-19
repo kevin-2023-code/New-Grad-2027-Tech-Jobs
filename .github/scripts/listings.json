@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T18:07:47.553Z",
-  "count": 1802,
+  "listingsChangedAt": "2026-12-19T19:05:53.996Z",
+  "count": 1792,
   "listings": [
+    {
+      "id": "a17b26bc-08d1-41e7-a708-ec204fa0fee8",
+      "company": "MediaTek",
+      "title": "CPU Subsystem IC and Integration Designer",
+      "locations": [
+        "Hsinchu, Taiwan, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4405140943/",
+      "url": "https://trueinterview.io/jobs/mediatek-cpu-subsystem-ic-and-integration-designer-a17b26bc08d1",
+      "postedAt": "2026-12-19T17:17:00.000Z",
+      "updatedAt": "2026-12-19T17:17:00.000Z"
+    },
+    {
+      "id": "ddb96513-0432-4b4c-a37d-511dbb8224d8",
+      "company": "iPartner Consulting",
+      "title": "Junior Cybersecurity Analyst (Entry level) – Ethical Hacking, Blue Team & Red Team (Entry-Level)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502998285/",
+      "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-entry-level-ddb965130432",
+      "postedAt": "2026-12-18T21:21:00.000Z",
+      "updatedAt": "2026-12-19T17:08:00.000Z"
+    },
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
       "company": "MillenniumSoft Inc",
@@ -309,31 +359,6 @@
       "url": "https://trueinterview.io/jobs/croswiss-2027-data-scientist-phd-early-career-economy-428a02734c57",
       "postedAt": "2026-12-18T21:27:00.000Z",
       "updatedAt": "2026-12-18T21:27:00.000Z"
-    },
-    {
-      "id": "ddb96513-0432-4b4c-a37d-511dbb8224d8",
-      "company": "iPartner Consulting",
-      "title": "Junior Cybersecurity Analyst – Ethical Hacking, Blue Team & Red Team (Entry-Level)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502998285/",
-      "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
-      "postedAt": "2026-12-18T21:21:00.000Z",
-      "updatedAt": "2026-12-18T21:21:00.000Z"
     },
     {
       "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
@@ -1154,6 +1179,31 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f7d6c658-d987-416e-988f-663e2365a0ec",
+      "company": "Prelude Therapeutics Incorporated",
+      "title": "Research Scientist - Contractor",
+      "locations": [
+        "Wilmington, DE"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745539/Prelude-Therapeutics/Research-Scientist-Contractor",
+      "url": "https://trueinterview.io/jobs/prelude-therapeutics-incorporated-research-scientist-contractor-f7d6c658d987",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -39405,313 +39455,6 @@
       "url": "https://trueinterview.io/jobs/sap-working-student-f-m-d-ai-no-code-low-code-developer-b4b94035bcb0",
       "postedAt": "2026-11-19T19:10:00.000Z",
       "updatedAt": "2026-11-19T19:10:00.000Z"
-    },
-    {
-      "id": "7458df48-47ed-47d4-88cb-b0c00aebe11e",
-      "company": "ASML",
-      "title": "AI Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482599388/",
-      "url": "https://trueinterview.io/jobs/asml-ai-engineer-7458df4847ed",
-      "postedAt": "2026-11-19T17:53:00.000Z",
-      "updatedAt": "2026-11-19T17:53:00.000Z"
-    },
-    {
-      "id": "45a52837-49ad-40eb-9ea4-bc8256606bb2",
-      "company": "Dexian",
-      "title": "AI Engineer (JNR LEVEL)",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491637589/",
-      "url": "https://trueinterview.io/jobs/dexian-ai-engineer-jnr-level-45a5283749ad",
-      "postedAt": "2026-11-19T17:43:00.000Z",
-      "updatedAt": "2026-11-19T17:43:00.000Z"
-    },
-    {
-      "id": "16b1a618-3c1e-46c7-bb6d-c112056c64e3",
-      "company": "Datoworks",
-      "title": "AI engineers",
-      "locations": [
-        "Location, WV"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492478683/",
-      "url": "https://trueinterview.io/jobs/datoworks-ai-engineers-16b1a6183c1e",
-      "postedAt": "2026-11-19T17:42:00.000Z",
-      "updatedAt": "2026-11-19T17:42:00.000Z"
-    },
-    {
-      "id": "38ef9045-1ddf-473d-9074-b366907320c7",
-      "company": "Torentify",
-      "title": "Data Analyst & ML Insights",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492448151/",
-      "url": "https://trueinterview.io/jobs/torentify-data-analyst-and-ml-insights-38ef90451ddf",
-      "postedAt": "2026-11-19T13:10:00.000Z",
-      "updatedAt": "2026-11-19T17:42:00.000Z"
-    },
-    {
-      "id": "37a5e1e3-5cea-4d6a-a4fc-64db09db41e9",
-      "company": "Ericsson",
-      "title": "Master Thesis: AI-driven Test Fault Classification",
-      "locations": [
-        "Linköping, Östergötland County, Sweden"
-      ],
-      "cities": [],
-      "countries": [
-        "Sweden"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492193393/",
-      "url": "https://trueinterview.io/jobs/ericsson-master-thesis-ai-driven-test-fault-classification-37a5e1e35cea",
-      "postedAt": "2026-11-19T17:37:15.000Z",
-      "updatedAt": "2026-11-19T17:37:15.000Z"
-    },
-    {
-      "id": "9910d18b-0bd7-4c96-8784-4f65ab53a2bb",
-      "company": "Torentify",
-      "title": "Data Analyst & ML - Remote",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492477375/",
-      "url": "https://trueinterview.io/jobs/torentify-data-analyst-and-ml-remote-9910d18b0bd7",
-      "postedAt": "2026-11-19T17:31:00.000Z",
-      "updatedAt": "2026-11-19T17:31:00.000Z"
-    },
-    {
-      "id": "cfbc545d-4b5b-4302-b2c8-8e18fb962e31",
-      "company": "Solverix Global Inc.",
-      "title": "Machine Learning Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492177728/",
-      "url": "https://trueinterview.io/jobs/solverix-global-inc-machine-learning-engineer-cfbc545d4b5b",
-      "postedAt": "2026-11-19T17:29:00.000Z",
-      "updatedAt": "2026-11-19T17:29:00.000Z"
-    },
-    {
-      "id": "0eff75ad-a60d-4596-991c-dd6fcf7819fc",
-      "company": "Indiana University Health",
-      "title": "Developer-Information Services I",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.iuhealth.org/jobs/18499988-developer-information-services-i",
-      "url": "https://trueinterview.io/jobs/indiana-university-health-developer-information-services-i-0eff75ada60d",
-      "postedAt": "2026-11-19T17:25:00.000Z",
-      "updatedAt": "2026-11-19T17:25:00.000Z"
-    },
-    {
-      "id": "671fa857-8735-4400-be4f-fdf96e2e72fc",
-      "company": "Talent Groups",
-      "title": ".NET Full Stack Engineer",
-      "locations": [
-        "Louisville, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492471062/",
-      "url": "https://trueinterview.io/jobs/talent-groups-net-full-stack-engineer-671fa8578735",
-      "postedAt": "2026-11-19T17:25:00.000Z",
-      "updatedAt": "2026-11-19T17:25:00.000Z"
-    },
-    {
-      "id": "e0cd2d1e-8556-41cf-99d2-0b90d659f1a7",
-      "company": "SAP",
-      "title": "Junior Machine Learning Engineer",
-      "locations": [
-        "Prague, Prague, Czechia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491633437/",
-      "url": "https://trueinterview.io/jobs/sap-junior-machine-learning-engineer-e0cd2d1e8556",
-      "postedAt": "2026-11-19T17:21:00.000Z",
-      "updatedAt": "2026-11-19T17:21:00.000Z"
-    },
-    {
-      "id": "c727b861-3812-484f-9291-51bb2fee11cf",
-      "company": "SAP",
-      "title": "Data and Applied Scientist - Language Experience",
-      "locations": [
-        "São Leopoldo, Rio Grande do Sul, Brazil"
-      ],
-      "cities": [],
-      "countries": [
-        "Brazil"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491629615/",
-      "url": "https://trueinterview.io/jobs/sap-data-and-applied-scientist-language-experience-c727b8613812",
-      "postedAt": "2026-11-19T17:20:00.000Z",
-      "updatedAt": "2026-11-19T17:20:00.000Z"
-    },
-    {
-      "id": "14687c58-9b0e-4c33-9e04-ec8289465793",
-      "company": "Celonis",
-      "title": "Associate AI and Data Consultant",
-      "locations": [
-        "Munich, Bavaria, Germany",
-        "Madrid, Community of Madrid, Spain"
-      ],
-      "cities": [
-        "Munich",
-        "Madrid"
-      ],
-      "countries": [
-        "Germany",
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491616742/",
-      "url": "https://trueinterview.io/jobs/celonis-associate-ai-and-data-consultant-14687c589b0e",
-      "postedAt": "2026-11-19T17:16:00.000Z",
-      "updatedAt": "2026-11-19T17:16:00.000Z"
     },
     {
       "id": "d215b558-73ff-40eb-9b54-f6e0f459acf8",
