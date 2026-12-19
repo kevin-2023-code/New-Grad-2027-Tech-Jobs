@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T17:05:57.301Z",
-  "count": 1810,
+  "listingsChangedAt": "2026-12-19T18:07:47.553Z",
+  "count": 1802,
   "listings": [
     {
       "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
@@ -58,6 +58,31 @@
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
       "postedAt": "2026-12-19T11:08:00.000Z",
       "updatedAt": "2026-12-19T11:08:00.000Z"
+    },
+    {
+      "id": "f647fa8c-9f99-4003-aa5e-e2941967488d",
+      "company": "McLaughlin Research Corporation",
+      "title": "Junior Engineer",
+      "locations": [
+        "Keyport, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://mrcds.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=739&site_id=148",
+      "url": "https://trueinterview.io/jobs/mclaughlin-research-corporation-junior-engineer-f647fa8c9f99",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
     },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
@@ -1129,34 +1154,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "4b835075-98a6-443c-a19a-5b31b6f24496",
-      "company": "Qualcomm",
-      "title": "Data Center Emulation Engineer",
-      "locations": [
-        "Austin, TX",
-        "San Diego, CA"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446722779702?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-data-center-emulation-engineer-4b83507598a6",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -39717,156 +39714,6 @@
       "updatedAt": "2026-11-19T17:16:00.000Z"
     },
     {
-      "id": "f11856e0-0867-40ff-a6c2-fa189275ec91",
-      "company": "Avance Consulting",
-      "title": "Data Engineer",
-      "locations": [
-        "Irving, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492161426/",
-      "url": "https://trueinterview.io/jobs/avance-consulting-data-engineer-f11856e00867",
-      "postedAt": "2026-11-19T17:04:00.000Z",
-      "updatedAt": "2026-11-19T17:04:00.000Z"
-    },
-    {
-      "id": "e7c10f75-00dc-4529-8804-ef8b324c9e53",
-      "company": "OtB Tech LLC",
-      "title": "DevOps with .NET",
-      "locations": [
-        "North Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492194023/",
-      "url": "https://trueinterview.io/jobs/otb-tech-llc-devops-with-net-e7c10f7500dc",
-      "postedAt": "2026-11-19T16:59:00.000Z",
-      "updatedAt": "2026-11-19T16:59:00.000Z"
-    },
-    {
-      "id": "3ca243e7-fff7-440a-b99a-8a4d14505c60",
-      "company": "Mphasis",
-      "title": "DevOps Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492176742/",
-      "url": "https://trueinterview.io/jobs/mphasis-devops-engineer-3ca243e7fff7",
-      "postedAt": "2026-11-19T16:55:00.000Z",
-      "updatedAt": "2026-11-19T16:55:00.000Z"
-    },
-    {
-      "id": "500f58d7-8bb7-41c0-910f-c16db2f5513d",
-      "company": "Golden Rule Plumbing, Heating, Cooling & Electrical",
-      "title": "IT Support Specialist",
-      "locations": [
-        "Grimes, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.whohire.com/job/goldenruleplumbingheatingcoolingelectrical/22328",
-      "url": "https://trueinterview.io/jobs/golden-rule-plumbing-heating-cooling-and-electrical-it-support-500f58d78bb7",
-      "postedAt": "2026-11-19T16:44:48.000Z",
-      "updatedAt": "2026-11-19T16:44:48.000Z"
-    },
-    {
-      "id": "fd056a64-f180-459f-acff-2f98b4621d6a",
-      "company": "Flowstate",
-      "title": "Applied ML Research Scientist (PhD New Grad)",
-      "locations": [
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492165604/",
-      "url": "https://trueinterview.io/jobs/flowstate-applied-ml-research-scientist-phd-new-grad-fd056a64f180",
-      "postedAt": "2026-11-19T16:44:00.000Z",
-      "updatedAt": "2026-11-19T16:44:00.000Z"
-    },
-    {
-      "id": "f759cbd9-b779-42c3-8505-2ed08079136e",
-      "company": "ENT - Ericsson Nikola Tesla",
-      "title": "Python Developer (Student) - Zagreb, Split",
-      "locations": [
-        "Zagreb, Croatia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492159403/",
-      "url": "https://trueinterview.io/jobs/ent-ericsson-nikola-tesla-python-developer-student-zagreb-split-f759cbd9b779",
-      "postedAt": "2026-11-19T16:37:00.000Z",
-      "updatedAt": "2026-11-19T16:37:00.000Z"
-    },
-    {
       "id": "d215b558-73ff-40eb-9b54-f6e0f459acf8",
       "company": "SAP IT Business Systeme",
       "title": "Working Student (f/m/d) - Application Development & AI",
@@ -39890,56 +39737,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-working-student-f-m-d-application-d215b55873ff",
       "postedAt": "2026-11-19T16:36:17.000Z",
       "updatedAt": "2026-11-19T16:36:17.000Z"
-    },
-    {
-      "id": "31f53e69-c0be-4d07-a3b6-c52cb35a2fa2",
-      "company": "Bloom",
-      "title": "Software Engineer - Platform Engineering (Twilio)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492186058/",
-      "url": "https://trueinterview.io/jobs/bloom-software-engineer-platform-engineering-twilio-31f53e69c0be",
-      "postedAt": "2026-11-19T16:24:00.000Z",
-      "updatedAt": "2026-11-19T16:24:00.000Z"
-    },
-    {
-      "id": "f25bda85-bdc2-4e03-9b74-3df8cfff03c2",
-      "company": "Lockheed Martin",
-      "title": "Embedded Software Engineer - Early Career",
-      "locations": [
-        "Littleton, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477640757?domain=lockheedmartin.com",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-embedded-software-engineer-early-career-f25bda85bdc2",
-      "postedAt": "2026-11-19T16:13:00.000Z",
-      "updatedAt": "2026-11-19T16:13:00.000Z"
     },
     {
       "id": "cdd6ebcd-6eb3-490e-bbed-5d924cb985a6",
