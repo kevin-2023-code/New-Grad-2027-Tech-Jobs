@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T21:05:47.368Z",
-  "count": 1795,
+  "listingsChangedAt": "2026-12-19T22:06:18.709Z",
+  "count": 1786,
   "listings": [
     {
       "id": "611dd936-bdcb-44a1-886d-261971fde961",
@@ -20,9 +20,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "Data Analyst",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -33,131 +33,6 @@
       "url": "https://trueinterview.io/jobs/torentify-data-analyst-ai-trainer-611dd936bdcb",
       "postedAt": "2026-12-19T20:19:00.000Z",
       "updatedAt": "2026-12-19T20:19:00.000Z"
-    },
-    {
-      "id": "dec2a5c2-fea5-45a4-8e96-23d59b4bb39c",
-      "company": "Gov Services Hub",
-      "title": "Data Governance Analyst",
-      "locations": [
-        "Colorado, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503381504/",
-      "url": "https://trueinterview.io/jobs/gov-services-hub-data-governance-analyst-dec2a5c2fea5",
-      "postedAt": "2026-12-19T20:17:00.000Z",
-      "updatedAt": "2026-12-19T20:17:00.000Z"
-    },
-    {
-      "id": "abbb2686-c6bf-43d3-979d-c3d04c7212a7",
-      "company": "Greycell Labs Inc",
-      "title": "QA Automation Engineer - HBITS-08-15165",
-      "locations": [
-        "Albany, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503386421/",
-      "url": "https://trueinterview.io/jobs/greycell-labs-inc-qa-automation-engineer-hbits-08-15165-abbb2686c6bf",
-      "postedAt": "2026-12-19T20:17:00.000Z",
-      "updatedAt": "2026-12-19T20:17:00.000Z"
-    },
-    {
-      "id": "e7cf5700-5314-4f65-aca2-0073c28ea804",
-      "company": "Hexplora",
-      "title": "Salesforce Platform Developer",
-      "locations": [
-        "Greater Lansing"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503388373/",
-      "url": "https://trueinterview.io/jobs/hexplora-salesforce-platform-developer-e7cf57005314",
-      "postedAt": "2026-12-19T20:17:00.000Z",
-      "updatedAt": "2026-12-19T20:17:00.000Z"
-    },
-    {
-      "id": "867b1387-7404-499d-977a-08df8d6a3b68",
-      "company": "JSM Consulting Inc.",
-      "title": "Cybersecurity SME",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503394102/",
-      "url": "https://trueinterview.io/jobs/jsm-consulting-inc-cybersecurity-sme-867b13877404",
-      "postedAt": "2026-12-19T20:17:00.000Z",
-      "updatedAt": "2026-12-19T20:17:00.000Z"
-    },
-    {
-      "id": "95412b11-ceb5-497d-8b99-35ca218c8ef6",
-      "company": "TekPillar®",
-      "title": "Cybersecurity Researcher",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502808130/",
-      "url": "https://trueinterview.io/jobs/tekpillar-cybersecurity-researcher-95412b11ceb5",
-      "postedAt": "2026-12-19T20:12:00.000Z",
-      "updatedAt": "2026-12-19T20:12:00.000Z"
     },
     {
       "id": "136115a5-3a5e-435a-bc7f-581ade0c2a65",
@@ -1233,33 +1108,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "dde7a247-94a9-4921-a19e-0572cbf11766",
-      "company": "Amazon.com",
-      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10633738/software-engineer-i-product-engineering--discovery--recommendations?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-engineer-i-product-engineering-discovery-dde7a24794a9",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1381,31 +1229,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "d3b598f2-a343-4450-be56-dfe87f5d9d9a",
-      "company": "Nintendo",
-      "title": "Assoc Engineer (NTD)",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/1ekcchio9us",
-      "url": "https://trueinterview.io/jobs/nintendo-assoc-engineer-ntd-d3b598f2a343",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -6422,33 +6245,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c",
       "url": "https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "ccd389b2-2de9-4e44-866a-424a7f772086",
-      "company": "Amazon.com",
-      "title": "Software Dev Engineer, Product Knowledge Store",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10633785/software-dev-engineer-product-knowledge-store?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-dev-engineer-product-knowledge-store-ccd389b22de9",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -39507,31 +39303,6 @@
       "url": "https://trueinterview.io/jobs/novex-mechatronics-engineer-i-automation-and-robotics-63a5133dba83",
       "postedAt": "2026-11-19T21:18:00.000Z",
       "updatedAt": "2026-11-19T21:18:00.000Z"
-    },
-    {
-      "id": "bf6b492f-2993-4294-b2eb-656b59ab1e23",
-      "company": "CyberCoders",
-      "title": "CMM Programmer - Aerospace Manufacturing",
-      "locations": [
-        "Clifton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491633991/",
-      "url": "https://trueinterview.io/jobs/cybercoders-cmm-programmer-aerospace-manufacturing-bf6b492f2993",
-      "postedAt": "2026-11-19T20:21:00.000Z",
-      "updatedAt": "2026-11-19T20:21:00.000Z"
     },
     {
       "id": "d215b558-73ff-40eb-9b54-f6e0f459acf8",
