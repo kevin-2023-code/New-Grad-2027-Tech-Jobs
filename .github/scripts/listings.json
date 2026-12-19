@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T11:05:54.073Z",
-  "count": 1881,
+  "listingsChangedAt": "2026-12-19T12:09:27.042Z",
+  "count": 1875,
   "listings": [
+    {
+      "id": "12c9600e-f5b1-4d14-a3d4-4615a9ca45a8",
+      "company": "MillenniumSoft Inc",
+      "title": "Combination Product Test Engineer 1/Mechanical Test Engr 1 - Urgent Need",
+      "locations": [
+        "Branchburg, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503367344/",
+      "url": "https://trueinterview.io/jobs/millenniumsoft-inc-combination-product-test-engineer-1-mechanical-12c9600ef5b1",
+      "postedAt": "2026-12-19T11:12:00.000Z",
+      "updatedAt": "2026-12-19T11:12:00.000Z"
+    },
+    {
+      "id": "750783db-df46-4f65-984f-de1f573e7e96",
+      "company": "General Dynamics Information Technology",
+      "title": "AI Engineer Associate",
+      "locations": [
+        "Falls Church, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504332954/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
+      "postedAt": "2026-12-19T11:08:00.000Z",
+      "updatedAt": "2026-12-19T11:08:00.000Z"
+    },
     {
       "id": "89ba75ab-cd46-45a8-a9d0-61b2761df56e",
       "company": "B4Corp",
@@ -259,6 +309,31 @@
       "url": "https://trueinterview.io/jobs/ipartner-consulting-junior-cybersecurity-analyst-ethical-hacking-ddb965130432",
       "postedAt": "2026-12-18T21:21:00.000Z",
       "updatedAt": "2026-12-18T21:21:00.000Z"
+    },
+    {
+      "id": "952b647b-72c7-49a8-8509-0f874b971007",
+      "company": "APTNEXUS",
+      "title": "Network Engineer",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/aptnexus/jobs/be7ad559-6053-4062-9ba8-0ae0bf7c57b3?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/aptnexus-network-engineer-952b647b72c7",
+      "postedAt": "2026-12-18T21:05:00.000Z",
+      "updatedAt": "2026-12-18T21:05:00.000Z"
     },
     {
       "id": "da42b1fc-7a65-43a8-80f1-bd094c802d30",
@@ -1032,6 +1107,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "6c61ede7-4b3a-4cca-940e-a7fb92a0d933",
+      "company": "JSL Technologies, Inc.",
+      "title": "Network and Systems Engineer - Shipboard IT",
+      "locations": [
+        "Mayport, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/4EF2F447460E00BD0A7EFF8924D8FDF7/jobs/2103",
+      "url": "https://trueinterview.io/jobs/jsl-technologies-inc-network-and-systems-engineer-shipboard-it-6c61ede74b3a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "4b835075-98a6-443c-a19a-5b31b6f24496",
       "company": "Qualcomm",
       "title": "Data Center Emulation Engineer",
@@ -1112,6 +1212,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "79976543-76a2-486b-bfca-4f10d0f14dc2",
+      "company": "Shook, Hardy & Bacon LLP",
+      "title": "Business Intelligence Analyst",
+      "locations": [
+        "Kansas City, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001239139406&c=1157151&d=External&rb=INDEED&idUnique=5001239139406",
+      "url": "https://trueinterview.io/jobs/shook-hardy-and-bacon-llp-business-intelligence-analyst-7997654376a2",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "d46af9db-20e0-49d8-b887-ba80e9da7482",
       "company": "The Aerospace Corporation",
       "title": "2027 Analog Circuit Electrical Engineer",
@@ -1133,6 +1258,31 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-analog-circuit-electrical-engineer-d46af9db20e0",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "2dc59597-5b71-4ad0-a23b-02ecbee45643",
+      "company": "Washington County, MN",
+      "title": "GIS Data Analyst",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.governmentjobs.com/careers/washingtonmn/jobs/5585577/gis-data-analyst",
+      "url": "https://trueinterview.io/jobs/washington-county-mn-gis-data-analyst-2dc595975b71",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -3541,31 +3691,6 @@
       "url": "https://trueinterview.io/jobs/wipro-limited-developer-fullstack-mern-ai-l1-e27fa7c668d4",
       "postedAt": "2026-12-16T07:18:02.000Z",
       "updatedAt": "2026-12-16T07:18:02.000Z"
-    },
-    {
-      "id": "ea7218e0-e3f0-46f5-8f7f-d71b3cc920aa",
-      "company": "Alamo Group",
-      "title": "Electrical Engineer",
-      "locations": [
-        "Winn, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243716100&c=1054041&d=AlamoGroupCareerCenter&rb=INDEED&idUnique=5001243716100",
-      "url": "https://trueinterview.io/jobs/alamo-group-electrical-engineer-ea7218e0e3f0",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
       "id": "d58c9261-462d-42a3-a3ce-b2463aec1edd",
@@ -41227,58 +41352,6 @@
       "updatedAt": "2026-11-19T10:25:34.000Z"
     },
     {
-      "id": "7cfdd3a0-d195-4a4b-a7e7-c14313347436",
-      "company": "Archer",
-      "title": "ML scientist - Atmospheric Sciences",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491390128/",
-      "url": "https://trueinterview.io/jobs/archer-ml-scientist-atmospheric-sciences-7cfdd3a0d195",
-      "postedAt": "2026-11-19T10:21:00.000Z",
-      "updatedAt": "2026-11-19T10:21:00.000Z"
-    },
-    {
-      "id": "8699e4d6-6553-4079-adc9-4ff1582be2f0",
-      "company": "Cadence",
-      "title": "Adams MultiBody Dynamics Application Software Developer (Recent Grad 2026)",
-      "locations": [
-        "Livonia, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447185926/",
-      "url": "https://trueinterview.io/jobs/cadence-adams-multibody-dynamics-application-software-developer-8699e4d66553",
-      "postedAt": "2026-11-19T10:16:00.000Z",
-      "updatedAt": "2026-11-19T10:16:00.000Z"
-    },
-    {
       "id": "a0396f87-d2f0-4123-aaee-506dfb4ab02c",
       "company": "Bosch",
       "title": "PreMaster im Bereich AI Enabler (w/m/div.)",
@@ -41384,108 +41457,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "7b62fea6-b7d9-44bb-821d-01bc1b9e6a1b",
-      "company": "Applied Technical Services LLC",
-      "title": "Mechanical Integrity Engineering Consultant I (Recent Mechanical/Civil Engineering grads) - Rockvill",
-      "locations": [
-        "Rockville, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/D1B7897110FF4B711E6764B6108EF2BE/jobs/410574",
-      "url": "https://trueinterview.io/jobs/applied-technical-services-llc-mechanical-integrity-engineering-7b62fea6b7d9",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "4fa6fab4-20fe-457b-8bb4-809f4b3c1621",
-      "company": "Baker Hughes",
-      "title": "Rotating Equipment Engineer d/f/m",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR171901EXTERNALENGLOBAL/Rotating-Equipment-Engineer-d-f-m",
-      "url": "https://trueinterview.io/jobs/baker-hughes-rotating-equipment-engineer-d-f-m-4fa6fab420fe",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "14fae28b-54c6-4a1c-96e6-3e201d336e0b",
-      "company": "CPAM Eure et Loire",
-      "title": "Data scientist (H/F)",
-      "locations": [
-        "Chartres, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobaffinity.fr/apply/q9h8ojpi8p41csml87/job",
-      "url": "https://trueinterview.io/jobs/cpam-eure-et-loire-data-scientist-h-f-14fae28b54c6",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "d610bd62-5390-4840-9f6b-31792860a65d",
-      "company": "CPAM Eure et Loire",
-      "title": "Technicien statistiques (H/F)",
-      "locations": [
-        "Chartres, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobaffinity.fr/apply/fq87kugv4ygpzw3lnh/job",
-      "url": "https://trueinterview.io/jobs/cpam-eure-et-loire-technicien-statistiques-h-f-d610bd625390",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "47e26935-cee4-4f0e-8931-fe07e7a0b76d",
       "company": "Dassault Systèmes",
       "title": "Junior Software Engineer",
@@ -41561,31 +41532,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "97e7ec09-2249-401c-afb6-d4f7438055da",
-      "company": "GlobalFoundries",
-      "title": "Design-for-Test Engineer (2027 New College Graduate)",
-      "locations": [
-        "Richardson, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gf.com/careers/job/563980770505731",
-      "url": "https://trueinterview.io/jobs/globalfoundries-design-for-test-engineer-2027-new-college-graduate-97e7ec092249",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "241d4d48-cece-49a1-ada3-ba7485926627",
       "company": "HENSOLDT",
       "title": "Junior GIS Software Engineer (m/w/d)",
@@ -41605,31 +41551,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hensoldt.net/job/Pforzheim-Junior-GIS-Software-Engineer-%28mwd%29-75179/1377598355/",
       "url": "https://trueinterview.io/jobs/hensoldt-junior-gis-software-engineer-m-w-d-241d4d48cece",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "106cc2bf-0434-4f79-9095-ee375732229b",
-      "company": "L3Harris",
-      "title": "Engineering Leadership Development Program - Electrical Engineer (Various Locations)",
-      "locations": [
-        "Melbourne, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/103469339120",
-      "url": "https://trueinterview.io/jobs/l3harris-engineering-leadership-development-program-electrical-106cc2bf0434",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -41657,31 +41578,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.orangecyberdefense.com/jobs/8766864-soc-ingenjor-till-orange-cyberdefense",
       "url": "https://trueinterview.io/jobs/orange-soc-ingenjor-till-orange-cyberdefense-1d07925b3e5b",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "7e2116a4-358b-4a3b-a386-8611c27ac6b2",
-      "company": "Pratt & Whitney",
-      "title": "Engineer I - Hot Section Durability (Onsite)",
-      "locations": [
-        "East Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01865455",
-      "url": "https://trueinterview.io/jobs/pratt-and-whitney-engineer-i-hot-section-durability-onsite-7e2116a4358b",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -41761,58 +41657,6 @@
       "source": "indeed",
       "applyUrl": "https://rabobank.jobs/nl/vacature/junior-data-scientist-transaction-monitoring-early-career-program/JR_00148172/",
       "url": "https://trueinterview.io/jobs/rabobank-junior-data-scientist-transaction-monitoring-early-career-437b15438ff9",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "6f570c82-4bcc-4c1a-9e23-8bc81bf80094",
-      "company": "SEGULA Technologies",
-      "title": "Tester / QA Engineer Manual (Sector Aeronáutico)",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.segulatechnologies.com/es/annonce/4700279-tester-qa-engineer-manual-sector-aeronautico-madrid?s_o=indeed&s_b=DigitalRecruiters",
-      "url": "https://trueinterview.io/jobs/segula-technologies-tester-qa-engineer-manual-sector-aeronautico-6f570c824bcc",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "d8b5b357-81cb-40c3-8c1f-8704854dbfa0",
-      "company": "Thales",
-      "title": "DevOps Engineer - F/H",
-      "locations": [
-        "Vélizy-Villacoublay, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0344539EXTERNALENGLOBAL/DevOps-Engineer-F-H",
-      "url": "https://trueinterview.io/jobs/thales-devops-engineer-f-h-d8b5b35781cb",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
