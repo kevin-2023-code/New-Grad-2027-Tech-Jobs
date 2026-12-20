@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T14:09:58.704Z",
-  "count": 1744,
+  "listingsChangedAt": "2026-12-20T15:06:58.110Z",
+  "count": 1751,
   "listings": [
     {
       "id": "f7e10168-e2d0-4746-815f-c95355d60883",
@@ -242,7 +242,8 @@
       "title": "Associate Data Analyst",
       "locations": [
         "Stamford, CT",
-        "Remote"
+        "Remote",
+        "Irving, TX"
       ],
       "cities": [],
       "countries": [
@@ -684,32 +685,6 @@
       "url": "https://trueinterview.io/jobs/hcltech-associate-software-engineer-5ddcc489899e",
       "postedAt": "2026-12-18T23:22:00.000Z",
       "updatedAt": "2026-12-18T23:22:00.000Z"
-    },
-    {
-      "id": "5d322632-8c13-402e-8b4b-e3efc1014aaa",
-      "company": "General Dynamics Information Technology",
-      "title": "AI Software Engineer Associate",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.gdit.com/careers/job/8907e4ab6/ai-software-engineer-associate/",
-      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-software-engineer-5d3226328c13",
-      "postedAt": "2026-12-18T23:03:00.000Z",
-      "updatedAt": "2026-12-18T23:03:00.000Z"
     },
     {
       "id": "3d406f06-93a5-418b-87e5-44c255252b9b",
@@ -1411,6 +1386,32 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "7b1b0fa2-76f9-4b21-92cd-6faff6ffa727",
+      "company": "American Farmland Trust",
+      "title": "Engineering Technical Specialist",
+      "locations": [
+        "Trenton, NJ",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/4A4769032E64A4A7D44E8F65984C2E4B/jobs/337012",
+      "url": "https://trueinterview.io/jobs/american-farmland-trust-engineering-technical-specialist-7b1b0fa276f9",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "da90eddd-10e1-4caa-869d-b1bc12675092",
       "company": "Beta Soft System Inc.",
       "title": "Entry Level Software Tester/QA Engineer",
@@ -1432,6 +1433,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.asq.org/job/entry-level-software-tester-qa-engineer-jersey-city-nj-6731827856b1f7be8c53b080f5268b07b",
       "url": "https://trueinterview.io/jobs/beta-soft-system-inc-entry-level-software-tester-qa-engineer-da90eddd10e1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "00bc81a5-c933-434e-861d-efb85366e8f4",
+      "company": "Colgate-Palmolive",
+      "title": "Project Engineer",
+      "locations": [
+        "Cambridge, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.colgate.com/job/Cambridge-Project-Engineer-OH/1460079500/?feedId=168900",
+      "url": "https://trueinterview.io/jobs/colgate-palmolive-project-engineer-00bc81a5c933",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1511,6 +1537,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "6a8f2d5d-2550-4cc7-94f2-221d8a1e99d8",
+      "company": "Grambling State University",
+      "title": "Engineer 6 DCL (Operations)",
+      "locations": [
+        "New Orleans, LA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.governmentjobs.com/careers/louisiana/jobs/5584863/engineer-6-dcl-operations",
+      "url": "https://trueinterview.io/jobs/grambling-state-university-engineer-6-dcl-operations-6a8f2d5d2550",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
       "company": "Intel Corporation",
       "title": "Facilities Gas Systems Engineer",
@@ -1532,6 +1583,31 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "6a82f7fd-2a5e-4986-9d38-f0a19a9bc970",
+      "company": "Rio Tinto",
+      "title": "Engineer, Detail Design QA/QC",
+      "locations": [
+        "Salt Lake City, UT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://wd3.myworkdaysite.com/en-US/recruiting/riotinto/RioTinto_Careers/job/Salt-Lake-City/Engineer--Detail-Design-QA-QC_R72608",
+      "url": "https://trueinterview.io/jobs/rio-tinto-engineer-detail-design-qa-qc-6a82f7fd2a5e",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1588,6 +1664,33 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "0fb2db17-3c66-4d88-bce2-0d94ed6ef3cd",
+      "company": "Shield",
+      "title": "Engineer I, Structural Analysis (R5164)",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/shield/c2302c64-26bc-4646-bd9b-2168995bf2fc",
+      "url": "https://trueinterview.io/jobs/shield-engineer-i-structural-analysis-r5164-0fb2db173c66",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "d46af9db-20e0-49d8-b887-ba80e9da7482",
       "company": "The Aerospace Corporation",
       "title": "2027 Analog Circuit Electrical Engineer",
@@ -1609,6 +1712,56 @@
       "source": "indeed",
       "applyUrl": "https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-analog-circuit-electrical-engineer-d46af9db20e0",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "70be8ae7-c0c3-46fa-9060-d8fb94448391",
+      "company": "TPG Telecom",
+      "title": "Cyber Engineering Security Specialist",
+      "locations": [
+        "Barangaroo, Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/1461",
+      "url": "https://trueinterview.io/jobs/tpg-telecom-cyber-engineering-security-specialist-70be8ae7c0c3",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "848998f6-9b14-4015-b627-5c735e44db15",
+      "company": "Woodward, Inc.",
+      "title": "Mechanical Engineer I",
+      "locations": [
+        "Loves Park, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://woodward.wd5.myworkdayjobs.com/woodward/job/Rockford---Loves-Park-Campus-LPC/Mechanical-Engineer-I_JR114751",
+      "url": "https://trueinterview.io/jobs/woodward-inc-mechanical-engineer-i-848998f69b14",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -2558,6 +2711,33 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "390b2d14-12f3-431f-bb1f-9b2a07727fbf",
+      "company": "Australian Financial Complaints Authority",
+      "title": "Forward Deployed Engineer, Scams",
+      "locations": [
+        "Melbourne, Australia"
+      ],
+      "cities": [
+        "Melbourne"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/AFCA/744000167764839-forward-deployed-engineer-scams",
+      "url": "https://trueinterview.io/jobs/australian-financial-complaints-authority-forward-deployed-engineer-390b2d1412f3",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "417c5df9-745f-4bcb-a5c0-d8e7f5a0dd97",
       "company": "BAE Systems USA",
       "title": "Software Engineer I",
@@ -2935,6 +3115,33 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "4b9eeaf5-978d-4101-be02-a110af637c2a",
+      "company": "Samsung Electronics",
+      "title": "Metrology Process Engineer",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/Metrology-Process-Engineer_R123048",
+      "url": "https://trueinterview.io/jobs/samsung-electronics-metrology-process-engineer-4b9eeaf5978d",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "468bbf52-fc98-4a61-9fb4-95fae2883f5d",
       "company": "Serco",
       "title": "Engineer - Arlington, VA",
@@ -2981,6 +3188,31 @@
       "source": "indeed",
       "applyUrl": "https://apply.usaajobs.com/careers/job/1133917526483",
       "url": "https://trueinterview.io/jobs/usaa-entry-level-full-stack-software-engineer-fa5a6e729d0a",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "39d28c05-beee-4a54-9e49-9b7ed72d36b6",
+      "company": "Via Seating",
+      "title": "Continuous Improvement Engineer",
+      "locations": [
+        "Sparks, NV"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://secure10.saashr.com/ta/6184559.careers?ShowJob=738864068",
+      "url": "https://trueinterview.io/jobs/via-seating-continuous-improvement-engineer-39d28c05beee",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -35268,31 +35500,6 @@
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
-      "id": "6e5b0dbe-3d7e-432c-905f-97070885577a",
-      "company": "American Honda Motor",
-      "title": "Mechanical Design Engineer",
-      "locations": [
-        "Raymond, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.honda.com/us/en/job/13461",
-      "url": "https://trueinterview.io/jobs/american-honda-motor-mechanical-design-engineer-6e5b0dbe3d7e",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
       "id": "f74a3ff6-a2db-426f-b331-c5555b2c899d",
       "company": "Applied Materials",
       "title": "New College Grad Test Engineer I (Bachelors - Gloucester, MA)",
@@ -44802,31 +45009,6 @@
       "url": "https://trueinterview.io/jobs/canonical-ubuntu-security-engineer-0b850b13be84",
       "postedAt": "2026-10-22T00:00:00.000Z",
       "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "bc718142-b486-4d6d-b59f-4a90ba72d6f7",
-      "company": "tkda",
-      "title": "Graduate Design Engineer, Structural Engineering - Buildings & Facilities",
-      "locations": [
-        "Bloomington, Minnesota"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/tkda/0f130ca0-bdca-4533-8de1-28dbd47f5e19",
-      "url": "https://trueinterview.io/jobs/tkda-graduate-design-engineer-structural-engineering-buildings-bc718142b486",
-      "postedAt": "2026-10-21T14:58:39.000Z",
-      "updatedAt": "2026-10-21T14:58:39.000Z"
     }
   ]
 }
