@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T16:09:41.850Z",
-  "count": 1745,
+  "listingsChangedAt": "2026-12-20T17:08:28.231Z",
+  "count": 1744,
   "listings": [
+    {
+      "id": "c4def2b7-31e7-4f42-baaa-e37064258284",
+      "company": "Blue Ventis",
+      "title": "Associate Product Development Engineer",
+      "locations": [
+        "Sidney, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502833209/",
+      "url": "https://trueinterview.io/jobs/blue-ventis-associate-product-development-engineer-c4def2b731e7",
+      "postedAt": "2026-12-20T14:37:00.000Z",
+      "updatedAt": "2026-12-20T14:37:00.000Z"
+    },
     {
       "id": "f7e10168-e2d0-4746-815f-c95355d60883",
       "company": "Miroglio Group",
@@ -6677,33 +6702,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c",
       "url": "https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "b4a654e4-2789-4428-b700-059feae94e12",
-      "company": "Amazon.com",
-      "title": "Jr. Software Development Engineer - New York, NY, Jr. Developer Program",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10628296/jr-software-development-engineer--new-york-ny-jr-developer-program?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-jr-software-development-engineer-new-york-ny-jr-b4a654e42789",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -37812,31 +37810,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-full-stack-engineer-asc-early-career-0f1b33efd8a6",
       "postedAt": "2026-11-20T16:06:00.000Z",
       "updatedAt": "2026-11-20T16:06:00.000Z"
-    },
-    {
-      "id": "05928b5e-b538-4c91-b6db-3ebd50a64cad",
-      "company": "Lockheed Martin",
-      "title": "Radar Software Engineer- Early Career",
-      "locations": [
-        "Moorestown, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477735103?domain=lockheedmartin.com",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-radar-software-engineer-early-career-05928b5eb538",
-      "postedAt": "2026-11-20T16:04:00.000Z",
-      "updatedAt": "2026-11-20T16:04:00.000Z"
     },
     {
       "id": "bdaab6e7-2012-4a14-9c81-9a2a572cf15c",
