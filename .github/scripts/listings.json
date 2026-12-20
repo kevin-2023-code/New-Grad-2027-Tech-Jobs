@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T02:09:15.729Z",
-  "count": 1785,
+  "listingsChangedAt": "2026-12-20T06:10:59.814Z",
+  "count": 1787,
   "listings": [
+    {
+      "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
+      "company": "Virtusa",
+      "title": "AI Engineer",
+      "locations": [
+        "Piscataway, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502819174/",
+      "url": "https://trueinterview.io/jobs/virtusa-ai-engineer-3212d3fe7d76",
+      "postedAt": "2026-12-20T04:47:00.000Z",
+      "updatedAt": "2026-12-20T04:47:00.000Z"
+    },
     {
       "id": "9efdd861-c978-4c58-986e-c459d0a52324",
       "company": "Callsure AI",
@@ -229,7 +254,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504332954/",
+      "applyUrl": "https://www.gdit.com/careers/job/ff8ff6c48/ai-engineer-associate/",
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
       "postedAt": "2026-12-19T11:08:00.000Z",
       "updatedAt": "2026-12-19T11:08:00.000Z"
@@ -2278,6 +2303,33 @@
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
+      "id": "1f415b95-4aef-4d18-9c9c-7312d08a18b3",
+      "company": "Applied Materials",
+      "title": "New College Grad - Product Safety Engineer - Immediate Start (Bachelors/Masters - Santa Clara, CA)",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790320143350",
+      "url": "https://trueinterview.io/jobs/applied-materials-new-college-grad-product-safety-engineer-1f415b954aef",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "417c5df9-745f-4bcb-a5c0-d8e7f5a0dd97",
       "company": "BAE Systems USA",
       "title": "Software Engineer I",
@@ -2402,6 +2454,31 @@
       "applyUrl": "https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845",
       "url": "https://trueinterview.io/jobs/coorstek-data-engineer-i-81a6f7b4afd9",
       "postedAt": "2026-12-17T04:48:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "11186c90-2699-453c-ab19-2fe00d6fcbe6",
+      "company": "Dexcom",
+      "title": "Process Development Engineer 1",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://dexcom.wd1.myworkdayjobs.com/en-US/Dexcom/job/San-Diego-California/Process-Development-Engineer-1_JR122374-2",
+      "url": "https://trueinterview.io/jobs/dexcom-process-development-engineer-1-11186c902699",
+      "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
@@ -39096,34 +39173,6 @@
       "url": "https://trueinterview.io/jobs/yulista-management-services-systems-engineer-7f2520c81192",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "e08a5258-1b6a-4e1e-8de4-3e7a7d9cb4a6",
-      "company": "Abbott",
-      "title": "Software Development Quality Engineer I",
-      "locations": [
-        "Sylmar, CA",
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.jobs.abbott/us/en/job/ABLAUS31168052ENUSEXTERNAL/Software-Development-Quality-Engineer-I",
-      "url": "https://trueinterview.io/jobs/abbott-software-development-quality-engineer-i-e08a52581b6a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-20T04:28:00.000Z"
     },
     {
       "id": "a2299771-32b4-480f-8816-78300628e14c",
