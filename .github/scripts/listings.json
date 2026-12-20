@@ -6,9 +6,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T17:08:28.231Z",
-  "count": 1744,
+  "listingsChangedAt": "2026-12-20T18:08:48.405Z",
+  "count": 1748,
   "listings": [
+    {
+      "id": "098bc3cb-11d1-4ec1-b11e-cc2104498124",
+      "company": "Kiewit",
+      "title": "Utility Engineer - Kiewit Infrastructure Engineers",
+      "locations": [
+        "Lone Tree, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4479641901/",
+      "url": "https://trueinterview.io/jobs/kiewit-utility-engineer-kiewit-infrastructure-engineers-098bc3cb11d1",
+      "postedAt": "2026-12-20T17:22:00.000Z",
+      "updatedAt": "2026-12-20T17:22:00.000Z"
+    },
+    {
+      "id": "48edf4f7-0bd6-4e9d-b5a7-fd200a842ad5",
+      "company": "TalentDrift",
+      "title": "Data Scientist $100-$150 per hour",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503613732/",
+      "url": "https://trueinterview.io/jobs/talentdrift-data-scientist-100-150-per-hour-48edf4f70bd6",
+      "postedAt": "2026-12-20T16:54:00.000Z",
+      "updatedAt": "2026-12-20T16:54:00.000Z"
+    },
+    {
+      "id": "45f232a3-c9bd-4129-af6f-552eeaecedaf",
+      "company": "MACOM",
+      "title": "Product Engineer 1",
+      "locations": [
+        "Nashua, NH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504517587/",
+      "url": "https://trueinterview.io/jobs/macom-product-engineer-1-45f232a3c9bd",
+      "postedAt": "2026-12-20T16:18:00.000Z",
+      "updatedAt": "2026-12-20T16:18:00.000Z"
+    },
     {
       "id": "c4def2b7-31e7-4f42-baaa-e37064258284",
       "company": "Blue Ventis",
@@ -1432,6 +1507,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/mq69c8792us",
       "url": "https://trueinterview.io/jobs/alarm-com-device-engineer-i-db02b4f2176a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "2e817f83-4fae-4af7-b5d5-01b797fb89b8",
+      "company": "Amazon.com",
+      "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10633466/software-development-engineer-robotics-early-career--?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-robotics-early-career-2027-2e817f834fae",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
