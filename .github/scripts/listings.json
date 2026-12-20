@@ -6,32 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T12:09:20.359Z",
-  "count": 1751,
+  "listingsChangedAt": "2026-12-20T13:06:51.703Z",
+  "count": 1742,
   "listings": [
-    {
-      "id": "5286b23d-fb82-4470-b70a-e3160f8422ad",
-      "company": "Bray International, Inc.",
-      "title": "ERP Developer",
-      "locations": [
-        "Greater Houston"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459973637/",
-      "url": "https://trueinterview.io/jobs/bray-international-inc-erp-developer-5286b23dfb82",
-      "postedAt": "2026-12-20T11:49:00.000Z",
-      "updatedAt": "2026-12-20T11:49:00.000Z"
-    },
     {
       "id": "af560fb7-1ec0-4573-b21f-ed6f44ee2477",
       "company": "Milwaukee Tool",
@@ -233,6 +210,32 @@
       "url": "https://trueinterview.io/jobs/ibm-associate-data-engineer-data-integration-2027-df0baa16b526",
       "postedAt": "2026-12-20T06:13:00.000Z",
       "updatedAt": "2026-12-20T06:13:00.000Z"
+    },
+    {
+      "id": "2d03b4b1-2af8-466e-8ad7-061753264bb8",
+      "company": "Gartner",
+      "title": "Associate Data Analyst",
+      "locations": [
+        "Stamford, CT",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Stamford-CT/Associate-Data-Analyst_116838",
+      "url": "https://trueinterview.io/jobs/gartner-associate-data-analyst-2d03b4b12af8",
+      "postedAt": "2026-12-20T06:00:00.000Z",
+      "updatedAt": "2026-12-20T06:00:00.000Z"
     },
     {
       "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
@@ -838,31 +841,6 @@
       "url": "https://trueinterview.io/jobs/diodes-incorporated-it-data-analyst-2217dfba9f7b",
       "postedAt": "2026-12-18T18:57:00.000Z",
       "updatedAt": "2026-12-18T18:57:00.000Z"
-    },
-    {
-      "id": "f978fbc1-5b18-44a7-bdc8-588b5340d534",
-      "company": "Torentify",
-      "title": "Python Programmer (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504140417/",
-      "url": "https://trueinterview.io/jobs/torentify-python-programmer-remote-f978fbc15b18",
-      "postedAt": "2026-12-18T18:53:00.000Z",
-      "updatedAt": "2026-12-18T18:53:00.000Z"
     },
     {
       "id": "e636833c-6e86-4d53-9e89-5a22f1dfcc9b",
@@ -27156,31 +27134,6 @@
       "updatedAt": "2026-11-30T00:28:00.000Z"
     },
     {
-      "id": "935c31d0-a750-45db-9e7e-87d85afda05c",
-      "company": "Crosslinked",
-      "title": "Product Development Engineer",
-      "locations": [
-        "Lawrenceburg, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495666048/",
-      "url": "https://trueinterview.io/jobs/crosslinked-product-development-engineer-935c31d0a750",
-      "postedAt": "2026-11-30T00:21:00.000Z",
-      "updatedAt": "2026-11-30T00:21:00.000Z"
-    },
-    {
       "id": "1c30c343-7b9d-4498-a988-41c148412272",
       "company": "PNC",
       "title": "Associate Engineer - DAL",
@@ -38010,54 +37963,6 @@
       "updatedAt": "2026-11-20T12:28:00.000Z"
     },
     {
-      "id": "5eb1e529-26a7-4a3d-a241-7a84b790cedc",
-      "company": "Big Oh Tech",
-      "title": "Technical Graduate Trainee",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bigohtech.keka.com/careers/jobdetails/147956",
-      "url": "https://trueinterview.io/jobs/big-oh-tech-technical-graduate-trainee-5eb1e52926a7",
-      "postedAt": "2026-11-20T11:07:45.000Z",
-      "updatedAt": "2026-11-20T11:07:45.000Z"
-    },
-    {
-      "id": "1df65b64-efea-4956-941a-6a559a7985ad",
-      "company": "株式会社SAKURUG",
-      "title": "Web開発リーダー候補・テックリード",
-      "locations": [
-        "桜丘町, 日本"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://arwrk.net/recruit/sakurug/14210476",
-      "url": "https://trueinterview.io/jobs/sakurug-web-1df65b64efea",
-      "postedAt": "2026-11-20T10:36:47.000Z",
-      "updatedAt": "2026-11-20T10:36:47.000Z"
-    },
-    {
       "id": "0b951b21-d97c-4139-831d-f7fdc2f6b45c",
       "company": "CERN",
       "title": "Junior Electrical Designer – Low Voltage Distribution (EN-EL-DDO-2026-218-GRAE)",
@@ -38085,106 +37990,6 @@
       "updatedAt": "2026-11-20T07:44:55.000Z"
     },
     {
-      "id": "694cdf9d-0fb9-4552-9a23-d9f6ff159296",
-      "company": "Cars24",
-      "title": "Builder - Apprentice",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.cars24.com/job/?id=a6af1453eb7299",
-      "url": "https://trueinterview.io/jobs/cars24-builder-apprentice-694cdf9d0fb9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "e41b9fa0-387f-4e34-baa2-152d62e4191e",
-      "company": "Groendus",
-      "title": "Junior Data Scientist Energy",
-      "locations": [
-        "Utrecht, Netherlands"
-      ],
-      "cities": [
-        "Utrecht"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://werkenbij.kentergroendus.nl/vacatures/junior-data-scientist-energy-1",
-      "url": "https://trueinterview.io/jobs/groendus-junior-data-scientist-energy-e41b9fa0387f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "a061cd81-a055-4a32-9f27-c44093794c75",
-      "company": "News Corp",
-      "title": "Associate Engineer, Defensive Security Operations",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.newscorp.com/bangalore-ind/associate-engineer-defensive-security-operations/A7AE1055FDB9486CAC3843E9FD2D65AF/job/",
-      "url": "https://trueinterview.io/jobs/news-corp-associate-engineer-defensive-security-operations-a061cd81a055",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "25d75473-f107-45f9-9260-53d8e4786c40",
-      "company": "NTT株式会社",
-      "title": "【公共】AIネイティブ開発を実践・展開するリードエンジニア<1503>",
-      "locations": [
-        "日本"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://nttdata-career.jposting.net/u/job.phtml?job_code=1840",
-      "url": "https://trueinterview.io/jobs/ntt-ai-1503-25d75473f107",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "a65431a6-5d0a-4028-9458-aaa93f85c7a3",
       "company": "Rivanna Medical, LLC",
       "title": "Production Engineer",
@@ -38206,31 +38011,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683269/Rivanna-Medical-Inc/Production-Engineer",
       "url": "https://trueinterview.io/jobs/rivanna-medical-llc-production-engineer-a65431a65d0a",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "b65db103-53c1-4285-aae2-23085614d21c",
-      "company": "Saaki Argus And Averil Consulting",
-      "title": "Oracle DBA (Contract)",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "http://jobs.saaconsulting.co.in/apply/job/detail?jid=12396518&sid=56827cf47f551cc15507e4cb&cpid=1239&uid=151237",
-      "url": "https://trueinterview.io/jobs/saaki-argus-and-averil-consulting-oracle-dba-contract-b65db10353c1",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
