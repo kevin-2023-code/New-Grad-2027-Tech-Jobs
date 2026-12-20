@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T00:18:20.424Z",
+  "listingsChangedAt": "2026-12-20T01:07:24.491Z",
   "count": 1786,
   "listings": [
+    {
+      "id": "a7871c34-fbc1-4a00-a928-feca06410b04",
+      "company": "Crosslinked",
+      "title": "Product Development Engineer - Adhesives & Materials",
+      "locations": [
+        "Bryan, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503393366/",
+      "url": "https://trueinterview.io/jobs/crosslinked-product-development-engineer-adhesives-and-materials-a7871c34fbc1",
+      "postedAt": "2026-12-20T00:24:00.000Z",
+      "updatedAt": "2026-12-20T00:24:00.000Z"
+    },
     {
       "id": "9efdd861-c978-4c58-986e-c459d0a52324",
       "company": "Callsure AI",
@@ -6295,6 +6320,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c",
       "url": "https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "b4a654e4-2789-4428-b700-059feae94e12",
+      "company": "Amazon.com",
+      "title": "Jr. Software Development Engineer - New York, NY, Jr. Developer Program",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10628296/jr-software-development-engineer--new-york-ny-jr-developer-program?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-jr-software-development-engineer-new-york-ny-jr-b4a654e42789",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -39124,31 +39176,6 @@
       "updatedAt": "2026-11-20T00:27:19.000Z"
     },
     {
-      "id": "ffbfa9ca-7075-48ba-bae0-db8c5173d7cb",
-      "company": "EisnerAmper",
-      "title": "2026 Outsourcing IT Staff I",
-      "locations": [
-        "Iselin, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://eisneramper.wd1.myworkdayjobs.com/EisnerAmperEarlyCareers/job/Iselin/XMLNAME-2026-Outsourcing-IT-Staff-I_Req-9694",
-      "url": "https://trueinterview.io/jobs/eisneramper-2026-outsourcing-it-staff-i-ffbfa9ca7075",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
       "id": "423da80b-a082-4ccd-91f6-fb641800084d",
       "company": "Gdh",
       "title": "GHD Graduate Program 2026/27 - Civil Engineering (Dams & Water Infra) - Melbourne",
@@ -39301,31 +39328,6 @@
       "source": "ats-boards",
       "applyUrl": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45842",
       "url": "https://trueinterview.io/jobs/nov-graduate-electrical-engineer-9d043656cb12",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "7ec6f386-e638-4163-878d-a04b62106527",
-      "company": "TKC Holdings",
-      "title": "Security Engineer",
-      "locations": [
-        "St. Louis, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://corporatecareers-tkcholdings.icims.com/jobs/50597/job",
-      "url": "https://trueinterview.io/jobs/tkc-holdings-security-engineer-7ec6f386e638",
       "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T00:00:00.000Z"
     },
