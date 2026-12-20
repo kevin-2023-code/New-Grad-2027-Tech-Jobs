@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T10:06:12.031Z",
-  "count": 1759,
+  "listingsChangedAt": "2026-12-20T11:05:57.223Z",
+  "count": 1757,
   "listings": [
+    {
+      "id": "af560fb7-1ec0-4573-b21f-ed6f44ee2477",
+      "company": "Milwaukee Tool",
+      "title": "Product Safety Engineer II",
+      "locations": [
+        "Brookfield, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4471616841/",
+      "url": "https://trueinterview.io/jobs/milwaukee-tool-product-safety-engineer-ii-af560fb71ec0",
+      "postedAt": "2026-12-20T09:32:00.000Z",
+      "updatedAt": "2026-12-20T09:32:00.000Z"
+    },
     {
       "id": "d53013dc-d2a5-42c8-89b1-5cfd810036d6",
       "company": "Torentify",
@@ -38037,31 +38062,6 @@
       "updatedAt": "2026-11-20T07:44:55.000Z"
     },
     {
-      "id": "31775a63-0ad8-405b-9f1b-7e213d8bd974",
-      "company": "Australian Government",
-      "title": "Aviation Engineering Officer (Aerospace Software)",
-      "locations": [
-        "Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.adfcareers.gov.au/jobs/army/aviation-engineering-officer-aerospace-software",
-      "url": "https://trueinterview.io/jobs/australian-government-aviation-engineering-officer-aerospace-31775a630ad8",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "38024f21-181f-4552-b1c8-2acaa74cf905",
       "company": "BIBO Limited",
       "title": "Programmer",
@@ -38108,33 +38108,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.cars24.com/job/?id=a6af1453eb7299",
       "url": "https://trueinterview.io/jobs/cars24-builder-apprentice-694cdf9d0fb9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "881555de-4086-4179-beb4-b5aee9be072b",
-      "company": "Ciena",
-      "title": "Embedded Software Developer - New Grad",
-      "locations": [
-        "Ottawa, Canada"
-      ],
-      "cities": [
-        "Ottawa, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "url": "https://trueinterview.io/jobs/ciena-embedded-software-developer-new-grad-881555de4086",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38237,31 +38210,6 @@
       "source": "indeed",
       "applyUrl": "https://werkenbij.kentergroendus.nl/vacatures/junior-data-scientist-energy-1",
       "url": "https://trueinterview.io/jobs/groendus-junior-data-scientist-energy-e41b9fa0387f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "f9ca916a-aa7c-4998-a1a9-8eb72bb85595",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Assistant Staff 1/2 - Facilities and Operations Engineer",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Facilities-and-Operations-Engineer-MA-02420/1452772600/",
-      "url": "https://trueinterview.io/jobs/mit-lincoln-laboratory-assistant-staff-1-2-facilities-f9ca916aaa7c",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
