@@ -6,13 +6,13 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T07:08:27.238Z",
-  "count": 1785,
+  "listingsChangedAt": "2026-12-20T08:08:49.064Z",
+  "count": 1781,
   "listings": [
     {
-      "id": "c2bf2314-3f40-4d36-af5b-43ebd8a6f763",
+      "id": "8fa9ae81-1e5d-453a-ba9a-803684d5f2c0",
       "company": "Torentify",
-      "title": "Appian Developer",
+      "title": "Java Software Engineer",
       "locations": [
         "United States"
       ],
@@ -20,7 +20,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -29,10 +29,85 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504394556/",
-      "url": "https://trueinterview.io/jobs/torentify-appian-developer-c2bf23143f40",
-      "postedAt": "2026-12-20T06:21:00.000Z",
-      "updatedAt": "2026-12-20T06:21:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504396545/",
+      "url": "https://trueinterview.io/jobs/torentify-java-software-engineer-8fa9ae811e5d",
+      "postedAt": "2026-12-20T07:15:00.000Z",
+      "updatedAt": "2026-12-20T07:15:00.000Z"
+    },
+    {
+      "id": "f1613775-1006-4d35-a12e-ca540ce458da",
+      "company": "Torentify",
+      "title": "Data Analyst/Python Programmer - Remote",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504395608/",
+      "url": "https://trueinterview.io/jobs/torentify-data-analyst-python-programmer-remote-f16137751006",
+      "postedAt": "2026-12-20T07:08:00.000Z",
+      "updatedAt": "2026-12-20T07:08:00.000Z"
+    },
+    {
+      "id": "d56d8102-c939-49ee-8ec2-0ef5020aee58",
+      "company": "Torentify",
+      "title": "Entry Level Java/C++ Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504389798/",
+      "url": "https://trueinterview.io/jobs/torentify-entry-level-java-cpp-developer-d56d8102c939",
+      "postedAt": "2026-12-20T07:02:00.000Z",
+      "updatedAt": "2026-12-20T07:02:00.000Z"
+    },
+    {
+      "id": "752dd894-3b28-4948-bdde-93fba162a97e",
+      "company": "Torentify",
+      "title": "Software Engineer, Android",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504383997/",
+      "url": "https://trueinterview.io/jobs/torentify-software-engineer-android-752dd8943b28",
+      "postedAt": "2026-12-20T06:27:00.000Z",
+      "updatedAt": "2026-12-20T06:27:00.000Z"
     },
     {
       "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
@@ -37960,56 +38035,6 @@
       "updatedAt": "2026-11-20T07:29:00.000Z"
     },
     {
-      "id": "4fe0502a-2f26-4fc5-b39b-eaacc10bd803",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Linux Software engineer",
-      "locations": [
-        "Roseville, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492232645/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-linux-software-engineer-4fe0502a2f26",
-      "postedAt": "2026-11-20T06:29:00.000Z",
-      "updatedAt": "2026-11-20T06:29:00.000Z"
-    },
-    {
-      "id": "a17c2823-dc20-47b1-ac6b-9020d266955a",
-      "company": "Wheel the World",
-      "title": "Data Analyst",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491675792/",
-      "url": "https://trueinterview.io/jobs/wheel-the-world-data-analyst-a17c2823dc20",
-      "postedAt": "2026-11-20T06:28:00.000Z",
-      "updatedAt": "2026-11-20T06:28:00.000Z"
-    },
-    {
       "id": "5c7dd2b4-6643-486b-b2e7-c681db61c3ee",
       "company": "Analog Devices",
       "title": "Test Development Engineering",
@@ -38239,33 +38264,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "f379d243-2fe8-4cd2-8527-7177f690db3d",
-      "company": "Deutscher Sparkassen Verlag GmbH",
-      "title": "Junior Data Engineer (m/w/d)",
-      "locations": [
-        "Berlin, Deutschland"
-      ],
-      "cities": [
-        "Berlin"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://dsvgruppe.wd103.myworkdayjobs.com/de-DE/DSV/job/Berlin/Junior-Data-Engineer--m-w-d-_JR101564",
-      "url": "https://trueinterview.io/jobs/deutscher-sparkassen-verlag-gmbh-junior-data-engineer-m-w-d-f379d2432fe8",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "5129ecf7-9362-43a0-a9c9-7c88c387fe58",
       "company": "EHESP",
       "title": "Gestionnaire des donnees de formation H/F",
@@ -38418,31 +38416,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "8787d49e-eea1-4bfc-b51c-d5fb5700dded",
-      "company": "L3Harris",
-      "title": "Associate, Quality Engineering (Clifton, NJ)",
-      "locations": [
-        "Clifton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/103517374592",
-      "url": "https://trueinterview.io/jobs/l3harris-associate-quality-engineering-clifton-nj-8787d49eeea1",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "34e94de0-b452-468a-bf91-26de14e7c4b1",
       "company": "M.C. Dean, Inc.",
       "title": "Quality Engineer 1",
@@ -38514,31 +38487,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Facilities-and-Operations-Engineer-MA-02420/1452772600/",
       "url": "https://trueinterview.io/jobs/mit-lincoln-laboratory-assistant-staff-1-2-facilities-f9ca916aaa7c",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "642e24df-0f91-4d2d-bd9f-27f27eada9b4",
-      "company": "Morse Micro",
-      "title": "Product Quality Engineer I",
-      "locations": [
-        "Irvine, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/morse-micro/ca01644b-bb2f-4dda-8ea3-b3c3085e62fc",
-      "url": "https://trueinterview.io/jobs/morse-micro-product-quality-engineer-i-642e24df0f91",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38791,33 +38739,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "58535cc3-d6a9-4a74-96ba-eb9c6bf1badd",
-      "company": "Sage",
-      "title": "Software Engineering Graduate - French Speaker",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44520",
-      "url": "https://trueinterview.io/jobs/sage-software-engineering-graduate-french-speaker-58535cc3d6a9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "9823b690-79e6-4f1d-b45d-90101062c9ec",
       "company": "Sanofi",
       "title": "2027 Digital Graduate Program, Product Analyst",
@@ -38916,31 +38837,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.southernglazers.com/job/Dallas-2027-NextGen-OneTech-Program-Dallas%2C-TX-TX-75254/1452701300/",
       "url": "https://trueinterview.io/jobs/southern-glazer-s-wine-and-spirits-2027-nextgen-onetech-program-47242e86c197",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "c729f520-3baf-4f39-a2d7-5255ff064033",
-      "company": "Southern Glazer’s Wine & Spirits",
-      "title": "2027 NextGen OneTech Program | Miramar, FL",
-      "locations": [
-        "Miramar, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-Miramar%2C-FL-FL-33027/1452702600/",
-      "url": "https://trueinterview.io/jobs/southern-glazer-s-wine-and-spirits-2027-nextgen-onetech-program-c729f5203baf",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
