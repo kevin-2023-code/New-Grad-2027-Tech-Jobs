@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T09:07:08.389Z",
-  "count": 1777,
+  "listingsChangedAt": "2026-12-20T10:06:12.031Z",
+  "count": 1759,
   "listings": [
-    {
-      "id": "0f23df1b-6b3c-4d50-915e-f3f60774221d",
-      "company": "Aroha Technologies, Inc",
-      "title": "Application Developer-Java & Web Technologies",
-      "locations": [
-        "Newark, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503603370/",
-      "url": "https://trueinterview.io/jobs/aroha-technologies-inc-application-developer-java-and-web-0f23df1b6b3c",
-      "postedAt": "2026-12-20T08:22:49.000Z",
-      "updatedAt": "2026-12-20T08:22:49.000Z"
-    },
     {
       "id": "d53013dc-d2a5-42c8-89b1-5cfd810036d6",
       "company": "Torentify",
@@ -183,6 +158,33 @@
       "url": "https://trueinterview.io/jobs/torentify-software-engineer-android-752dd8943b28",
       "postedAt": "2026-12-20T06:27:00.000Z",
       "updatedAt": "2026-12-20T06:27:00.000Z"
+    },
+    {
+      "id": "df0baa16-b526-4c98-b26c-c914b8481578",
+      "company": "IBM",
+      "title": "Associate Data Engineer – Data Integration – 2027",
+      "locations": [
+        "Calgary, Alberta, Canada"
+      ],
+      "cities": [
+        "Calgary, AB"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502812469/",
+      "url": "https://trueinterview.io/jobs/ibm-associate-data-engineer-data-integration-2027-df0baa16b526",
+      "postedAt": "2026-12-20T06:13:00.000Z",
+      "updatedAt": "2026-12-20T06:13:00.000Z"
     },
     {
       "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
@@ -38008,56 +38010,6 @@
       "updatedAt": "2026-11-20T10:36:47.000Z"
     },
     {
-      "id": "0385849a-acd1-4193-9d42-a8f8722a2eb2",
-      "company": "Stealth",
-      "title": "Software Engineer - Automation",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492534700/",
-      "url": "https://trueinterview.io/jobs/stealth-software-engineer-automation-0385849aacd1",
-      "postedAt": "2026-11-20T08:29:00.000Z",
-      "updatedAt": "2026-11-20T08:29:00.000Z"
-    },
-    {
-      "id": "750f348a-f768-48a3-b376-1b73e5a0ddab",
-      "company": "CGI",
-      "title": "Data Analyst – Entry Level",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492793005/",
-      "url": "https://trueinterview.io/jobs/cgi-data-analyst-entry-level-750f348af768",
-      "postedAt": "2026-11-20T08:28:00.000Z",
-      "updatedAt": "2026-11-20T08:28:00.000Z"
-    },
-    {
       "id": "0b951b21-d97c-4139-831d-f7fdc2f6b45c",
       "company": "CERN",
       "title": "Junior Electrical Designer – Low Voltage Distribution (EN-EL-DDO-2026-218-GRAE)",
@@ -38187,58 +38139,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "a8253a0a-ae64-4e7d-a355-f5ad87191bcd",
-      "company": "Collins Aerospace",
-      "title": "Test Sustainment Engineer (Onsite - Puerto Rico)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01890942",
-      "url": "https://trueinterview.io/jobs/collins-aerospace-test-sustainment-engineer-onsite-puerto-rico-a8253a0aae64",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "5b90d7fb-6b70-43f3-a64c-24d5629f0ff0",
-      "company": "Commonwealth of Massachusetts",
-      "title": "Diabetes and Cardiovascular Health Epidemiologist- Contractor",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600081X&tz=GMT-06%3A00&tzname=America%2FChicago",
-      "url": "https://trueinterview.io/jobs/commonwealth-of-massachusetts-diabetes-and-cardiovascular-health-5b90d7fb6b70",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "1eb0351e-d972-41aa-97d0-00039800fdf6",
       "company": "Crédit Mutuel Alliance Fédérale",
       "title": "Actuaire (F/H) - Data Scientist - Prévoyance",
@@ -38314,31 +38214,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "9611ac32-7e4b-4013-9f2a-8e2f68eabc00",
-      "company": "Firefly Aerospace",
-      "title": "Test Engineer I, Component",
-      "locations": [
-        "Bertram, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Test-Engineer-I--Component_JR100362",
-      "url": "https://trueinterview.io/jobs/firefly-aerospace-test-engineer-i-component-9611ac327e4b",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "e41b9fa0-387f-4e34-baa2-152d62e4191e",
       "company": "Groendus",
       "title": "Junior Data Scientist Energy",
@@ -38362,106 +38237,6 @@
       "source": "indeed",
       "applyUrl": "https://werkenbij.kentergroendus.nl/vacatures/junior-data-scientist-energy-1",
       "url": "https://trueinterview.io/jobs/groendus-junior-data-scientist-energy-e41b9fa0387f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "d62f9014-d31a-4945-aa1d-3f2768bc7d46",
-      "company": "Hottinger, Bruel & Kjaer",
-      "title": "Electrical Engineer",
-      "locations": [
-        "Willow Grove, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466",
-      "url": "https://trueinterview.io/jobs/hottinger-bruel-and-kjaer-electrical-engineer-d62f9014d31a",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "2dce31aa-0909-4ad6-b84d-2985a5b313f4",
-      "company": "Ingenics Corporation",
-      "title": "Junior Quality Engineer",
-      "locations": [
-        "Greer, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://secure7.saashr.com/ta/6210862.careers?ShowJob=654794706",
-      "url": "https://trueinterview.io/jobs/ingenics-corporation-junior-quality-engineer-2dce31aa0909",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "34e94de0-b452-468a-bf91-26de14e7c4b1",
-      "company": "M.C. Dean, Inc.",
-      "title": "Quality Engineer 1",
-      "locations": [
-        "Temple, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.mcdean.com/jobs/34236/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/m-c-dean-inc-quality-engineer-1-34e94de0b452",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "b9fda8bf-314b-4213-9c6d-f353b82fe2c3",
-      "company": "McClure Engineering",
-      "title": "Entry Level Electrical Engineer",
-      "locations": [
-        "St. Louis, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4682897/McClure-Engineering/Entry-Level-Electrical-Engineer",
-      "url": "https://trueinterview.io/jobs/mcclure-engineering-entry-level-electrical-engineer-b9fda8bf314b",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38539,31 +38314,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "fd2a760e-05d6-4e7f-928c-3f872c25acfe",
-      "company": "Pacific Gas and Electric",
-      "title": "Transmission Planning Engineer, Associate",
-      "locations": [
-        "San Luis Obispo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.pge.com/job/-/-/29673/103542861312",
-      "url": "https://trueinterview.io/jobs/pacific-gas-and-electric-transmission-planning-engineer-associate-fd2a760e05d6",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "2a51bb80-dda8-40ad-ac20-7eb96b258c9a",
       "company": "Quest Global",
       "title": "Cloud Integration Developer - API Management & Cloud Platforms",
@@ -38589,56 +38339,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "86efd9d3-bfc4-451b-9f09-4e4ea0733145",
-      "company": "Rantec Power Systems",
-      "title": "Quality Assurance Engineer - CA",
-      "locations": [
-        "Los Osos, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rantecpowersystemsinc.applytojob.com/apply/KhkioVRFLU/Quality-Assurance-Engineer",
-      "url": "https://trueinterview.io/jobs/rantec-power-systems-quality-assurance-engineer-ca-86efd9d3bfc4",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "51e749cf-3e41-4764-a975-736d47d49e4c",
-      "company": "Raytheon",
-      "title": "Hardware Program Quality Engineer I onsite in MA",
-      "locations": [
-        "Woburn, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01890896",
-      "url": "https://trueinterview.io/jobs/raytheon-hardware-program-quality-engineer-i-onsite-in-ma-51e749cf3e41",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "a65431a6-5d0a-4028-9458-aaa93f85c7a3",
       "company": "Rivanna Medical, LLC",
       "title": "Production Engineer",
@@ -38660,31 +38360,6 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4683269/Rivanna-Medical-Inc/Production-Engineer",
       "url": "https://trueinterview.io/jobs/rivanna-medical-llc-production-engineer-a65431a65d0a",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "7973b3cc-4e0b-4bd8-a89c-0be3cd4944fa",
-      "company": "Rolls-Royce",
-      "title": "Associate Applications Engineer, Oil & Gas",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Houston/Associate-Applications-Engineer--Oil---Gas_JR6161167-1",
-      "url": "https://trueinterview.io/jobs/rolls-royce-associate-applications-engineer-oil-and-gas-7973b3cc4e0b",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38741,56 +38416,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "82c67ba5-f3a9-4654-8c83-dd791325bfc5",
-      "company": "Siemens Energy",
-      "title": "Automation Manufacturing Engineer",
-      "locations": [
-        "Rural Hall, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.siemens-energy.com/en_US/CareersMarketplace/FolderDetail/Automation-Manufacturing-Engineer/307076",
-      "url": "https://trueinterview.io/jobs/siemens-energy-automation-manufacturing-engineer-82c67ba5f3a9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "47242e86-c197-40fb-a933-c8944b248524",
-      "company": "Southern Glazer’s Wine & Spirits",
-      "title": "2027 NextGen OneTech Program | Dallas, TX",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting.southernglazers.com/job/Dallas-2027-NextGen-OneTech-Program-Dallas%2C-TX-TX-75254/1452701300/",
-      "url": "https://trueinterview.io/jobs/southern-glazer-s-wine-and-spirits-2027-nextgen-onetech-program-47242e86c197",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "d5fc539d-0bee-4715-8e80-5093ec867d81",
       "company": "STMicroelectronics",
       "title": "CDI - Ingénieur de données F/H",
@@ -38837,83 +38462,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.united.com/us/en/job/UAIUADUSGGN00002736EXTERNALENUSTALEO/Associate-Analyst-AO-Business-Strategy-Insight",
       "url": "https://trueinterview.io/jobs/united-airlines-associate-analyst-ao-business-strategy-and-insight-010277f153a7",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "89cfcbae-a24f-4c27-8293-0bfe7ddd735f",
-      "company": "Viasat",
-      "title": "Systems Test Engineer, Early Career",
-      "locations": [
-        "Carlsbad, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.viasat.com/jobs/7099?lang=en-us",
-      "url": "https://trueinterview.io/jobs/viasat-systems-test-engineer-early-career-89cfcbaea24f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "a6b90c73-e243-4831-a805-673e9d7a3bca",
-      "company": "Wood",
-      "title": "Graduate Instrumentation & control Engineer - UAE Nationals",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33787",
-      "url": "https://trueinterview.io/jobs/wood-graduate-instrumentation-and-control-engineer-uae-nationals-a6b90c73e243",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "7f2520c8-1192-4e9d-8676-1981e7e570b0",
-      "company": "Yulista Management Services",
-      "title": "Systems Engineer",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://calistacorp.wd1.myworkdayjobs.com/en-US/Yulista/job/Huntsville-AL/Systems-Engineer_JR110240",
-      "url": "https://trueinterview.io/jobs/yulista-management-services-systems-engineer-7f2520c81192",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
