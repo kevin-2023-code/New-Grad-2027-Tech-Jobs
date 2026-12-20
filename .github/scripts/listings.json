@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T06:10:59.814Z",
-  "count": 1787,
+  "listingsChangedAt": "2026-12-20T07:08:27.238Z",
+  "count": 1785,
   "listings": [
+    {
+      "id": "c2bf2314-3f40-4d36-af5b-43ebd8a6f763",
+      "company": "Torentify",
+      "title": "Appian Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504394556/",
+      "url": "https://trueinterview.io/jobs/torentify-appian-developer-c2bf23143f40",
+      "postedAt": "2026-12-20T06:21:00.000Z",
+      "updatedAt": "2026-12-20T06:21:00.000Z"
+    },
     {
       "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
       "company": "Virtusa",
@@ -37985,33 +38010,6 @@
       "updatedAt": "2026-11-20T06:28:00.000Z"
     },
     {
-      "id": "2e743fc5-ddc5-4e92-9b97-761c97e86902",
-      "company": "AGL Energy",
-      "title": "Graduate Electrical Engineer",
-      "locations": [
-        "Melbourne, Australia"
-      ],
-      "cities": [
-        "Melbourne"
-      ],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agl.wd3.myworkdayjobs.com/en-US/AGL_Recruitment/job/Melbourne-Corporate/Graduate-Engineer_R-0023417",
-      "url": "https://trueinterview.io/jobs/agl-energy-graduate-electrical-engineer-2e743fc5ddc5",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "5c7dd2b4-6643-486b-b2e7-c681db61c3ee",
       "company": "Analog Devices",
       "title": "Test Development Engineering",
@@ -38366,31 +38364,6 @@
       "source": "indeed",
       "applyUrl": "https://spectris.wd3.myworkdayjobs.com/en-US/HBK_Careers/job/Willow-Grove-PA/Electrical-Engineer_19466",
       "url": "https://trueinterview.io/jobs/hottinger-bruel-and-kjaer-electrical-engineer-d62f9014d31a",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "af2d0181-fb6d-4f34-902c-bbf0c7cb92f5",
-      "company": "Infineon Technologies",
-      "title": "Graduate - Test Development Engineer",
-      "locations": [
-        "Leominster, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.infineon.com/careers/job/563808972414360?domain=infineon.com",
-      "url": "https://trueinterview.io/jobs/infineon-technologies-graduate-test-development-engineer-af2d0181fb6d",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38893,32 +38866,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.siemens-energy.com/en_US/CareersMarketplace/FolderDetail/Automation-Manufacturing-Engineer/307076",
       "url": "https://trueinterview.io/jobs/siemens-energy-automation-manufacturing-engineer-82c67ba5f3a9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "039b447d-73cf-4774-a1f8-561437ab7315",
-      "company": "SITA Switzerland Sarl",
-      "title": "Graduate (AI & Technology Engineer)",
-      "locations": [
-        "North Sydney, Australia",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.sita.aero/jobs/11849/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/sita-switzerland-sarl-graduate-ai-and-technology-engineer-039b447d73cf",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
