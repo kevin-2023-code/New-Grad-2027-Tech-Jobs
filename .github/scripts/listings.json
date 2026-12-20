@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T22:09:26.060Z",
-  "count": 1746,
+  "listingsChangedAt": "2026-12-20T23:07:52.447Z",
+  "count": 1747,
   "listings": [
+    {
+      "id": "d96b3e86-f584-4c05-a443-206748027fe6",
+      "company": "MACOM",
+      "title": "Engineering Specialist - Front End Days",
+      "locations": [
+        "Lowell, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504533656/",
+      "url": "https://trueinterview.io/jobs/macom-engineering-specialist-front-end-days-d96b3e86f584",
+      "postedAt": "2026-12-20T22:15:00.000Z",
+      "updatedAt": "2026-12-20T22:15:00.000Z"
+    },
     {
       "id": "1b07d853-c1f9-49be-83c0-0fdb937f07a8",
       "company": "Torentify",
