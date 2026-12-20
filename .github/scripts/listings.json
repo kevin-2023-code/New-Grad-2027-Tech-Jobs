@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T13:06:51.703Z",
-  "count": 1742,
+  "listingsChangedAt": "2026-12-20T14:09:58.704Z",
+  "count": 1744,
   "listings": [
+    {
+      "id": "f7e10168-e2d0-4746-815f-c95355d60883",
+      "company": "Miroglio Group",
+      "title": "Junior Data & AI Engineer",
+      "locations": [
+        "Alba, Piedmont, Italy"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4480192232/",
+      "url": "https://trueinterview.io/jobs/miroglio-group-junior-data-and-ai-engineer-f7e10168e2d0",
+      "postedAt": "2026-12-20T13:09:00.000Z",
+      "updatedAt": "2026-12-20T13:09:00.000Z"
+    },
     {
       "id": "af560fb7-1ec0-4573-b21f-ed6f44ee2477",
       "company": "Milwaukee Tool",
@@ -17920,6 +17945,31 @@
       "source": "indeed",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/130116",
       "url": "https://trueinterview.io/jobs/honeywell-aerospace-advanced-ai-engineer-aerospace-electronic-dd637e1cebe7",
+      "postedAt": "2026-12-04T06:00:00.000Z",
+      "updatedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "id": "390991fd-6c7c-40e6-ba2d-e019e24471a4",
+      "company": "Infineon Technologies",
+      "title": "Graduate - Space & Defense Field Application Engineer",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.infineon.com/careers/job/563808972491923?domain=infineon.com",
+      "url": "https://trueinterview.io/jobs/infineon-technologies-graduate-space-and-defense-field-application-390991fd6c7c",
       "postedAt": "2026-12-04T06:00:00.000Z",
       "updatedAt": "2026-12-04T06:00:00.000Z"
     },
