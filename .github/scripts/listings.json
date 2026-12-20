@@ -6,9 +6,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T08:08:49.064Z",
-  "count": 1781,
+  "listingsChangedAt": "2026-12-20T09:07:08.389Z",
+  "count": 1777,
   "listings": [
+    {
+      "id": "0f23df1b-6b3c-4d50-915e-f3f60774221d",
+      "company": "Aroha Technologies, Inc",
+      "title": "Application Developer-Java & Web Technologies",
+      "locations": [
+        "Newark, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503603370/",
+      "url": "https://trueinterview.io/jobs/aroha-technologies-inc-application-developer-java-and-web-0f23df1b6b3c",
+      "postedAt": "2026-12-20T08:22:49.000Z",
+      "updatedAt": "2026-12-20T08:22:49.000Z"
+    },
+    {
+      "id": "d53013dc-d2a5-42c8-89b1-5cfd810036d6",
+      "company": "Torentify",
+      "title": "Software Developer - Entry Level",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504502564/",
+      "url": "https://trueinterview.io/jobs/torentify-software-developer-entry-level-d53013dcd2a5",
+      "postedAt": "2026-12-20T08:14:00.000Z",
+      "updatedAt": "2026-12-20T08:14:00.000Z"
+    },
+    {
+      "id": "a4209e4c-bb3d-4fce-baa8-4ff7cb1adcc0",
+      "company": "Torentify",
+      "title": "Aws Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504512097/",
+      "url": "https://trueinterview.io/jobs/torentify-aws-developer-a4209e4cbb3d",
+      "postedAt": "2026-12-20T08:12:00.000Z",
+      "updatedAt": "2026-12-20T08:12:00.000Z"
+    },
     {
       "id": "8fa9ae81-1e5d-453a-ba9a-803684d5f2c0",
       "company": "Torentify",
@@ -38010,56 +38085,6 @@
       "updatedAt": "2026-11-20T07:44:55.000Z"
     },
     {
-      "id": "b0dd1d39-115e-4c52-b09a-fa8c717021a2",
-      "company": "GE Vernova",
-      "title": "GE Vernova Embedded Software Engineer",
-      "locations": [
-        "Roanoke, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.gevernova.com/ge-vernova-embedded-software-engineer/job/R5059206",
-      "url": "https://trueinterview.io/jobs/ge-vernova-embedded-software-engineer-b0dd1d39115e",
-      "postedAt": "2026-11-20T07:29:00.000Z",
-      "updatedAt": "2026-11-20T07:29:00.000Z"
-    },
-    {
-      "id": "5c7dd2b4-6643-486b-b2e7-c681db61c3ee",
-      "company": "Analog Devices",
-      "title": "Test Development Engineering",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-NC-Durham/Test-Development-Engineering_R265732",
-      "url": "https://trueinterview.io/jobs/analog-devices-test-development-engineering-5c7dd2b46643",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "31775a63-0ad8-405b-9f1b-7e213d8bd974",
       "company": "Australian Government",
       "title": "Aviation Engineering Officer (Aerospace Software)",
@@ -38391,31 +38416,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "53a19832-3ae3-4dd8-8e13-9ed867b5a6f6",
-      "company": "L3Harris",
-      "title": "Associate, FPGA Firmware Electrical Engineering",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.harris.com/job/-/-/4832/103561043440",
-      "url": "https://trueinterview.io/jobs/l3harris-associate-fpga-firmware-electrical-engineering-53a198323ae3",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "34e94de0-b452-468a-bf91-26de14e7c4b1",
       "company": "M.C. Dean, Inc.",
       "title": "Quality Engineer 1",
@@ -38512,31 +38512,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.newscorp.com/bangalore-ind/associate-engineer-defensive-security-operations/A7AE1055FDB9486CAC3843E9FD2D65AF/job/",
       "url": "https://trueinterview.io/jobs/news-corp-associate-engineer-defensive-security-operations-a061cd81a055",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "ab649f5e-5da3-4137-ba21-8b07970f2290",
-      "company": "NIKE",
-      "title": "Engineer I, Manufacturing Engineer Process Air, Air Manufacturing Innovation",
-      "locations": [
-        "Saint Charles, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.nike.com/engineer-i-manufacturing-engineer-process-air-air-manufacturing-innovation/job/R-96481",
-      "url": "https://trueinterview.io/jobs/nike-engineer-i-manufacturing-engineer-process-air-air-ab649f5e5da3",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38791,31 +38766,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "a2c943a0-59a4-4670-93a0-257b8d13ac8b",
-      "company": "Smalley Steel Ring",
-      "title": "ENGINEERING ROTATIONAL DEVELOPMENT PROGRAM",
-      "locations": [
-        "Lake Zurich, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/85E798EB7275D0536F7CE13D8A73DBE1/jobs/511587",
-      "url": "https://trueinterview.io/jobs/smalley-steel-ring-engineering-rotational-development-program-a2c943a059a4",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "47242e86-c197-40fb-a933-c8944b248524",
       "company": "Southern Glazer’s Wine & Spirits",
       "title": "2027 NextGen OneTech Program | Dallas, TX",
@@ -38841,31 +38791,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "ea135fcb-6d07-4fb6-a075-0e1f531de44b",
-      "company": "Stanford University",
-      "title": "Research Analyst",
-      "locations": [
-        "Stanford, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/201819",
-      "url": "https://trueinterview.io/jobs/stanford-university-research-analyst-ea135fcb6d07",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "d5fc539d-0bee-4715-8e80-5093ec867d81",
       "company": "STMicroelectronics",
       "title": "CDI - Ingénieur de données F/H",
@@ -38887,31 +38812,6 @@
       "source": "indeed",
       "applyUrl": "https://stmicroelectronics.eightfold.ai/careers/job/563637173699360",
       "url": "https://trueinterview.io/jobs/stmicroelectronics-cdi-ingenieur-de-donnees-f-h-d5fc539d0bee",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "b12bff9d-be78-484e-90e1-6e14fd51caba",
-      "company": "SWJ TECHNOLOGY, LLC",
-      "title": "Junior AI Vision & Automation Engineer – Automotive Manufacturing",
-      "locations": [
-        "Vance, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://swjtechnology.applytojob.com/apply/sdXb4mCfYl/Junior-AI-Vision-Automation-Engineer-Automotive-Manufacturing?%7E=",
-      "url": "https://trueinterview.io/jobs/swj-technology-llc-junior-ai-vision-and-automation-engineer-b12bff9dbe78",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
