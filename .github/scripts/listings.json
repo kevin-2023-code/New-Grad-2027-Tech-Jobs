@@ -6,9 +6,32 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T11:05:57.223Z",
-  "count": 1757,
+  "listingsChangedAt": "2026-12-20T12:09:20.359Z",
+  "count": 1751,
   "listings": [
+    {
+      "id": "5286b23d-fb82-4470-b70a-e3160f8422ad",
+      "company": "Bray International, Inc.",
+      "title": "ERP Developer",
+      "locations": [
+        "Greater Houston"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4459973637/",
+      "url": "https://trueinterview.io/jobs/bray-international-inc-erp-developer-5286b23dfb82",
+      "postedAt": "2026-12-20T11:49:00.000Z",
+      "updatedAt": "2026-12-20T11:49:00.000Z"
+    },
     {
       "id": "af560fb7-1ec0-4573-b21f-ed6f44ee2477",
       "company": "Milwaukee Tool",
@@ -38062,31 +38085,6 @@
       "updatedAt": "2026-11-20T07:44:55.000Z"
     },
     {
-      "id": "38024f21-181f-4552-b1c8-2acaa74cf905",
-      "company": "BIBO Limited",
-      "title": "Programmer",
-      "locations": [
-        "Hong Kong"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.ctgoodjobs.hk/jbt/10336782/indeed/9927/",
-      "url": "https://trueinterview.io/jobs/bibo-limited-programmer-38024f21181f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "694cdf9d-0fb9-4552-9a23-d9f6ff159296",
       "company": "Cars24",
       "title": "Builder - Apprentice",
@@ -38108,81 +38106,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.cars24.com/job/?id=a6af1453eb7299",
       "url": "https://trueinterview.io/jobs/cars24-builder-apprentice-694cdf9d0fb9",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "1eb0351e-d972-41aa-97d0-00039800fdf6",
-      "company": "Crédit Mutuel Alliance Fédérale",
-      "title": "Actuaire (F/H) - Data Scientist - Prévoyance",
-      "locations": [
-        "Strasbourg, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recrutement.creditmutuel.fr/fr/offre.html?annonce=118231",
-      "url": "https://trueinterview.io/jobs/credit-mutuel-alliance-federale-actuaire-f-h-data-scientist-1eb0351ed972",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "01902fee-7a7f-4b94-b5f2-500509751c5d",
-      "company": "Dassault Systèmes",
-      "title": "Industry Process Expert (Simulation Process Automation)",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.3ds.com/careers/jobs/industry-process-expert-simulation-process-automation-550768",
-      "url": "https://trueinterview.io/jobs/dassault-systemes-industry-process-expert-simulation-process-01902fee7a7f",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "5129ecf7-9362-43a0-a9c9-7c88c387fe58",
-      "company": "EHESP",
-      "title": "Gestionnaire des donnees de formation H/F",
-      "locations": [
-        "Rennes, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://emploi.ehesp.fr/poste/cw4jr0253e",
-      "url": "https://trueinterview.io/jobs/ehesp-gestionnaire-des-donnees-de-formation-h-f-5129ecf79362",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -38262,31 +38185,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "2a51bb80-dda8-40ad-ac20-7eb96b258c9a",
-      "company": "Quest Global",
-      "title": "Cloud Integration Developer - API Management & Cloud Platforms",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124788EXTERNALENGLOBAL/Cloud-Integration-Developer-API-Management-Cloud-Platforms",
-      "url": "https://trueinterview.io/jobs/quest-global-cloud-integration-developer-api-management-and-cloud-2a51bb80dda8",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "a65431a6-5d0a-4028-9458-aaa93f85c7a3",
       "company": "Rivanna Medical, LLC",
       "title": "Production Engineer",
@@ -38360,56 +38258,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.sanofi.com/job/-/-/2649/47089967424",
       "url": "https://trueinterview.io/jobs/sanofi-2027-digital-graduate-program-product-analyst-9823b69079e6",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "d5fc539d-0bee-4715-8e80-5093ec867d81",
-      "company": "STMicroelectronics",
-      "title": "CDI - Ingénieur de données F/H",
-      "locations": [
-        "Rousset, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://stmicroelectronics.eightfold.ai/careers/job/563637173699360",
-      "url": "https://trueinterview.io/jobs/stmicroelectronics-cdi-ingenieur-de-donnees-f-h-d5fc539d0bee",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "010277f1-53a7-45f3-8e41-b9ce0bdee8fe",
-      "company": "United Airlines",
-      "title": "Associate Analyst - AO Business Strategy & Insight",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.united.com/us/en/job/UAIUADUSGGN00002736EXTERNALENUSTALEO/Associate-Analyst-AO-Business-Strategy-Insight",
-      "url": "https://trueinterview.io/jobs/united-airlines-associate-analyst-ao-business-strategy-and-insight-010277f153a7",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
