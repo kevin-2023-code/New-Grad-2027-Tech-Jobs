@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T19:05:37.529Z",
-  "count": 1747,
+  "listingsChangedAt": "2026-12-20T20:08:34.898Z",
+  "count": 1746,
   "listings": [
+    {
+      "id": "728d0a45-d480-42f1-8eac-6a85d3c2dbe8",
+      "company": "Prescient Edge",
+      "title": "Technical Instructor- Course Developer",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504527681/",
+      "url": "https://trueinterview.io/jobs/prescient-edge-technical-instructor-course-developer-728d0a45d480",
+      "postedAt": "2026-12-20T19:19:00.000Z",
+      "updatedAt": "2026-12-20T19:19:00.000Z"
+    },
     {
       "id": "48edf4f7-0bd6-4e9d-b5a7-fd200a842ad5",
       "company": "TalentDrift",
@@ -6012,56 +6037,6 @@
       "url": "https://trueinterview.io/jobs/deepmorph-ai-software-engineer-88f49b590ae8",
       "postedAt": "2026-12-15T01:47:17.000Z",
       "updatedAt": "2026-12-15T01:47:17.000Z"
-    },
-    {
-      "id": "adc89e10-9a48-456a-8d71-8075f247ba3b",
-      "company": "SEACORP",
-      "title": "Software Engineer - Data Analytics",
-      "locations": [
-        "Manassas, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://seacorp.csod.com/ux/ats/careersite/5/home/requisition/1997?c=seacorp",
-      "url": "https://trueinterview.io/jobs/seacorp-software-engineer-data-analytics-adc89e109a48",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-15T00:17:00.000Z"
-    },
-    {
-      "id": "853f77e2-5e25-4035-beea-a81e9dce97b8",
-      "company": "SEACORP",
-      "title": "Software Engineer - Data Platforms",
-      "locations": [
-        "Manassas, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://seacorp.csod.com/ux/ats/careersite/5/home/requisition/1995?c=seacorp",
-      "url": "https://trueinterview.io/jobs/seacorp-software-engineer-data-platforms-853f77e25e25",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-15T00:17:00.000Z"
     },
     {
       "id": "f13de056-339a-4f83-82f2-671b74594054",
