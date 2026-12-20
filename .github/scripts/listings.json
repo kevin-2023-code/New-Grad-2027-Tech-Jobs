@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T18:08:48.405Z",
-  "count": 1748,
+  "listingsChangedAt": "2026-12-20T19:05:37.529Z",
+  "count": 1747,
   "listings": [
-    {
-      "id": "098bc3cb-11d1-4ec1-b11e-cc2104498124",
-      "company": "Kiewit",
-      "title": "Utility Engineer - Kiewit Infrastructure Engineers",
-      "locations": [
-        "Lone Tree, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479641901/",
-      "url": "https://trueinterview.io/jobs/kiewit-utility-engineer-kiewit-infrastructure-engineers-098bc3cb11d1",
-      "postedAt": "2026-12-20T17:22:00.000Z",
-      "updatedAt": "2026-12-20T17:22:00.000Z"
-    },
     {
       "id": "48edf4f7-0bd6-4e9d-b5a7-fd200a842ad5",
       "company": "TalentDrift",
