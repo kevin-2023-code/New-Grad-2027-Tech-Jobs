@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T01:07:24.491Z",
-  "count": 1786,
+  "listingsChangedAt": "2026-12-20T02:09:15.729Z",
+  "count": 1785,
   "listings": [
-    {
-      "id": "a7871c34-fbc1-4a00-a928-feca06410b04",
-      "company": "Crosslinked",
-      "title": "Product Development Engineer - Adhesives & Materials",
-      "locations": [
-        "Bryan, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503393366/",
-      "url": "https://trueinterview.io/jobs/crosslinked-product-development-engineer-adhesives-and-materials-a7871c34fbc1",
-      "postedAt": "2026-12-20T00:24:00.000Z",
-      "updatedAt": "2026-12-20T00:24:00.000Z"
-    },
     {
       "id": "9efdd861-c978-4c58-986e-c459d0a52324",
       "company": "Callsure AI",
