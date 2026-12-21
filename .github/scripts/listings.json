@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T06:16:45.686Z",
-  "count": 1745,
+  "listingsChangedAt": "2026-12-21T07:09:14.350Z",
+  "count": 1746,
   "listings": [
+    {
+      "id": "faf4721f-03d9-42b6-a1cf-5df252f07385",
+      "company": "Torentify",
+      "title": "Angular Full Stack Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504568283/",
+      "url": "https://trueinterview.io/jobs/torentify-angular-full-stack-developer-faf4721f03d9",
+      "postedAt": "2026-12-21T06:16:00.000Z",
+      "updatedAt": "2026-12-21T06:16:00.000Z"
+    },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
       "company": "MACOM",
@@ -1684,6 +1709,31 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f2855a0b-0081-4661-8b1c-a634832fbee7",
+      "company": "IT Partner España",
+      "title": "Backend Developer Specialist (Java & Apache Kafka)",
+      "locations": [
+        "En remoto, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://it-partner-espana.viterbit.site/backend-developer-specialist-java-apache-kafka-3YH4ZrbSzkuq/",
+      "url": "https://trueinterview.io/jobs/it-partner-espana-backend-developer-specialist-java-and-apache-f2855a0b0081",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -44830,31 +44880,6 @@
       "url": "https://trueinterview.io/jobs/socotec-group-stage-data-scientist-h-f-eb2fb34b87b0",
       "postedAt": "2026-10-22T13:34:07.000Z",
       "updatedAt": "2026-10-22T13:34:07.000Z"
-    },
-    {
-      "id": "b82954cc-71bc-4405-b50e-75138d83cb13",
-      "company": "Wavestone",
-      "title": "Cybersecurity - Consultant",
-      "locations": [
-        "Brussels, Brussels Hoofdstedelijk Gewest, Belgium"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Wavestone1/744000157047341-cybersecurity-consultant",
-      "url": "https://trueinterview.io/jobs/wavestone-cybersecurity-consultant-b82954cc71bc",
-      "postedAt": "2026-10-22T07:03:10.000Z",
-      "updatedAt": "2026-10-22T07:03:10.000Z"
     }
   ]
 }
