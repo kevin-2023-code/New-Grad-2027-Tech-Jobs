@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T23:07:52.447Z",
-  "count": 1747,
+  "listingsChangedAt": "2026-12-21T00:18:55.619Z",
+  "count": 1746,
   "listings": [
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
@@ -22,7 +22,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
@@ -1813,6 +1813,31 @@
       "source": "indeed",
       "applyUrl": "https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Geneva-Switzerland/Associate-Forward-Deployed-Engineer---Geneva_R-019224",
       "url": "https://trueinterview.io/jobs/trafigura-associate-forward-deployed-engineer-geneva-99c9befd2b28",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "9dafe704-96c1-48cd-babd-a9efc4fbd4bf",
+      "company": "University of Kansas",
+      "title": "POOL: Student Hourly - Entry Level IT Technician",
+      "locations": [
+        "Lawrence, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://employment.ku.edu/jobs/students/pool-student-hourly-entry-level-it-technician/34325br",
+      "url": "https://trueinterview.io/jobs/university-of-kansas-pool-student-hourly-entry-level-it-technician-9dafe70496c1",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -18584,31 +18609,6 @@
       "url": "https://trueinterview.io/jobs/av-junior-software-quality-engineer-134515a57e73",
       "postedAt": "2026-12-04T00:13:00.000Z",
       "updatedAt": "2026-12-04T00:13:00.000Z"
-    },
-    {
-      "id": "787fd2cd-42a4-4297-9380-63e5297b5638",
-      "company": "MACOM",
-      "title": "Data Systems Engineer",
-      "locations": [
-        "Lowell, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://macomtech.csod.com/ux/ats/careersite/4/home/requisition/3903?c=macomtech",
-      "url": "https://trueinterview.io/jobs/macom-data-systems-engineer-787fd2cd42a4",
-      "postedAt": "2026-12-03T23:25:00.000Z",
-      "updatedAt": "2026-12-03T23:25:00.000Z"
     },
     {
       "id": "6267b5b3-5e34-4dcd-81d1-f303957dcd5b",
@@ -44880,30 +44880,6 @@
       "url": "https://trueinterview.io/jobs/egis-group-junior-engineer-0affa110fa2a",
       "postedAt": "2026-10-22T03:21:29.000Z",
       "updatedAt": "2026-10-22T03:21:29.000Z"
-    },
-    {
-      "id": "0b850b13-be84-4f11-92d0-9610f9803777",
-      "company": "Canonical",
-      "title": "Ubuntu Security Engineer",
-      "locations": [
-        "Worldwide",
-        "Home based - Worldwide"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "trueinterview",
-      "applyUrl": "https://job-boards.greenhouse.io/canonical/jobs/2925180",
-      "url": "https://trueinterview.io/jobs/canonical-ubuntu-security-engineer-0b850b13be84",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
     }
   ]
 }
