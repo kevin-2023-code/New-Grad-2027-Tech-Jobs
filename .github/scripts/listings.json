@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T08:11:23.178Z",
+  "listingsChangedAt": "2026-12-21T09:10:23.104Z",
   "count": 1747,
   "listings": [
+    {
+      "id": "8908a96b-acc8-4604-811a-1f2e1ef00432",
+      "company": "Defense Unicorns",
+      "title": "AI Engineer",
+      "locations": [
+        "Springfield, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504569549/",
+      "url": "https://trueinterview.io/jobs/defense-unicorns-ai-engineer-8908a96bacc8",
+      "postedAt": "2026-12-21T08:21:00.000Z",
+      "updatedAt": "2026-12-21T08:21:00.000Z"
+    },
     {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
       "company": "JustBacked",
@@ -108,6 +133,31 @@
       "url": "https://trueinterview.io/jobs/torentify-software-engineer-ios-100-remote-1b07d853c1f9",
       "postedAt": "2026-12-20T20:44:00.000Z",
       "updatedAt": "2026-12-20T20:44:00.000Z"
+    },
+    {
+      "id": "cc61f715-984e-475e-9b1f-d1fcf009e815",
+      "company": "Hooli Software",
+      "title": "DevOps Engineer",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=4385d297d1d0d45b",
+      "url": "https://trueinterview.io/jobs/hooli-software-devops-engineer-cc61f715984e",
+      "postedAt": "2026-12-20T19:37:11.000Z",
+      "updatedAt": "2026-12-20T19:37:11.000Z"
     },
     {
       "id": "48edf4f7-0bd6-4e9d-b5a7-fd200a842ad5",
@@ -360,31 +410,6 @@
       "updatedAt": "2026-12-20T07:02:00.000Z"
     },
     {
-      "id": "752dd894-3b28-4948-bdde-93fba162a97e",
-      "company": "Torentify",
-      "title": "Software Engineer, Android",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504383997/",
-      "url": "https://trueinterview.io/jobs/torentify-software-engineer-android-752dd8943b28",
-      "postedAt": "2026-12-20T06:27:00.000Z",
-      "updatedAt": "2026-12-20T06:27:00.000Z"
-    },
-    {
       "id": "df0baa16-b526-4c98-b26c-c914b8481578",
       "company": "IBM",
       "title": "Associate Data Engineer – Data Integration – 2027",
@@ -487,31 +512,6 @@
       "url": "https://trueinterview.io/jobs/callsure-ai-machine-learning-engineer-9efdd861c978",
       "postedAt": "2026-12-19T23:02:00.000Z",
       "updatedAt": "2026-12-19T23:02:00.000Z"
-    },
-    {
-      "id": "3dae34f8-e590-4030-ac97-423c026f7a00",
-      "company": "Pape' Machinery Inc",
-      "title": "Service Desk Analyst-No Exp",
-      "locations": [
-        "East Wenatchee, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=b9b732695a08947e",
-      "url": "https://trueinterview.io/jobs/pape-machinery-inc-service-desk-analyst-no-exp-3dae34f8e590",
-      "postedAt": "2026-12-19T22:57:41.000Z",
-      "updatedAt": "2026-12-19T22:57:41.000Z"
     },
     {
       "id": "8994d829-3b97-4828-b1de-97e5cbd29ce5",
@@ -1257,7 +1257,8 @@
         "Michigan, United States",
         "Pennsylvania, United States",
         "United States",
-        "Remote"
+        "Remote",
+        "Deutschland"
       ],
       "cities": [],
       "countries": [
