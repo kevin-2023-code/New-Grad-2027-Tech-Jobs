@@ -6,9 +6,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T15:07:21.518Z",
-  "count": 1750,
+  "listingsChangedAt": "2026-12-21T16:07:55.432Z",
+  "count": 1751,
   "listings": [
+    {
+      "id": "dfcfe5ac-c14c-446e-ad98-87c95f8f00ce",
+      "company": "Tata Consultancy Services",
+      "title": "Junior Java Developer",
+      "locations": [
+        "Tampa, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504032078/",
+      "url": "https://trueinterview.io/jobs/tata-consultancy-services-junior-java-developer-dfcfe5acc14c",
+      "postedAt": "2026-12-21T15:11:00.000Z",
+      "updatedAt": "2026-12-21T15:11:00.000Z"
+    },
+    {
+      "id": "7b46656f-a1ae-4baa-85fb-08d16c3a85c6",
+      "company": "Georgia Department of Audits and Accounts",
+      "title": "Data Engineer",
+      "locations": [
+        "Atlanta Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504017738/",
+      "url": "https://trueinterview.io/jobs/georgia-department-of-audits-and-accounts-data-engineer-7b46656fa1ae",
+      "postedAt": "2026-12-21T14:37:00.000Z",
+      "updatedAt": "2026-12-21T14:37:00.000Z"
+    },
     {
       "id": "5b9c4372-b768-4d86-a988-8c0a2157c871",
       "company": "Marquette Transportation Company, LLC",
@@ -135,6 +185,32 @@
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
+      "id": "5652b26c-e19a-4b00-a0e6-ba5240b7a836",
+      "company": "Kiewit",
+      "title": "Integrative Engineering (IETS) Analyst - Kiewit Infrastructure Engineers - 2027",
+      "locations": [
+        "Oakville, ON, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=Kiewit&rcm_site_locale=en_US&career_job_req_id=181995",
+      "url": "https://trueinterview.io/jobs/kiewit-integrative-engineering-iets-analyst-kiewit-infrastructure-5652b26ce19a",
+      "postedAt": "2026-12-21T05:00:00.000Z",
+      "updatedAt": "2026-12-21T05:00:00.000Z"
+    },
+    {
       "id": "e32a364c-7648-41ba-a09b-24c7684155a1",
       "company": "First Leap",
       "title": "Volunteer Robotics Engineer/Researcher",
@@ -207,6 +283,31 @@
       "url": "https://trueinterview.io/jobs/torentify-software-engineer-ios-100-remote-1b07d853c1f9",
       "postedAt": "2026-12-20T20:44:00.000Z",
       "updatedAt": "2026-12-20T20:44:00.000Z"
+    },
+    {
+      "id": "a7933351-50d4-43f0-9b25-95903e0cfc6d",
+      "company": "OORAH",
+      "title": "Programmer",
+      "locations": [
+        "1805 SWARTHMORE AVE, Lakewood, NJ, 08701-4540, USA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://secure3.saashr.com/ta/6115810.careers?ShowJob=33664908&lang=en-US",
+      "url": "https://trueinterview.io/jobs/oorah-programmer-a793335150d4",
+      "postedAt": "2026-12-20T20:42:28.000Z",
+      "updatedAt": "2026-12-20T20:42:28.000Z"
     },
     {
       "id": "48edf4f7-0bd6-4e9d-b5a7-fd200a842ad5",
@@ -1271,31 +1372,6 @@
       "updatedAt": "2026-12-18T16:43:00.000Z"
     },
     {
-      "id": "30874f3d-1ab1-4324-b72f-ec53a00e6e1b",
-      "company": "Toyoda Gosei North America Corporation",
-      "title": "Product Engineer",
-      "locations": [
-        "Troy, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://toyodagosei.rec.pro.ukg.net/TOY1500TGNA/JobBoard/29f71211-c727-4188-a210-48e6ec2e2d36/OpportunityDetail?opportunityId=955acd2d-825e-4153-b993-522dbad4041a&postingId=2303e3e6-01b6-4bf9-a1f6-e602183aedbf",
-      "url": "https://trueinterview.io/jobs/toyoda-gosei-north-america-corporation-product-engineer-30874f3d1ab1",
-      "postedAt": "2026-12-18T16:27:18.000Z",
-      "updatedAt": "2026-12-18T16:27:18.000Z"
-    },
-    {
       "id": "9fb607b7-f906-4cbb-be20-f3c4c47a6d22",
       "company": "PCS Global Tech",
       "title": "Entry-Level Business Intelligence & AI Analyst",
@@ -1911,31 +1987,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "b14ee152-3973-4b64-ad1d-667107638db2",
-      "company": "KSB",
-      "title": "Manufacturing Engineering Technician",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ksb.wd3.myworkdayjobs.com/en-US/KSB_ExternalCareerSite/job/Richmond-VA/Manufacturing-Engineering-Technician_JR_32023",
-      "url": "https://trueinterview.io/jobs/ksb-manufacturing-engineering-technician-b14ee1523973",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "c74957c9-cfbf-4ac6-9a3e-3bcfeaf629e3",
       "company": "Lam Research",
       "title": "Process Engineer 1",
@@ -1988,9 +2039,9 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "9b9310aa-c5db-49a2-a675-c4eccc9a534d",
+      "id": "f3eab744-c98d-4cf6-a182-9569b825ced0",
       "company": "Sandia National Laboratories",
-      "title": "Electromechanical Technologist - Physical Security, Onsite",
+      "title": "R&D Computer Science Engineer - Countering Unmanned Threats, Onsite",
       "locations": [
         "Albuquerque, NM"
       ],
@@ -2000,15 +2051,15 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=699889&PostingSeq=1",
-      "url": "https://trueinterview.io/jobs/sandia-national-laboratories-electromechanical-technologist-9b9310aac5db",
+      "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=700129&PostingSeq=1",
+      "url": "https://trueinterview.io/jobs/sandia-national-laboratories-r-and-d-computer-science-engineer-f3eab744c98d",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -2815,31 +2866,6 @@
       "updatedAt": "2026-12-17T15:05:35.000Z"
     },
     {
-      "id": "60f06c2f-4325-461d-9932-7764ec153b8d",
-      "company": "Black & Veatch Family of Companies",
-      "title": "Graduate Engineer, Mechanical - Data Centers",
-      "locations": [
-        "Ann Arbor, MI, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=blackveatch2&rcm_site_locale=en_US&career_job_req_id=118364",
-      "url": "https://trueinterview.io/jobs/black-and-veatch-family-of-companies-graduate-engineer-mechanical-60f06c2f4325",
-      "postedAt": "2026-12-17T15:00:16.000Z",
-      "updatedAt": "2026-12-17T15:00:16.000Z"
-    },
-    {
       "id": "34be32ea-244b-494e-aea5-61d4fdf938ac",
       "company": "Laiba technology",
       "title": "Hardware Design Engineer",
@@ -3506,31 +3532,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.serco-na.com/us/en/job/36839",
       "url": "https://trueinterview.io/jobs/serco-engineer-arlington-va-468bbf52fc98",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
-    },
-    {
-      "id": "87f92e56-b8c0-4608-b8cc-e2dc4768f433",
-      "company": "State of Michigan",
-      "title": "Transportation Engineer 9-12 (SEMTOC) - Metro Region",
-      "locations": [
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/michigan/jobs/5583637/transportation-engineer-9-12-semtoc-metro-region",
-      "url": "https://trueinterview.io/jobs/state-of-michigan-transportation-engineer-9-12-semtoc-metro-region-87f92e56b8c0",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -4742,6 +4743,33 @@
       "source": "indeed",
       "applyUrl": "https://www.asm.com/open-vacancies/asm-global-early-careers-engineering-technology-5082183101?gh_jid=5082183101",
       "url": "https://trueinterview.io/jobs/asm-global-early-careers-engineering-and-technology-d58c9261462d",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "f0fc4510-2804-472a-a460-aca43c0cb248",
+      "company": "Groupe Talents Handicap",
+      "title": "Data engineer - STAGE",
+      "locations": [
+        "Toulouse, France"
+      ],
+      "cities": [
+        "Toulouse"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.handicap-job.com/recherche/detail/oid/6746465/data-engineer-stage.html",
+      "url": "https://trueinterview.io/jobs/groupe-talents-handicap-data-engineer-stage-f0fc45102804",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
