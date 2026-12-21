@@ -6,33 +6,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T04:09:23.573Z",
-  "count": 1745,
+  "listingsChangedAt": "2026-12-21T05:08:32.268Z",
+  "count": 1746,
   "listings": [
     {
-      "id": "dee9a356-0adc-4f5e-86fb-1b8f481a94aa",
-      "company": "Konnektive Corporation",
-      "title": "Level 2 Technical Support Specialist Checkout Champ | Puerto Rico | Full-Time | On-Site",
+      "id": "02fdbf0f-d02e-41d7-b433-3f7ae6c52a67",
+      "company": "ECRS",
+      "title": "Platforms and Infrastructure Product Owner",
       "locations": [
-        "Carolina, PR"
+        "United States"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=6acd7f565d0731fa",
-      "url": "https://trueinterview.io/jobs/konnektive-corporation-level-2-technical-support-specialist-dee9a3560adc",
-      "postedAt": "2026-12-21T03:06:48.000Z",
-      "updatedAt": "2026-12-21T03:06:48.000Z"
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503628823/",
+      "url": "https://trueinterview.io/jobs/ecrs-platforms-and-infrastructure-product-owner-02fdbf0fd02e",
+      "postedAt": "2026-12-21T04:26:00.000Z",
+      "updatedAt": "2026-12-21T04:26:00.000Z"
     },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
@@ -462,6 +462,31 @@
       "url": "https://trueinterview.io/jobs/callsure-ai-machine-learning-engineer-9efdd861c978",
       "postedAt": "2026-12-19T23:02:00.000Z",
       "updatedAt": "2026-12-19T23:02:00.000Z"
+    },
+    {
+      "id": "3dae34f8-e590-4030-ac97-423c026f7a00",
+      "company": "Pape' Machinery Inc",
+      "title": "Service Desk Analyst-No Exp",
+      "locations": [
+        "East Wenatchee, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=b9b732695a08947e",
+      "url": "https://trueinterview.io/jobs/pape-machinery-inc-service-desk-analyst-no-exp-3dae34f8e590",
+      "postedAt": "2026-12-19T22:57:41.000Z",
+      "updatedAt": "2026-12-19T22:57:41.000Z"
     },
     {
       "id": "8994d829-3b97-4828-b1de-97e5cbd29ce5",
