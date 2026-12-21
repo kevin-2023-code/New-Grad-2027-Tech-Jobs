@@ -6,34 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T05:08:32.268Z",
-  "count": 1746,
+  "listingsChangedAt": "2026-12-21T06:16:45.686Z",
+  "count": 1745,
   "listings": [
-    {
-      "id": "02fdbf0f-d02e-41d7-b433-3f7ae6c52a67",
-      "company": "ECRS",
-      "title": "Platforms and Infrastructure Product Owner",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503628823/",
-      "url": "https://trueinterview.io/jobs/ecrs-platforms-and-infrastructure-product-owner-02fdbf0fd02e",
-      "postedAt": "2026-12-21T04:26:00.000Z",
-      "updatedAt": "2026-12-21T04:26:00.000Z"
-    },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
       "company": "MACOM",
@@ -4866,7 +4841,8 @@
       "company": "Roblox",
       "title": "[2027] Machine Learning Engineer, Early Career",
       "locations": [
-        "San Mateo, CA"
+        "San Mateo, CA",
+        "San Mateo, CA, United States"
       ],
       "cities": [
         "San Mateo, CA"
@@ -4883,7 +4859,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://careers.roblox.com/jobs/8486186",
+      "applyUrl": "https://job-boards.greenhouse.io/roblox/jobs/8486186",
       "url": "https://trueinterview.io/jobs/roblox-2027-machine-learning-engineer-early-career-b7624063598a",
       "postedAt": "2026-12-16T00:23:00.000Z",
       "updatedAt": "2026-12-16T00:23:00.000Z"
@@ -4918,7 +4894,8 @@
       "company": "Roblox",
       "title": "[2027] Frontend Software Engineer, Early Career",
       "locations": [
-        "San Mateo, CA"
+        "San Mateo, CA",
+        "San Mateo, CA, United States"
       ],
       "cities": [
         "San Mateo, CA"
@@ -4935,7 +4912,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://careers.roblox.com/jobs/8430269",
+      "applyUrl": "https://job-boards.greenhouse.io/roblox/jobs/8430269",
       "url": "https://trueinterview.io/jobs/roblox-2027-frontend-software-engineer-early-career-06dd49e6ee95",
       "postedAt": "2026-12-16T00:21:00.000Z",
       "updatedAt": "2026-12-16T00:21:00.000Z"
@@ -4945,7 +4922,8 @@
       "company": "Roblox",
       "title": "[2027] Engine Software Engineer, Early Career",
       "locations": [
-        "San Mateo, CA"
+        "San Mateo, CA",
+        "San Mateo, CA, United States"
       ],
       "cities": [
         "San Mateo, CA"
@@ -4962,7 +4940,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://careers.roblox.com/jobs/8435831",
+      "applyUrl": "https://job-boards.greenhouse.io/roblox/jobs/8435831",
       "url": "https://trueinterview.io/jobs/roblox-2027-engine-software-engineer-early-career-469856fe9585",
       "postedAt": "2026-12-16T00:14:00.000Z",
       "updatedAt": "2026-12-16T00:14:00.000Z"
