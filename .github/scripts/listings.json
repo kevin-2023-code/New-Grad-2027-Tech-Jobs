@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T14:07:55.742Z",
-  "count": 1747,
+  "listingsChangedAt": "2026-12-21T15:07:21.518Z",
+  "count": 1750,
   "listings": [
     {
       "id": "5b9c4372-b768-4d86-a988-8c0a2157c871",
@@ -1271,6 +1271,31 @@
       "updatedAt": "2026-12-18T16:43:00.000Z"
     },
     {
+      "id": "30874f3d-1ab1-4324-b72f-ec53a00e6e1b",
+      "company": "Toyoda Gosei North America Corporation",
+      "title": "Product Engineer",
+      "locations": [
+        "Troy, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://toyodagosei.rec.pro.ukg.net/TOY1500TGNA/JobBoard/29f71211-c727-4188-a210-48e6ec2e2d36/OpportunityDetail?opportunityId=955acd2d-825e-4153-b993-522dbad4041a&postingId=2303e3e6-01b6-4bf9-a1f6-e602183aedbf",
+      "url": "https://trueinterview.io/jobs/toyoda-gosei-north-america-corporation-product-engineer-30874f3d1ab1",
+      "postedAt": "2026-12-18T16:27:18.000Z",
+      "updatedAt": "2026-12-18T16:27:18.000Z"
+    },
+    {
       "id": "9fb607b7-f906-4cbb-be20-f3c4c47a6d22",
       "company": "PCS Global Tech",
       "title": "Entry-Level Business Intelligence & AI Analyst",
@@ -1886,6 +1911,56 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "b14ee152-3973-4b64-ad1d-667107638db2",
+      "company": "KSB",
+      "title": "Manufacturing Engineering Technician",
+      "locations": [
+        "Richmond, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ksb.wd3.myworkdayjobs.com/en-US/KSB_ExternalCareerSite/job/Richmond-VA/Manufacturing-Engineering-Technician_JR_32023",
+      "url": "https://trueinterview.io/jobs/ksb-manufacturing-engineering-technician-b14ee1523973",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "c74957c9-cfbf-4ac6-9a3e-3bcfeaf629e3",
+      "company": "Lam Research",
+      "title": "Process Engineer 1",
+      "locations": [
+        "Tualatin, OR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.lamresearch.com/careers/job/1099557229334",
+      "url": "https://trueinterview.io/jobs/lam-research-process-engineer-1-c74957c9cfbf",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "e466f134-6a64-46d8-88d6-8047f017d287",
       "company": "RK",
       "title": "Electrical Project Engineer",
@@ -1913,9 +1988,9 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "f3eab744-c98d-4cf6-a182-9569b825ced0",
+      "id": "9b9310aa-c5db-49a2-a675-c4eccc9a534d",
       "company": "Sandia National Laboratories",
-      "title": "R&D Computer Science Engineer - Countering Unmanned Threats, Onsite",
+      "title": "Electromechanical Technologist - Physical Security, Onsite",
       "locations": [
         "Albuquerque, NM"
       ],
@@ -1925,15 +2000,15 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Hardware & Engineering",
+      "family": "Software",
       "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=700129&PostingSeq=1",
-      "url": "https://trueinterview.io/jobs/sandia-national-laboratories-r-and-d-computer-science-engineer-f3eab744c98d",
+      "applyUrl": "https://cg.sandia.gov/psc/applicant/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=699889&PostingSeq=1",
+      "url": "https://trueinterview.io/jobs/sandia-national-laboratories-electromechanical-technologist-9b9310aac5db",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -3431,6 +3506,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.serco-na.com/us/en/job/36839",
       "url": "https://trueinterview.io/jobs/serco-engineer-arlington-va-468bbf52fc98",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "87f92e56-b8c0-4608-b8cc-e2dc4768f433",
+      "company": "State of Michigan",
+      "title": "Transportation Engineer 9-12 (SEMTOC) - Metro Region",
+      "locations": [
+        "Detroit, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.governmentjobs.com/careers/michigan/jobs/5583637/transportation-engineer-9-12-semtoc-metro-region",
+      "url": "https://trueinterview.io/jobs/state-of-michigan-transportation-engineer-9-12-semtoc-metro-region-87f92e56b8c0",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44873,33 +44973,6 @@
       "url": "https://trueinterview.io/jobs/intuitive-surgical-manufacturing-engineer-systems-21056bfa2925",
       "postedAt": "2026-10-22T21:11:33.000Z",
       "updatedAt": "2026-10-22T21:11:33.000Z"
-    },
-    {
-      "id": "81ebe476-5006-44e2-b16d-d8b541fc1f31",
-      "company": "Chaos Industries",
-      "title": "Forward Deployed Engineer - Software",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/chaosindustries/jobs/5253700007",
-      "url": "https://trueinterview.io/jobs/chaos-industries-forward-deployed-engineer-software-81ebe4765006",
-      "postedAt": "2026-10-22T15:04:24.000Z",
-      "updatedAt": "2026-10-22T15:04:29.000Z"
     }
   ]
 }
