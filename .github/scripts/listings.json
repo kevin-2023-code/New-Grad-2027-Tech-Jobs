@@ -6,13 +6,13 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T22:07:09.994Z",
-  "count": 1766,
+  "listingsChangedAt": "2026-12-21T23:07:17.080Z",
+  "count": 1763,
   "listings": [
     {
-      "id": "f7656b5f-7ef5-4429-a2af-747a07d8a427",
-      "company": "CROSwiss",
-      "title": "Data Engineer",
+      "id": "b5128b20-1234-41cc-ba3c-467c4d5fadd5",
+      "company": "Runlayer",
+      "title": "Applied AI Engineer",
       "locations": [
         "San Francisco, CA"
       ],
@@ -25,41 +25,16 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Engineer",
+      "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504066733/",
-      "url": "https://trueinterview.io/jobs/croswiss-data-engineer-f7656b5f7ef5",
-      "postedAt": "2026-12-21T21:21:00.000Z",
-      "updatedAt": "2026-12-21T21:21:00.000Z"
-    },
-    {
-      "id": "aa20e201-e0ca-4d5e-bcdc-d6941ace2d66",
-      "company": "eStaffing Inc.",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504878779/",
-      "url": "https://trueinterview.io/jobs/estaffing-inc-site-reliability-engineer-aa20e201e0ca",
-      "postedAt": "2026-12-21T21:17:00.000Z",
-      "updatedAt": "2026-12-21T21:17:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504073546/",
+      "url": "https://trueinterview.io/jobs/runlayer-applied-ai-engineer-b5128b201234",
+      "postedAt": "2026-12-21T22:26:00.000Z",
+      "updatedAt": "2026-12-21T22:26:00.000Z"
     },
     {
       "id": "37064df2-932d-4c1a-8a4e-6b9f6681b736",
@@ -87,60 +62,6 @@
       "updatedAt": "2026-12-21T21:00:00.000Z"
     },
     {
-      "id": "c79dbdbe-6892-4690-b014-62d491c9000e",
-      "company": "Drawbridge",
-      "title": "Cybersecurity Solutions Analyst",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504893234/",
-      "url": "https://trueinterview.io/jobs/drawbridge-cybersecurity-solutions-analyst-c79dbdbe6892",
-      "postedAt": "2026-12-21T20:54:00.000Z",
-      "updatedAt": "2026-12-21T20:54:00.000Z"
-    },
-    {
-      "id": "4b328481-532c-45af-898e-c85773cb8876",
-      "company": "REVOLVE",
-      "title": "Assistant Product Developer, Footwear & Accessories",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504065450/",
-      "url": "https://trueinterview.io/jobs/revolve-assistant-product-developer-footwear-and-accessories-4b328481532c",
-      "postedAt": "2026-12-21T20:20:00.000Z",
-      "updatedAt": "2026-12-21T20:20:00.000Z"
-    },
-    {
       "id": "cb7c8716-198b-451b-aada-5705d4ca051b",
       "company": "AgreeYa Solutions",
       "title": "Associate Software Engineer",
@@ -164,6 +85,33 @@
       "url": "https://trueinterview.io/jobs/agreeya-solutions-associate-software-engineer-cb7c8716198b",
       "postedAt": "2026-12-21T19:08:00.000Z",
       "updatedAt": "2026-12-21T19:08:00.000Z"
+    },
+    {
+      "id": "41077e82-ef44-4c48-a7c2-4eca57d8709d",
+      "company": "Motion Recruitment",
+      "title": "Network Security Engineer - Boston",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504823971/",
+      "url": "https://trueinterview.io/jobs/motion-recruitment-network-security-engineer-boston-41077e82ef44",
+      "postedAt": "2026-12-21T18:36:00.000Z",
+      "updatedAt": "2026-12-21T18:36:00.000Z"
     },
     {
       "id": "325303a5-151b-4f74-bf29-0105d9411750",
@@ -37834,32 +37782,6 @@
       "url": "https://trueinterview.io/jobs/osi-vision-llc-cybersecurity-compliance-analyst-i-25281ed2a8aa",
       "postedAt": "2026-11-21T03:06:00.000Z",
       "updatedAt": "2026-11-21T03:06:00.000Z"
-    },
-    {
-      "id": "01c265b5-f4bb-49e7-ad47-23b3e18a0361",
-      "company": "SANY America",
-      "title": "Product Data Engineer",
-      "locations": [
-        "Peachtree City, GA",
-        "318 Sany Way, Peachtree City, GA, 30269, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://secure7.saashr.com/ta/6212939.careers?ShowJob=654797134&lang=en-US",
-      "url": "https://trueinterview.io/jobs/sany-america-product-data-engineer-01c265b5f4bb",
-      "postedAt": "2026-11-20T22:40:00.000Z",
-      "updatedAt": "2026-11-21T00:28:13.000Z"
     },
     {
       "id": "8f75bd58-7055-4f04-8a17-c6478a15e843",
