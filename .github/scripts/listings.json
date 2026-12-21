@@ -6,9 +6,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T12:10:29.295Z",
-  "count": 1745,
+  "listingsChangedAt": "2026-12-21T13:07:59.439Z",
+  "count": 1749,
   "listings": [
+    {
+      "id": "f7f8ad4a-0c83-48af-897a-01b7429f51d7",
+      "company": "Synthires",
+      "title": "Quantitative Finance Researcher (Remote | $400K–$800K/year)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502876753/",
+      "url": "https://trueinterview.io/jobs/synthires-quantitative-finance-researcher-remote-400k-800k-year-f7f8ad4a0c83",
+      "postedAt": "2026-12-21T12:18:00.000Z",
+      "updatedAt": "2026-12-21T12:18:00.000Z"
+    },
+    {
+      "id": "772f6a94-5f79-4ed5-9ba9-bed528c51585",
+      "company": "Synthires",
+      "title": "Financial Research Scientist (Remote | $400K–$800K/year)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502873916/",
+      "url": "https://trueinterview.io/jobs/synthires-financial-research-scientist-remote-400k-800k-year-772f6a945f79",
+      "postedAt": "2026-12-21T12:15:00.000Z",
+      "updatedAt": "2026-12-21T12:15:00.000Z"
+    },
+    {
+      "id": "6f09ae7a-d24c-4882-9da2-c79d9e360335",
+      "company": "SECON-DELTA",
+      "title": "Information Systems Security Engineer (ISSE 3) TS/SCI - FS Poly",
+      "locations": [
+        "Laurel, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502890325/",
+      "url": "https://trueinterview.io/jobs/secon-delta-information-systems-security-engineer-isse-3-ts-sci-fs-6f09ae7ad24c",
+      "postedAt": "2026-12-21T12:14:00.000Z",
+      "updatedAt": "2026-12-21T12:14:00.000Z"
+    },
     {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
       "company": "JustBacked",
@@ -58,6 +133,31 @@
       "url": "https://trueinterview.io/jobs/archer-electrical-engineer-1-rcp-hardware-onsite-7c9be5a95bd4",
       "postedAt": "2026-12-21T06:41:00.000Z",
       "updatedAt": "2026-12-21T06:41:00.000Z"
+    },
+    {
+      "id": "d3f88db3-8b48-4f8c-9141-a6ade2892e99",
+      "company": "L3Harris",
+      "title": "Associate, Program Quality Engineer",
+      "locations": [
+        "Canoga Park, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.harris.com/job/-/-/4832/104874104896",
+      "url": "https://trueinterview.io/jobs/l3harris-associate-program-quality-engineer-d3f88db38b48",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "e32a364c-7648-41ba-a09b-24c7684155a1",
@@ -438,6 +538,31 @@
       "updatedAt": "2026-12-20T06:00:00.000Z"
     },
     {
+      "id": "7879b5a5-ed59-475a-aa28-ac6e347518c7",
+      "company": "GEI Consultants",
+      "title": "Project Engineer",
+      "locations": [
+        "Bakersfield, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jointeamgei.geiconsultants.com/jobs/17900059-project-engineer?tm_job=856311&tm_event=view&tm_company=90289",
+      "url": "https://trueinterview.io/jobs/gei-consultants-project-engineer-7879b5a5ed59",
+      "postedAt": "2026-12-20T06:00:00.000Z",
+      "updatedAt": "2026-12-20T06:00:00.000Z"
+    },
+    {
       "id": "3212d3fe-7d76-4b50-9e3b-e00792efd862",
       "company": "Virtusa",
       "title": "AI Engineer",
@@ -661,31 +786,6 @@
       "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46",
       "postedAt": "2026-12-19T11:08:00.000Z",
       "updatedAt": "2026-12-19T11:08:00.000Z"
-    },
-    {
-      "id": "fa93c25e-e866-43e7-bcca-aec21e21874d",
-      "company": "Grambling State University",
-      "title": "QA Analyst (IT Statewide Analyst 1, 2, or 3, PMO 50692227)",
-      "locations": [
-        "Baton Rouge, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/louisiana/jobs/5585467/qa-analyst-it-statewide-analyst-1-2-or-3-pmo-50692227",
-      "url": "https://trueinterview.io/jobs/grambling-state-university-qa-analyst-it-statewide-analyst-1-2-or-3-fa93c25ee866",
-      "postedAt": "2026-12-19T06:00:00.000Z",
-      "updatedAt": "2026-12-19T06:00:00.000Z"
     },
     {
       "id": "f647fa8c-9f99-4003-aa5e-e2941967488d",
@@ -1936,6 +2036,29 @@
       "source": "indeed",
       "applyUrl": "https://employment.ku.edu/jobs/students/pool-student-hourly-entry-level-it-technician/34325br",
       "url": "https://trueinterview.io/jobs/university-of-kansas-pool-student-hourly-entry-level-it-technician-9dafe70496c1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "e202c0d2-4181-440c-86cd-a9b53254fe3b",
+      "company": "Wilken Software Group",
+      "title": "QUALITY ASSURANCE ENGINEER (M/W/D) – SOFTWARETESTING ENERGIEWIRTSCHAFT",
+      "locations": [
+        "Greven, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://de.indeed.com/viewjob?jk=42f0ca601c2ff9c7",
+      "url": "https://trueinterview.io/jobs/wilken-software-group-quality-assurance-engineer-m-w-d-e202c0d24181",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -13591,29 +13714,6 @@
       "url": "https://trueinterview.io/jobs/ion-software-developer-2027-leadership-development-program-houston-69f0418b7fe0",
       "postedAt": "2026-12-08T11:08:00.000Z",
       "updatedAt": "2026-12-08T11:08:00.000Z"
-    },
-    {
-      "id": "51a5d82e-de46-44e8-b7e1-792e41a0a45f",
-      "company": "Biq Consulting",
-      "title": "(Junior) Engineer AI & Automation (m/w/d)",
-      "locations": [
-        "Kiel, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://de.indeed.com/viewjob?jk=d9c34a1c7eaec518",
-      "url": "https://trueinterview.io/jobs/biq-consulting-junior-engineer-ai-and-automation-m-w-d-51a5d82ede46",
-      "postedAt": "2026-12-08T11:02:22.000Z",
-      "updatedAt": "2026-12-08T11:02:22.000Z"
     },
     {
       "id": "b07c60b6-5124-428b-86b2-1aab637866c5",
