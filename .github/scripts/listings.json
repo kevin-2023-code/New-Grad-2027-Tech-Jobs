@@ -6,86 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T18:09:12.052Z",
-  "count": 1769,
+  "listingsChangedAt": "2026-12-21T19:06:13.812Z",
+  "count": 1760,
   "listings": [
-    {
-      "id": "bebbcebc-974b-46c7-8783-cb02a47a32a5",
-      "company": "Real Chemistry",
-      "title": "Security Engineer, Application Security and Identity",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504807791/",
-      "url": "https://trueinterview.io/jobs/real-chemistry-security-engineer-application-security-and-identity-bebbcebc974b",
-      "postedAt": "2026-12-21T17:31:00.000Z",
-      "updatedAt": "2026-12-21T17:31:00.000Z"
-    },
-    {
-      "id": "6042c7ca-04cf-4053-bb0a-444c37e173da",
-      "company": "AceStack",
-      "title": "Actimize Infrastructure Engineer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504037894/",
-      "url": "https://trueinterview.io/jobs/acestack-actimize-infrastructure-engineer-6042c7ca04cf",
-      "postedAt": "2026-12-21T17:30:00.000Z",
-      "updatedAt": "2026-12-21T17:30:00.000Z"
-    },
-    {
-      "id": "5cc335d6-ebba-47a8-ae43-87d7b2c1b2e3",
-      "company": "Lawrence Livermore National Laboratory",
-      "title": "IT Infrastructure Engineer",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504829748/",
-      "url": "https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-it-infrastructure-engineer-5cc335d6ebba",
-      "postedAt": "2026-12-21T17:28:00.000Z",
-      "updatedAt": "2026-12-21T17:28:00.000Z"
-    },
     {
       "id": "a5ecf8c4-6766-4671-bfed-474b19da242a",
       "company": "GlobalFoundries",
@@ -162,31 +85,6 @@
       "updatedAt": "2026-12-21T16:59:00.000Z"
     },
     {
-      "id": "6cb95804-399c-4ffa-bc7d-7977d014ffa5",
-      "company": "The Judge Group",
-      "title": "Platform Engineer (DevOps) (1167186)",
-      "locations": [
-        "Vienna, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504030921/",
-      "url": "https://trueinterview.io/jobs/the-judge-group-platform-engineer-devops-1167186-6cb95804399c",
-      "postedAt": "2026-12-21T16:57:00.000Z",
-      "updatedAt": "2026-12-21T16:57:00.000Z"
-    },
-    {
       "id": "f21c51a7-c9c7-4c17-a381-4a55f994f5b0",
       "company": "ION",
       "title": "Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale",
@@ -260,104 +158,6 @@
       "url": "https://trueinterview.io/jobs/ibm-entry-level-hardware-developer-2027-poughkeepsie-ny-e12a12f0c9bc",
       "postedAt": "2026-12-21T16:42:00.000Z",
       "updatedAt": "2026-12-21T16:42:00.000Z"
-    },
-    {
-      "id": "97044713-63b6-4a2f-b58a-b90f98e1e4f2",
-      "company": "Collabera",
-      "title": "Security Engineer",
-      "locations": [
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504049063/",
-      "url": "https://trueinterview.io/jobs/collabera-security-engineer-9704471363b6",
-      "postedAt": "2026-12-21T16:38:00.000Z",
-      "updatedAt": "2026-12-21T16:38:00.000Z"
-    },
-    {
-      "id": "6d452084-5da4-4167-bbc2-0595fd11f64b",
-      "company": "Trilyon, Inc.",
-      "title": "IAM / Cloud Security Engineer",
-      "locations": [
-        "Raleigh-Durham-Chapel Hill Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504019922/",
-      "url": "https://trueinterview.io/jobs/trilyon-inc-iam-cloud-security-engineer-6d4520845da4",
-      "postedAt": "2026-12-21T16:38:00.000Z",
-      "updatedAt": "2026-12-21T16:38:00.000Z"
-    },
-    {
-      "id": "2cb0da86-c8b1-4994-b35e-f54b04feace0",
-      "company": "Lenovo",
-      "title": "Advisory Firmware Engineer-UEFI",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504003970/",
-      "url": "https://trueinterview.io/jobs/lenovo-advisory-firmware-engineer-uefi-2cb0da86c8b1",
-      "postedAt": "2026-12-21T16:33:00.000Z",
-      "updatedAt": "2026-12-21T16:33:00.000Z"
-    },
-    {
-      "id": "e1a47f17-5ee0-4e24-94fc-e2e3c4bbfd86",
-      "company": "Lockheed Martin",
-      "title": "Software Integration Engineer",
-      "locations": [
-        "Mawson Lakes, South Australia, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503111180/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-software-integration-engineer-e1a47f175ee0",
-      "postedAt": "2026-12-21T16:04:00.000Z",
-      "updatedAt": "2026-12-21T16:04:00.000Z"
     },
     {
       "id": "dfcfe5ac-c14c-446e-ad98-87c95f8f00ce",
@@ -485,6 +285,31 @@
       "updatedAt": "2026-12-21T12:37:00.000Z"
     },
     {
+      "id": "a11f9151-0aee-4b0f-9ec6-40b6cd7ea174",
+      "company": "LG Electronics",
+      "title": "R&D Hardware Engineer",
+      "locations": [
+        "Cibitung, West Java, Indonesia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503670316/",
+      "url": "https://trueinterview.io/jobs/lg-electronics-r-and-d-hardware-engineer-a11f91510aee",
+      "postedAt": "2026-12-21T10:55:00.000Z",
+      "updatedAt": "2026-12-21T10:55:00.000Z"
+    },
+    {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
       "company": "JustBacked",
       "title": "Platform Engineer, Internal Software Tools",
@@ -556,31 +381,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/104874104896",
       "url": "https://trueinterview.io/jobs/l3harris-associate-program-quality-engineer-d3f88db38b48",
-      "postedAt": "2026-12-21T06:00:00.000Z",
-      "updatedAt": "2026-12-21T06:00:00.000Z"
-    },
-    {
-      "id": "1a713be9-975d-41ed-83f2-2ef8b4b710fe",
-      "company": "Roche",
-      "title": "Software Development Engineer",
-      "locations": [
-        "Sant Cugat del Vallès, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.roche.com/de/de/job/202612-133002",
-      "url": "https://trueinterview.io/jobs/roche-software-development-engineer-1a713be9975d",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -38011,38 +37811,6 @@
       "url": "https://trueinterview.io/jobs/supply-chain-jobs-hub-bd-software-verification-engineer-e8a7f5b2123c",
       "postedAt": "2026-11-20T22:53:00.000Z",
       "updatedAt": "2026-11-20T22:53:00.000Z"
-    },
-    {
-      "id": "6a620400-c682-48f4-987c-04d44d4a3d9d",
-      "company": "Apple",
-      "title": "Engineer, Evolve - an Apple Services Rotation Program | Engineering New Grads",
-      "locations": [
-        "Cupertino, California, 95014, United States",
-        "New York City, New York, 10022, United States",
-        "Seattle, Washington, 98117, United States",
-        "Cupertino, CA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Cupertino, CA",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200695965/engineer-evolve-an-apple-services-rotation-program-engineering-new-grads",
-      "url": "https://trueinterview.io/jobs/apple-engineer-evolve-an-apple-services-rotation-program-6a620400c682",
-      "postedAt": "2026-11-20T22:37:33.000Z",
-      "updatedAt": "2026-11-20T22:37:33.000Z"
     },
     {
       "id": "cf3de5cb-702d-4d8c-a652-d5b47829c3a5",

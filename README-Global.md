@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 398 new-grad roles by category
+### Browse 397 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (152)
+💻 **[Software Engineering](#-software-engineering)** (151)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
@@ -48,7 +48,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 <tr><th>Company</th><th>Role</th><th>Location</th><th>Application</th><th>Age</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>Roche</strong></td><td>Software Development Engineer</td><td>Sant Cugat del Vallès, Spain</td><td><a href="https://careers.roche.com/de/de/job/202612-133002"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/roche-software-development-engineer-1a713be9975d?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>0d</td></tr>
 <tr><td><strong>Dun &amp; Bradstreet</strong></td><td>Associate AI Software Engineer (R-20368)</td><td>Dublin, Ireland (hybrid)</td><td><a href="https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/dun-and-bradstreet-associate-ai-software-engineer-r-20368-7236f281f83c?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>2d</td></tr>
 <tr><td>↳</td><td>Associate Data Engineer (R-20378)</td><td>Dublin, Ireland (hybrid)</td><td><a href="https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/dun-and-bradstreet-associate-data-engineer-r-20378-628a7b46c4fe?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>2d</td></tr>
 <tr><td>↳</td><td>Associate Software Engineer (R-20349)</td><td>Dublin, Ireland (hybrid)</td><td><a href="https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/dun-and-bradstreet-associate-software-engineer-r-20349-4dc55ae38479?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=new-grad-2027-tech-jobs"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>2d</td></tr>
