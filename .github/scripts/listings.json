@@ -6,9 +6,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T20:07:25.772Z",
-  "count": 1764,
+  "listingsChangedAt": "2026-12-21T21:06:36.766Z",
+  "count": 1771,
   "listings": [
+    {
+      "id": "26664e1a-c789-44c2-87db-99af79e3852f",
+      "company": "NULogic",
+      "title": "Agentic AI Identity and Authorization Engineer",
+      "locations": [
+        "Irving, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503134023/",
+      "url": "https://trueinterview.io/jobs/nulogic-agentic-ai-identity-and-authorization-engineer-26664e1ac789",
+      "postedAt": "2026-12-21T20:19:00.000Z",
+      "updatedAt": "2026-12-21T20:19:00.000Z"
+    },
+    {
+      "id": "a04771f3-b731-49e7-b8c8-58e4f36f7ab7",
+      "company": "iSoft",
+      "title": "AI infrastructure Engineer",
+      "locations": [
+        "Columbus, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504060792/",
+      "url": "https://trueinterview.io/jobs/isoft-ai-infrastructure-engineer-a04771f3b731",
+      "postedAt": "2026-12-21T20:18:00.000Z",
+      "updatedAt": "2026-12-21T20:18:00.000Z"
+    },
+    {
+      "id": "509045ed-76a5-48cf-a799-138d3b09d21a",
+      "company": "Jobot",
+      "title": "System Performance Test Engineer (VoIP)",
+      "locations": [
+        "Columbia, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494522175/",
+      "url": "https://trueinterview.io/jobs/jobot-system-performance-test-engineer-voip-509045ed76a5",
+      "postedAt": "2026-12-21T20:16:00.000Z",
+      "updatedAt": "2026-12-21T20:16:00.000Z"
+    },
     {
       "id": "cb7c8716-198b-451b-aada-5705d4ca051b",
       "company": "AgreeYa Solutions",
@@ -33,6 +108,33 @@
       "url": "https://trueinterview.io/jobs/agreeya-solutions-associate-software-engineer-cb7c8716198b",
       "postedAt": "2026-12-21T19:08:00.000Z",
       "updatedAt": "2026-12-21T19:08:00.000Z"
+    },
+    {
+      "id": "f6a5eb14-422a-47b6-a84e-dfc54417b43b",
+      "company": "Apptronik",
+      "title": "Machine Learning Engineer",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=6c529268178bef43",
+      "url": "https://trueinterview.io/jobs/apptronik-machine-learning-engineer-f6a5eb14422a",
+      "postedAt": "2026-12-21T19:06:47.000Z",
+      "updatedAt": "2026-12-21T19:06:47.000Z"
     },
     {
       "id": "325303a5-151b-4f74-bf29-0105d9411750",
@@ -212,31 +314,6 @@
       "updatedAt": "2026-12-21T16:55:00.000Z"
     },
     {
-      "id": "24eb5329-d0ab-4de3-b5d4-e203e6f89d92",
-      "company": "Aeon Nexus Corporation",
-      "title": "Solutions Associate (Entry Level) promoting to Solutions Analyst or Solutions Engineer",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=835662fcbb9b0d60",
-      "url": "https://trueinterview.io/jobs/aeon-nexus-corporation-solutions-associate-entry-level-promoting-24eb5329d0ab",
-      "postedAt": "2026-12-21T16:49:24.000Z",
-      "updatedAt": "2026-12-21T16:49:24.000Z"
-    },
-    {
       "id": "e12a12f0-c9bc-4a11-b5e6-b3d50bab98e6",
       "company": "IBM",
       "title": "Entry Level Hardware Developer 2027 -Poughkeepsie, NY",
@@ -260,6 +337,33 @@
       "url": "https://trueinterview.io/jobs/ibm-entry-level-hardware-developer-2027-poughkeepsie-ny-e12a12f0c9bc",
       "postedAt": "2026-12-21T16:42:00.000Z",
       "updatedAt": "2026-12-21T16:42:00.000Z"
+    },
+    {
+      "id": "248e387d-aff8-4b07-bd8f-885d790b8775",
+      "company": "Startekk Inc",
+      "title": "Software Engineer - Local Candidates only",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/StartekkInc/744000168275628-software-engineer-local-candidates-only",
+      "url": "https://trueinterview.io/jobs/startekk-inc-software-engineer-local-candidates-only-248e387daff8",
+      "postedAt": "2026-12-21T16:40:21.000Z",
+      "updatedAt": "2026-12-21T16:40:21.000Z"
     },
     {
       "id": "dfcfe5ac-c14c-446e-ad98-87c95f8f00ce",
@@ -462,6 +566,58 @@
       "updatedAt": "2026-12-21T06:41:00.000Z"
     },
     {
+      "id": "e891364e-9c15-4bbc-b84c-3ca5ecb7d5cd",
+      "company": "Diné Development Corporation",
+      "title": "Web Application Developer",
+      "locations": [
+        "Wright-Patterson AFB, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/Wright-Patterson-AFB-OH/Web-Application-Developer_JR100522",
+      "url": "https://trueinterview.io/jobs/dine-development-corporation-web-application-developer-e891364e9c15",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "09650f04-eb8c-45ca-9036-c32cf69d91fa",
+      "company": "JetBlue",
+      "title": "Engineer Software",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.jetblue.com/job/Chicago-Engineer-Software-IL-60666/1460272900/?feedId=302000",
+      "url": "https://trueinterview.io/jobs/jetblue-engineer-software-09650f04eb8c",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
       "id": "d3f88db3-8b48-4f8c-9141-a6ade2892e99",
       "company": "L3Harris",
       "title": "Associate, Program Quality Engineer",
@@ -483,6 +639,111 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/104874104896",
       "url": "https://trueinterview.io/jobs/l3harris-associate-program-quality-engineer-d3f88db38b48",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "d208a62e-6063-419e-8cf4-ec294bf72912",
+      "company": "State of Missouri",
+      "title": ".Net Application Developer #0ITK006",
+      "locations": [
+        "Jefferson City, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://hiretrue-prod.com/hiretrue/ce3/job-board/5effe9b2-4b89-494b-ac76-c45e25190768/b58569cf-5231-42ac-993f-db3f441aade1",
+      "url": "https://trueinterview.io/jobs/state-of-missouri-net-application-developer-0itk006-d208a62e6063",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "61e32184-126b-41bf-b42e-21265b364de6",
+      "company": "Teleflex",
+      "title": "DevOps Engineer",
+      "locations": [
+        "Morrisville, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.teleflex.com/job/Morrisville-DevOps-Engineer-NC-27560/1460259900/",
+      "url": "https://trueinterview.io/jobs/teleflex-devops-engineer-61e32184126b",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "a5be9186-0529-44f4-9756-b7ff3fb2b9ff",
+      "company": "the LEGO Group",
+      "title": "Embedded Firmware Engineer",
+      "locations": [
+        "Boston, MA",
+        "Remote"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.lego.com/en-us/careers/job/embedded-firmware-engineer-b1ecb894e45e1001ccea3b78d3f70000",
+      "url": "https://trueinterview.io/jobs/the-lego-group-embedded-firmware-engineer-a5be91860529",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "924743b6-2c48-495d-bb5e-5a7a927efae1",
+      "company": "U.S. Office of Personnel Management",
+      "title": "IT Software Engineer (Tech Force Dec 26)",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.usajobs.gov/job/897343300",
+      "url": "https://trueinterview.io/jobs/u-s-office-of-personnel-management-it-software-engineer-tech-force-924743b62c48",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -6412,33 +6673,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/j1s4p1w17us",
       "url": "https://trueinterview.io/jobs/alten-adas-software-engineer-90726f5739e6",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "e82ded4f-f319-4364-8b11-5e41fe3eb5c8",
-      "company": "Anduril",
-      "title": "Software Engineer",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/v9cq851q7us",
-      "url": "https://trueinterview.io/jobs/anduril-software-engineer-e82ded4ff319",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -14507,31 +14741,6 @@
       "source": "indeed",
       "applyUrl": "https://www.hsutx.edu/work-at-hsu/open-staff-positions/",
       "url": "https://trueinterview.io/jobs/hardin-simmons-university-system-administrator-exempt-3523eeb52db5",
-      "postedAt": "2026-12-08T06:00:00.000Z",
-      "updatedAt": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "id": "51629b4d-92f6-4e35-9ca4-8fff95ecdcfb",
-      "company": "ION Group",
-      "title": "Software Developer, 2027 Leadership Development Program",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/ion/3ce4e48e-ad33-4492-8109-25b34f34ee41",
-      "url": "https://trueinterview.io/jobs/ion-group-software-developer-2027-leadership-development-program-51629b4d92f6",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -38469,31 +38678,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-full-stack-engineer-asc-early-career-0f1b33efd8a6",
       "postedAt": "2026-11-20T16:06:00.000Z",
       "updatedAt": "2026-11-20T16:06:00.000Z"
-    },
-    {
-      "id": "bdaab6e7-2012-4a14-9c81-9a2a572cf15c",
-      "company": "Digital.ai",
-      "title": "Associate Software Engineer",
-      "locations": [
-        "Lafayette, Indiana Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492940449/",
-      "url": "https://trueinterview.io/jobs/digital-ai-associate-software-engineer-bdaab6e72012",
-      "postedAt": "2026-11-20T15:33:00.000Z",
-      "updatedAt": "2026-11-20T15:33:00.000Z"
     },
     {
       "id": "d73d1a10-f8d2-4ef7-8342-6aa8fabbc0e7",
