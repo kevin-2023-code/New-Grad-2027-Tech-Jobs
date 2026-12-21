@@ -6,9 +6,58 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T00:18:55.619Z",
-  "count": 1746,
+  "listingsChangedAt": "2026-12-21T01:11:57.155Z",
+  "count": 1747,
   "listings": [
+    {
+      "id": "7ea6e96f-e920-48fd-9787-b7255b96ca0b",
+      "company": "Insight Global",
+      "title": "MS SQL Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502978033/",
+      "url": "https://trueinterview.io/jobs/insight-global-ms-sql-developer-7ea6e96fe920",
+      "postedAt": "2026-12-21T00:29:00.000Z",
+      "updatedAt": "2026-12-21T00:29:00.000Z"
+    },
+    {
+      "id": "14e4401a-39ec-4d8d-bd1d-c80368588f2f",
+      "company": "The Brickers Foundation",
+      "title": "Process Automation Developer (volunteer role)",
+      "locations": [
+        "Remote",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=28e37699f00aa6d4",
+      "url": "https://trueinterview.io/jobs/the-brickers-foundation-process-automation-developer-volunteer-role-14e4401a39ec",
+      "postedAt": "2026-12-20T23:52:12.000Z",
+      "updatedAt": "2026-12-20T23:52:12.000Z"
+    },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
       "company": "MACOM",
@@ -437,31 +486,6 @@
       "url": "https://trueinterview.io/jobs/callsure-ai-machine-learning-engineer-9efdd861c978",
       "postedAt": "2026-12-19T23:02:00.000Z",
       "updatedAt": "2026-12-19T23:02:00.000Z"
-    },
-    {
-      "id": "3dae34f8-e590-4030-ac97-423c026f7a00",
-      "company": "Pape' Machinery Inc",
-      "title": "Service Desk Analyst-No Exp",
-      "locations": [
-        "East Wenatchee, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=b9b732695a08947e",
-      "url": "https://trueinterview.io/jobs/pape-machinery-inc-service-desk-analyst-no-exp-3dae34f8e590",
-      "postedAt": "2026-12-19T22:57:41.000Z",
-      "updatedAt": "2026-12-19T22:57:41.000Z"
     },
     {
       "id": "8994d829-3b97-4828-b1de-97e5cbd29ce5",
