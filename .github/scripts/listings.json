@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T11:07:03.060Z",
-  "count": 1748,
+  "listingsChangedAt": "2026-12-21T12:10:29.295Z",
+  "count": 1745,
   "listings": [
     {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
@@ -663,6 +663,31 @@
       "updatedAt": "2026-12-19T11:08:00.000Z"
     },
     {
+      "id": "fa93c25e-e866-43e7-bcca-aec21e21874d",
+      "company": "Grambling State University",
+      "title": "QA Analyst (IT Statewide Analyst 1, 2, or 3, PMO 50692227)",
+      "locations": [
+        "Baton Rouge, LA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.governmentjobs.com/careers/louisiana/jobs/5585467/qa-analyst-it-statewide-analyst-1-2-or-3-pmo-50692227",
+      "url": "https://trueinterview.io/jobs/grambling-state-university-qa-analyst-it-statewide-analyst-1-2-or-3-fa93c25ee866",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
+    },
+    {
       "id": "f647fa8c-9f99-4003-aa5e-e2941967488d",
       "company": "McLaughlin Research Corporation",
       "title": "Junior Engineer",
@@ -1303,33 +1328,6 @@
       "updatedAt": "2026-12-18T14:27:34.000Z"
     },
     {
-      "id": "f113fcf7-be12-4309-b758-30405b704afe",
-      "company": "adm-Indicia",
-      "title": "Data Scientist",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.admgroup.com/postings/8ec3a391-ee76-4b0c-aa3d-18ccef91dc46",
-      "url": "https://trueinterview.io/jobs/adm-indicia-data-scientist-f113fcf7be12",
-      "postedAt": "2026-12-18T14:14:50.000Z",
-      "updatedAt": "2026-12-18T14:14:50.000Z"
-    },
-    {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
       "company": "KowiKan",
       "title": "Quantitative Analyst / Quantitative Researcher",
@@ -1405,6 +1403,29 @@
       "url": "https://trueinterview.io/jobs/ford-motor-company-electronics-hardware-engineer-failure-analysis-ed1b704ebbd3",
       "postedAt": "2026-12-18T11:35:00.000Z",
       "updatedAt": "2026-12-18T11:35:00.000Z"
+    },
+    {
+      "id": "a9ee4bb1-3bca-4b07-8ac9-20c58a09485f",
+      "company": "Bosch",
+      "title": "PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems",
+      "locations": [
+        "Renningen, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000167858493-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems",
+      "url": "https://trueinterview.io/jobs/bosch-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-a9ee4bb13bca",
+      "postedAt": "2026-12-18T11:11:55.000Z",
+      "updatedAt": "2026-12-18T11:11:55.000Z"
     },
     {
       "id": "50ed612e-1bfe-46bd-aff0-77a22551f4f2",
@@ -1740,60 +1761,6 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
-      "id": "b7e64ad9-f42b-49f2-bf02-fa85624eac06",
-      "company": "ERNI Schweiz AG",
-      "title": "Data Engineer - AWS, Snowflake & dbt",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.betterask.erni/es-es/spain-jobs/8911543/",
-      "url": "https://trueinterview.io/jobs/erni-schweiz-ag-data-engineer-aws-snowflake-and-dbt-b7e64ad9f42b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "40b8f541-046f-45e6-8025-5ac223fc4156",
-      "company": "ERNI Spain",
-      "title": "Data Engineer - AWS, Snowflake & dbt",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://spainteam.betterask.erni/jobs/8911543-data-engineer-aws-snowflake-dbt",
-      "url": "https://trueinterview.io/jobs/erni-spain-data-engineer-aws-snowflake-and-dbt-40b8f541046f",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
       "company": "Intel Corporation",
       "title": "Facilities Gas Systems Engineer",
@@ -1815,58 +1782,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "7b23720a-4b46-449d-b081-282e93b9fa62",
-      "company": "Lubrizol",
-      "title": "Data Scientist - Operations Analytics & Optimization",
-      "locations": [
-        "Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lubrizol.com/job/Sant-Cugat-del-Valles-Data-Scientist-Operations-Analytics-&-Optimization-B-8173/1459855000/",
-      "url": "https://trueinterview.io/jobs/lubrizol-data-scientist-operations-analytics-and-optimization-7b23720a4b46",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "c3a11d5b-208c-450c-bc33-f26f2cad4171",
-      "company": "MAPFRE Insurance",
-      "title": "DATA SCIENTIST",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mapfre.com/job/MADRID-DATA-SCIENTIST-M/1467888033/",
-      "url": "https://trueinterview.io/jobs/mapfre-insurance-data-scientist-c3a11d5b208c",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
