@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T10:07:56.376Z",
-  "count": 1746,
+  "listingsChangedAt": "2026-12-21T11:07:03.060Z",
+  "count": 1748,
   "listings": [
     {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
@@ -1303,6 +1303,33 @@
       "updatedAt": "2026-12-18T14:27:34.000Z"
     },
     {
+      "id": "f113fcf7-be12-4309-b758-30405b704afe",
+      "company": "adm-Indicia",
+      "title": "Data Scientist",
+      "locations": [
+        "Madrid, Spain"
+      ],
+      "cities": [
+        "Madrid"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.admgroup.com/postings/8ec3a391-ee76-4b0c-aa3d-18ccef91dc46",
+      "url": "https://trueinterview.io/jobs/adm-indicia-data-scientist-f113fcf7be12",
+      "postedAt": "2026-12-18T14:14:50.000Z",
+      "updatedAt": "2026-12-18T14:14:50.000Z"
+    },
+    {
       "id": "0ecb56aa-9660-4f28-8396-98fc1a9415ca",
       "company": "KowiKan",
       "title": "Quantitative Analyst / Quantitative Researcher",
@@ -1713,6 +1740,60 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "b7e64ad9-f42b-49f2-bf02-fa85624eac06",
+      "company": "ERNI Schweiz AG",
+      "title": "Data Engineer - AWS, Snowflake & dbt",
+      "locations": [
+        "Barcelona, Spain"
+      ],
+      "cities": [
+        "Barcelona"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.betterask.erni/es-es/spain-jobs/8911543/",
+      "url": "https://trueinterview.io/jobs/erni-schweiz-ag-data-engineer-aws-snowflake-and-dbt-b7e64ad9f42b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "40b8f541-046f-45e6-8025-5ac223fc4156",
+      "company": "ERNI Spain",
+      "title": "Data Engineer - AWS, Snowflake & dbt",
+      "locations": [
+        "Barcelona, Spain"
+      ],
+      "cities": [
+        "Barcelona"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://spainteam.betterask.erni/jobs/8911543-data-engineer-aws-snowflake-dbt",
+      "url": "https://trueinterview.io/jobs/erni-spain-data-engineer-aws-snowflake-and-dbt-40b8f541046f",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "f72d6c48-1c0b-4cf8-978d-253746102970",
       "company": "Intel Corporation",
       "title": "Facilities Gas Systems Engineer",
@@ -1734,6 +1815,58 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "7b23720a-4b46-449d-b081-282e93b9fa62",
+      "company": "Lubrizol",
+      "title": "Data Scientist - Operations Analytics & Optimization",
+      "locations": [
+        "Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lubrizol.com/job/Sant-Cugat-del-Valles-Data-Scientist-Operations-Analytics-&-Optimization-B-8173/1459855000/",
+      "url": "https://trueinterview.io/jobs/lubrizol-data-scientist-operations-analytics-and-optimization-7b23720a4b46",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "c3a11d5b-208c-450c-bc33-f26f2cad4171",
+      "company": "MAPFRE Insurance",
+      "title": "DATA SCIENTIST",
+      "locations": [
+        "Madrid, Spain"
+      ],
+      "cities": [
+        "Madrid"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.mapfre.com/job/MADRID-DATA-SCIENTIST-M/1467888033/",
+      "url": "https://trueinterview.io/jobs/mapfre-insurance-data-scientist-c3a11d5b208c",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -11324,31 +11457,6 @@
       "url": "https://trueinterview.io/jobs/tandem-diabetes-care-analytics-engineer-i-07cecb99c593",
       "postedAt": "2026-12-10T04:21:00.000Z",
       "updatedAt": "2026-12-10T04:21:00.000Z"
-    },
-    {
-      "id": "ecc9d8d1-a82f-430a-933b-0b7c7269615c",
-      "company": "AZZO Pty Ltd",
-      "title": "Control Engineer 1",
-      "locations": [
-        "Pine Brook, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.employmenthero.com/application_jobs/537f4e7b-3f0b-41d9-a618-b1dfc4c4167b/view",
-      "url": "https://trueinterview.io/jobs/azzo-pty-ltd-control-engineer-1-ecc9d8d1a82f",
-      "postedAt": "2026-12-10T02:40:34.000Z",
-      "updatedAt": "2026-12-10T02:40:34.000Z"
     },
     {
       "id": "fbe547d2-37bc-4f0e-b04f-28fc9252b3eb",
@@ -27543,31 +27651,6 @@
       "updatedAt": "2026-11-29T13:22:00.000Z"
     },
     {
-      "id": "d23bbc29-402e-4a2c-a9ff-635ecdd9aa52",
-      "company": "KLA",
-      "title": "KLAS SWIFT Product Installation Engineer (학사신입가능)",
-      "locations": [
-        "Hwaseong, Gyeonggi, South Korea"
-      ],
-      "cities": [],
-      "countries": [
-        "South Korea"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4444267327/",
-      "url": "https://trueinterview.io/jobs/kla-klas-swift-product-installation-engineer-d23bbc29402e",
-      "postedAt": "2026-11-29T12:53:00.000Z",
-      "updatedAt": "2026-11-29T12:53:00.000Z"
-    },
-    {
       "id": "6403446c-7221-4932-a778-dd76b237dafc",
       "company": "Singular Recruitment",
       "title": "Forward Deployed Engineer",
@@ -37143,32 +37226,6 @@
       "url": "https://trueinterview.io/jobs/osi-vision-llc-cybersecurity-compliance-analyst-i-25281ed2a8aa",
       "postedAt": "2026-11-21T03:06:00.000Z",
       "updatedAt": "2026-11-21T03:06:00.000Z"
-    },
-    {
-      "id": "0caf45bd-92e6-4740-a899-34dfb02b3681",
-      "company": "Parsons Corporation",
-      "title": "Associate Software Engineer",
-      "locations": [
-        "Virginia, United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.parsons.com/jobs/associate-software-engineer-virtual-r-188926-jobs--engineering--",
-      "url": "https://trueinterview.io/jobs/parsons-corporation-associate-software-engineer-0caf45bd92e6",
-      "postedAt": "2026-11-21T01:12:00.000Z",
-      "updatedAt": "2026-11-21T01:12:00.000Z"
     },
     {
       "id": "01c265b5-f4bb-49e7-ad47-23b3e18a0361",
