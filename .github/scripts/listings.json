@@ -6,15 +6,15 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T07:09:14.350Z",
-  "count": 1746,
+  "listingsChangedAt": "2026-12-21T08:11:23.178Z",
+  "count": 1747,
   "listings": [
     {
-      "id": "faf4721f-03d9-42b6-a1cf-5df252f07385",
-      "company": "Torentify",
-      "title": "Angular Full Stack Developer",
+      "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
+      "company": "JustBacked",
+      "title": "Platform Engineer, Internal Software Tools",
       "locations": [
-        "United States"
+        "Long Beach, CA"
       ],
       "cities": [],
       "countries": [
@@ -23,16 +23,41 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Full-Stack Engineer",
+      "role": "Platform Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504568283/",
-      "url": "https://trueinterview.io/jobs/torentify-angular-full-stack-developer-faf4721f03d9",
-      "postedAt": "2026-12-21T06:16:00.000Z",
-      "updatedAt": "2026-12-21T06:16:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502860235/",
+      "url": "https://trueinterview.io/jobs/justbacked-platform-engineer-internal-software-tools-9e16742c9be7",
+      "postedAt": "2026-12-21T06:54:00.000Z",
+      "updatedAt": "2026-12-21T06:54:00.000Z"
+    },
+    {
+      "id": "7c9be5a9-5bd4-4b19-aa14-8e04d4bab059",
+      "company": "Archer",
+      "title": "Electrical Engineer 1 - (RCP Hardware)(Onsite)",
+      "locations": [
+        "Cedar Rapids, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503639906/",
+      "url": "https://trueinterview.io/jobs/archer-electrical-engineer-1-rcp-hardware-onsite-7c9be5a95bd4",
+      "postedAt": "2026-12-21T06:41:00.000Z",
+      "updatedAt": "2026-12-21T06:41:00.000Z"
     },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
@@ -1613,6 +1638,31 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "9240f390-2f34-4970-8279-692be8d33c41",
+      "company": "Chopard",
+      "title": "Data Engineer (H/F)",
+      "locations": [
+        "Meyrin, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://chopard.csod.com/ux/ats/careersite/1/home/requisition/2772?c=chopard&lang=de-DE",
+      "url": "https://trueinterview.io/jobs/chopard-data-engineer-h-f-9240f3902f34",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "4073268d-6813-4cef-9cab-d3cdc493df33",
       "company": "Cummins",
       "title": "RMTC Structural and Dynamic Systems Engineer",
@@ -1709,31 +1759,6 @@
       "source": "indeed",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Gas-Systems-Engineer_JR0289868",
       "url": "https://trueinterview.io/jobs/intel-corporation-facilities-gas-systems-engineer-f72d6c481c0b",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "f2855a0b-0081-4661-8b1c-a634832fbee7",
-      "company": "IT Partner España",
-      "title": "Backend Developer Specialist (Java & Apache Kafka)",
-      "locations": [
-        "En remoto, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://it-partner-espana.viterbit.site/backend-developer-specialist-java-apache-kafka-3YH4ZrbSzkuq/",
-      "url": "https://trueinterview.io/jobs/it-partner-espana-backend-developer-specialist-java-and-apache-f2855a0b0081",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
