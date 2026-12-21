@@ -6,38 +6,38 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T13:07:59.439Z",
-  "count": 1749,
+  "listingsChangedAt": "2026-12-21T14:07:55.742Z",
+  "count": 1747,
   "listings": [
     {
-      "id": "f7f8ad4a-0c83-48af-897a-01b7429f51d7",
-      "company": "Synthires",
-      "title": "Quantitative Finance Researcher (Remote | $400K–$800K/year)",
+      "id": "5b9c4372-b768-4d86-a988-8c0a2157c871",
+      "company": "Marquette Transportation Company, LLC",
+      "title": "Business Technology Analyst/Developer",
       "locations": [
-        "United States"
+        "Paducah, KY"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "remote",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502876753/",
-      "url": "https://trueinterview.io/jobs/synthires-quantitative-finance-researcher-remote-400k-800k-year-f7f8ad4a0c83",
-      "postedAt": "2026-12-21T12:18:00.000Z",
-      "updatedAt": "2026-12-21T12:18:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494426515/",
+      "url": "https://trueinterview.io/jobs/marquette-transportation-company-llc-business-technology-analyst-5b9c4372b768",
+      "postedAt": "2026-12-21T13:02:58.000Z",
+      "updatedAt": "2026-12-21T13:02:58.000Z"
     },
     {
-      "id": "772f6a94-5f79-4ed5-9ba9-bed528c51585",
-      "company": "Synthires",
-      "title": "Financial Research Scientist (Remote | $400K–$800K/year)",
+      "id": "d68cd589-64e3-4b9b-b971-3acdad8cf3aa",
+      "company": "Hired",
+      "title": "Analytics Engineer (Remote)",
       "locations": [
         "United States"
       ],
@@ -48,41 +48,16 @@
       "remote": "remote",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Research Scientist",
+      "role": "Data Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502873916/",
-      "url": "https://trueinterview.io/jobs/synthires-financial-research-scientist-remote-400k-800k-year-772f6a945f79",
-      "postedAt": "2026-12-21T12:15:00.000Z",
-      "updatedAt": "2026-12-21T12:15:00.000Z"
-    },
-    {
-      "id": "6f09ae7a-d24c-4882-9da2-c79d9e360335",
-      "company": "SECON-DELTA",
-      "title": "Information Systems Security Engineer (ISSE 3) TS/SCI - FS Poly",
-      "locations": [
-        "Laurel, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502890325/",
-      "url": "https://trueinterview.io/jobs/secon-delta-information-systems-security-engineer-isse-3-ts-sci-fs-6f09ae7ad24c",
-      "postedAt": "2026-12-21T12:14:00.000Z",
-      "updatedAt": "2026-12-21T12:14:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503691966/",
+      "url": "https://trueinterview.io/jobs/hired-analytics-engineer-remote-d68cd58964e3",
+      "postedAt": "2026-12-21T12:37:00.000Z",
+      "updatedAt": "2026-12-21T12:37:00.000Z"
     },
     {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
@@ -1857,6 +1832,31 @@
       "source": "indeed",
       "applyUrl": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213",
       "url": "https://trueinterview.io/jobs/electric-power-research-institute-data-science-machine-learning-f1abb9185ba1",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "2226afb5-7098-4415-9048-6f14bb7a37b5",
+      "company": "HP",
+      "title": "Graduate Software Robotics Engineer",
+      "locations": [
+        "Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670",
+      "url": "https://trueinterview.io/jobs/hp-graduate-software-robotics-engineer-2226afb57098",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -44900,58 +44900,6 @@
       "url": "https://trueinterview.io/jobs/chaos-industries-forward-deployed-engineer-software-81ebe4765006",
       "postedAt": "2026-10-22T15:04:24.000Z",
       "updatedAt": "2026-10-22T15:04:29.000Z"
-    },
-    {
-      "id": "4e93a38e-7ee0-48f1-85ed-70ac21b7ec0f",
-      "company": "SAP IT Business Systeme",
-      "title": "Platform Engineer for HANA Cloud SQL Optimizer",
-      "locations": [
-        "Seoul, Korea, republic of"
-      ],
-      "cities": [
-        "Seoul"
-      ],
-      "countries": [
-        "South Korea"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000157143970-platform-engineer-for-hana-cloud-sql-optimizer",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-platform-engineer-for-hana-cloud-sql-4e93a38e7ee0",
-      "postedAt": "2026-10-22T14:01:37.000Z",
-      "updatedAt": "2026-10-22T14:01:37.000Z"
-    },
-    {
-      "id": "eb2fb34b-87b0-4028-ae90-3b996e05018c",
-      "company": "SOCOTEC Group",
-      "title": "[STAGE] Data Scientist H/F",
-      "locations": [
-        "Palaiseau, Île-de-France, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Socotec/744000157135861--stage-data-scientist-h-f",
-      "url": "https://trueinterview.io/jobs/socotec-group-stage-data-scientist-h-f-eb2fb34b87b0",
-      "postedAt": "2026-10-22T13:34:07.000Z",
-      "updatedAt": "2026-10-22T13:34:07.000Z"
     }
   ]
 }
