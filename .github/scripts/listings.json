@@ -6,9 +6,111 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T19:06:13.812Z",
-  "count": 1760,
+  "listingsChangedAt": "2026-12-21T20:07:25.772Z",
+  "count": 1764,
   "listings": [
+    {
+      "id": "cb7c8716-198b-451b-aada-5705d4ca051b",
+      "company": "AgreeYa Solutions",
+      "title": "Associate Software Engineer",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504058739/",
+      "url": "https://trueinterview.io/jobs/agreeya-solutions-associate-software-engineer-cb7c8716198b",
+      "postedAt": "2026-12-21T19:08:00.000Z",
+      "updatedAt": "2026-12-21T19:08:00.000Z"
+    },
+    {
+      "id": "325303a5-151b-4f74-bf29-0105d9411750",
+      "company": "Autodesk",
+      "title": "Software Engineer - Intelligent Experiences",
+      "locations": [
+        "Bengaluru, Karnataka, India"
+      ],
+      "cities": [
+        "Bengaluru"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503671659/",
+      "url": "https://trueinterview.io/jobs/autodesk-software-engineer-intelligent-experiences-325303a5151b",
+      "postedAt": "2026-12-21T17:57:00.000Z",
+      "updatedAt": "2026-12-21T18:19:00.000Z"
+    },
+    {
+      "id": "6450b401-a52f-49cf-8823-d7145e77c0fb",
+      "company": "Omterra",
+      "title": "Mechanical Designer – Engineering Training & Acceleration | Reciprocating Product Line",
+      "locations": [
+        "Painted Post, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504040960/",
+      "url": "https://trueinterview.io/jobs/omterra-mechanical-designer-engineering-training-and-acceleration-6450b401a52f",
+      "postedAt": "2026-12-21T18:17:00.000Z",
+      "updatedAt": "2026-12-21T18:17:00.000Z"
+    },
+    {
+      "id": "147cacea-cf19-4e69-81ae-7fc727b7040a",
+      "company": "Omterra",
+      "title": "Mechanical Engineer – GETAP, Engineering Training & Acceleration Program | Reciprocating Product Line",
+      "locations": [
+        "Painted Post, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504059384/",
+      "url": "https://trueinterview.io/jobs/omterra-mechanical-engineer-getap-engineering-training-147caceacf19",
+      "postedAt": "2026-12-21T18:17:00.000Z",
+      "updatedAt": "2026-12-21T18:17:00.000Z"
+    },
     {
       "id": "a5ecf8c4-6766-4671-bfed-474b19da242a",
       "company": "GlobalFoundries",
