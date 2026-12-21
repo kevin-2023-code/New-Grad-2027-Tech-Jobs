@@ -6,9 +6,186 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T16:07:55.432Z",
-  "count": 1751,
+  "listingsChangedAt": "2026-12-21T17:06:22.799Z",
+  "count": 1759,
   "listings": [
+    {
+      "id": "081a359b-ac1f-425d-b94d-16d4fda95ff0",
+      "company": "Torentify",
+      "title": "Front End Web Developer - Remote Opportunity",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504803560/",
+      "url": "https://trueinterview.io/jobs/torentify-front-end-web-developer-remote-opportunity-081a359bac1f",
+      "postedAt": "2026-12-21T16:21:00.000Z",
+      "updatedAt": "2026-12-21T16:21:00.000Z"
+    },
+    {
+      "id": "074b954c-963a-433f-b429-14871f541288",
+      "company": "Teradyne",
+      "title": "Electrical and Software Engineer (Compute Test, Agoura Hills, CA)",
+      "locations": [
+        "Agoura Hills, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477748252/",
+      "url": "https://trueinterview.io/jobs/teradyne-electrical-and-software-engineer-compute-test-agoura-hills-074b954c963a",
+      "postedAt": "2026-12-21T16:10:00.000Z",
+      "updatedAt": "2026-12-21T16:10:00.000Z"
+    },
+    {
+      "id": "14ff4c2a-de06-4680-9fa5-8035661ecdb7",
+      "company": "Precision Technologies",
+      "title": "Salesforce Developer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504024458/",
+      "url": "https://trueinterview.io/jobs/precision-technologies-salesforce-developer-14ff4c2ade06",
+      "postedAt": "2026-12-21T16:07:00.000Z",
+      "updatedAt": "2026-12-21T16:07:00.000Z"
+    },
+    {
+      "id": "146b1f76-35ed-4022-8f2c-32108ae052dc",
+      "company": "Ventures Unlimited Inc",
+      "title": ".Net Full stack Developer-North Charleston/ Ladson, SC",
+      "locations": [
+        "North Charleston, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504013799/",
+      "url": "https://trueinterview.io/jobs/ventures-unlimited-inc-net-full-stack-developer-north-charleston-146b1f7635ed",
+      "postedAt": "2026-12-21T15:59:00.000Z",
+      "updatedAt": "2026-12-21T15:59:00.000Z"
+    },
+    {
+      "id": "14cdb680-6c37-478e-945c-691c01a2dfa2",
+      "company": "Nickerson Talent Solutions",
+      "title": "Forward Deployed Engineer (FDE)",
+      "locations": [
+        "Denver, CO"
+      ],
+      "cities": [
+        "Denver, CO"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500002387/",
+      "url": "https://trueinterview.io/jobs/nickerson-talent-solutions-forward-deployed-engineer-fde-14cdb6806c37",
+      "postedAt": "2026-12-21T15:53:00.000Z",
+      "updatedAt": "2026-12-21T15:53:00.000Z"
+    },
+    {
+      "id": "11759404-e3c1-4c04-a683-912280c8cc1a",
+      "company": "Crewlia",
+      "title": "Software Engineer - Backend",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504821130/",
+      "url": "https://trueinterview.io/jobs/crewlia-software-engineer-backend-11759404e3c1",
+      "postedAt": "2026-12-21T15:22:00.000Z",
+      "updatedAt": "2026-12-21T15:22:00.000Z"
+    },
+    {
+      "id": "06e424c3-4a7e-4927-a115-96c46572e5d8",
+      "company": "Focuz Mindz Inc.",
+      "title": "Full Stack .NET Developer with .NET Framework 4.7+ - ONLY W2 CANDIDATES - H1 TRASNFER ARE WELCOME TO APPLY",
+      "locations": [
+        "Irving, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503112037/",
+      "url": "https://trueinterview.io/jobs/focuz-mindz-inc-full-stack-net-developer-with-net-framework-4-7-06e424c34a7e",
+      "postedAt": "2026-12-21T15:22:00.000Z",
+      "updatedAt": "2026-12-21T15:22:00.000Z"
+    },
     {
       "id": "dfcfe5ac-c14c-446e-ad98-87c95f8f00ce",
       "company": "Tata Consultancy Services",
@@ -33,6 +210,31 @@
       "url": "https://trueinterview.io/jobs/tata-consultancy-services-junior-java-developer-dfcfe5acc14c",
       "postedAt": "2026-12-21T15:11:00.000Z",
       "updatedAt": "2026-12-21T15:11:00.000Z"
+    },
+    {
+      "id": "2784eed8-5797-46e4-ac7d-60594786b3c5",
+      "company": "Tap Growth ai",
+      "title": "Infrastructure Developer – PowerShell / Radia",
+      "locations": [
+        "Plano, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504028328/",
+      "url": "https://trueinterview.io/jobs/tap-growth-ai-infrastructure-developer-powershell-radia-2784eed85797",
+      "postedAt": "2026-12-21T15:09:00.000Z",
+      "updatedAt": "2026-12-21T15:09:00.000Z"
     },
     {
       "id": "7b46656f-a1ae-4baa-85fb-08d16c3a85c6",
@@ -233,6 +435,33 @@
       "url": "https://trueinterview.io/jobs/first-leap-volunteer-robotics-engineer-researcher-e32a364c7648",
       "postedAt": "2026-12-21T00:56:27.000Z",
       "updatedAt": "2026-12-21T00:56:27.000Z"
+    },
+    {
+      "id": "1a5ca878-0086-4629-a6a2-aabceabc7e52",
+      "company": "iManage",
+      "title": "Applied AI Engineer (2026 or 2027 Grad)",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500798377/",
+      "url": "https://trueinterview.io/jobs/imanage-applied-ai-engineer-2026-or-2027-grad-1a5ca8780086",
+      "postedAt": "2026-12-21T00:00:00.000Z",
+      "updatedAt": "2026-12-21T00:00:00.000Z"
     },
     {
       "id": "d96b3e86-f584-4c05-a443-206748027fe6",
@@ -1141,31 +1370,6 @@
       "url": "https://trueinterview.io/jobs/fuku-software-engineer-member-of-technical-staff-7c4c6d6ead22",
       "postedAt": "2026-12-18T19:17:00.000Z",
       "updatedAt": "2026-12-18T19:17:00.000Z"
-    },
-    {
-      "id": "1437e845-a421-4cdb-a178-d293ee1f77bd",
-      "company": "VySystems",
-      "title": "Java Backend Developer",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504150272/",
-      "url": "https://trueinterview.io/jobs/vysystems-java-backend-developer-1437e845a421",
-      "postedAt": "2026-12-18T19:16:00.000Z",
-      "updatedAt": "2026-12-18T19:16:00.000Z"
     },
     {
       "id": "2217dfba-9f7b-4aaf-a68c-a1974a14c092",
