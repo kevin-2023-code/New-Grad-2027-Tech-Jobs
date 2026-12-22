@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 598 new-grad roles by category
+### Browse 602 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (190)
+💻 **[Software Engineering](#-software-engineering)** (193) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (186)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (187)
 
 ---
 
@@ -33,7 +33,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (239)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -47,6 +47,9 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Trimble** | Software Engineer | Westminster, CO | [![Apply](assets/apply.svg)](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Engineer_R57531) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trimble-software-engineer-9b736b2f2515?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Esri** | GIS Solution Engineer - Education | Vienna, VA | [![Apply](assets/apply.svg)](https://grnh.se/ku5q64zu7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/esri-gis-solution-engineer-education-b510e35a4a9a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| ↳ | GIS Solution Engineer - Intel | Washington, DC | [![Apply](assets/apply.svg)](https://grnh.se/8sh82g5v7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/esri-gis-solution-engineer-intel-f219aaba71f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Executive Decision** | Salesforce Developer | Remote (US) | [![Apply](assets/apply.svg)](https://executive-decision-llc.careerplug.com/j/038n536) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/executive-decision-salesforce-developer-b71e59203cf3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **HII** | Software Engineer, Associate (Engineer Software 1) | Columbia, MD (hybrid) | [![Apply](assets/apply.svg)](https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer%2C-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-software-engineer-associate-engineer-software-1-47b97013b4a6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Teradyne** | Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460436900/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-software-engineer-new-college-graduate-teradyne-agoura-f03d9af72809?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -496,6 +499,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | :---: | --- |
 | **Kiewit** | Integrative Engineering (IETS) Analyst - Kiewit Infrastructure Engineers - 2027 | Oakville, ON, Canada (hybrid) | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?career_ns=job_listing&company=Kiewit&rcm_site_locale=en_US&career_job_req_id=181995) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kiewit-integrative-engineering-iets-analyst-kiewit-infrastructure-5652b26ce19a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **L3Harris** | Associate, Program Quality Engineer | Canoga Park, CA | [![Apply](assets/apply.svg)](https://careers.harris.com/job/-/-/4832/104874104896) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/l3harris-associate-program-quality-engineer-d3f88db38b48?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Rehlko** | Manufacturing Engineer - Home Energy | Hattiesburg, MS | [![Apply](assets/apply.svg)](https://rehlko.wd12.myworkdayjobs.com/en-US/Reh/job/HattiesburgMS/Manufacturing-Engineer---Home-Energy_R05285-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rehlko-manufacturing-engineer-home-energy-299149561c92?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **GEI Consultants** | Project Engineer | Bakersfield, CA (hybrid) | [![Apply](assets/apply.svg)](https://jointeamgei.geiconsultants.com/jobs/17900059-project-engineer?tm_job=856311&tm_event=view&tm_company=90289) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gei-consultants-project-engineer-7879b5a5ed59?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **McLaughlin Research Corporation** | Junior Engineer | Keyport, WA | [![Apply](assets/apply.svg)](https://mrcds.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=739&site_id=148) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mclaughlin-research-corporation-junior-engineer-f647fa8c9f99?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Cummins** | RMTC Structural and Dynamic Systems Engineer | Whitakers, NC | [![Apply](assets/apply.svg)](https://cummins.jobs/73ACE94BEF344FD0B4C1A35D1A977B1F/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cummins-rmtc-structural-and-dynamic-systems-engineer-4073268d6813?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
