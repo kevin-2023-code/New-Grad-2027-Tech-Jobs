@@ -6,35 +6,108 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T23:07:17.080Z",
-  "count": 1763,
+  "listingsChangedAt": "2026-12-22T00:17:37.272Z",
+  "count": 1759,
   "listings": [
     {
-      "id": "b5128b20-1234-41cc-ba3c-467c4d5fadd5",
-      "company": "Runlayer",
-      "title": "Applied AI Engineer",
+      "id": "1ccfcda6-fcc0-4530-88f8-59a139681f16",
+      "company": "Lumen Technologies",
+      "title": "SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping",
       "locations": [
-        "San Francisco, CA"
+        "United States"
       ],
-      "cities": [
-        "San Francisco, CA"
-      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504073546/",
-      "url": "https://trueinterview.io/jobs/runlayer-applied-ai-engineer-b5128b201234",
-      "postedAt": "2026-12-21T22:26:00.000Z",
-      "updatedAt": "2026-12-21T22:26:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504882688/",
+      "url": "https://trueinterview.io/jobs/lumen-technologies-software-engineer-ii-ai-native-development-1ccfcda6fcc0",
+      "postedAt": "2026-12-21T23:15:00.000Z",
+      "updatedAt": "2026-12-21T23:15:00.000Z"
+    },
+    {
+      "id": "072fd372-ca7c-4b47-9f2f-3a6bdb54e70c",
+      "company": "Lumen Technologies",
+      "title": "SOFTWARE ENGINEER II - San Jose, California",
+      "locations": [
+        "California, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504898208/",
+      "url": "https://trueinterview.io/jobs/lumen-technologies-software-engineer-ii-san-jose-california-072fd372ca7c",
+      "postedAt": "2026-12-21T23:09:00.000Z",
+      "updatedAt": "2026-12-21T23:09:00.000Z"
+    },
+    {
+      "id": "f03d9af7-2809-4a7a-9b2a-bcc7a60a6b15",
+      "company": "Teradyne",
+      "title": "Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA)",
+      "locations": [
+        "Agoura Hills, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503115978/",
+      "url": "https://trueinterview.io/jobs/teradyne-software-engineer-new-college-graduate-teradyne-agoura-f03d9af72809",
+      "postedAt": "2026-12-21T23:08:00.000Z",
+      "updatedAt": "2026-12-21T23:08:00.000Z"
+    },
+    {
+      "id": "7aff0160-486e-4b96-b971-eab90e5a0439",
+      "company": "Home Service Network, Inc.",
+      "title": "Customer Support Representative/Technical Support Agent - Laptops and Tablets",
+      "locations": [
+        "Carlstadt, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=aa4edecd8bc8f201",
+      "url": "https://trueinterview.io/jobs/home-service-network-inc-customer-support-representative-technical-7aff0160486e",
+      "postedAt": "2026-12-21T21:56:31.000Z",
+      "updatedAt": "2026-12-21T21:56:31.000Z"
     },
     {
       "id": "37064df2-932d-4c1a-8a4e-6b9f6681b736",
@@ -291,31 +364,6 @@
       "updatedAt": "2026-12-21T16:55:00.000Z"
     },
     {
-      "id": "24eb5329-d0ab-4de3-b5d4-e203e6f89d92",
-      "company": "Aeon Nexus Corporation",
-      "title": "Solutions Associate (Entry Level) promoting to Solutions Analyst or Solutions Engineer",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.indeed.com/viewjob?jk=835662fcbb9b0d60",
-      "url": "https://trueinterview.io/jobs/aeon-nexus-corporation-solutions-associate-entry-level-promoting-24eb5329d0ab",
-      "postedAt": "2026-12-21T16:49:24.000Z",
-      "updatedAt": "2026-12-21T16:49:24.000Z"
-    },
-    {
       "id": "e12a12f0-c9bc-4a11-b5e6-b3d50bab98e6",
       "company": "IBM",
       "title": "Entry Level Hardware Developer 2027 -Poughkeepsie, NY",
@@ -562,6 +610,56 @@
       "source": "indeed",
       "applyUrl": "https://careers.harris.com/job/-/-/4832/104874104896",
       "url": "https://trueinterview.io/jobs/l3harris-associate-program-quality-engineer-d3f88db38b48",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "404db17b-8be0-4a6a-9e60-5ddc8b2a3a24",
+      "company": "LCS",
+      "title": "Data Engineering Associate",
+      "locations": [
+        "Des Moines, IA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/42985",
+      "url": "https://trueinterview.io/jobs/lcs-data-engineering-associate-404db17b8be0",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "434f436c-75d7-4914-ae77-7ba78631b49e",
+      "company": "North Carolina State University",
+      "title": "IT Support Assistant",
+      "locations": [
+        "Raleigh, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ncsu.edu/postings/238777",
+      "url": "https://trueinterview.io/jobs/north-carolina-state-university-it-support-assistant-434f436c75d7",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -45100,210 +45198,6 @@
       "url": "https://trueinterview.io/jobs/mattel-inc-developer-shopify-b2b-2fc9713eb7a8",
       "postedAt": "2026-10-23T04:45:34.000Z",
       "updatedAt": "2026-10-23T04:45:34.000Z"
-    },
-    {
-      "id": "0840d491-52bd-43c8-9bf8-8eab28e7c8ad",
-      "company": "agile-defense",
-      "title": "Data Engineer - Arlington (VA)",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/db2e6a66-cd2b-45a3-98eb-d49cfd3f720a/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-arlington-va-0840d49152bd",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "e7ecbd82-0e82-4357-9d82-1e17981a9f29",
-      "company": "agile-defense",
-      "title": "Data Engineer - DC",
-      "locations": [
-        "Washington, D.C."
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/006dcc67-cdc4-482f-bfa2-fd439638d530/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-dc-e7ecbd820e82",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "6a97e8d4-1cf0-4145-a0b6-96e9d979b7d7",
-      "company": "agile-defense",
-      "title": "Data Engineer - Falls Church",
-      "locations": [
-        "Falls Church, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/4377cbc7-83da-42de-85c6-291c24d5d180/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-falls-church-6a97e8d41cf0",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "601647c8-c234-440b-aa4c-2bd5f7508513",
-      "company": "agile-defense",
-      "title": "Data Engineer - Fort Meade",
-      "locations": [
-        "Fort Meade, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/43a9f021-393b-463c-808a-882d00997cee/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-fort-meade-601647c8c234",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "5497ed94-a38d-4f0e-bfcb-089eb998ef9c",
-      "company": "agile-defense",
-      "title": "Data Engineer - Honolulu",
-      "locations": [
-        "Camp Smith, HI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/ce6065e2-eb52-4ec7-b0e8-6a250a7f4b46/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-honolulu-5497ed94a38d",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "f2a5daac-4339-49f9-b330-3346a57efaa1",
-      "company": "agile-defense",
-      "title": "Data Engineer - Omaha",
-      "locations": [
-        "Offut AFB, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/agile-defense/f62d2e45-63d8-47f6-a508-b8a996525633/apply",
-      "url": "https://trueinterview.io/jobs/agile-defense-data-engineer-omaha-f2a5daac4339",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "fe22eb71-c745-40ff-8ebf-d48d21a8189d",
-      "company": "palantir",
-      "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
-      "url": "https://trueinterview.io/jobs/palantir-forward-deployed-software-engineer-new-grad-warp-speed-fe22eb71c745",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "642d07bc-69fd-4aab-aa5a-e1d210a4c8f7",
-      "company": "Wsp",
-      "title": "Early Career Civil/Structural Transmission Line Engineer",
-      "locations": [
-        "Overland Park, KS, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98138",
-      "url": "https://trueinterview.io/jobs/wsp-early-career-civil-structural-transmission-line-engineer-642d07bc69fd",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
     }
   ]
 }
