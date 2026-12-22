@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 217 new-grad roles by category
+### Browse 218 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (107)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (43)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (44) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -161,6 +161,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Entrust Corporation** | AI Infrastructure Engineer - 12month FTC | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/entrust-corporation-ai-infrastructure-engineer-12month-ftc-7d8aaed8c46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **OSCAR** | Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI | Cologne, Germany | [![Apply](assets/apply.svg)](https://oscargmbh.factorial.com/job_posting/junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-und-ki-339981) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oscar-gmbh-junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-10978eae1a26?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Bosch** | PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems 🎓 | Renningen, Germany | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/BoschGroup/744000167858493-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bosch-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-a9ee4bb13bca?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Chopard** | Data Engineer (H/F) | Meyrin, Switzerland | [![Apply](assets/apply.svg)](https://chopard.csod.com/ux/ats/careersite/1/home/requisition/2772?c=chopard&lang=de-DE) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chopard-data-engineer-h-f-9240f3902f34?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
