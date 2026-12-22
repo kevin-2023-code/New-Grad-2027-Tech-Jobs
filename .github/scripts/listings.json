@@ -6,9 +6,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T07:07:43.876Z",
-  "count": 1771,
+  "listingsChangedAt": "2026-12-22T08:09:37.293Z",
+  "count": 1775,
   "listings": [
+    {
+      "id": "5ad8ff44-be09-441c-be47-774b6308c4e8",
+      "company": "MITRE",
+      "title": "Software Engineer",
+      "locations": [
+        "Bedford, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505145909/",
+      "url": "https://trueinterview.io/jobs/mitre-software-engineer-5ad8ff44be09",
+      "postedAt": "2026-12-22T07:11:00.000Z",
+      "updatedAt": "2026-12-22T07:11:00.000Z"
+    },
     {
       "id": "9b736b2f-2515-4f7b-b502-ed57834fbf6c",
       "company": "Trimble Inc.",
@@ -794,6 +819,31 @@
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
+      "id": "687a99a6-72e9-48dd-8b29-de54a25f0ca5",
+      "company": "Agilent Technologies",
+      "title": "Embedded Firmware/Software Engineer – Laboratory Automation",
+      "locations": [
+        "Lexington, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MA-Lexington/Embedded-Firmware-Software-Engineer---Laboratory-Automation_4041092",
+      "url": "https://trueinterview.io/jobs/agilent-technologies-embedded-firmware-software-engineer-laboratory-687a99a672e9",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
       "id": "31a43d50-3513-4ecd-85f5-9bb082cbf99f",
       "company": "Clough",
       "title": "Graduate Civil/Structural Engineer",
@@ -815,6 +865,29 @@
       "source": "indeed",
       "applyUrl": "https://www.cloughgroup.com/careers/graduate-civil-structural-engineer",
       "url": "https://trueinterview.io/jobs/clough-graduate-civil-structural-engineer-31a43d503513",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "3aa054e7-6576-498a-91d1-59136437db72",
+      "company": "Comma Soft AG",
+      "title": "Associate Full Stack Developer (m/w/d)",
+      "locations": [
+        "Bonn, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://de.indeed.com/viewjob?jk=bc0dcde8c67ad973",
+      "url": "https://trueinterview.io/jobs/comma-soft-ag-associate-full-stack-developer-m-w-d-3aa054e76576",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -968,25 +1041,27 @@
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
-      "id": "593bcc8e-9db1-4005-b279-49d769a8fbad",
-      "company": "Stellwerk 3 GmbH",
-      "title": "Werkstudent (m/w/d) Data Scientist",
+      "id": "9ea849f9-928a-4ea9-81c3-f475915ab563",
+      "company": "Program Management Solutions",
+      "title": "AI/SI TEVV / Cybersecurity / Privacy Engineer",
       "locations": [
-        "Reutlingen, Deutschland"
+        "Falls Church, VA"
       ],
       "cities": [],
-      "countries": [],
-      "remote": "hybrid",
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Scientist",
+      "role": "AI Engineer",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://de.indeed.com/viewjob?jk=38124f2ee9ee177e",
-      "url": "https://trueinterview.io/jobs/stellwerk-3-gmbh-werkstudent-m-w-d-data-scientist-593bcc8e9db1",
+      "applyUrl": "https://pmdigital.bamboohr.com/careers/91?postedDate=2026-12-21",
+      "url": "https://trueinterview.io/jobs/program-management-solutions-ai-si-tevv-cybersecurity-privacy-9ea849f9928a",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -16448,6 +16523,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.asplundhengineering.com/jobs/17543408-engineer-i-electrical-distribution-design-early-career?tm_job=6271&tm_event=view&tm_company=91679",
       "url": "https://trueinterview.io/jobs/asplundh-engineering-services-engineer-i-electrical-distribution-d361de010bf8",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "dc0e12c5-86dd-446c-b936-90868c0000e1",
+      "company": "Astroscale",
+      "title": "Ground Software Engineer (M/F)",
+      "locations": [
+        "Toulouse, France"
+      ],
+      "cities": [
+        "Toulouse"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://astroscale.bamboohr.com/careers/750",
+      "url": "https://trueinterview.io/jobs/astroscale-ground-software-engineer-m-f-dc0e12c586dd",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
