@@ -6,164 +6,9 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T02:09:55.615Z",
-  "count": 1776,
+  "listingsChangedAt": "2026-12-22T03:08:36.660Z",
+  "count": 1765,
   "listings": [
-    {
-      "id": "bfc51bf9-c19a-496d-8c83-d5f631f007d2",
-      "company": "ICP Group",
-      "title": "Cloud infrastructure Systems Engineer",
-      "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503132421/",
-      "url": "https://trueinterview.io/jobs/icp-group-cloud-infrastructure-systems-engineer-bfc51bf9c19a",
-      "postedAt": "2026-12-22T01:38:05.000Z",
-      "updatedAt": "2026-12-22T01:38:05.000Z"
-    },
-    {
-      "id": "bfe88863-5a3a-413f-b354-6a10130fc827",
-      "company": "Ally",
-      "title": "Cloud Engineer",
-      "locations": [
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504069781/",
-      "url": "https://trueinterview.io/jobs/ally-cloud-engineer-bfe888635a3a",
-      "postedAt": "2026-12-22T01:35:00.000Z",
-      "updatedAt": "2026-12-22T01:35:00.000Z"
-    },
-    {
-      "id": "b00190f7-67f8-480e-8bd3-144eeda42dd0",
-      "company": "Piper Companies",
-      "title": "Devops Site Reliability Engineer - TS/SCI",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504068784/",
-      "url": "https://trueinterview.io/jobs/piper-companies-devops-site-reliability-engineer-ts-sci-b00190f767f8",
-      "postedAt": "2026-12-22T01:34:00.000Z",
-      "updatedAt": "2026-12-22T01:34:00.000Z"
-    },
-    {
-      "id": "97f16ed3-c82b-4961-a54b-01495401d1db",
-      "company": "Amazon Web Services (AWS)",
-      "title": "System Development Engineer I, Central Infrastructure Analytics Team (CIAT)",
-      "locations": [
-        "Herndon, VA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505121561/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-system-development-engineer-i-central-97f16ed3c82b",
-      "postedAt": "2026-12-22T01:29:00.000Z",
-      "updatedAt": "2026-12-22T01:29:00.000Z"
-    },
-    {
-      "id": "575db4f1-3ede-43cf-867a-7de90afbbf20",
-      "company": "DeWinter Group",
-      "title": "Forward Deployed Engineer – Data and AI Platform Integrations",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494037843/",
-      "url": "https://trueinterview.io/jobs/dewinter-group-forward-deployed-engineer-data-and-ai-platform-575db4f13ede",
-      "postedAt": "2026-12-22T01:15:00.000Z",
-      "updatedAt": "2026-12-22T01:15:00.000Z"
-    },
-    {
-      "id": "144a64b9-c850-4b2b-8434-46a6cea7607f",
-      "company": "Avid Technology Professionals",
-      "title": "Platform Engineer (DevOps/ Full-Stack Hybrid)",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503125973/",
-      "url": "https://trueinterview.io/jobs/avid-technology-professionals-platform-engineer-devops-full-stack-144a64b9c850",
-      "postedAt": "2026-12-22T01:02:00.000Z",
-      "updatedAt": "2026-12-22T01:02:00.000Z"
-    },
     {
       "id": "94a0d852-752b-4412-aae6-972e3df1e1b7",
       "company": "Avid Technology Professionals",
@@ -190,56 +35,6 @@
       "updatedAt": "2026-12-22T00:56:00.000Z"
     },
     {
-      "id": "b47bff8a-8a79-448b-9360-2bb95efb514a",
-      "company": "Apex Systems",
-      "title": "AI Platform Engineer",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505106607/",
-      "url": "https://trueinterview.io/jobs/apex-systems-ai-platform-engineer-b47bff8a8a79",
-      "postedAt": "2026-12-22T00:41:00.000Z",
-      "updatedAt": "2026-12-22T00:41:00.000Z"
-    },
-    {
-      "id": "b26bec4c-e93d-4372-90a0-03eb70a5614c",
-      "company": "McLeod Health",
-      "title": "Cybersecurity Engineer I - Information Security",
-      "locations": [
-        "Florence, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504087399/",
-      "url": "https://trueinterview.io/jobs/mcleod-health-cybersecurity-engineer-i-information-security-b26bec4ce93d",
-      "postedAt": "2026-12-22T00:38:00.000Z",
-      "updatedAt": "2026-12-22T00:38:00.000Z"
-    },
-    {
       "id": "753c678b-ba5a-40d1-8e8d-d3566bb1da4b",
       "company": "Altimetrik",
       "title": "Associate Security Engineer",
@@ -263,81 +58,6 @@
       "url": "https://trueinterview.io/jobs/altimetrik-associate-security-engineer-753c678bba5a",
       "postedAt": "2026-12-21T23:45:00.000Z",
       "updatedAt": "2026-12-21T23:45:00.000Z"
-    },
-    {
-      "id": "70ec9d48-0925-41ee-b66d-c8aba368ab71",
-      "company": "KTek Resourcing",
-      "title": "Infrastructure Engineer – Cloud Application Operations",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504892870/",
-      "url": "https://trueinterview.io/jobs/ktek-resourcing-infrastructure-engineer-cloud-application-70ec9d480925",
-      "postedAt": "2026-12-21T23:38:00.000Z",
-      "updatedAt": "2026-12-21T23:38:00.000Z"
-    },
-    {
-      "id": "ec327ceb-47a3-4630-8804-9dde52629152",
-      "company": "Trideum Corporation",
-      "title": "Site Reliability Engineer",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504890873/",
-      "url": "https://trueinterview.io/jobs/trideum-corporation-site-reliability-engineer-ec327ceb47a3",
-      "postedAt": "2026-12-21T23:38:00.000Z",
-      "updatedAt": "2026-12-21T23:38:00.000Z"
-    },
-    {
-      "id": "92f14596-e845-4732-8b81-298360816c0e",
-      "company": "Yochana",
-      "title": "Cloud Platform Engineer (Azure & AWS)",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504070920/",
-      "url": "https://trueinterview.io/jobs/yochana-cloud-platform-engineer-azure-and-aws-92f14596e845",
-      "postedAt": "2026-12-21T23:38:00.000Z",
-      "updatedAt": "2026-12-21T23:38:00.000Z"
     },
     {
       "id": "1ccfcda6-fcc0-4530-88f8-59a139681f16",
@@ -414,56 +134,6 @@
       "url": "https://trueinterview.io/jobs/teradyne-software-engineer-new-college-graduate-teradyne-agoura-f03d9af72809",
       "postedAt": "2026-12-21T23:08:00.000Z",
       "updatedAt": "2026-12-21T23:08:00.000Z"
-    },
-    {
-      "id": "6e9115ad-3c0c-4ac4-b554-a30118a97940",
-      "company": "Cascadia Health",
-      "title": "Cybersecurity Analyst I",
-      "locations": [
-        "Portland, OR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4505102114/",
-      "url": "https://trueinterview.io/jobs/cascadia-health-cybersecurity-analyst-i-6e9115ad3c0c",
-      "postedAt": "2026-12-21T22:38:00.000Z",
-      "updatedAt": "2026-12-21T22:38:00.000Z"
-    },
-    {
-      "id": "f532787f-85e5-403e-8772-f3b64ba9e360",
-      "company": "GCI Incorporated",
-      "title": "Cyber Security Project Engineer SME (TS/SCI with Poly Required)",
-      "locations": [
-        "Herndon, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504898391/",
-      "url": "https://trueinterview.io/jobs/gci-incorporated-cyber-security-project-engineer-sme-ts-sci-f532787f85e5",
-      "postedAt": "2026-12-21T22:38:00.000Z",
-      "updatedAt": "2026-12-21T22:38:00.000Z"
     },
     {
       "id": "7aff0160-486e-4b96-b971-eab90e5a0439",
@@ -566,31 +236,6 @@
       "url": "https://trueinterview.io/jobs/motion-recruitment-network-security-engineer-boston-41077e82ef44",
       "postedAt": "2026-12-21T18:36:00.000Z",
       "updatedAt": "2026-12-21T18:36:00.000Z"
-    },
-    {
-      "id": "67e42a9c-55f8-4ca2-a932-8ec47f670888",
-      "company": "Alibaba Cloud",
-      "title": "Data Center Fire Protection Engineer-Indonesia, Jakarta",
-      "locations": [
-        "Jakarta, Jakarta, Indonesia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470844277/",
-      "url": "https://trueinterview.io/jobs/alibaba-cloud-data-center-fire-protection-engineer-indonesia-67e42a9c55f8",
-      "postedAt": "2026-12-21T18:33:00.000Z",
-      "updatedAt": "2026-12-21T18:33:00.000Z"
     },
     {
       "id": "325303a5-151b-4f74-bf29-0105d9411750",
@@ -870,6 +515,31 @@
       "updatedAt": "2026-12-21T14:37:00.000Z"
     },
     {
+      "id": "e43209b6-0b3f-4757-ac97-98d35cccd18f",
+      "company": "Master Groumet",
+      "title": "NEW GRADUATE Administrative Data Analyst",
+      "locations": [
+        "Ras al Khaimah Airport, UAE"
+      ],
+      "cities": [],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ae.indeed.com/viewjob?jk=6718dbc424ab9146",
+      "url": "https://trueinterview.io/jobs/master-groumet-new-graduate-administrative-data-analyst-e43209b60b3f",
+      "postedAt": "2026-12-21T14:34:41.000Z",
+      "updatedAt": "2026-12-21T14:34:41.000Z"
+    },
+    {
       "id": "5b9c4372-b768-4d86-a988-8c0a2157c871",
       "company": "Marquette Transportation Company, LLC",
       "title": "Business Technology Analyst/Developer",
@@ -993,6 +663,83 @@
       "url": "https://trueinterview.io/jobs/archer-electrical-engineer-1-rcp-hardware-onsite-7c9be5a95bd4",
       "postedAt": "2026-12-21T06:41:00.000Z",
       "updatedAt": "2026-12-21T06:41:00.000Z"
+    },
+    {
+      "id": "677ce3b2-c879-44cb-a157-118c2741c77b",
+      "company": "Genius HRTech Dubai",
+      "title": "Business Data Analyst",
+      "locations": [
+        "Ras al-Khaimah, UAE"
+      ],
+      "cities": [],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://geniushrtechdubai.hiresome.ai/apply_form/business-data-analyst-6b28c448ed527249f0b2eb55",
+      "url": "https://trueinterview.io/jobs/genius-hrtech-dubai-business-data-analyst-677ce3b2c879",
+      "postedAt": "2026-12-21T06:16:40.000Z",
+      "updatedAt": "2026-12-21T06:16:40.000Z"
+    },
+    {
+      "id": "8976e401-0fcd-4213-aeff-79291c572e7b",
+      "company": "Boeing",
+      "title": "Software Engineer - DevOps",
+      "locations": [
+        "Brisbane, Australia"
+      ],
+      "cities": [
+        "Brisbane"
+      ],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.boeing.com/job/brisbane/software-engineer-devops/185/104874125648",
+      "url": "https://trueinterview.io/jobs/boeing-software-engineer-devops-8976e4010fcd",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "4c2eb769-52e6-4a30-b6a8-ced7b5401355",
+      "company": "Crescent Petroleum",
+      "title": "Data Analyst",
+      "locations": [
+        "Sharjah, UAE"
+      ],
+      "cities": [],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.crescent.ae/CrescentPetroleum/job/Sharjah-Data-Analyst/1380679657/",
+      "url": "https://trueinterview.io/jobs/crescent-petroleum-data-analyst-4c2eb76952e6",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "47b97013-b4a6-41b0-8d4e-5f7b87297fa7",
@@ -10133,33 +9880,6 @@
       "url": "https://trueinterview.io/jobs/apziva-fellowship-data-scientist-in-residence-c9242409f11d",
       "postedAt": "2026-12-11T10:28:00.000Z",
       "updatedAt": "2026-12-11T10:28:00.000Z"
-    },
-    {
-      "id": "1d090bb6-7b8e-45a8-9789-3145c2dbed2d",
-      "company": "TLS IT Solutionts",
-      "title": "Technical Support Engineer",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ae.indeed.com/viewjob?jk=bdcefda86e7cfd0f",
-      "url": "https://trueinterview.io/jobs/tls-it-solutionts-technical-support-engineer-1d090bb67b8e",
-      "postedAt": "2026-12-11T07:35:30.000Z",
-      "updatedAt": "2026-12-11T07:35:30.000Z"
     },
     {
       "id": "15b545c3-3205-4673-93d7-47f4542ae665",
