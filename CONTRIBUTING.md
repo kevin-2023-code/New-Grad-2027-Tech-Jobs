@@ -31,13 +31,16 @@ A role in the catalog is printed when all of these hold:
    listed ([`sections.mjs`](./.github/scripts/lib/sections.mjs)).
 3. **It is an entry-level, full-time job.** An internship under a foreign name, a second-level title
    such as "Engineer II" and a posting that asks for two years or more are left out, unless the
-   title says it is for graduates ([`levels.mjs`](./.github/scripts/lib/levels.mjs)).
+   title says it is for graduates. So is part-time work
+   ([`levels.mjs`](./.github/scripts/lib/levels.mjs)).
 4. **It is in the file's region**: the United States and Canada in [README.md](./README.md),
    everywhere else — and roles whose country could not be read — in
    [README-Global.md](./README-Global.md).
 5. **It is inside the age window.** The window starts at the 60 days the API serves and is
    shortened, a day at a time, until the file fits under GitHub's rendering limit. The oldest roles
-   go first; nothing is sampled. Each README states the window it ended up with.
+   go first; nothing is sampled. Each README states the window it ended up with. A role on
+   SmartRecruiters is listed for 14 days, because the catalog cannot see there that a role has
+   closed (`maxAgeDaysByHost` in [`config.json`](./.github/scripts/config.json)).
 
 An opening the catalog holds twice is printed once. [`listings.csv`](./listings.csv) has the same
 roles as the README files, in one table. `listings.json` is not filtered: it carries every one of
