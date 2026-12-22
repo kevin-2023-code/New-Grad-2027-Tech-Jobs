@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T03:08:36.660Z",
-  "count": 1765,
+  "listingsChangedAt": "2026-12-22T04:08:34.238Z",
+  "count": 1766,
   "listings": [
     {
       "id": "94a0d852-752b-4412-aae6-972e3df1e1b7",
@@ -515,31 +515,6 @@
       "updatedAt": "2026-12-21T14:37:00.000Z"
     },
     {
-      "id": "e43209b6-0b3f-4757-ac97-98d35cccd18f",
-      "company": "Master Groumet",
-      "title": "NEW GRADUATE Administrative Data Analyst",
-      "locations": [
-        "Ras al Khaimah Airport, UAE"
-      ],
-      "cities": [],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ae.indeed.com/viewjob?jk=6718dbc424ab9146",
-      "url": "https://trueinterview.io/jobs/master-groumet-new-graduate-administrative-data-analyst-e43209b60b3f",
-      "postedAt": "2026-12-21T14:34:41.000Z",
-      "updatedAt": "2026-12-21T14:34:41.000Z"
-    },
-    {
       "id": "5b9c4372-b768-4d86-a988-8c0a2157c871",
       "company": "Marquette Transportation Company, LLC",
       "title": "Business Technology Analyst/Developer",
@@ -615,6 +590,33 @@
       "updatedAt": "2026-12-21T10:55:00.000Z"
     },
     {
+      "id": "4efd1f05-5776-4fa5-9f48-44cad42599dd",
+      "company": "ACE Techno Fire Fighting Co LLC",
+      "title": "Female Electrical Engineer & Male Mechanical Engineer",
+      "locations": [
+        "Dubai, UAE"
+      ],
+      "cities": [
+        "Dubai"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ae.indeed.com/viewjob?jk=5de82a645e6c794d",
+      "url": "https://trueinterview.io/jobs/ace-techno-fire-fighting-co-llc-female-electrical-engineer-and-male-4efd1f055776",
+      "postedAt": "2026-12-21T07:09:44.000Z",
+      "updatedAt": "2026-12-21T07:09:44.000Z"
+    },
+    {
       "id": "9e16742c-9be7-4be0-9d21-1e076e21cc5f",
       "company": "JustBacked",
       "title": "Platform Engineer, Internal Software Tools",
@@ -665,39 +667,14 @@
       "updatedAt": "2026-12-21T06:41:00.000Z"
     },
     {
-      "id": "677ce3b2-c879-44cb-a157-118c2741c77b",
-      "company": "Genius HRTech Dubai",
-      "title": "Business Data Analyst",
+      "id": "a1a4e014-2ec0-418d-a2a8-d6207a996faf",
+      "company": "Assystem",
+      "title": "Graduate Software & Data Engineer",
       "locations": [
-        "Ras al-Khaimah, UAE"
-      ],
-      "cities": [],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://geniushrtechdubai.hiresome.ai/apply_form/business-data-analyst-6b28c448ed527249f0b2eb55",
-      "url": "https://trueinterview.io/jobs/genius-hrtech-dubai-business-data-analyst-677ce3b2c879",
-      "postedAt": "2026-12-21T06:16:40.000Z",
-      "updatedAt": "2026-12-21T06:16:40.000Z"
-    },
-    {
-      "id": "8976e401-0fcd-4213-aeff-79291c572e7b",
-      "company": "Boeing",
-      "title": "Software Engineer - DevOps",
-      "locations": [
-        "Brisbane, Australia"
+        "Sydney, Australia"
       ],
       "cities": [
-        "Brisbane"
+        "Sydney"
       ],
       "countries": [
         "Australia"
@@ -711,33 +688,32 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://jobs.boeing.com/job/brisbane/software-engineer-devops/185/104874125648",
-      "url": "https://trueinterview.io/jobs/boeing-software-engineer-devops-8976e4010fcd",
+      "applyUrl": "https://www.assystem.com/en/career/offer/graduate-software-data-engineer/",
+      "url": "https://trueinterview.io/jobs/assystem-graduate-software-and-data-engineer-a1a4e0142ec0",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
-      "id": "4c2eb769-52e6-4a30-b6a8-ced7b5401355",
-      "company": "Crescent Petroleum",
-      "title": "Data Analyst",
+      "id": "74a9f865-6257-43ad-ba94-30d2489e33ed",
+      "company": "GridPoint",
+      "title": "Technical Support Expert",
       "locations": [
-        "Sharjah, UAE"
+        "Remote",
+        "Remote"
       ],
       "cities": [],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
+      "countries": [],
+      "remote": "remote",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
       "seniority": "new-grad",
       "level": "newgrad",
       "kind": "newgrad",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://careers.crescent.ae/CrescentPetroleum/job/Sharjah-Data-Analyst/1380679657/",
-      "url": "https://trueinterview.io/jobs/crescent-petroleum-data-analyst-4c2eb76952e6",
+      "applyUrl": "https://www.gridpoint.com/company/careers/?gnk=job&gni=8a78859f9fd3baa001a01517ab135bea&gns=Indeed+Free",
+      "url": "https://trueinterview.io/jobs/gridpoint-technical-support-expert-74a9f8656257",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -763,6 +739,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer%2C-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/",
       "url": "https://trueinterview.io/jobs/hii-software-engineer-associate-engineer-software-1-47b97013b4a6",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "1821fc04-314e-4a45-99df-a57a32c44a0d",
+      "company": "Imperial PFS",
+      "title": "Service Desk Analyst",
+      "locations": [
+        "Kansas City, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.clearcompany.com/ipfs?jobId=6324b000-f991-2241-b298-1465212d31fc",
+      "url": "https://trueinterview.io/jobs/imperial-pfs-service-desk-analyst-1821fc04314e",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
@@ -838,6 +839,33 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ncsu.edu/postings/238777",
       "url": "https://trueinterview.io/jobs/north-carolina-state-university-it-support-assistant-434f436c75d7",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "id": "64d494a8-95b3-4bae-a99b-0bbc58473bc1",
+      "company": "Scotiabank",
+      "title": "Cloud Data Engineer",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.scotiabank.com/job/Toronto-Cloud-Data-Engineer-ON-M5H-1A1/609168217/",
+      "url": "https://trueinterview.io/jobs/scotiabank-cloud-data-engineer-64d494a895b3",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
