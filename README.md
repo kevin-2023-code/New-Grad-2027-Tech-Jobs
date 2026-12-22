@@ -8,17 +8,17 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 606 new-grad roles by category
+### Browse 600 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (194) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (193) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (64)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (143)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (142)
 
-📱 **[Product & Design](#-product--design)** (11) · 1 new today
+📱 **[Product & Design](#-product--design)** (7)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (188)
 
@@ -168,7 +168,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **IMC Financial Markets** | 2027 Launchpad Software Engineer Program | Chicago, IL | [![Apply](assets/apply.svg)](https://www.imc.com/us/careers/jobs/5039502101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/imc-financial-markets-2027-launchpad-software-engineer-program-d411a88a7d1d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **North Point Technology** | Test Engineer | Herndon, VA | [![Apply](assets/apply.svg)](https://grnh.se/rnzkxib42us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/north-point-technology-test-engineer-6e983cc8a3b3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **PMG Digital Company** | Graduate Leadership Program - AI &amp; Software Engineering (June Start) | Dallas, TX | [![Apply](assets/apply.svg)](https://grnh.se/04g17t242us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pmg-digital-company-graduate-leadership-program-ai-and-software-efbee8aa564b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
-| **PROSOFT** | Technical Instructor/Course Developer | Charleston, SC | [![Apply](assets/apply.svg)](https://prosoft.breezy.hr/p/e641dc877b3b-technical-instructor-course-developer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prosoft-technical-instructor-course-developer-4ca2a91e46f6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **Rolls-Royce** | Test and Measurement Software Engineer | Indianapolis, IN | [![Apply](assets/apply.svg)](https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rolls-royce-test-and-measurement-software-engineer-f5bf0a525a60?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/verkada/jobs/5298961007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-embedded-software-engineer-university-graduate-2027-61e65371af05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **Akina** | Software Engineer 0 - (Testing, Python, Java) | Annapolis Junction, MD | [![Apply](assets/apply.svg)](https://akina.catsone.com/careers/99975-General/jobs/16877298-Software-Engineer-0--Testing-Python-Java/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/akina-inc-software-engineer-0-testing-python-java-c1b5fe505bae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
@@ -351,7 +350,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Saab** | Associate Integration &amp; Test Engineer | East Syracuse, NY | [![Apply](assets/apply.svg)](https://www.saab.com/career/job-opportunities/associate-integration--test-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/saab-associate-integration-and-test-engineer-2be797cb13ba?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Ball Systems** | Electrical Project Engineer | Westfield, IN | [![Apply](assets/apply.svg)](https://ballsystems.betterteam.com/electrical-project-engineer-6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ball-systems-electrical-project-engineer-d0006a8d5c42?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **KBR** | Graduate Electrical Power Engineer | Houston, TX | [![Apply](assets/apply.svg)](https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Houston-Texas/Graduate-Electrical-Power-Engineer_R2132545-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kbr-graduate-electrical-power-engineer-d2f093358907?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
-| **Lockheed Martin** | Radio Frequency Engineer Asc - E1 | Fort Worth, TX | [![Apply](assets/apply.svg)](https://lockheedmartin.eightfold.ai/careers/job/996476844135?domain=lockheedmartin.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-radio-frequency-engineer-asc-e1-9187c60d4be1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Subsense** | Optoelectronics Engineer | Mountain View, CA | [![Apply](assets/apply.svg)](https://jobs.lever.co/subsense/62592aea-141e-431c-9603-ba3d44ef2d36) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/subsense-optoelectronics-engineer-6cce2393df25?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | 🔥 **Hewlett Packard Enterprise** | Hardware Engineer Next-Gen Tech Accelerator Program | Aguadilla, PR (hybrid) | [![Apply](assets/apply.svg)](https://careers.hpe.com/us/en/job/HPE1US1220445EXTERNALENUS/Hardware-Engineer-Next-Gen-Tech-Accelerator-Program) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-hardware-engineer-next-gen-tech-703b5bf135fc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
 | **Inversion** | RF Engineer I (Entry-Level) | Los Angeles, CA | [![Apply](assets/apply.svg)](https://grnh.se/0hqahh5h5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/inversion-rf-engineer-i-entry-level-b37c54743077?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
@@ -482,10 +480,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Bizee** | Creative Designer | Remote (US) | [![Apply](assets/apply.svg)](https://apply.workable.com/j/C13D263330) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bizee-creative-designer-4b129a719c7a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
-| **Procter &amp; Gamble** | Digital Designer | Cincinnati, OH | [![Apply](assets/apply.svg)](https://www.pgcareers.com/global/en/job/R000165211) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/procter-and-gamble-digital-designer-2ef0be8011b5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
-| **Tubi** | Web and Digital Interface Designer | San Francisco, CA | [![Apply](assets/apply.svg)](https://grnh.se/12arv0na1us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tubi-web-and-digital-interface-designer-3f0d4b9bf05a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
-| 🔥 **Amazon** | Learning Experience Designer | Hawthorne, CA | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10634284/learning-experience-designer?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-learning-experience-designer-f431e397231f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Anduril Industries** | 2027 New Grad Product Manager | Washington, DC<br>Costa Mesa, CA | [![Apply](assets/apply.svg)](https://grnh.se/o0qoayb47us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anduril-industries-2027-new-grad-product-manager-fab29a1b2bad?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | 🔥 **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | [![Apply](assets/apply.svg)](https://careers.hpe.com/us/en/job/HPE1US1214043EXTERNALENUS/AIOps-Product-Manager-Graduate) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-aiops-product-manager-graduate-796cbfe9689f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Monogram Health** | Digital Business Analyst | Remote (US) | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/MON1026MONOH/JobBoard/bcaf2db0-50c8-4e2f-9d65-e8e00c882a25/OpportunityDetail?opportunityId=a6b5c899-7e70-43e2-b222-55a852de92ee) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/monogram-health-digital-business-analyst-af6f56bc61ec?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
