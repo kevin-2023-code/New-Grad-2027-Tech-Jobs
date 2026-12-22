@@ -6,15 +6,41 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T00:17:37.272Z",
-  "count": 1759,
+  "listingsChangedAt": "2026-12-22T01:08:14.589Z",
+  "count": 1761,
   "listings": [
+    {
+      "id": "753c678b-ba5a-40d1-8e8d-d3566bb1da4b",
+      "company": "Altimetrik",
+      "title": "Associate Security Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504898627/",
+      "url": "https://trueinterview.io/jobs/altimetrik-associate-security-engineer-753c678bba5a",
+      "postedAt": "2026-12-21T23:45:00.000Z",
+      "updatedAt": "2026-12-21T23:45:00.000Z"
+    },
     {
       "id": "1ccfcda6-fcc0-4530-88f8-59a139681f16",
       "company": "Lumen Technologies",
       "title": "SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping",
       "locations": [
-        "United States"
+        "United States",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -29,7 +55,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504882688/",
+      "applyUrl": "https://careers.lumen.com/careers/job/1133917583857",
       "url": "https://trueinterview.io/jobs/lumen-technologies-software-engineer-ii-ai-native-development-1ccfcda6fcc0",
       "postedAt": "2026-12-21T23:15:00.000Z",
       "updatedAt": "2026-12-21T23:15:00.000Z"
@@ -79,7 +105,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503115978/",
+      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460436900/",
       "url": "https://trueinterview.io/jobs/teradyne-software-engineer-new-college-graduate-teradyne-agoura-f03d9af72809",
       "postedAt": "2026-12-21T23:08:00.000Z",
       "updatedAt": "2026-12-21T23:08:00.000Z"
@@ -283,7 +309,7 @@
       "kind": "newgrad",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504032814/",
+      "applyUrl": "https://careers.gf.com/careers/job/563980770505719",
       "url": "https://trueinterview.io/jobs/globalfoundries-new-product-development-test-engineer-2027-new-a5ecf8c46766",
       "postedAt": "2026-12-21T17:15:00.000Z",
       "updatedAt": "2026-12-21T17:15:00.000Z"
@@ -587,6 +613,31 @@
       "url": "https://trueinterview.io/jobs/archer-electrical-engineer-1-rcp-hardware-onsite-7c9be5a95bd4",
       "postedAt": "2026-12-21T06:41:00.000Z",
       "updatedAt": "2026-12-21T06:41:00.000Z"
+    },
+    {
+      "id": "47b97013-b4a6-41b0-8d4e-5f7b87297fa7",
+      "company": "HII",
+      "title": "Software Engineer, Associate (Engineer Software 1)",
+      "locations": [
+        "Columbia, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "newgrad",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer%2C-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/",
+      "url": "https://trueinterview.io/jobs/hii-software-engineer-associate-engineer-software-1-47b97013b4a6",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "d3f88db3-8b48-4f8c-9141-a6ade2892e99",
