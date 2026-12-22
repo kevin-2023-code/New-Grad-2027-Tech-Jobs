@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 597 new-grad roles by category
+### Browse 603 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (189)
+💻 **[Software Engineering](#-software-engineering)** (195) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65)
 
@@ -47,8 +47,14 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Corning** | Palo Alto Engineer | Charlotte, NC | [![Apply](assets/apply.svg)](https://careers.corning.com/us/en/job/80936) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corning-palo-alto-engineer-d4957ce2c2f6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Falcata** | Cybersecurity Operations Analyst | Remote (US) | [![Apply](assets/apply.svg)](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/FL-Remote/Cybersecurity-Operations-Analyst_JR3030) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/falcata-cybersecurity-operations-analyst-d75949cbf005?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Cognitio** | Cyber Security Engineer | Chantilly, VA | [![Apply](assets/apply.svg)](https://cognitiocorp.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=sqp1x3gwg.KU39PnwwZpC.AILNA99zPBUWzhed5vAEE-&jobid=313415000015686030&widgetid=313415000001384078&embedsource=CareerSite) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cognitio-cyber-security-engineer-cad76e6bc550?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Executive Decision** | Salesforce Developer | Remote (US) | [![Apply](assets/apply.svg)](https://executive-decision-llc.careerplug.com/j/038n536) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/executive-decision-salesforce-developer-b71e59203cf3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **HII** | Software Engineer, Associate (Engineer Software 1) | Columbia, MD (hybrid) | [![Apply](assets/apply.svg)](https://jobs.hii-tsd.com/job/Columbia%2C-MD-Software-Engineer%2C-Associate-%28Engineer-Software-1%29-31585-Mary/1460423800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-software-engineer-associate-engineer-software-1-47b97013b4a6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Sanford Burnham Prebys Medical Discovery Institute** | CYBERSECURITY ENGINEER/ANALYST | San Diego, CA | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7b452c02-6eab-48c8-bab9-bb0990ccbe46&ccId=19000101_000003&jobId=588861&jwId=SYS%3AJW%3A001&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sanford-burnham-prebys-medical-discovery-institute-cybersecurity-a962ff4afabf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Teradyne** | Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460436900/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-software-engineer-new-college-graduate-teradyne-agoura-f03d9af72809?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **USIC** | Security Engineer | Remote (US) | [![Apply](assets/apply.svg)](https://usicinc.wd115.myworkdayjobs.com/USICCareers/job/Indianapolis-IN/Security-Engineer_R-15003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/usic-security-engineer-5b670c26dd3e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **OORAH** | Programmer | Lakewood, NJ | [![Apply](assets/apply.svg)](https://secure3.saashr.com/ta/6115810.careers?ShowJob=33664908&lang=en-US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oorah-programmer-a793335150d4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Alarm.com** | Device Engineer I | Tysons Corner, VA | [![Apply](assets/apply.svg)](https://grnh.se/mq69c8792us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alarm-com-device-engineer-i-db02b4f2176a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | 🔥 **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, ON, Canada | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10633466/software-development-engineer-robotics-early-career--?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-software-development-engineer-robotics-early-career-2027-2e817f834fae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
