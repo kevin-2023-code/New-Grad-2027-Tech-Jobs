@@ -6,8 +6,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T08:09:37.293Z",
-  "count": 1775,
+  "listingsChangedAt": "2026-12-22T09:08:09.581Z",
+  "count": 1773,
   "listings": [
     {
       "id": "5ad8ff44-be09-441c-be47-774b6308c4e8",
@@ -819,31 +819,6 @@
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
-      "id": "687a99a6-72e9-48dd-8b29-de54a25f0ca5",
-      "company": "Agilent Technologies",
-      "title": "Embedded Firmware/Software Engineer – Laboratory Automation",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MA-Lexington/Embedded-Firmware-Software-Engineer---Laboratory-Automation_4041092",
-      "url": "https://trueinterview.io/jobs/agilent-technologies-embedded-firmware-software-engineer-laboratory-687a99a672e9",
-      "postedAt": "2026-12-21T06:00:00.000Z",
-      "updatedAt": "2026-12-21T06:00:00.000Z"
-    },
-    {
       "id": "31a43d50-3513-4ecd-85f5-9bb082cbf99f",
       "company": "Clough",
       "title": "Graduate Civil/Structural Engineer",
@@ -1037,31 +1012,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ncsu.edu/postings/238777",
       "url": "https://trueinterview.io/jobs/north-carolina-state-university-it-support-assistant-434f436c75d7",
-      "postedAt": "2026-12-21T06:00:00.000Z",
-      "updatedAt": "2026-12-21T06:00:00.000Z"
-    },
-    {
-      "id": "9ea849f9-928a-4ea9-81c3-f475915ab563",
-      "company": "Program Management Solutions",
-      "title": "AI/SI TEVV / Cybersecurity / Privacy Engineer",
-      "locations": [
-        "Falls Church, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "newgrad",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://pmdigital.bamboohr.com/careers/91?postedDate=2026-12-21",
-      "url": "https://trueinterview.io/jobs/program-management-solutions-ai-si-tevv-cybersecurity-privacy-9ea849f9928a",
       "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T06:00:00.000Z"
     },
