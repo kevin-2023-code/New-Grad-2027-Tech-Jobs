@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 215 new-grad roles by category
+### Browse 213 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (106)
+💻 **[Software Engineering](#-software-engineering)** (105)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (43)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (17)
 
-📱 **[Product & Design](#-product--design)** (10)
+📱 **[Product & Design](#-product--design)** (9)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (34)
 
@@ -132,7 +132,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **QualityKiosk** | Trainee Test Engineer | Dubai, UAE | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK10972) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-trainee-test-engineer-338093ae8b96?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TAPTAP Digital** | AI &amp; Automation Engineer (entry level) | Madrid, Spain | [![Apply](assets/apply.svg)](https://taptapnetworks.applytojob.com/apply/i7SWICv0u8/AI-Automation-Engineer-entry-Level?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/taptap-digital-ai-and-automation-engineer-entry-level-b88b60a57880?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **VivSoft technologies** | Software Engineer 🛡️ | Remote | [![Apply](assets/apply.svg)](https://vivsofttechnologiesfa.applytojob.com/apply/3YR8Ou2nIx/Software-Engineer?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vivsoft-technologies-software-engineer-78dfe01733a9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Vontobel** | Junior Software Engineer (Python) | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://www.vontobel.com/en-us/about-vontobel/careers/open-positions/9606-junior-software-engineer-python/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vontobel-junior-software-engineer-python-e491f853c922?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Amazon** | Software Dev Engineer I, Amazon University Talent Acquisition | India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-software-dev-engineer-i-amazon-university-talent-1a62289bbcf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **C6 Bank** | Cloud Security Engineer Pleno (CGP) \| SECOPS | São Paulo, Brazil | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/c6bank/jobs/4757924005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/c6-bank-cloud-security-engineer-pleno-cgp-secops-bbd14b884c62?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Dell Technologies** | Test Engineer 1 | Bukit Mertajam, Malaysia | [![Apply](assets/apply.svg)](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D11405) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dell-technologies-test-engineer-1-0d613dee6ec1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -258,7 +257,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Wheely** | Associate Product Manager | London, UK | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/wheely/jobs/8217809003?gh_jid=8217809003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wheely-associate-product-manager-04782b72f063?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **RM** | Creative Designer - Consultant | India | [![Apply](assets/apply.svg)](https://careers.rm.com/jobs/3873/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rm-plc-creative-designer-consultant-f1f703b1a483?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Airbus** | Solution Innovator (f/m) | Toulouse, France | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Solution-Innovator--f-h-_JR10457055) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-solution-innovator-f-m-bd7f75be87c9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Cotton On** | Product Developer Assistant - Cotton On Body Global Support Centre | Geelong, Australia | [![Apply](assets/apply.svg)](https://ekxm.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/job/59804) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cotton-on-product-developer-assistant-cotton-on-body-global-support-a92d97721118?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Prosper AI** | Excellence Fellowship (AI Product Management) | Barcelona<br>Madrid | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/prosper-ai/83a28c34-820b-4d21-8f96-22ef52f74435) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prosper-ai-excellence-fellowship-ai-product-management-cdd6ebcd6eb3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | Graduate Graphic Designer\_(Emirati National) | Dubai, UAE<br>Sharjah, UAE | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99309) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-graduate-graphic-designer-emirati-national-2375598d47c0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 
