@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 607 new-grad roles by category
+### Browse 606 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (190)
+💻 **[Software Engineering](#-software-engineering)** (189)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (70)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (217)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -216,7 +216,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Performix** | .NET Developer | Saint Paul, MN |  | [![Apply](assets/apply.svg)](https://recruit.zohopublic.com/recruit/PortalDetail.na?iframe=true&digest=XOy61irGcubSAdEVKNPghHGAUnkE7bVo.a85bxdBEmQ-&jobid=409790000012367021&widgetid=409790000000072311&embedsource=CareerSite) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/performix-net-developer-c92d781e113b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Sierra Nevada Corporation** | Quality Engineer I 🛡️ | Sparks, NV |  | [![Apply](assets/apply.svg)](https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Quality-Engineer-I_R0031427) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sierra-nevada-corporation-quality-engineer-i-494e4f12c0f5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **St. Luke's Health System** | IHT Developer 1 | Boise, ID |  | [![Apply](assets/apply.svg)](https://slhs.avature.net/careersmarketplace/JobDetail?jobId=160829) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/st-luke-s-health-system-iht-developer-1-522668a1f6ce?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Thales** | Associate Quality Engineer 🇺🇸 | Clarksburg, MD | $72.3K–⁠92.3K/yr | [![Apply](assets/apply.svg)](https://careers.thalesdsi.com/job/CLARKSBURG-Associate-Quality-Engineer-MD-20871/1453575700/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thales-associate-quality-engineer-509565dcbc3c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Tokyo Electron** | Automation Engineer | Chaska, MN | $74.2K–⁠104.8K/yr | [![Apply](assets/apply.svg)](https://tel.wd3.myworkdayjobs.com/en-US/TEL-Careers/job/Chaska/Automation-Engineer_R26-02663) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tokyo-electron-automation-engineer-f507ac7c5f0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **United Launch Alliance (ULA)** | Systems Engineer 1 🇺🇸 | Centennial, CO | $67.9K–⁠113.2K/yr | [![Apply](assets/apply.svg)](https://jobs.ulalaunch.com/job/Centennial-Systems-Engineer-1-CO-80112/1453418400/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/united-launch-alliance-ula-systems-engineer-1-179bfaaf1e2c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | Graduate Developer | <details><summary><strong>6 locations</strong></summary>Farmington Hills, MI<br>Rosemont, IL<br>Houston, TX<br>Dallas, TX<br>Golden, CO<br>King of Prussia, PA</details> |  | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-graduate-developer-7e2198cd7b63?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

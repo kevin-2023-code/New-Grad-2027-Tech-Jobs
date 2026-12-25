@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 217 new-grad roles by category
+### Browse 216 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (106)
+💻 **[Software Engineering](#-software-engineering)** (105)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (45)
 
@@ -123,7 +123,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Two Wombats** | eCommerce Product Engineer | Remote (Ireland) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/twowombats/061e790d-c33c-4cd2-aa2a-4ff07f2b69ce) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/two-wombats-ecommerce-product-engineer-916d14ddae2c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **株式会社ＳＫＶ** | 証券会社向けマイページのバックエンド開発(Java) | 岩本町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/j6lfa6czjug9z0d/14359040) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skv-java-b167f4ab4fa8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Adhoc Softwares** | DotNet Developer | India | [![Apply](assets/apply.svg)](https://www.adhocsoftwares.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/adhoc-softwares-inc-dotnet-developer-425b4a554c41?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Anthem GxP Solutions** | IT/Software/Network Engineers | India | [![Apply](assets/apply.svg)](http://anthemgxp.in/careers.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anthem-gxp-solutions-it-software-network-engineers-554cbaa82209?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Fulminous Software** | Vue.js Developer | India | [![Apply](assets/apply.svg)](https://fulminoussoftware.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fulminous-software-vue-js-developer-d6c31971dcbc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hevo Data** | Associate SDE- Pune | Pune, Maharashtra | [![Apply](assets/apply.svg)](https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hevo-data-associate-sde-pune-42756047d9de?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hexaware Technologies** | Test Analyst (SDET) - API Automation | Australia | [![Apply](assets/apply.svg)](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/711651) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hexaware-technologies-test-analyst-sdet-api-automation-1b4ef88c9b67?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
