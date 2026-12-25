@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 217 new-grad roles by category
+### Browse 218 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (104)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (46)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (47)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -183,6 +183,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Tantransh Solutions** | AI Developers | India | [![Apply](assets/apply.svg)](https://www.tantranshsolutions.com/careerIndex) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tantransh-solutions-ai-developers-7bdcd5947bd7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **AXA / France** | CDD 6 mois - Data Engineer (F/H) | Nanterre, France | [![Apply](assets/apply.svg)](https://recrutement.axa.fr/emploi/nanterre/cdd-6-mois-data-engineer-f-h/3441/47377450432) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/axa-france-cdd-6-mois-data-engineer-f-h-2bf63a350058?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **easyJet** | Commercial Data Analyst | Luton Airport, UK | [![Apply](assets/apply.svg)](https://easyjet.taleo.net/careersection/2/jobdetail.ftl?job=17550&tz=GMT-06%3A00&tzname=America%2FChicago) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/easyjet-commercial-data-analyst-dddbe690c797?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
+| **ETH Zurich** | Postdoc/Fellow in Law, Technology, and Digital Markets (IP, privacy, antitrust, AI regulation) 🎓 | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ethz.ch/job/view/JOPG_ethz_mlGzBvwIQDO7TxsPII) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eth-zurich-postdoc-fellow-in-law-technology-and-digital-markets-ip-6c64ad7a1336?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Hastings Direct** | Data Science Graduate 🛂 | Bexhill, UK (hybrid) | [![Apply](assets/apply.svg)](https://hastingsdirect.wd3.myworkdayjobs.com/en-GB/external_careers/job/Bexhill/Data-Science-Graduate_60014333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hastings-direct-data-science-graduate-67aeabe8ce15?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Hubbau** | AI Engineering Program at a major bank | Stockholm, Sweden | [![Apply](assets/apply.svg)](https://connect.hubbau.se/jobs/8810867-ai-engineering-program-at-a-major-bank) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hubbau-ai-engineering-program-at-a-major-bank-f6902c9de93a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Laing O'Rourke** | 2027 AI Engineering Graduate | Dartford, UK | [![Apply](assets/apply.svg)](https://career.laingorourke.com/jobs/vacancy/9050/description?_channelid=41) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/laing-o-rourke-2027-ai-engineering-graduate-d485c97dde6a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
