@@ -10,11 +10,11 @@
 
 ### Browse 216 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (105)
+💻 **[Software Engineering](#-software-engineering)** (104)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (45)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (6)
+📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (16)
 
@@ -85,7 +85,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **JPMorgan Chase** | Software Engineer I | Mexico City, Mexico | [![Apply](assets/apply.svg)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812762) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jpmorgan-chase-software-engineer-i-d6835d403db6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Mthree** | Junior Software Developer - Rochester 🛡️ | UK | [![Apply](assets/apply.svg)](https://mthree.com/careers/job/?gh_jid=4733302006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-junior-software-developer-rochester-c3ec2b23f67c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **NK Securities** | AI Researchers - 2027 Batch | Gurugram/Gandhinagar/Singapore | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/5003531101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nk-securities-ai-researchers-2027-batch-5658bba2d6ef?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
-| ↳ | Quant Researcher - 2027 Batch | Gurugram/Gandhinagar/Singapore | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/5003460101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nk-securities-quant-researcher-2027-batch-59f7228f6ea1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **Amazon Web Services** | Graduate Solutions Architect (French speaker) | Courbevoie, France | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10616349/graduate-solutions-architect-french-speaker?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-web-services-graduate-solutions-architect-french-speaker-294a841fa512?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **Amentum** | Graduate Digital, Data &amp; Cyber Engineer 🛡️ | Remote (UK) | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/graduate-digital-data-cyber-engineer-cardiff-wales-united-kingdom) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-graduate-digital-data-and-cyber-engineer-7f55c9044568?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **Capgemini** | Associate Software Engineer | India | [![Apply](assets/apply.svg)](https://www.capgemini.com/jobs/536338-en_GB_SAPBTP/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capgemini-associate-software-engineer-2f63328de9c4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
@@ -216,6 +215,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **NK Securities** | Quant Researcher - 2027 Batch | Gurugram/Gandhinagar/Singapore | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/5003460101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nk-securities-quant-researcher-2027-batch-59f7228f6ea1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **DBS Bank** | 2027 Management Associate Programme - GFM004 Structured Credit (Structuring) | Singapore | [![Apply](assets/apply.svg)](https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Singapore---Central/XMLNAME-2027-Management-Associate-Programme---GFM004-Structured-Credit--Structuring-_WD91234) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dbs-bank-2027-management-associate-programme-gfm004-structured-b7a8e2c3ed46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Swiss Re** | Quantitative Risk Analyst - Graduate, London (GB) | London, UK | [![Apply](assets/apply.svg)](https://www.swissre.com/careers/job/Quantitative-Risk-Analyst-Graduate/1461584133) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/swiss-re-quantitative-risk-analyst-graduate-london-gb-29dac77a0111?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
 | **Optiver** | Expressions of Interest - Graduate Quantitative Researcher 2027 | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8450287002/?gh_jid=8450287002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-expressions-of-interest-graduate-quantitative-researcher-1c19b81c1f61?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
