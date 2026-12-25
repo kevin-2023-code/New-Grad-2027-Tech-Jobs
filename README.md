@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 607 new-grad roles by category
+### Browse 608 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (189)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (71)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -270,6 +270,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **University of New Mexico** | Student Data Analyst | Albuquerque, NM |  | [![Apply](assets/apply.svg)](https://unm.csod.com/ux/ats/careersite/18/home/requisition/38771?c=unm) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-new-mexico-student-data-analyst-1b86e4237403?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **Aptean** | Product Engineer, AI | Alpharetta, GA |  | [![Apply](assets/apply.svg)](https://americas-aptean.icims.com/jobs/8078/product-engineer%2c-ai/job?in_iframe=1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aptean-product-engineer-ai-0b7f3f0357a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **DeepMind** | Research Engineer, Polaris, DeepMind | Mountain View, CA | $164K–⁠252K/yr | [![Apply](assets/apply.svg)](https://careers.google.com/jobs/results/93417524359504582-research-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/deepmind-research-engineer-polaris-deepmind-fd6ebdc894f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
+| **Procter &amp; Gamble** | PhD Data &amp; Modeling Scientist - North America Fabric Care 🛂 🎓 | St Bernard, OH<br>Saint Bernard, OH | $140K/yr | [![Apply](assets/apply.svg)](https://www.pgcareers.com/global/en/job/R000164500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/procter-and-gamble-phd-data-and-modeling-scientist-north-america-5db9008bdc6b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **TotalEnergies** | VIE – Data Scientist (M/F) – United States | Houston |  | [![Apply](assets/apply.svg)](https://jobs.totalenergies.com/en_US/careers/JobDetail/VIE-Data-Scientist-H-F-tats-Unis/87735) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/totalenergies-vie-data-scientist-m-f-united-states-6e44c081be7c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Bow Wave** | Data Engineer 2 - TS required - Washington DC area 🛡️ | Arlington, VA |  | [![Apply](assets/apply.svg)](https://bowwavellc.jobs.agile-ats.com/jobs/details/393) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bow-wave-llc-data-engineer-2-ts-required-washington-dc-area-163d8a542436?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
 | 🔥 **Cadence Design Systems** | AI Engineer | San Jose, CA | $105K–⁠195K/yr | [![Apply](assets/apply.svg)](https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/SAN-JOSE/AI-Engineer_R57457) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cadence-design-systems-ai-engineer-07e43305c50e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
