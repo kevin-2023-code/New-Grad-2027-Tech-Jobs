@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 606 new-grad roles by category
+### Browse 607 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (189)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (70)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (71)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -264,6 +264,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Scotiabank** | Associate AI Engineer | Dallas, TX |  | [![Apply](assets/apply.svg)](https://jobs.scotiabank.com/job/Dallas-Associate-AI-Engineer-TX-75219/609123917/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scotiabank-associate-ai-engineer-cea3f9a68882?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
 | **Siemens** | Research Scientist AI Simulation 🛂 🇺🇸 | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.siemens.com/externaljobs/JobDetail/532562) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/siemens-research-scientist-ai-simulation-2418f538b24a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
 | **CoorsTek** | Data Engineer I | Golden, CO | $83.8K–⁠105K/yr | [![Apply](assets/apply.svg)](https://coorstek.wd1.myworkdayjobs.com/CoorsTekCareers/job/Golden-CO/Data-Engineer-I_R-114845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coorstek-data-engineer-i-81a6f7b4afd9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
+| **HUB International** | Business Intelligence Associate | Wilmington, MA | $20–⁠31/hr | [![Apply](assets/apply.svg)](https://careers.hubinternational.com/us/en/job/R0040113) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hub-international-business-intelligence-associate-55dcbc6117e1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career 🛂 | San Mateo, CA | $153.1K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/roblox/jobs/8486186) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roblox-2027-machine-learning-engineer-early-career-b7624063598a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **LBMC** | Entry-Level Data and AI Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://lbmccareers.ttcportals.com/jobs/18578670-entry-level-data-and-ai-engineer?tm_job=80&tm_event=view&tm_company=96074) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lbmc-entry-level-data-and-ai-engineer-1ff6f17937fa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **University of New Mexico** | Student Data Analyst | Albuquerque, NM |  | [![Apply](assets/apply.svg)](https://unm.csod.com/ux/ats/careersite/18/home/requisition/38771?c=unm) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-new-mexico-student-data-analyst-1b86e4237403?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
