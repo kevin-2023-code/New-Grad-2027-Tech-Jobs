@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 610 new-grad roles by category
+### Browse 611 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (190)
+💻 **[Software Engineering](#-software-engineering)** (191)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
@@ -119,6 +119,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Amentum** | Software (FSW) Requirements Engineer (Early Career) ES3 🇺🇸 | Huntsville, AL |  | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/software-fsw-requirements-engineer-early-career-es3-huntsville-alabama-united-states) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-software-fsw-requirements-engineer-early-career-es3-e0912ecf6bf6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **BAE Systems USA** | Cyber Security, Information Systems Security Officer (ISSO) | Nashua, NH | $79.4K–⁠134.9K/yr | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/133608BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-usa-cyber-security-information-systems-security-officer-4b7c2e10b565?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **Brillient Corporation** | Entry-Level Software Engineer/AI Developer | Reston, VA (hybrid) |  | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/80EF43593980FECEDCEB9296E2C34AF5/jobs/396088) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brillient-corporation-entry-level-software-engineer-ai-developer-82708b31bd2d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
+| 🔥 **Qualcomm** | AI Security Research Engineer | Austin, TX<br>Boxborough, MA<br>Markham, ON, Canada | $117.8K–⁠176.6K/yr | [![Apply](assets/apply.svg)](https://app.eightfold.ai/careers/job/446717371383?domain=qualcomm.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualcomm-ai-security-research-engineer-66624a832554?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **Wipro** | Databrick Engineer | Minneapolis, MN | $80K–⁠158K/yr | [![Apply](assets/apply.svg)](https://careers.wipro.com/job/Databrick-Engineer/226204-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wipro-databrick-engineer-118d09433b70?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **BNH** | Early Career Model-Based Systems Engineer 🛂 🇺🇸 🛡️ | Arnold AFB, TN | $90K–⁠120.5K/yr | [![Apply](assets/apply.svg)](https://careers-bnh.icims.com/jobs/26679/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bnh-early-career-model-based-systems-engineer-e093c85e34bb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 16d |
 | **Caterpillar** | Physical AI and Construction Autonomy: Robotics, Simulation and Software Engineering 🛂 | Irving, TX | $89.2K–⁠145K/yr | [![Apply](assets/apply.svg)](https://careers.caterpillar.com/en/jobs/r0000409026/physical-ai-and-construction-autonomy-robotics-simulation-and-software-engineering/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caterpillar-inc-physical-ai-and-construction-autonomy-robotics-7330be3a53d5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 16d |
