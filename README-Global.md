@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 218 new-grad roles by category
+### Browse 216 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (104)
+💻 **[Software Engineering](#-software-engineering)** (103)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (47)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (11)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (33)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (32)
 
 ---
 
@@ -128,7 +128,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Oracle** | Advanced Services Engineer 1 | India | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351385) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-advanced-services-engineer-1-1a0e5e48411c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Almedia** | Junior Engineer (Typescript / Python / DevOps / AI / Data) | Berlin, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/almedia/ebbef1cb-ea12-4e5d-93ec-3e18359457e1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/almedia-junior-engineer-typescript-python-devops-ai-data-0a94a475b46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **integratedCAPITAL** | Graduate or Undergraduate Software Developers | Brisbane, Australia | [![Apply](assets/apply.svg)](https://integratedcapital.io/information/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/integratedcapital-graduate-or-undergraduate-software-developers-bf794674a9e4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Mayday** | Full Stack GIS Mobile Developer (Multiple Openings) | Darmstadt, Germany | [![Apply](assets/apply.svg)](https://mayday.ai/job/full-stack-gis-mobile-developer-multiple-openings/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mayday-full-stack-gis-mobile-developer-multiple-openings-6e83a8f6a6ad?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Trainee Test Engineer | Dubai, UAE | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK10972) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-trainee-test-engineer-338093ae8b96?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TAPTAP Digital** | AI &amp; Automation Engineer (entry level) | Madrid, Spain | [![Apply](assets/apply.svg)](https://taptapnetworks.applytojob.com/apply/i7SWICv0u8/AI-Automation-Engineer-entry-Level?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/taptap-digital-ai-and-automation-engineer-entry-level-b88b60a57880?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **VivSoft technologies** | Software Engineer 🛡️ | Remote | [![Apply](assets/apply.svg)](https://vivsofttechnologiesfa.applytojob.com/apply/3YR8Ou2nIx/Software-Engineer?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vivsoft-technologies-software-engineer-78dfe01733a9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -292,8 +291,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Applied Materials** | Junior Systems Engineer | רחובות, Israel | [![Apply](assets/apply.svg)](https://careers.appliedmaterials.com/careers/job/790319479621) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-materials-junior-systems-engineer-768482cf8645?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **BRUKER** | Field Service &amp; Applications Scientist (m/f/d) | Home Office, Germany | [![Apply](assets/apply.svg)](https://internationalcareers-bruker.icims.com/jobs/19380/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bruker-field-service-and-applications-scientist-m-f-d-89980c00b95b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Jet Aviation** | Graduate Design Engineer | Coopers Plains, Australia | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/Coopers-Plains-Graduate-Design-Engineer-QLD-4108/1378434157/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-graduate-design-engineer-ae9aa3b1b700?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **PM Group** | Graduate Mechanical Engineer Cork 2027 | Cork, Ireland | [![Apply](assets/apply.svg)](https://graduates-pmgroup-global.icims.com/jobs/13354/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-mechanical-engineer-cork-2027-6da5c4e92dc8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| ↳ | Graduate Environment and Sustainability Engineer Dublin 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://professionalapply-pmgroup-global.icims.com/jobs/13349/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-environment-and-sustainability-engineer-dublin-fd49ed2fd864?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **PM Group** | Graduate Environment and Sustainability Engineer Dublin 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://professionalapply-pmgroup-global.icims.com/jobs/13349/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-environment-and-sustainability-engineer-dublin-fd49ed2fd864?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | ↳ | Graduate Piping Engineer Cork 2027 | Cork, Ireland | [![Apply](assets/apply.svg)](https://graduates-pmgroup-global.icims.com/jobs/13361/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-piping-engineer-cork-2027-4cf7259c4653?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer | Mexico | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25004283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-34664fb1efc6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 - Mechanical Engineering - Traralgon | Traralgon, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29557) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-mechanical-engineering-traralgon-37845d69c88c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 610 new-grad roles by category
+### Browse 611 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (191)
 
@@ -16,7 +16,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (144)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (145)
 
 📱 **[Product & Design](#-product--design)** (9)
 
@@ -38,7 +38,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (218)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -344,6 +344,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA | $77K–⁠115K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-engineer-i-flight-test-new-grad-6219-6fb195abd90b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Airport Products** | Electrical Engineer | Neenah, WI | $64.5K–⁠103.5K/yr | [![Apply](assets/apply.svg)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Neenah-Wisconsin-United-States/Electrical-Engineer_R52765) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airport-products-electrical-engineer-56dfab5a056e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Amentum** | Entry Level Radiation Test Engineer 🇺🇸 🛡️ | Crane, IN | $70K–⁠80K/yr | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/entry-level-radiation-test-engineer-crane-indiana-united-states-dc6865fe-04e7-42d4-bbe4-aef736cbd6b3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-entry-level-radiation-test-engineer-8b2756a9593d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **BBA** | Electrical Engineer | Salt Lake City, UT |  | [![Apply](assets/apply.svg)](https://bba.csod.com/ux/ats/careersite/4/home/requisition/3440?c=bba&lang=en-US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bba-inc-electrical-engineer-84abe1567615?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
