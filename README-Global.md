@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 216 new-grad roles by category
+### Browse 217 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (103)
+💻 **[Software Engineering](#-software-engineering)** (104)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (46)
 
@@ -141,6 +141,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **adjoe** | Junior Go Backend Developer (f/m/d) | Hamburg, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/adjoe/4f25d20c-41e9-4a58-8229-b978353fe88d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/adjoe-junior-go-backend-developer-f-m-d-bf3403a8893d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Digicert** | AI Security Engineer | Bangalore, India | [![Apply](assets/apply.svg)](https://www.digicert.com/careers/?gh_jid=8929207002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/digicert-ai-security-engineer-91e228a21bb6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Whippy** | Forward Deployed Engineer – New Graduate | Dublin, Ireland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/whippy/978fa940-e3e0-4e39-98b3-e686db13b70f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/whippy-forward-deployed-engineer-new-graduate-400f8469c4d8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Goldman Sachs** | The Core Engineering-L2-Hyderabad-Vice President-Software Engineering | Hyderabad, India | [![Apply](assets/apply.svg)](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/184630) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/goldman-sachs-the-core-engineering-l2-hyderabad-vice-president-657b3091586b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Ci&amp;t** | \[Job-32678\] Master Backend Developer (Kotlin/Java), Brasil | Brazil | [![Apply](assets/apply.svg)](https://jobs.lever.co/ciandt/d6754ade-f9a5-4145-8a4d-61e7b71c1f36) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ci-and-t-job-32678-master-backend-developer-kotlin-java-brasil-7359a93ca11a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Valtech** | Software Test Engineer | Remote (India) | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/valtech/jobs/5025604101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/valtech-software-test-engineer-8b1090da4b73?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Akur8** | Product Engineer | Paris, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/akur8/bd289e12-03cd-4fc2-96ec-698adc490b3a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/akur8-product-engineer-4dfc5ea52eac?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
