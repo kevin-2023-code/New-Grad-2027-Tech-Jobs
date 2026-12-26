@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 617 new-grad roles by category
+### Browse 616 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (186)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (85)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -38,7 +38,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (212)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (213)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -295,7 +295,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Dallas Behavioral Healthcare Hospital** | Data Analyst | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.workable.com/view/w4eX7Nffi133SY8Qt9qbAm/remote-data-analyst-in-desoto-at-dallas-behavioral-healthcare-hospital) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dallas-behavioral-healthcare-hospital-data-analyst-8e0814c6b611?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **Joby Aviation** | Data Scientist | Santa Cruz, CA | $84.1K–⁠142.7K/yr | [![Apply](assets/apply.svg)](https://careers-jobyaviation.icims.com/jobs/6422/data-scientist/job?in_iframe=1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/joby-aviation-data-scientist-1f5870d60438?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | 🔥 **Apple** | Machine Learning Engineer, NLP, Personal Intelligence &amp; Experiences (PIEx) | Cupertino, CA | $150.4K–⁠225.3K/yr | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200697510-0836?board_id=JB001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-machine-learning-engineer-nlp-personal-intelligence-0e5011f9266a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
-| **JLG** | Engineer - Data Science 🇺🇸 | Hagerstown, MD<br>Frederick, MD | $68.6K–⁠109.2K/yr | [![Apply](assets/apply.svg)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jlg-engineer-data-science-3ed263f6058b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **Milliman** | AI Engineer (Internal Only) | Salt Lake City, UT<br>Remote | $95.6K–⁠181.2K/yr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/mil1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=156fff27-4d19-4dda-828c-39084c525291) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/milliman-ai-engineer-internal-only-f9af63b5b0d1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **JSL Technologies** | Sustainment Data Science &amp; Analysis Support 🛂 🛡️ | San Diego, CA | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702232/JSL-Technologies-Inc/Sustainment-Data-Science-Analysis-Support) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jsl-technologies-sustainment-data-science-and-analysis-support-939647eb47e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **Cone Health** | Cone Health HeartCare Data Analyst | Jamestown, NC |  | [![Apply](assets/apply.svg)](https://careers.conehealth.com/us/en/job/JR157595) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cone-health-heartcare-data-analyst-9ec8424ef78a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
