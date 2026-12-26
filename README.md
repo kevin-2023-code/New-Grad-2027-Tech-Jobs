@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 618 new-grad roles by category
+### Browse 620 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (188)
+💻 **[Software Engineering](#-software-engineering)** (189)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (87)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -81,6 +81,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Jack Henry &amp; Associates** | Software Engineer 🛂 | Remote (US) |  | [![Apply](assets/apply.svg)](https://careers.jackhenry.com/job/monett/software-engineer/42859/104771172128) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jack-henry-and-associates-software-engineer-0c95f435df3f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **USAA** | Entry-Level Full-Stack Software Engineer 🛂 | San Antonio, TX | $63.6K–⁠121.5K/yr | [![Apply](assets/apply.svg)](https://apply.usaajobs.com/careers/job/1133917526483) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/usaa-entry-level-full-stack-software-engineer-fa5a6e729d0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **VetJobs** | Software Engineer I - Fort Wayne IN 🇺🇸 🛡️ | Fort Wayne, IN (hybrid) |  | [![Apply](assets/apply.svg)](https://sjobs.brassring.com/TGnewUI/Search/Home/HomeWithPreLoad?partnerid=16030&siteid=6090&PageType=JobDetails&jobid=3404097) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vetjobs-software-engineer-i-fort-wayne-d42ab964ff2c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
+| **Cooperative Business Services** | Information Security Analyst | Remote (US) |  | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739235/Cooperative-Business-Services/Information-Security-Analyst) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cooperative-business-services-llc-information-security-analyst-b14f42e05ebd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **Gorbel** | Software Engineer | Victor, NY |  | [![Apply](assets/apply.svg)](https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Software-Engineer_REQ-2026-2410-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gorbel-software-engineer-df3ca6b52e4e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **Impiricus** | Software Engineer | Atlanta, GA<br>Atlanta, GA, New York, NY, or Remote, USA (hybrid) | $100K–⁠115K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/impiricus/jobs/5511994008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/impiricus-software-engineer-a451e492580d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **International** | Entry-Level Platform Engineer 🛂 🇺🇸 | Lisle, IL | $70.4K–⁠105.6K/yr | [![Apply](assets/apply.svg)](https://careers.international.com/jobs/62578?lang=en-us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/international-entry-level-platform-engineer-49c75829a844?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
@@ -334,7 +335,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Anthropic** | Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning 🛂 | Remote (US, UK, Canada) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anthropic-fellows-program-ml-systems-and-reinforcement-learning-29efd562f17f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Physical Intelligence** | Research Scientist | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/physicalintelligence/f83ba447-2261-4832-95db-a2f88454e0ba) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/physical-intelligence-research-scientist-5ad84cc8cec6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **SambaNova** | ML Infrastructure Engineer - New Grad | Austin, TX<br>San Jose, CA | $131.2K–⁠196.8K/yr | [![Apply](assets/apply.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-ml-infrastructure-engineer-new-grad-dd46858c6749?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Kitware** | 3D Computer Vision Researcher – Clifton Park, NY 🇺🇸 🛡️ | Clifton Park, NY | $140K–⁠225K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/kitware/ec5bd557-3f6a-46f4-9a15-64cd9292959c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kitware-3d-computer-vision-researcher-clifton-park-ny-7a8624f0f398?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Kitware** | 3D Computer Vision Researcher – Carrboro, NC / Minneapolis, MN 🇺🇸 🛡️ | Carrboro, NC<br>Minneapolis, MN | $135K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/kitware/6ffe8c53-cb65-4385-8d1b-9789919c27d0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kitware-3d-computer-vision-researcher-carrboro-nc-minneapolis-mn-b0a97c5ee7e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| ↳ | 3D Computer Vision Researcher – Clifton Park, NY 🇺🇸 🛡️ | Clifton Park, NY | $140K–⁠225K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/kitware/ec5bd557-3f6a-46f4-9a15-64cd9292959c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kitware-3d-computer-vision-researcher-clifton-park-ny-7a8624f0f398?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 
 ## 📈 Quantitative Finance
 
