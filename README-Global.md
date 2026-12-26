@@ -12,7 +12,7 @@
 
 💻 **[Software Engineering](#-software-engineering)** (103)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (48)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (49)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (11)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (31)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (30)
 
 ---
 
@@ -179,6 +179,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Amentum** | Graduate Computer Science &amp; AI Engineer 🛡️ | Remote (UK) | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/graduate-computer-science-ai-engineer-risley-england-united-kingdom-bristol-edinburgh-scotland-glasgow-london-manchester-newcastle-upon-tyne) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-graduate-computer-science-and-ai-engineer-6675b3641f1a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | ↳ | Graduate Data Scientist 🛡️ | Remote (UK) | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/graduate-data-scientist-risley-england-united-kingdom-bristol) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-graduate-data-scientist-2ced0a8c34ec?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | ↳ | Graduate Digital, Data &amp; Cyber Engineer 🛡️ | Remote (UK) | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/graduate-digital-data-cyber-engineer-cardiff-wales-united-kingdom) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-graduate-digital-data-and-cyber-engineer-7f55c9044568?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
+| **ETH Zurich** | Postdoctoral position: TranscriptFormer-2: a generative virtual cell to reconstruct the evolution of cell types across the tree of life 🎓 | Basel, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ethz.ch/job/view/JOPG_ethz_o11LIr61nP0Q6FqktK) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eth-zurich-postdoctoral-position-transcriptformer-2-a-generative-8694d4bc3bb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Flex** | AI Software Engineer | India | [![Apply](assets/apply.svg)](https://flextronics.wd1.myworkdayjobs.com/en-US/Careers/job/India-Chennai/AI-Software-Engineer_WD233546) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flex-ai-software-engineer-7e3ac164e10e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Identixweb** | AI Engineer - Fresher | India | [![Apply](assets/apply.svg)](https://identixweb.keka.com/careers/jobdetails/98607) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/identixweb-ai-engineer-fresher-2f8495985727?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Tantransh Solutions** | AI Developers | India | [![Apply](assets/apply.svg)](https://www.tantranshsolutions.com/careerIndex) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tantransh-solutions-ai-developers-7bdcd5947bd7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
@@ -288,7 +289,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Tetra Pak** | Future Talent - Project Engineer | Cholet, France | [![Apply](assets/apply.svg)](https://jobs.tetrapak.com/job/Future-Talent-Project-Engineer/101303-en_GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tetra-pak-future-talent-project-engineer-4b5e87cc1589?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | Graduate Design Engineer - ELV | Pasig City, Philippines | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100021) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-graduate-design-engineer-elv-19bd7d38c220?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Airbus** | UAS Connectivity Systems Engineer | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/UAS-Connectivity-Systems-Engineer_JR10452759-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-uas-connectivity-systems-engineer-9eeceb13f314?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **BRUKER** | Field Service &amp; Applications Scientist (m/f/d) | Home Office, Germany | [![Apply](assets/apply.svg)](https://internationalcareers-bruker.icims.com/jobs/19380/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bruker-field-service-and-applications-scientist-m-f-d-89980c00b95b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Jet Aviation** | Graduate Design Engineer | Coopers Plains, Australia | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/Coopers-Plains-Graduate-Design-Engineer-QLD-4108/1378434157/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-graduate-design-engineer-ae9aa3b1b700?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **PM Group** | Graduate Environment and Sustainability Engineer Dublin 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://professionalapply-pmgroup-global.icims.com/jobs/13349/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-environment-and-sustainability-engineer-dublin-fd49ed2fd864?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | ↳ | Graduate Piping Engineer Cork 2027 | Cork, Ireland | [![Apply](assets/apply.svg)](https://graduates-pmgroup-global.icims.com/jobs/13361/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-piping-engineer-cork-2027-4cf7259c4653?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
