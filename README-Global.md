@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 210 new-grad roles by category
+### Browse 212 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (99)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (48)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (50)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -158,6 +158,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **AMAI** | Junior AI Engineer (m/w/d) | Karlsruhe, Germany (hybrid) | [![Apply](assets/apply.svg)](https://www.am.ai/jobs/junior-ai-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amai-junior-ai-engineer-m-w-d-3d7d469e64cd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Entrust Corporation** | AI Infrastructure Engineer - 12month FTC | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/entrust-corporation-ai-infrastructure-engineer-12month-ftc-7d8aaed8c46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **OSCAR** | Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI | Cologne, Germany | [![Apply](assets/apply.svg)](https://oscargmbh.factorial.com/job_posting/junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-und-ki-339981) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oscar-gmbh-junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-10978eae1a26?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Puig** | Data Engineer | Barcelona, Spain | [![Apply](assets/apply.svg)](https://careers.puig.com/opportunity/32251) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puig-data-engineer-77e13f502939?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
@@ -168,6 +169,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **EMERTON GROUP** | Strategy Consultant &amp; Data Scientist - Hong Kong Office | Hong Kong | [![Apply](assets/apply.svg)](https://emertongroup.recruitee.com/l/en/o/strategy-consultant-data-scientist-hong-kong-office) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerton-group-strategy-consultant-and-data-scientist-hong-kong-167ae665bb2e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **News Corp** | Graduate Data Engineer | Sydney, Australia (hybrid) | [![Apply](assets/apply.svg)](https://careers.newscorp.com/sydney-aus/graduate-data-engineer/6F04FB08641146F8B3C0FDAC0D478ACB/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/news-corp-graduate-data-engineer-b2ee28957981?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 16d |
 | **News Corp Australia** | Graduate Data Engineer | Hills District, Australia (hybrid) | [![Apply](assets/apply.svg)](https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Australia_Careers/job/NSW---SHS-2-Holt-Street-Surry-Hills/Graduate-Data-Engineer_Job_Req_56946) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/news-corp-australia-graduate-data-engineer-5630741369cf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 16d |
+| **NMDC Group** | PROJECT CONTROLS DATA ANALYST | UAE | [![Apply](assets/apply.svg)](https://fa-evft-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/3636) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nmdc-group-project-controls-data-analyst-972fff533fcf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 18d |
 | **Web Computing** | AI Engineer | Remote (Germany) | [![Apply](assets/apply.svg)](https://www.web-computing.de/stellen/ai-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/web-computing-gmbh-ai-engineer-d5e3cd49c7d7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 19d |
 | **Reolink** | Agentic AI Engineer / Specialist (Algorithms) | Tai Seng Exchange | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4531758009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-agentic-ai-engineer-specialist-algorithms-39ad3078a5ef?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | ↳ | Artificial Intelligence Engineer (AI Specialist) | Tai Seng MRT, Singapore | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4531759009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-artificial-intelligence-engineer-ai-specialist-7f139218707e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
