@@ -10,13 +10,13 @@
 
 ### Browse 217 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (100)
+💻 **[Software Engineering](#-software-engineering)** (102)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (54)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (7)
+📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (15)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (14)
 
 📱 **[Product & Design](#-product--design)** (11)
 
@@ -84,6 +84,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **GMV** | Systems Test Engineer | Tres Cantos, Spain (hybrid) | [![Apply](assets/apply.svg)](https://gmv.csod.com/ux/ats/careersite/4/home/requisition/5225?c=gmv&lang=en-US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gmv-systems-test-engineer-e62620182ccd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Honeywell Aerospace** | Advanced AI Engineer – Aerospace Electronic Solutions – m/f/d | Kraków, Poland (hybrid) | [![Apply](assets/apply.svg)](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/130116) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/honeywell-aerospace-advanced-ai-engineer-aerospace-electronic-dd637e1cebe7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Infosys** | Aws cloud developer+Node js | India | [![Apply](assets/apply.svg)](https://career.infosys.com/jobdesc?jobReferenceCode=INFSYS-INDEED1-257331&sourceId=4010) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/infosys-aws-cloud-developer-node-js-d191e2245a0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
+| **MAXVY** | Embedded Software &amp; Hardware Engineer | India | [![Apply](assets/apply.svg)](https://maxvytech.in/jobapply/job_details.php?id=68) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maxvy-embedded-software-and-hardware-engineer-af16733339ca?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **JPMorgan Chase** | Software Engineer I | Mexico City, Mexico | [![Apply](assets/apply.svg)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812762) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jpmorgan-chase-software-engineer-i-d6835d403db6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **Mthree** | Junior Software Developer - Rochester 🛡️ | UK | [![Apply](assets/apply.svg)](https://mthree.com/careers/job/?gh_jid=4733302006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-junior-software-developer-rochester-c3ec2b23f67c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **NK Securities** | AI Researchers - 2027 Batch | Gurugram/Gandhinagar/Singapore | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/5003531101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nk-securities-ai-researchers-2027-batch-5658bba2d6ef?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
@@ -152,6 +153,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Voodoo** | AI Marketing Artist - Yuzu | Paris, France | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/voodoo/04f5b759-79f3-43da-b8a7-ad43f212db90) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/voodoo-ai-marketing-artist-yuzu-0eb208fed3fd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Coderio** | Full-Stack Software Engineer (ReactJs, NodeJs, Typescript) - Híbrido | Santiago de Chile | [![Apply](assets/apply.svg)](https://jobs.lever.co/coderio/be090b8f-101a-4c0e-bd3a-7c5d36e07c75) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coderio-full-stack-software-engineer-reactjs-nodejs-typescript-ca16d12235bd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mendix** | Junior Front-end Developer | Rotterdam, Netherlands (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/mendix/f3e656f5-cb47-4c35-9e7a-00bce29c6a2d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mendix-junior-front-end-developer-3f84eb1982ed?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Mako** | Graduate Software Engineer, London | London, UK | [![Apply](assets/apply.svg)](https://www.mako.com/opportunities/job-listing/8921970002?gh_jid=8921970002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mako-graduate-software-engineer-london-b0588a2d32dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -226,7 +228,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Optiver** | Expressions of Interest - Graduate Quantitative Researcher 2027 | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8450287002/?gh_jid=8450287002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-expressions-of-interest-graduate-quantitative-researcher-1c19b81c1f61?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Tower Research Capital** | Quantitative Trader/Researcher Graduate Programme 2027 | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://www.tower-research.com/open-positions/?gh_jid=8037824) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tower-research-capital-quantitative-trader-researcher-graduate-7b5e25dc4ee4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Optiver** | Expressions of Interest - Graduate Quantitative Trader 2027 | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8450282002/?gh_jid=8450282002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-expressions-of-interest-graduate-quantitative-trader-2027-2794bdfe61d6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Mako** | Graduate Software Engineer, London | London, UK | [![Apply](assets/apply.svg)](https://www.mako.com/opportunities/job-listing/8921970002?gh_jid=8921970002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mako-graduate-software-engineer-london-b0588a2d32dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 
 ## 🔧 Hardware & Electrical Engineering
 
@@ -236,7 +237,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **SGS** | Graduate Mechatronics Engineer - Robotics | Alexandria, Australia | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/SGS/744000168458238-graduate-mechatronics-engineer-robotics) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sgs-graduate-mechatronics-engineer-robotics-4b306e32bb0e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | 🔥 **Micron Technology** | Design Verification Engineer - Munich (m/f/d) | Munich, Germany (hybrid) | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45908020) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-design-verification-engineer-munich-m-f-d-80aed00eb548?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
-| **MAXVY** | Embedded Software &amp; Hardware Engineer | India | [![Apply](assets/apply.svg)](https://maxvytech.in/jobapply/job_details.php?id=68) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maxvy-embedded-software-and-hardware-engineer-af16733339ca?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | 🔥 **Texas Instruments** | Validation Engineer m/f/d | Freising, Germany | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020603) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-validation-engineer-m-f-d-b3f77d48eca0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **Ericsson** | Early Career / 第二新卒 Radio HW Development Engineer | Japan | [![Apply](assets/apply.svg)](https://jobs.ericsson.com/careers/job/563121777699204?domain=ericsson.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ericsson-early-career-radio-hw-development-engineer-8c2f030018f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **GlobalFoundries** | Trainee Associate Engineer (Factory Automation) | Singapore | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770478488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-trainee-associate-engineer-factory-automation-f6920aa3ffd2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
