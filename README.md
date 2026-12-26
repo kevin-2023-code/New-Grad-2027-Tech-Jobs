@@ -10,11 +10,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 ### Browse 609 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (190)
+💻 **[Software Engineering](#-software-engineering)** (188)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (6)
+📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (144)
 
@@ -38,7 +38,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (214)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -208,7 +208,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Eight Sleep** | New Grad - Engineering (full-time) | <details><summary><strong>4 locations</strong></summary>San Francisco, CA<br>New York, NY<br>Milan<br>Boston Area</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eight-sleep-new-grad-engineering-full-time-cc8bb57a3ed5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Modal** | Customer Engineer | New York, NY<br>San Francisco, CA | $150K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/modal-customer-engineer-e76d15b7fd12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Parallel Web Systems** | Early Career Software Engineer, Developer Experience | San Francisco, CA<br>New York, NY<br>Palo Alto, CA | $150K–⁠300K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parallel-web-systems-early-career-software-engineer-developer-b293ddd9964f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Sonos** | Junior Software Development Engineer, Web | Boston, MA | $93K–⁠115.9K/yr | [![Apply](assets/apply.svg)](https://sonos.wd1.myworkdayjobs.com/en-US/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sonos-junior-software-development-engineer-web-28bbc061c403?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Trideum Corporation** | Junior Software Engineer | Fort Belvoir, VA | $120K–⁠125K/yr | [![Apply](assets/apply.svg)](https://apply.clearcompany.com/trideum?jobId=f1e2d5cb-1b7d-75d3-5dc6-09787ee630c6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trideum-corporation-junior-software-engineer-2659b15e46c5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **UPS** | Website Designer &amp; Maintenance Specialist | Lawrenceville, GA |  | [![Apply](assets/apply.svg)](https://careers.hireology.com/afmailing/2942574/description) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ups-website-designer-and-maintenance-specialist-806a1118d3bd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **XiQ** | Associate Software Engineer | Lahore, VA |  | [![Apply](assets/apply.svg)](https://xiqinc.com/jobs/associate-software-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xiq-associate-software-engineer-7bf2e285663e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -241,7 +240,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Built** | Innovation Software Engineer 1 | Nashville, TN | $80K–⁠110K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/built-innovation-software-engineer-1-413e1968d87a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eikon Therapeutics** | Eikon Engineering Talent Community | Millbrae, CA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/eikontherapeutics/jobs/4944660007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eikon-therapeutics-eikon-engineering-talent-community-e2266574da1b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Prudentia Sciences** | QA Engineer | <details><summary><strong>4 locations</strong></summary>San Francisco, CA<br>Boston, MA<br>Dublin, Ireland<br>New York, NY</details> | $135K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/prudentia-sciences/5dc7a742-e9ce-4ded-ad39-07423dc0f024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prudentia-sciences-qa-engineer-1268c1c69b1e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Baseten** | Software Engineer - Storage Systems (Agent Infra) | San Francisco, CA<br>New York, NY | $160K–⁠330K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/baseten/ed8ab178-e7a4-4524-8714-7ef55d574c7d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/baseten-software-engineer-storage-systems-agent-infra-49d935aa33e2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -321,9 +319,10 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Keysight Technologies** | Machine Learning Engineer - RL &amp; Optimization | Santa Rosa, CA | $113K–⁠188.3K/yr | [![Apply](assets/apply.svg)](https://jobs.keysight.com/jobs/56742/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keysight-technologies-machine-learning-engineer-rl-and-optimization-207915dd7e8c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | [![Apply](assets/apply.svg)](https://resurgent.wd1.myworkdayjobs.com/en-US/Resurgent/job/SC---Greenville/Data-Scientist-I_R0001377) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/resurgent-capital-services-lp-data-scientist-i-e405ec968668?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Shield AI** | Perception Engineer - Multimodal &amp; Embodied AI (R6022) | San Diego, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-perception-engineer-multimodal-and-embodied-ai-r6022-8c7df8ca86a4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Anthropic** | Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning | Remote (US, UK, Canada) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anthropic-fellows-program-ml-systems-and-reinforcement-learning-29efd562f17f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Anthropic** | Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning 🛂 | Remote (US, UK, Canada) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anthropic-fellows-program-ml-systems-and-reinforcement-learning-29efd562f17f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Physical Intelligence** | Research Scientist | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/physicalintelligence/f83ba447-2261-4832-95db-a2f88454e0ba) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/physical-intelligence-research-scientist-5ad84cc8cec6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **SambaNova** | ML Infrastructure Engineer - New Grad | Austin, TX<br>San Jose, CA | $131.2K–⁠196.8K/yr | [![Apply](assets/apply.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-ml-infrastructure-engineer-new-grad-dd46858c6749?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Kitware** | 3D Computer Vision Researcher – Clifton Park, NY 🇺🇸 🛡️ | Clifton Park, NY | $140K–⁠225K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/kitware/ec5bd557-3f6a-46f4-9a15-64cd9292959c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kitware-3d-computer-vision-researcher-clifton-park-ny-7a8624f0f398?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 
 ## 📈 Quantitative Finance
 
@@ -331,6 +330,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Potomac** | Investment Analyst, Quantitative Research | Bethesda, MD<br>Washington DC-Baltimore Area | $75K–⁠105K/yr | [![Apply](assets/apply.svg)](https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/potomac-investment-analyst-quantitative-research-7894fd21c4dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **ION Group** | Product Management Quantitative Analyst, 2027 Leadership Development Program 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-group-product-management-quantitative-analyst-2027-leadership-0db798a08799?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Seven Research** | Quantitative Developer | New York, NY | $200K–⁠300K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sevenresearch/jobs/5503412008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/seven-research-quantitative-developer-ed27954e26f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
 | **University of California Los Angeles** | Researcher - Carbon Removal Economics, Policy and Markets | Los Angeles, CA | $90K–⁠120K/yr | [![Apply](assets/apply.svg)](https://jobs.ucla.edu/careers-home/jobs/13050?lang=en-us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-california-los-angeles-researcher-carbon-removal-7de1ebd1fb0f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
