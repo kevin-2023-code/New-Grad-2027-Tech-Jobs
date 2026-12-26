@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 617 new-grad roles by category
+### Browse 618 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (188)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (87)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (215)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -270,6 +270,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **DISCO** | Junior AI Product Engineer | New York, NY | $110K–⁠140K/yr | [![Apply](assets/apply.svg)](https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/disco-junior-ai-product-engineer-9244da0be9c9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **HUB International** | Business Intelligence Associate | Wilmington, MA | $20–⁠31/hr | [![Apply](assets/apply.svg)](https://careers.hubinternational.com/us/en/job/R0040113) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hub-international-business-intelligence-associate-55dcbc6117e1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **Leader Bank** | AI &amp; Automation Engineer | Arlington, MA (hybrid) | $75K–⁠85K/yr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/EE0616E76810211575513AE4A5A477F7/jobs/236917) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/leader-bank-ai-and-automation-engineer-913c6920ad55?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
+| **Roche** | Machine Learning Scientist, Frontier Research, AI for Drug Discovery | South San Francisco | $147.6K–⁠274K/yr | [![Apply](assets/apply.svg)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roche-machine-learning-scientist-frontier-research-ai-for-drug-addb6bf8cd87?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career 🛂 | San Mateo, CA | $153.1K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/roblox/jobs/8486186) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roblox-2027-machine-learning-engineer-early-career-b7624063598a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **LBMC** | Entry-Level Data and AI Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://lbmccareers.ttcportals.com/jobs/18578670-entry-level-data-and-ai-engineer?tm_job=80&tm_event=view&tm_company=96074) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lbmc-entry-level-data-and-ai-engineer-1ff6f17937fa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **University of New Mexico** | Student Data Analyst | Albuquerque, NM |  | [![Apply](assets/apply.svg)](https://unm.csod.com/ux/ats/careersite/18/home/requisition/38771?c=unm) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-new-mexico-student-data-analyst-1b86e4237403?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |

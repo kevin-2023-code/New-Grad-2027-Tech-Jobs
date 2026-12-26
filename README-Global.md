@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 215 new-grad roles by category
+### Browse 216 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (99)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (54)
 
@@ -111,6 +111,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Mercedes-Benz Group** | MB.OS 2.0 Cloud Platform Developer | India | [![Apply](assets/apply.svg)](https://jobs.mercedes-benz.com/mb-os-2-0-cloud-platform-developer-248953-MER0004891) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mercedes-benz-group-mb-os-2-0-cloud-platform-developer-c07f2435f4fa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **NTT DATA** | Associate Software Development Engineer | India | [![Apply](assets/apply.svg)](https://careers.nttdata.com/global/en/job/R-147641) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ntt-data-associate-software-development-engineer-c05f0d79e2ab?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **State Street** | Junior Quality Assurance and Automation Engineer, SA | Gdańsk, Poland | [![Apply](assets/apply.svg)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Gdansk-Poland/Junior-Quality-Assurance-and-Automation-Engineer--SA_R-800979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/state-street-junior-quality-assurance-and-automation-engineer-sa-eb47203459d2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
+| **ヒューマネクト株式会社** | 運用設計ITIL AWS ITIL 運用設計 | 南青山, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/yd0gvsfem8lv48k/14378150) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/itil-aws-itil-ad3581ceac5c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **BRUKER** | Software Developer C++ mass spectrometry instrument control (m/f/d) | Santiago de Compostela, Spain | [![Apply](assets/apply.svg)](https://internationalcareers-bruker.icims.com/jobs/20276/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bruker-software-developer-cpp-mass-spectrometry-instrument-control-c347df701c58?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Fujitsu** | Software Engineer - I | India | [![Apply](assets/apply.svg)](https://www.jobs.global.fujitsu.com/job/Software-Engineer-I/15608-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fujitsu-software-engineer-i-fffc98ecad7e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Riverside.fm** | Junior Software Engineer | יפו, Israel | [![Apply](assets/apply.svg)](https://careers.riverside.com/careers/junior-software-engineer?t=1795731495359&coref=1.11.pEE_ED16) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/riverside-fm-junior-software-engineer-b65880e0bd86?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
