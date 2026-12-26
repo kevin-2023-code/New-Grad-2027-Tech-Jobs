@@ -10,9 +10,9 @@
 
 ### Browse 213 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (97)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (52)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (53)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -54,7 +54,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | 🔥 **Amazon** | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-system-development-engineer-kindle-ingestion-experience-cafe425ccbf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **PflegeHelfer24** | (Junior) Software Engineer (m/w/d) | Berlin, Germany | [![Apply](assets/apply.svg)](https://join.com/companies/pflege-helfer24/17066450-junior-software-engineer-m-w-d?pid=a13795120131dbe48464) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pflegehelfer24-junior-software-engineer-m-w-d-979ff3063ff6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
-| **Assystem** | Graduate Software &amp; Data Engineer | Sydney, Australia | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/ASSYSTEM/744000168172838-graduate-software-data-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/assystem-graduate-software-and-data-engineer-a1a4e0142ec0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Trumpf** | Software Engineer (w/m/d) Embedded C | Freiburg, Germany | [![Apply](assets/apply.svg)](https://trumpf.wd3.myworkdayjobs.com/de-DE/TRUMPF_Graduates_and_Professionals/job/Freiburg/Software-Engineer---w-m-d--Embedded-C_R00045712) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trumpf-inc-software-engineer-w-m-d-embedded-c-7a5b90ac5aae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Dun &amp; Bradstreet** | Associate AI Software Engineer (R-20368) | Dublin, Ireland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dun-and-bradstreet-associate-ai-software-engineer-r-20368-7236f281f83c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
 | ↳ | Associate Software Engineer (R-20349) | Dublin, Ireland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dun-and-bradstreet-associate-software-engineer-r-20349-4dc55ae38479?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
@@ -159,6 +158,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **AMAI** | Junior AI Engineer (m/w/d) | Karlsruhe, Germany (hybrid) | [![Apply](assets/apply.svg)](https://www.am.ai/jobs/junior-ai-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amai-junior-ai-engineer-m-w-d-3d7d469e64cd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Entrust Corporation** | AI Infrastructure Engineer - 12month FTC | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/entrust-corporation-ai-infrastructure-engineer-12month-ftc-7d8aaed8c46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
+| **Assystem** | Graduate Software &amp; Data Engineer | Sydney, Australia | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/ASSYSTEM/744000168172838-graduate-software-data-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/assystem-graduate-software-and-data-engineer-a1a4e0142ec0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **OSCAR** | Junior Data Engineer (m/w/d) – Schwerpunkt Data Warehouse und KI | Cologne, Germany | [![Apply](assets/apply.svg)](https://oscargmbh.factorial.com/job_posting/junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-und-ki-339981) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oscar-gmbh-junior-data-engineer-m-w-d-schwerpunkt-data-warehouse-10978eae1a26?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Puig** | Data Engineer | Barcelona, Spain | [![Apply](assets/apply.svg)](https://careers.puig.com/opportunity/32251) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puig-data-engineer-77e13f502939?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Dun &amp; Bradstreet** | Associate Data Engineer (R-20378) | Dublin, Ireland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/dnb/61d05164-9c59-40e4-8193-f8de70d72961) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dun-and-bradstreet-associate-data-engineer-r-20378-628a7b46c4fe?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
