@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 618 new-grad roles by category
+### Browse 617 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (189)
+💻 **[Software Engineering](#-software-engineering)** (188)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
 
@@ -158,7 +158,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Electroimpact** | Software Programmer | Mukilteo, WA | $28–⁠35/hr | [![Apply](assets/apply.svg)](https://portal.dynamicsats.com/JobListing/Details/06afd8b2-ca70-435a-80d3-55ecefe3b361/cb80f2d9-d744-f111-88b5-0022480923be) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/electroimpact-software-programmer-82495f16b560?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Equitable** | QA Analyst | Charlotte, NC (hybrid) | $55K–⁠65K/yr | [![Apply](assets/apply.svg)](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000K0&tz=GMT-06%3A00&tzname=America%2FChicago) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/equitable-qa-analyst-1202fef6142c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **ERPA** | Software Engineer 🛂 | Remote (US) |  | [![Apply](assets/apply.svg)](https://erpa.wd12.myworkdayjobs.com/en-US/ERPA/job/USA-TX-Remote/Software-Engineer_R1089) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/erpa-software-engineer-827972671602?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
-| **General Motors** | Software Engineer AV HIL Platform and Services (Early Career) | Sunnyvale, CA (hybrid) | $119.3K–⁠150.9K/yr | [![Apply](assets/apply.svg)](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-motors-software-engineer-av-hil-platform-and-services-early-0ccfd2aec7b3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Netic** | Software Engineer, Gap Year | San Francisco, CA<br>New York, NY | $145K–⁠330K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netic-software-engineer-gap-year-edb575b152fe?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | 🔥 **NVIDIA** | AI and Quant DevTech Engineer - New College Grad 2027 | New York, NY<br>Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nvidia-ai-and-quant-devtech-engineer-new-college-grad-2027-063eb32bfcb9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | ↳ | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nvidia-applied-ai-engineer-hardware-infrastructure-new-college-grad-fa17d43f526a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
