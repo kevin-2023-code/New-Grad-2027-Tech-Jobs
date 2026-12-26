@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 213 new-grad roles by category
+### Browse 214 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (97)
+💻 **[Software Engineering](#-software-engineering)** (98)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (53)
 
@@ -53,6 +53,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
 | 🔥 **Amazon** | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-system-development-engineer-kindle-ingestion-experience-cafe425ccbf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| **ExtraHop Networks** | Security Analyst I \| Security Operations | Remote (hybrid) | [![Apply](assets/apply.svg)](https://grnh.se/3bhjy4x24us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/extrahop-networks-security-analyst-i-security-operations-a5e836320bf1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **PflegeHelfer24** | (Junior) Software Engineer (m/w/d) | Berlin, Germany | [![Apply](assets/apply.svg)](https://join.com/companies/pflege-helfer24/17066450-junior-software-engineer-m-w-d?pid=a13795120131dbe48464) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pflegehelfer24-junior-software-engineer-m-w-d-979ff3063ff6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Trumpf** | Software Engineer (w/m/d) Embedded C | Freiburg, Germany | [![Apply](assets/apply.svg)](https://trumpf.wd3.myworkdayjobs.com/de-DE/TRUMPF_Graduates_and_Professionals/job/Freiburg/Software-Engineer---w-m-d--Embedded-C_R00045712) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trumpf-inc-software-engineer-w-m-d-embedded-c-7a5b90ac5aae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Dun &amp; Bradstreet** | Associate AI Software Engineer (R-20368) | Dublin, Ireland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dun-and-bradstreet-associate-ai-software-engineer-r-20368-7236f281f83c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
