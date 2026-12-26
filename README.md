@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 612 new-grad roles by category
+### Browse 614 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (188)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (79)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (81)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -247,6 +247,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Alberta Machine Intelligence Institute** | Machine Learning Resident - BioAro (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/266?postedDate=2026-12-24) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-5a5cca51346c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| ↳ | Machine Learning Resident - Xevyo (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/263?postedDate=2026-12-23) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-7081e7059d9f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Cognitiv** | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA (hybrid) | $145K–⁠175K/yr | [![Apply](assets/apply.svg)](https://grnh.se/jsgf7yck9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cognitiv-machine-learning-engineer-features-new-grad-2027-078a075d0a70?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | San Francisco, CA<br>New York, NY<br>Remote |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/databricks/jobs/8975456002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-ai-fde-forward-deployed-engineer-master-s-phd-new-grad-0e1fb2adf7a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **National Interstate** | Associate Data Scientist - 2027 Graduate Development Program 🛂 | Richfield, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://gaig.wd1.myworkdayjobs.com/National_Interstate_External/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/national-interstate-associate-data-scientist-2027-graduate-41455fc255a1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
