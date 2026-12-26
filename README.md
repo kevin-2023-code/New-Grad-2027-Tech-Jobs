@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 618 new-grad roles by category
+### Browse 619 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (188)
+💻 **[Software Engineering](#-software-engineering)** (189)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (214)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (215)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -99,6 +99,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Public Library of Science** | Software Engineer- 18 month FTC | Remote (US) | $100K–⁠114K/yr | [![Apply](assets/apply.svg)](https://grnh.se/ucevfb92teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/public-library-of-science-software-engineer-18-month-ftc-7f8f7725a037?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **SAIC** | Entry-Level Java Developer 🇺🇸 🛡️ | Ashburn, VA (hybrid) | $60K–⁠100K/yr | [![Apply](assets/apply.svg)](https://jobs.saic.com/jobs/18576524-entry-level-java-developer?bid=336&tm_company=2520&tm_event=view&tm_job=2619997) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/saic-entry-level-java-developer-bb4b4ae8fec6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | 🔥 **ServiceNow** | AI Platform Engineer - AI Platform | Mountain View, CA | $125.7K–⁠194.8K/yr | [![Apply](assets/apply.svg)](https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=7491) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/servicenow-ai-platform-engineer-ai-platform-6cba7aab6197?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
+| **All IT Solutions** | Cybersecurity Network Specialist | Jackson, MS |  | [![Apply](assets/apply.svg)](https://careers.allitsolutions.net/jobs/cybersecurity-network-specialist-2026-e1ca6f0c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/all-it-solutions-llc-cybersecurity-network-specialist-a7fc9e280dc4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **GALT Aerospace** | Entry Level Software Engineer 🇺🇸 🛡️ | San Diego, CA | $43–⁠52/hr | [![Apply](assets/apply.svg)](https://www.applicantpro.com/openings/galtaero/jobs/4306561-716221) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/galt-aerospace-entry-level-software-engineer-31cc72f39ec0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **Hoplite Solutions** | Software Engineer - Entry Level 🇺🇸 | Bethesda, MD |  | [![Apply](assets/apply.svg)](https://hoplitesolutions.jobs.agile-ats.com/jobs/details/107) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hoplite-solutions-llc-software-engineer-entry-level-f802471bc39c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **Infosys** | Desktop / MDM Engineer | Omaha, NE |  | [![Apply](assets/apply.svg)](https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156743BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/infosys-desktop-mdm-engineer-9fb784c25cc3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
