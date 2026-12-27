@@ -8,15 +8,15 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 209 new-grad roles by category
+### Browse 207 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (95)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (56)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (55)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (13)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (12)
 
 📱 **[Product & Design](#-product--design)** (11)
 
@@ -204,7 +204,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Uniphar** | Graduate AI Agent Developer | Dublin 24, Ireland | [![Apply](assets/apply.svg)](https://uniphar.wd3.myworkdayjobs.com/uniphar_external_careers/job/CityWest-Office/Graduate-AI-Agent-Developer_JR-0000008866) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniphar-graduate-ai-agent-developer-f120ea9e0af5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Applied AI Engineer - QFly Tech | India | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK11002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-applied-ai-engineer-qfly-tech-057b2e3a5169?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Inria** | Survival and times-series analysis from multi-modal medical imaging information for cancer applications | Sophia Antipolis, France | [![Apply](assets/apply.svg)](https://jobs.inria.fr/public/classic/fr/offres/2026-10738) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/inria-survival-and-times-series-analysis-from-multi-modal-medical-6c260d58395b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Kroschke Gruppe** | Junior Data Engineer (m/w/d) | Ahrensburg, Germany | [![Apply](assets/apply.svg)](https://karriere.kroschke-gruppe.de/Junior-Data-Engineer-mwd-de-j12045.html?) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kroschke-gruppe-junior-data-engineer-m-w-d-d710e030344a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TotalEnergies** | CDD - Post-doctorant World Models JEPA &amp; Forecast IA (H/F/X) | Palaiseau, France | [![Apply](assets/apply.svg)](https://jobs.totalenergies.com/fr_FR/careers/JobDetail/CDD-Post-doctorant-World-Models-JEPA-Forecast-IA-H-F-X/86446) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/totalenergies-cdd-post-doctorant-world-models-jepa-and-forecast-ia-1cd63653adae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Clinchoice** | Database Designer I | Yerevan, Armenia | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5030074101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clinchoice-database-designer-i-c42f68647f3a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -235,7 +234,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Ericsson** | Early Career / 第二新卒 Radio HW Development Engineer | Japan | [![Apply](assets/apply.svg)](https://jobs.ericsson.com/careers/job/563121777699204?domain=ericsson.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ericsson-early-career-radio-hw-development-engineer-8c2f030018f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
 | **GlobalFoundries** | Trainee Associate Engineer (Factory Automation) | Singapore | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770478488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-trainee-associate-engineer-factory-automation-f6920aa3ffd2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Magna International** | Electrical Engineer | India | [![Apply](assets/apply.svg)](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Electrical-Engineer_R00268662) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/magna-international-electrical-engineer-a4d530129153?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
-| **Rockwell Automation** | Engineer in Training (EIT) – Industrial Automation | Singapore | [![Apply](assets/apply.svg)](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Singapore-Singapore/Engineer-in-Training--EIT----Industrial-Automation_R26-8804) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rockwell-automation-engineer-in-training-eit-industrial-automation-d493517f5c3a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Jacobs** | Graduate Electrical Engineer - Dubai - Emiratization | Dubai, UAE | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Graduate-Electrical-Engineer-Dubai-Emiratization/48963) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-graduate-electrical-engineer-dubai-emiratization-dd1da53e21be?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Tritium Power Solutions AU** | Graduate Power Electronics Engineer | Murarrie, Australia | [![Apply](assets/apply.svg)](https://jobs.employmenthero.com/application_jobs/8f99c400-331f-4b4c-93d1-d48a26e76dd2/view) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tritium-power-solutions-au-graduate-power-electronics-engineer-99a08ccd2e6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **PM Group** | Graduate Instrumentation Engineer (Dublin) 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://graduates-pmgroup-global.icims.com/jobs/13329/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-instrumentation-engineer-dublin-2027-537963c8a4c5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
