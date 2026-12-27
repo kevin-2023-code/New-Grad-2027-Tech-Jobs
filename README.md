@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 617 new-grad roles by category
+### Browse 616 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (189)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (87)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (216)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (214)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -328,7 +328,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Los Alamos National Laboratory** | Data Analysis Post Bachelors Student 🇺🇸 🛡️ | Los Alamos, NM |  | [![Apply](assets/apply.svg)](https://lanl.jobs/search/jobdetails/data-analysis-post-bachelors-student/9752d96f-58c7-46a7-b724-223bf537c0b3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/los-alamos-national-laboratory-data-analysis-post-bachelors-student-da2e8fadb7b1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | ↳ | Data Analysis Post Masters Student 🇺🇸 🛡️ 🎓 | Los Alamos, NM |  | [![Apply](assets/apply.svg)](https://lanl.jobs/search/jobdetails/data-analysis-post-masters-student/8d1384ae-3011-4eeb-b93d-7e09527d43da) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/los-alamos-national-laboratory-data-analysis-post-masters-student-556c7a168cc9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Vylor** | Reinforcement and Active Learning Post-Doctoral Scientist 🛂 🎓 | Remote (US) | $85K–⁠100K/yr | [![Apply](assets/apply.svg)](https://apply.vylor.com/careers/job/1443154639005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vylor-reinforcement-and-active-learning-post-doctoral-scientist-f73eefbdfc86?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **West Pharmaceutical Services** | Associate, Data Science &amp; Engineering 🛂 | Exton, PA |  | [![Apply](assets/apply.svg)](https://careers.westpharma.com/job/Exton-Associate%2C-Data-Science-&-Engineering-PA-19341/1450900733/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/west-pharmaceutical-services-associate-data-science-and-engineering-b60862df32c4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Keysight Technologies** | Machine Learning Engineer - RL &amp; Optimization | Santa Rosa, CA | $113K–⁠188.3K/yr | [![Apply](assets/apply.svg)](https://jobs.keysight.com/jobs/56742/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keysight-technologies-machine-learning-engineer-rl-and-optimization-207915dd7e8c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | [![Apply](assets/apply.svg)](https://resurgent.wd1.myworkdayjobs.com/en-US/Resurgent/job/SC---Greenville/Data-Scientist-I_R0001377) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/resurgent-capital-services-lp-data-scientist-i-e405ec968668?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Shield AI** | Perception Engineer - Multimodal &amp; Embodied AI (R6022) | San Diego, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-perception-engineer-multimodal-and-embodied-ai-r6022-8c7df8ca86a4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

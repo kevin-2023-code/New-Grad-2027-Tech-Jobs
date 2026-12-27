@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 216 new-grad roles by category
+### Browse 214 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (102)
+💻 **[Software Engineering](#-software-engineering)** (101)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (54)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (53)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -117,7 +117,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **ヒューマネクト株式会社** | 運用設計ITIL AWS ITIL 運用設計 | 南青山, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/yd0gvsfem8lv48k/14378150) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/itil-aws-itil-ad3581ceac5c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **BRUKER** | Software Developer C++ mass spectrometry instrument control (m/f/d) | Santiago de Compostela, Spain | [![Apply](assets/apply.svg)](https://internationalcareers-bruker.icims.com/jobs/20276/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bruker-software-developer-cpp-mass-spectrometry-instrument-control-c347df701c58?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Fujitsu** | Software Engineer - I | India | [![Apply](assets/apply.svg)](https://www.jobs.global.fujitsu.com/job/Software-Engineer-I/15608-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fujitsu-software-engineer-i-fffc98ecad7e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Riverside.fm** | Junior Software Engineer | יפו, Israel | [![Apply](assets/apply.svg)](https://careers.riverside.com/careers/junior-software-engineer?t=1795731495359&coref=1.11.pEE_ED16) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/riverside-fm-junior-software-engineer-b65880e0bd86?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TATA ELXSI** | Python Developer with Networking Experience | India | [![Apply](assets/apply.svg)](https://www.tataelxsi.com/careers/job-openings/python-developer-with-networking-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tata-elxsi-python-developer-with-networking-experience-907e0f7828a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TMC** | Junior Tech Talent – Digital, Data &amp; AI | Madrid, Spain | [![Apply](assets/apply.svg)](https://www.themembercompany.com/careers/junior-tech-talent-n-digital-data-a-ai-w5EAF) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tmc-junior-tech-talent-digital-data-and-ai-2d945176d197?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Adhoc Softwares** | DotNet Developer | India | [![Apply](assets/apply.svg)](https://www.adhocsoftwares.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/adhoc-softwares-inc-dotnet-developer-425b4a554c41?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -205,7 +204,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **PSL Research University** | Postdoc, Application de la microfluidique textile et robotique souple H/F 🎓 | Paris, France | [![Apply](assets/apply.svg)](https://recrutement.psl.eu/x11ztbe3zr) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/psl-research-university-postdoc-application-de-la-microfluidique-0c1aeaf4e8e6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **SIB Swiss Institute of Bioinformatics** | Data Scientist | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://apply.refline.ch/499599/0361/pub/1/index.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sib-swiss-institute-of-bioinformatics-data-scientist-77d6b90533b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Team8** | Team8 Cyber Stealth Startup - AI Engineer | יפו, Israel | [![Apply](assets/apply.svg)](https://team8.vc/career/team8/team8-cyber-stealth-startup-ai-engineer/?coref=1.11.pAD_ED18) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/team8-cyber-stealth-startup-ai-engineer-b624ade44a20?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Uniphar** | Graduate AI Agent Developer | Dublin 24, Ireland | [![Apply](assets/apply.svg)](https://uniphar.wd3.myworkdayjobs.com/uniphar_external_careers/job/CityWest-Office/Graduate-AI-Agent-Developer_JR-0000008866) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniphar-graduate-ai-agent-developer-f120ea9e0af5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Genesys** | Associate AI/ML Engineer | Galway, Ireland | [![Apply](assets/apply.svg)](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Galway-Flexible/Associate-AI-ML-Engineer_JR113173) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/genesys-associate-ai-ml-engineer-b91f06f7f47c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Applied AI Engineer - QFly Tech | India | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK11002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-applied-ai-engineer-qfly-tech-057b2e3a5169?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
