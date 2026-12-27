@@ -12,13 +12,13 @@
 
 💻 **[Software Engineering](#-software-engineering)** (91)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (59)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
 
-📱 **[Product & Design](#-product--design)** (11)
+📱 **[Product & Design](#-product--design)** (10)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (28)
 
@@ -151,6 +151,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
 | **AMAI** | Junior AI Engineer (m/w/d) | Karlsruhe, Germany (hybrid) | [![Apply](assets/apply.svg)](https://www.am.ai/jobs/junior-ai-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amai-junior-ai-engineer-m-w-d-3d7d469e64cd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
+| 🔥 **Apple** | Machine Learning Engineer - LLM/Agentic AI (2027 New Grad) | Beijing, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-machine-learning-engineer-llm-agentic-ai-2027-new-grad-ed775af4c5e1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Entrust Corporation** | AI Infrastructure Engineer - 12month FTC | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/entrust-corporation-ai-infrastructure-engineer-12month-ftc-7d8aaed8c46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Assystem** | Graduate Software &amp; Data Engineer | Sydney, Australia | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/ASSYSTEM/744000168172838-graduate-software-data-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/assystem-graduate-software-and-data-engineer-a1a4e0142ec0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **ETH Zurich** | Applied AI Engineer: Pipelines &amp; Automation | Zurich, Switzerland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ethz.ch/job/view/JOPG_ethz_QxgCT0xxMfOPWVErDU) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eth-zurich-applied-ai-engineer-pipelines-and-automation-ca54911384b2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
@@ -254,7 +255,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Reolink** | Creative Content Designer (Product Website) | Tai Seng, Singapore | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4525144009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-creative-content-designer-product-website-829dc1088415?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Suva** | Product Owner Container Platform (all genders) 80 - 100 % | Luzern, Switzerland | [![Apply](assets/apply.svg)](https://jobs.suva.ch/job/Product-Owner-Container-Platform-%28all-genders%29-80-100/8043-de_DE) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/suva-product-owner-container-platform-all-genders-80-100-5b40518a1a4a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Wheely** | Associate Product Manager | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/wheely/jobs/8217809003?gh_jid=8217809003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wheely-associate-product-manager-04782b72f063?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **RM** | Creative Designer - Consultant | India | [![Apply](assets/apply.svg)](https://careers.rm.com/jobs/3873/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rm-plc-creative-designer-consultant-f1f703b1a483?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Airbus** | Solution Innovator (f/m) | Toulouse, France | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Toulouse-Area/Solution-Innovator--f-h-_JR10457055) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-solution-innovator-f-m-bd7f75be87c9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Prosper AI** | Excellence Fellowship (AI Product Management) | Barcelona<br>Madrid | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/prosper-ai/83a28c34-820b-4d21-8f96-22ef52f74435) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prosper-ai-excellence-fellowship-ai-product-management-cdd6ebcd6eb3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | Graduate Graphic Designer\_(Emirati National) | Dubai, UAE<br>Sharjah, UAE | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99309) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-graduate-graphic-designer-emirati-national-2375598d47c0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
