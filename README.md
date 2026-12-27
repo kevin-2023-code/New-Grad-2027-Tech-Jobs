@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 600 new-grad roles by category
+### Browse 597 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (195)
+💻 **[Software Engineering](#-software-engineering)** (194)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (85)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (9)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (178)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (177)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (200)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (199)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -226,7 +226,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **BNH** | Entry-Level ID&amp;C Software Engineer 🛡️ | Arnold AFB, TN | $77K–⁠103K/yr | [![Apply](assets/apply.svg)](https://careers-bnh.icims.com/jobs/26055/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bnh-entry-level-id-and-c-software-engineer-cbd71a1a0525?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Lockheed Martin** | Job Title: Software Engineer Associate - Early Career | King of Prussia, PA | $83.7K–⁠155.5K/yr | [![Apply](assets/apply.svg)](https://lockheed.jobs.hr.cloud.sap/job/Software-Engineer-Associate-Early-Career/20709-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-job-title-software-engineer-associate-early-career-bfb5c9c2e63e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Performix** | .NET Developer | Saint Paul, MN |  | [![Apply](assets/apply.svg)](https://recruit.zohopublic.com/recruit/PortalDetail.na?iframe=true&digest=XOy61irGcubSAdEVKNPghHGAUnkE7bVo.a85bxdBEmQ-&jobid=409790000012367021&widgetid=409790000000072311&embedsource=CareerSite) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/performix-net-developer-c92d781e113b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **St. Luke's Health System** | IHT Developer 1 | Boise, ID |  | [![Apply](assets/apply.svg)](https://slhs.avature.net/careersmarketplace/JobDetail?jobId=160829) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/st-luke-s-health-system-iht-developer-1-522668a1f6ce?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Tokyo Electron** | Automation Engineer | Chaska, MN | $74.2K–⁠104.8K/yr | [![Apply](assets/apply.svg)](https://tel.wd3.myworkdayjobs.com/en-US/TEL-Careers/job/Chaska/Automation-Engineer_R26-02663) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tokyo-electron-automation-engineer-f507ac7c5f0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | Graduate Developer | <details><summary><strong>6 locations</strong> (hybrid)</summary>Farmington Hills, MI<br>Rosemont, IL<br>Houston, TX<br>Dallas, TX<br>Golden, CO<br>King of Prussia, PA</details> |  | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-graduate-developer-7e2198cd7b63?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Testlio** | Remote Software Tester (Freelance) \| Test AT&amp;T U-verse &amp; Cox | Remote (US) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/testlio/jobs/8410174) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/testlio-remote-software-tester-freelance-test-at-and-t-u-verse-d7de494a101f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -334,7 +333,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Northwell Health** | Associate Business Intelligence Analyst - Onsite | Staten Island, NY |  | [![Apply](assets/apply.svg)](https://jobs.northwell.edu/job-3/23555361/associate-business-intelligence-analyst-onsite-staten-island-ny/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northwell-health-associate-business-intelligence-analyst-onsite-93ec88a00a8d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **StoneX Group** | Precious Metals Analyst | Santa Monica, CA | $75K–⁠95K/yr | [![Apply](assets/apply.svg)](https://careers-stonex.icims.com/jobs/17324/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stonex-group-precious-metals-analyst-6fe2877d3c0d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Los Alamos National Laboratory** | Data Analysis Post Bachelors Student 🇺🇸 🛡️ | Los Alamos, NM |  | [![Apply](assets/apply.svg)](https://lanl.jobs/search/jobdetails/data-analysis-post-bachelors-student/9752d96f-58c7-46a7-b724-223bf537c0b3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/los-alamos-national-laboratory-data-analysis-post-bachelors-student-da2e8fadb7b1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| ↳ | Data Analysis Post Masters Student 🇺🇸 🛡️ 🎓 | Los Alamos, NM |  | [![Apply](assets/apply.svg)](https://lanl.jobs/search/jobdetails/data-analysis-post-masters-student/8d1384ae-3011-4eeb-b93d-7e09527d43da) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/los-alamos-national-laboratory-data-analysis-post-masters-student-556c7a168cc9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Vylor** | Reinforcement and Active Learning Post-Doctoral Scientist 🛂 🎓 | Remote (US) | $85K–⁠100K/yr | [![Apply](assets/apply.svg)](https://apply.vylor.com/careers/job/1443154639005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vylor-reinforcement-and-active-learning-post-doctoral-scientist-f73eefbdfc86?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | [![Apply](assets/apply.svg)](https://resurgent.wd1.myworkdayjobs.com/en-US/Resurgent/job/SC---Greenville/Data-Scientist-I_R0001377) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/resurgent-capital-services-lp-data-scientist-i-e405ec968668?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Shield AI** | Perception Engineer - Multimodal &amp; Embodied AI (R6022) | San Diego, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-perception-engineer-multimodal-and-embodied-ai-r6022-8c7df8ca86a4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -655,7 +653,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Vestas** | Engineering, R&amp;D &amp; Innovation, USA - Vestas Graduate Program 🛂 | Brighton, CO<br>Windsor, CO |  | [![Apply](assets/apply.svg)](https://careers.vestas.com/job/Brighton-Engineering%2C-R&D-&-Innovation%2C-USA-Vestas-Graduate-Program-CO-80603/1461913333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vestas-engineering-r-and-d-and-innovation-usa-vestas-graduate-79e1e3185d8a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **AlpHa Measurement Solutions** | Mechanical Engineer 🛂 | Houston, TX |  | [![Apply](assets/apply.svg)](https://careers.enpro.com/jobs/mechanical-engineer-houston-texas-united-states-b7ed5cac-4f4f-4f56-8f73-e3044a552682) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alpha-measurement-solutions-mechanical-engineer-dd0dcdbb2053?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **General Dynamics Mission Systems** | Undersea Systems Engineer 🇺🇸 🛡️ | Pittsfield, MA | $95.4K–⁠105.8K/yr | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/85299/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-undersea-systems-engineer-a0b0efcbae74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **Intertek** | Engineer - ICT/Lighting | Lake Forest, CA |  | [![Apply](assets/apply.svg)](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/16376) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intertek-engineer-ict-lighting-5816de0c6ce0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Katalyst Healthcares &amp; Life Sciences** | Mechanical Engineer | Fremont, CA |  | [![Apply](assets/apply.svg)](https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=ndjdnw7vk4y5q8swci59eedy2w472z05039bawkobc550aecw9ph653e8wk1g6bh&SearchString=&StatesString=&id=33674930&compid=1%2C) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/katalyst-healthcares-and-life-sciences-mechanical-engineer-fe8cb3e95cbb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Leonardo DRS** | New Grad/ Associate Mechanical Engineer 🇺🇸 | Dallas, TX |  | [![Apply](assets/apply.svg)](https://careers.leonardodrs.com/job/Dallas-New-Grad-Associate-Mechanical-Engineer-TX-75243/1453784300/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/leonardo-drs-new-grad-associate-mechanical-engineer-ff19ba8d31a5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Prime Healthcare Services** | Project Engineer | Ontario, CA | $73.9K–⁠99.6K/yr | [![Apply](assets/apply.svg)](https://careers-primehealthcare.icims.com/jobs/292796/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prime-healthcare-services-project-engineer-fd5948c2caa7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

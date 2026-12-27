@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 200 new-grad roles by category
+### Browse 199 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (88)
 
@@ -16,7 +16,7 @@
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (10)
 
 📱 **[Product & Design](#-product--design)** (10)
 
@@ -232,7 +232,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **GlobalFoundries** | Trainee Associate Engineer (Factory Automation) | Singapore | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770478488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-trainee-associate-engineer-factory-automation-f6920aa3ffd2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Magna International** | Electrical Engineer | India | [![Apply](assets/apply.svg)](https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bangalore-IN/Electrical-Engineer_R00268662) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/magna-international-electrical-engineer-a4d530129153?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Tritium Power Solutions AU** | Graduate Power Electronics Engineer | Murarrie, Australia | [![Apply](assets/apply.svg)](https://jobs.employmenthero.com/application_jobs/8f99c400-331f-4b4c-93d1-d48a26e76dd2/view) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tritium-power-solutions-au-graduate-power-electronics-engineer-99a08ccd2e6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **PM Group** | Graduate Instrumentation Engineer (Dublin) 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://graduates-pmgroup-global.icims.com/jobs/13329/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-instrumentation-engineer-dublin-2027-537963c8a4c5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 - Electrical Engineering (Buildings &amp; Power) - Melbourne | Melbourne, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29556) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-electrical-engineering-buildings-03f3771d5e5d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Graduate Electrical Engineer | Inverurie, UK | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45842) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-graduate-electrical-engineer-9d043656cb12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 – Brisbane – Graduate Electrical Engineer | Brisbane, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-brisbane-graduate-electrical-d3c424fc9d6a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
