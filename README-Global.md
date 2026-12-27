@@ -10,7 +10,7 @@
 
 ### Browse 198 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (88)
+💻 **[Software Engineering](#-software-engineering)** (87)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (58)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (10)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (26)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (27)
 
 ---
 
@@ -121,7 +121,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Amazon** | Software Dev Engineer I, Amazon University Talent Acquisition | India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10611128/software-dev-engineer-i-amazon-university-talent-acquisition?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-software-dev-engineer-i-amazon-university-talent-1a62289bbcf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **C6 Bank** | Cloud Security Engineer Pleno (CGP) \| SECOPS | São Paulo, Brazil | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/c6bank/jobs/4757924005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/c6-bank-cloud-security-engineer-pleno-cgp-secops-bbd14b884c62?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Dell Technologies** | Test Engineer 1 | Bukit Mertajam, Malaysia | [![Apply](assets/apply.svg)](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/D11405) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dell-technologies-test-engineer-1-0d613dee6ec1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Fortra** | Associate Software Engineer - Power | Spain | [![Apply](assets/apply.svg)](https://fortra.wd12.myworkdayjobs.com/en-US/FortraCareers/job/Spain/Associate-Software-Engineer---Power_R26-0538) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fortra-associate-software-engineer-power-8869707c00d6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **MYOB** | Platform Engineer- Flare | Melbourne, Australia<br>Sydney, Australia (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/myob-2/df1dac40-7c53-4184-9adf-eb66eeabcf86) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/myob-platform-engineer-flare-196783ee143b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **adjoe** | Junior Go Backend Developer (f/m/d) | Hamburg, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/adjoe/4f25d20c-41e9-4a58-8229-b978353fe88d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/adjoe-junior-go-backend-developer-f-m-d-bf3403a8893d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Digicert** | AI Security Engineer | Bangalore, India | [![Apply](assets/apply.svg)](https://www.digicert.com/careers/?gh_jid=8929207002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/digicert-ai-security-engineer-91e228a21bb6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -259,6 +258,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Thermo Fisher Scientific** | Quality Engineer – Supplier Quality | South Australia, Australia | [![Apply](assets/apply.svg)](https://jobs.thermofisher.com/global/en/job/R-01365203/Quality-Engineer-Supplier-Quality) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thermo-fisher-scientific-quality-engineer-supplier-quality-4530ae5fd6e7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Lockheed Martin** | Graduate Configuration Engineer - August 2027 intake 🪪 🛡️ | Melbourne, Australia<br>Mawson Lakes, Australia<br>Williamtown, Australia | [![Apply](assets/apply.svg)](https://lockheedmartin.eightfold.ai/careers/job/996478503310?domain=lockheedmartin.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-graduate-configuration-engineer-august-2027-intake-cbf8e3ed158a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Vantive** | Project Engineer | Castlebar, Ireland | [![Apply](assets/apply.svg)](https://jobs.vantive.com/job/-/-/47727/104882064928) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vantive-project-engineer-800e377334a3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Airbus** | Powerplant Integration Engineer | Getafe, Spain (hybrid) | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Powerplant-Integration-Engineer_JR10461723-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-powerplant-integration-engineer-dc55559d6eb8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
