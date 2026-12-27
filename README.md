@@ -8,19 +8,19 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 597 new-grad roles by category
+### Browse 596 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (194)
+💻 **[Software Engineering](#-software-engineering)** (193)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (85)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (125)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (124)
 
 📱 **[Product & Design](#-product--design)** (9)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (177)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (178)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (199)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (198)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -222,7 +222,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Modal** | Customer Engineer | New York, NY<br>San Francisco, CA | $150K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/modal-customer-engineer-e76d15b7fd12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Parallel Web Systems** | Early Career Software Engineer, Developer Experience | San Francisco, CA<br>New York, NY<br>Palo Alto, CA | $150K–⁠300K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parallel-web-systems-early-career-software-engineer-developer-b293ddd9964f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **UPS** | Website Designer &amp; Maintenance Specialist | Lawrenceville, GA |  | [![Apply](assets/apply.svg)](https://careers.hireology.com/afmailing/2942574/description) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ups-website-designer-and-maintenance-specialist-806a1118d3bd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **XiQ** | Associate Software Engineer | Lahore, VA |  | [![Apply](assets/apply.svg)](https://xiqinc.com/jobs/associate-software-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xiq-associate-software-engineer-7bf2e285663e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **BNH** | Entry-Level ID&amp;C Software Engineer 🛡️ | Arnold AFB, TN | $77K–⁠103K/yr | [![Apply](assets/apply.svg)](https://careers-bnh.icims.com/jobs/26055/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bnh-entry-level-id-and-c-software-engineer-cbd71a1a0525?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Lockheed Martin** | Job Title: Software Engineer Associate - Early Career | King of Prussia, PA | $83.7K–⁠155.5K/yr | [![Apply](assets/apply.svg)](https://lockheed.jobs.hr.cloud.sap/job/Software-Engineer-Associate-Early-Career/20709-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-job-title-software-engineer-associate-early-career-bfb5c9c2e63e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Performix** | .NET Developer | Saint Paul, MN |  | [![Apply](assets/apply.svg)](https://recruit.zohopublic.com/recruit/PortalDetail.na?iframe=true&digest=XOy61irGcubSAdEVKNPghHGAUnkE7bVo.a85bxdBEmQ-&jobid=409790000012367021&widgetid=409790000000072311&embedsource=CareerSite) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/performix-net-developer-c92d781e113b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -459,7 +458,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **General Dynamics Electric Boat** | Robotics Construction Support Engineer (EI or EII) | Remote (US) |  | [![Apply](assets/apply.svg)](https://careers-gdeb.icims.com/jobs/18282/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-electric-boat-robotics-construction-support-083e48ce7758?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
 | **Tesla** | Engineering Technician, Sensors | Palo Alto, CA | $24–⁠50/hr | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/291301) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-engineering-technician-sensors-54d3b3ed9530?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
 | 🔥 **Texas Instruments** | Career Accelerator Program - Digital Design Verification Engr | Tucson, AZ |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020590) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-digital-design-3a5a7a517f6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 26d |
-| **Amphenol** | Entry Level Electrical Engineer – Class of 2026/2027 | Santa Clara, CA | $80.8K–⁠91.8K/yr | [![Apply](assets/apply.svg)](https://amphenol-tcs.acquiretm.com/job_details_clean.aspx?ID=9626) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amphenol-entry-level-electrical-engineer-class-of-2026-2027-7a65a36c7265?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Black &amp; Veatch** | Associate Engineer-Electrical, Black &amp; Veatch Corporation, Chicago, IL 🛂 | Chicago, IL | $91K–⁠152.1K/yr | [![Apply](assets/apply.svg)](https://careers.bv.com/job/Chicago-Associate-Engineer-Electrical%2C-Black-&-Veatch-Corporation%2C-Chicago%2C-IL-IL-60290/1460823533/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/black-and-veatch-associate-engineer-electrical-black-and-veatch-cc115c527daa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Excel Engineering** | Entry Level - Automation &amp; Controls Engineer | Mounds View, MN | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694182/Excel-Engineering-Inc/Entry-Level-Automation-Controls-Engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/excel-engineering-inc-entry-level-automation-and-controls-engineer-d27eba5c921a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Ford Motor Company** | High Voltage Battery Modeling Engineer 🛂 | Dearborn, MI (hybrid) | $65.1K–⁠166.2K/yr | [![Apply](assets/apply.svg)](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74418) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ford-motor-company-high-voltage-battery-modeling-engineer-fb73a3326ac1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -653,6 +651,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Vestas** | Engineering, R&amp;D &amp; Innovation, USA - Vestas Graduate Program 🛂 | Brighton, CO<br>Windsor, CO |  | [![Apply](assets/apply.svg)](https://careers.vestas.com/job/Brighton-Engineering%2C-R&D-&-Innovation%2C-USA-Vestas-Graduate-Program-CO-80603/1461913333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vestas-engineering-r-and-d-and-innovation-usa-vestas-graduate-79e1e3185d8a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **AlpHa Measurement Solutions** | Mechanical Engineer 🛂 | Houston, TX |  | [![Apply](assets/apply.svg)](https://careers.enpro.com/jobs/mechanical-engineer-houston-texas-united-states-b7ed5cac-4f4f-4f56-8f73-e3044a552682) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alpha-measurement-solutions-mechanical-engineer-dd0dcdbb2053?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **General Dynamics Mission Systems** | Undersea Systems Engineer 🇺🇸 🛡️ | Pittsfield, MA | $95.4K–⁠105.8K/yr | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/85299/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-undersea-systems-engineer-a0b0efcbae74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
+| **Amphenol** | Entry Level Engineer – Class of 2026/2027 | Nashua, NH |  | [![Apply](assets/apply.svg)](https://amphenol-tcs.acquiretm.com/job_details_clean.aspx?ID=9627) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amphenol-entry-level-engineer-class-of-2026-2027-9ae722ddc096?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Katalyst Healthcares &amp; Life Sciences** | Mechanical Engineer | Fremont, CA |  | [![Apply](assets/apply.svg)](https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=ndjdnw7vk4y5q8swci59eedy2w472z05039bawkobc550aecw9ph653e8wk1g6bh&SearchString=&StatesString=&id=33674930&compid=1%2C) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/katalyst-healthcares-and-life-sciences-mechanical-engineer-fe8cb3e95cbb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Leonardo DRS** | New Grad/ Associate Mechanical Engineer 🇺🇸 | Dallas, TX |  | [![Apply](assets/apply.svg)](https://careers.leonardodrs.com/job/Dallas-New-Grad-Associate-Mechanical-Engineer-TX-75243/1453784300/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/leonardo-drs-new-grad-associate-mechanical-engineer-ff19ba8d31a5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Prime Healthcare Services** | Project Engineer | Ontario, CA | $73.9K–⁠99.6K/yr | [![Apply](assets/apply.svg)](https://careers-primehealthcare.icims.com/jobs/292796/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prime-healthcare-services-project-engineer-fd5948c2caa7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 199 new-grad roles by category
+### Browse 198 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (88)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (59)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (58)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -201,7 +201,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **SIB Swiss Institute of Bioinformatics** | Data Scientist | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://apply.refline.ch/499599/0361/pub/1/index.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sib-swiss-institute-of-bioinformatics-data-scientist-77d6b90533b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Uniphar** | Graduate AI Agent Developer | Dublin 24, Ireland | [![Apply](assets/apply.svg)](https://uniphar.wd3.myworkdayjobs.com/uniphar_external_careers/job/CityWest-Office/Graduate-AI-Agent-Developer_JR-0000008866) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniphar-graduate-ai-agent-developer-f120ea9e0af5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Applied AI Engineer - QFly Tech | India | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK11002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-applied-ai-engineer-qfly-tech-057b2e3a5169?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Inria** | Survival and times-series analysis from multi-modal medical imaging information for cancer applications | Sophia Antipolis, France | [![Apply](assets/apply.svg)](https://jobs.inria.fr/public/classic/fr/offres/2026-10738) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/inria-survival-and-times-series-analysis-from-multi-modal-medical-6c260d58395b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Clinchoice** | Database Designer I | Yerevan, Armenia | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5030074101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clinchoice-database-designer-i-c42f68647f3a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Helsing** | AI Research Engineer - Reinforcement Learning | Munich - Berlin - London - Paris | [![Apply](assets/apply.svg)](https://helsing.ai/jobs/5028731101?gh_jid=5028731101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/helsing-ai-research-engineer-reinforcement-learning-ce9a97d748c5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
