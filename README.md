@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 616 new-grad roles by category
+### Browse 614 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (189)
 
@@ -16,7 +16,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (142)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (140)
 
 📱 **[Product & Design](#-product--design)** (9)
 
@@ -344,7 +344,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Potomac** | Investment Analyst, Quantitative Research | Bethesda, MD<br>Washington DC-Baltimore Area | $75K–⁠105K/yr | [![Apply](assets/apply.svg)](https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/potomac-investment-analyst-quantitative-research-7894fd21c4dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
-| **ION Group** | Product Management Quantitative Analyst, 2027 Leadership Development Program 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-group-product-management-quantitative-analyst-2027-leadership-0db798a08799?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
+| **ION** | Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-product-management-quantitative-analyst-2027-leadership-0db798a08799?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Seven Research** | Quantitative Developer | New York, NY | $200K–⁠300K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sevenresearch/jobs/5503412008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/seven-research-quantitative-developer-ed27954e26f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **University of California Los Angeles** | Researcher - Carbon Removal Economics, Policy and Markets | Los Angeles, CA | $90K–⁠120K/yr | [![Apply](assets/apply.svg)](https://jobs.ucla.edu/careers-home/jobs/13050?lang=en-us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-california-los-angeles-researcher-carbon-removal-7de1ebd1fb0f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Optiver** | Graduate Quantitative Researcher, PhD (2027 Start) 🎓 | New York, NY<br>Austin, TX<br>Chicago, IL | $200K/yr | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8451762002/?gh_jid=8451762002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-graduate-quantitative-researcher-phd-2027-start-d7126b6846a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -497,8 +497,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Sharkninja** | Test Engineer | Needham, MA | $58.5K–⁠84K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4724153006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-test-engineer-1feeed04165d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **CHAOS Industries** | Antenna Engineer 🛡️ | Los Angeles, CA<br>El Segundo, CA | $138K–⁠154K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/chaosindustries/jobs/5280525007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chaos-industries-antenna-engineer-ab690aef78a6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | Early Career Electrical Engineer - Renewables 🛂 | Billings, MT | $60.6K–⁠100K/yr | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96744) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-early-career-electrical-engineer-renewables-3125d03c9423?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Biosphere** | Prototyping Engineer, Automation &amp; Hardware | Oakland, CA | $75K–⁠110K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/biosphere/jobs/4470198009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/biosphere-prototyping-engineer-automation-and-hardware-8abcae09b1d3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
-| 🔥 **Texas Instruments** | Career Accelerator Program - Test Engineer - TMG | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019458) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-test-engineer-tmg-dfb0c97870ee?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 📱 Product & Design
 
@@ -507,7 +505,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | 🔥 **Motorola Solutions** | Product Owner - Remote 🛂 | Remote (US) |  | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-product-owner-remote-0cd9b24c38aa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
-| **ION Group** | Product Management Analyst, 2027 Leadership Development Program 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-group-product-management-analyst-2027-leadership-development-21999bd8b32c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
+| **Ion Group** | Product Management Analyst, 2027 Leadership Development Program, Uniondale 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-group-product-management-analyst-2027-leadership-development-21999bd8b32c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Anduril Industries** | 2027 New Grad Product Manager 🇺🇸 🛡️ | Washington, DC<br>Costa Mesa, CA |  | [![Apply](assets/apply.svg)](https://grnh.se/o0qoayb47us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anduril-industries-2027-new-grad-product-manager-fab29a1b2bad?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | 🔥 **Hewlett Packard Enterprise** | AIOps Product Manager Graduate | Sunnyvale, CA | $84.1K–⁠170.8K/yr | [![Apply](assets/apply.svg)](https://careers.hpe.com/us/en/job/HPE1US1214043EXTERNALENUS/AIOps-Product-Manager-Graduate) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-aiops-product-manager-graduate-796cbfe9689f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Monogram Health** | Digital Business Analyst | Remote (US) | $91.5K–⁠118.9K/yr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/MON1026MONOH/JobBoard/bcaf2db0-50c8-4e2f-9d65-e8e00c882a25/OpportunityDetail?opportunityId=a6b5c899-7e70-43e2-b222-55a852de92ee) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/monogram-health-digital-business-analyst-af6f56bc61ec?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
