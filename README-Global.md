@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 186 new-grad roles by category
+### Browse 184 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (81)
+💻 **[Software Engineering](#-software-engineering)** (79)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
 
@@ -108,8 +108,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **MainCode** | Graduate Software Engineer (Sydney) | Australia | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/maincode/404bf909-e3e2-4a1d-9e43-f48554fc1a39) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maincode-graduate-software-engineer-sydney-98d9d138049c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **GSA Capital** | IT Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gsacapital/jobs/4010431002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gsa-capital-it-engineer-541f484e5c84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Reolink** | Network Operation Center Analyst | The Orient Square, Philippines | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4524577009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-network-operation-center-analyst-e4b4f1b2e57c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **TATA ELXSI** | Python Developer with Networking Experience | India | [![Apply](assets/apply.svg)](https://www.tataelxsi.com/careers/job-openings/python-developer-with-networking-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tata-elxsi-python-developer-with-networking-experience-907e0f7828a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Fulminous Software** | Vue.js Developer | India | [![Apply](assets/apply.svg)](https://fulminoussoftware.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fulminous-software-vue-js-developer-d6c31971dcbc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hevo Data** | Associate SDE- Pune | Pune, Maharashtra | [![Apply](assets/apply.svg)](https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hevo-data-associate-sde-pune-42756047d9de?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Oracle** | Advanced Services Engineer 1 | India | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351385) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-advanced-services-engineer-1-1a0e5e48411c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Testlio** | Freelance Software Tester \| Remote (Malaysia) | Remote | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/testlio/jobs/8412843) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/testlio-freelance-software-tester-remote-malaysia-8cea95d4cf7d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

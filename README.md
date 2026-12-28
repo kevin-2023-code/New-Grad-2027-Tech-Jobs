@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 539 new-grad roles by category
+### Browse 540 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (183)
 
@@ -16,7 +16,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (112)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (113)
 
 📱 **[Product & Design](#-product--design)** (7)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (186)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (184)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -199,7 +199,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **PMG Digital Company** | Graduate Leadership Program - AI &amp; Software Engineering (June Start) 🛂 | Dallas, TX |  | [![Apply](assets/apply.svg)](https://grnh.se/04g17t242us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pmg-digital-company-graduate-leadership-program-ai-and-software-efbee8aa564b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Rolls-Royce** | Test and Measurement Software Engineer 🇺🇸 | Indianapolis, IN | $66.3K–⁠107.7K/yr | [![Apply](assets/apply.svg)](https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rolls-royce-test-and-measurement-software-engineer-f5bf0a525a60?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 ✅ | San Mateo, CA | $120K–⁠140K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/verkada/jobs/5298961007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-embedded-software-engineer-university-graduate-2027-61e65371af05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
-| **Zurich Insurance** | Cyber Security Analyst ✅ | St. Louis, MO (hybrid) | $59.9K–⁠90K/yr | [![Apply](assets/apply.svg)](https://www.careers.zurich.com/job/St_-Louis-Cyber-Security-Analyst-MO-63101/1378990357/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zurich-insurance-cyber-security-analyst-a07eb66b9846?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
+| **Zurich Insurance** | Cyber Security Analyst 🛂 | St. Louis, MO (hybrid) | $59.9K–⁠90K/yr | [![Apply](assets/apply.svg)](https://www.careers.zurich.com/job/St_-Louis-Cyber-Security-Analyst-MO-63101/1378990357/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zurich-insurance-cyber-security-analyst-a07eb66b9846?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Akina** | Software Engineer 0 - (Testing, Python, Java) 🛡️ | Annapolis Junction, MD | $144K–⁠177K/yr | [![Apply](assets/apply.svg)](https://akina.catsone.com/careers/99975-General/jobs/16877298-Software-Engineer-0--Testing-Python-Java/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/akina-inc-software-engineer-0-testing-python-java-c1b5fe505bae?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Burns &amp; McDonnell** | Assistant Software Developer - Aviation &amp; Federal (Kansas City) | Kansas City, MO |  | [![Apply](assets/apply.svg)](https://burnsmcdonn.taleo.net/careersection/external/jobdetail.ftl?job=265566) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/burns-and-mcdonnell-assistant-software-developer-aviation-f7ec521590e6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Exchange Technology Services** | SOC Analyst | Winnipeg, Canada |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/exchangetech/alljobs/jobs/202) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/exchange-technology-services-soc-analyst-2fd853d2d7c2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
@@ -338,6 +338,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Oceaneering** | Electrical Engineer I | Houston, TX |  | [![Apply](assets/apply.svg)](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/12218) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oceaneering-electrical-engineer-i-df31ff8109b5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Raytheon** | RF Systems Engineer I (Onsite) 🇺🇸 🛡️ | El Segundo, CA<br>Fort Wayne, IN | $62.9K–⁠119.7K/yr | [![Apply](assets/apply.svg)](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/RF-Systems-Engineer-I--Onsite-_01893887) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/raytheon-rf-systems-engineer-i-onsite-dcd6276df0ce?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Shield AI** | Engineer I, Flight Test - New Grad - 6219 | San Diego, CA | $77K–⁠115K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/be1430ea-f612-4271-ae5b-29e653b043b6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-engineer-i-flight-test-new-grad-6219-6fb195abd90b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **Airport Products** | Electrical Engineer | Neenah, WI | $64.5K–⁠103.5K/yr | [![Apply](assets/apply.svg)](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Neenah-Wisconsin-United-States/Electrical-Engineer_R52765) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airport-products-electrical-engineer-56dfab5a056e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
