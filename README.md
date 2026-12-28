@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 537 new-grad roles by category
+### Browse 536 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (181)
+💻 **[Software Engineering](#-software-engineering)** (180)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
@@ -232,7 +232,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Tools for Humanity** | TFH Engineering Fellowship | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tools-for-humanity-tfh-engineering-fellowship-fcadb76d3867?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Trace3** | DevOps | Irvine, CA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/trace3/jobs/596239) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trace3-devops-49df642de83f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Built** | Innovation Software Engineer 1 | Nashville, TN | $80K–⁠110K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/built-innovation-software-engineer-1-413e1968d87a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Eikon Therapeutics** | Eikon Engineering Talent Community | Millbrae, CA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/eikontherapeutics/jobs/4944660007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eikon-therapeutics-eikon-engineering-talent-community-e2266574da1b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 | **Prudentia Sciences** | QA Engineer | <details><summary><strong>4 locations</strong> (hybrid)</summary>San Francisco, CA<br>Boston, MA<br>Dublin, Ireland<br>New York, NY</details> | $135K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/prudentia-sciences/5dc7a742-e9ce-4ded-ad39-07423dc0f024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prudentia-sciences-qa-engineer-1268c1c69b1e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
