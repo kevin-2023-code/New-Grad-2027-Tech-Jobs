@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 198 new-grad roles by category
+### Browse 197 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (85)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (64)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -201,7 +201,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Wpp Media** | Associate, Measurement and Analytics, Italy | Milan, Italy | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wppmedia/jobs/5496200008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wpp-media-associate-measurement-and-analytics-italy-ef94d1ea342e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Dassault Systèmes** | Apprentice - SIMULIA AI/ML Modeling &amp; Simulation Engineer | India | [![Apply](assets/apply.svg)](https://www.3ds.com/careers/jobs/apprentice-simulia-ai-ml-modeling-simulation-engineer-550289) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dassault-systemes-apprentice-simulia-ai-ml-modeling-and-simulation-601338ade590?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **ETH Zurich** | PhD Student in Business Tendency Surveys and Applied Economic Research 🎓 | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ethz.ch/job/view/JOPG_ethz_C3vqoibyJKEItK5u5k) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eth-zurich-phd-student-in-business-tendency-surveys-and-applied-43ae9fa06c0c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Teachers Health Fund** | Graduate Reporting Analyst | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=931345) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teachers-health-fund-graduate-reporting-analyst-2af145e13c62?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **SIB Swiss Institute of Bioinformatics** | Data Scientist | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://apply.refline.ch/499599/0361/pub/1/index.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sib-swiss-institute-of-bioinformatics-data-scientist-77d6b90533b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Applied AI Engineer - QFly Tech | India | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK11002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-applied-ai-engineer-qfly-tech-057b2e3a5169?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

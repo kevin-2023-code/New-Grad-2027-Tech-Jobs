@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 545 new-grad roles by category
+### Browse 544 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (184)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (161)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (198)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (197)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -618,8 +618,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **AlpHa Measurement Solutions** | Mechanical Engineer 🛂 | Houston, TX |  | [![Apply](assets/apply.svg)](https://careers.enpro.com/jobs/mechanical-engineer-houston-texas-united-states-b7ed5cac-4f4f-4f56-8f73-e3044a552682) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alpha-measurement-solutions-mechanical-engineer-dd0dcdbb2053?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **General Dynamics Mission Systems** | Undersea Systems Engineer 🇺🇸 🛡️ | Pittsfield, MA | $95.4K–⁠105.8K/yr | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/85299/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-undersea-systems-engineer-a0b0efcbae74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **General Dynamics Ordnance and Tactical Systems** | R&amp;D Engineer I | Marion, IL | $59K–⁠80K/yr | [![Apply](assets/apply.svg)](https://careers-gd-ots.icims.com/jobs/38030/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-ordnance-and-tactical-systems-r-and-d-engineer-i-6416329ec346?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **HII** | ENGINEER MECHANICAL 1 🇺🇸 | Newport News, VA | $84K–⁠101K/yr | [![Apply](assets/apply.svg)](https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-MECHANICAL-1-ET&D-HIRING-EVENT-Virg/1453379000/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-engineer-mechanical-1-145c9fc73fb6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| ↳ | ENGINEER WELDING 1 🇺🇸 | Newport News, VA | $78K–⁠98K/yr | [![Apply](assets/apply.svg)](https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-WELDING-1-ET&D-HIRING-EVENT-Virg/1453379700/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-engineer-welding-1-9fc6bb892854?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **HII** | ENGINEER WELDING 1 🇺🇸 | Newport News, VA | $78K–⁠98K/yr | [![Apply](assets/apply.svg)](https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-WELDING-1-ET&D-HIRING-EVENT-Virg/1453379700/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-engineer-welding-1-9fc6bb892854?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verdantas** | Associate I, Engineering | Philadelphia, PA | $67K–⁠72K/yr | [![Apply](assets/apply.svg)](https://verdantas.wd108.myworkdayjobs.com/en-US/Verdantas/job/Philadelphia-PA/Associate-I--Engineering_R-101271) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verdantas-associate-i-engineering-acce1bb98f52?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verista** | 6633 - Project Engineer / Risk Management (Pharma/Med Device) | Indianapolis, IN | $73.9K–⁠113.5K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/veristainc/jobs/5493559008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verista-inc-6633-project-engineer-risk-management-pharma-med-device-ad2c11a3f0a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Northrop Grumman** | 2027 Associate Systems Architect Engineer/Systems Architect Engineer 🛡️ | Melbourne, FL | $68K–⁠101.5K/yr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075516605?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-associate-systems-architect-engineer-systems-3c65e2f3e6b0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
