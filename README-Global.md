@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 184 new-grad roles by category
+### Browse 189 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (79)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65) · 4 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -138,8 +138,13 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **株式会社ビーザワンテクノロジー** | AI活用・開発エンジニア | 神田駿河台, Japan | [![Apply](assets/apply.svg)](https://jobop-recruitment.jp/hp_8005326001/detail/tokyo/ct_101/17624039/?shopId=1128398) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-b279fbb41681?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **生活協同組合コープさっぽろ** | AIには届けられない仕事\|浦河のトドックお届けスタッフ | 向が丘東, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/tvpqtr3yog95gpm/14730946) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-dc4cb6adfb95?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Ｅ・ウェルスマネジメント株式会社** | AIを活用したCAD事務 | 桜木町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15030748) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-cad-9b13eb8044fc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| ↳ | AIを活用したゲームデバッカー | 東北, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15030847) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-d8323fe6c69f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Edwards Lifesciences** | Machine Learning Student, (MSc Students) | קיסריה, Israel | [![Apply](assets/apply.svg)](https://edwards.wd5.myworkdayjobs.com/en-US/EdwardsCareers/job/Israel-Caesarea-Granit/Machine-Learning-Student---MSc-Students-_Req-53348) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/edwards-lifesciences-machine-learning-student-msc-students-a503404b1d0e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Experis Academy** | Data Analyst ללא ניסיון | תל אביב -יפו, Israel | [![Apply](assets/apply.svg)](http://www.jobnet.co.il/positionresults.aspx?returned=true&positionid=13153019) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/experis-academy-data-analyst-c3457452d5ac?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **エクササイズコーチジャパン株式会社** | AIマシンジムのインストラクター・トレーナー | 西新宿, Japan | [![Apply](assets/apply.svg)](https://exercisecoachjapan.saiyo-job.jp/dsaiyo/agnn/pc_job/show/ec_004/171) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-0369992b0064?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **株式会社A.D.C.** | パソコン・AI講師(登録制) | 健軍, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/adc/15015628) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/a-d-c-ai-79f5186b91f5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Ｅ・ウェルスマネジメント株式会社** | AIを活用したCAD事務 | 本町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15017641) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-cad-db12793f07bb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | ↳ | AIを活用したCAD事務 | 中部, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15017626) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-cad-ef74d0049d02?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
