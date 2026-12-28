@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 541 new-grad roles by category
+### Browse 540 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (184)
+💻 **[Software Engineering](#-software-engineering)** (183)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (197)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (188)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -212,7 +212,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Veradigm®** | Associate Software Engineer 🛂 | Raleigh, NC (hybrid) |  | [![Apply](assets/apply.svg)](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/veradigm-associate-software-engineer-68a8aa0c65c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Rivet Industries** | Software Engineer, XR Team | Bellevue, WA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rivet-industries-software-engineer-xr-team-cb229f779e23?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Marvell Technology** | Software/Firmware Engineer - Early Career | Santa Clara, CA | $94.2K–⁠141K/yr | [![Apply](assets/apply.svg)](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/marvell-technology-software-firmware-engineer-early-career-fdbcc5d334cc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Ataccama** | Platform Consultant | Remote (Canada) | $80K–⁠111K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ataccama/74860d33-c6a4-4018-8123-87d4636de1e9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ataccama-platform-consultant-d834aa1171d4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **XPENG** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | $124.1K–⁠210K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xpeng-software-engineer-computing-platform-new-graduate-9e1881b7258b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eight Sleep** | New Grad - Engineering (full-time) | <details><summary><strong>4 locations</strong></summary>San Francisco, CA<br>New York, NY<br>Milan<br>Boston Area</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eight-sleep-new-grad-engineering-full-time-cc8bb57a3ed5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Modal** | Customer Engineer | New York, NY<br>San Francisco, CA | $150K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/modal-customer-engineer-e76d15b7fd12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
