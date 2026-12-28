@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 200 new-grad roles by category
+### Browse 198 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (85)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (9)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
 
 ---
 
@@ -204,7 +204,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Teachers Health Fund** | Graduate Reporting Analyst | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.teachershealth.com.au/about-us/careers/current-opportunities/?ja-job=931345) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teachers-health-fund-graduate-reporting-analyst-2af145e13c62?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **SIB Swiss Institute of Bioinformatics** | Data Scientist | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://apply.refline.ch/499599/0361/pub/1/index.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sib-swiss-institute-of-bioinformatics-data-scientist-77d6b90533b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Uniphar** | Graduate AI Agent Developer | Dublin 24, Ireland | [![Apply](assets/apply.svg)](https://uniphar.wd3.myworkdayjobs.com/uniphar_external_careers/job/CityWest-Office/Graduate-AI-Agent-Developer_JR-0000008866) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniphar-graduate-ai-agent-developer-f120ea9e0af5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **QualityKiosk** | Applied AI Engineer - QFly Tech | India | [![Apply](assets/apply.svg)](https://careers-qualitykiosk.peoplestrong.com/job/detail/QK11002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualitykiosk-applied-ai-engineer-qfly-tech-057b2e3a5169?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Clinchoice** | Database Designer I | Yerevan, Armenia | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5030074101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clinchoice-database-designer-i-c42f68647f3a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -277,7 +276,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Exyte** | Graduate Engineer I&amp;C | Leixlip, Ireland | [![Apply](assets/apply.svg)](https://careers.exyte.net/global/de/job/26314) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/exyte-graduate-engineer-i-and-c-77d74a538ab5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Tetra Pak** | Future Talent - Project Engineer | Cholet, France | [![Apply](assets/apply.svg)](https://jobs.tetrapak.com/job/Future-Talent-Project-Engineer/101303-en_GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tetra-pak-future-talent-project-engineer-4b5e87cc1589?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | Graduate Design Engineer - ELV | Pasig City, Philippines | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100021) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-graduate-design-engineer-elv-19bd7d38c220?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **PM Group** | Graduate Environment and Sustainability Engineer Dublin 2027 | Dublin, Ireland | [![Apply](assets/apply.svg)](https://professionalapply-pmgroup-global.icims.com/jobs/13349/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pm-group-graduate-environment-and-sustainability-engineer-dublin-fd49ed2fd864?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer | Mexico | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25004283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-34664fb1efc6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 - Mechanical Engineering - Traralgon | Traralgon, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29557) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-mechanical-engineering-traralgon-37845d69c88c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **WSP** | 2027 Degree Apprenticeship (Engineering) | <details><summary><strong>12 locations</strong> (hybrid)</summary>Manchester, UK<br>Bristol, UK<br>London, UK<br>Belfast, UK<br>Birmingham, UK<br>Cardiff, UK<br>Derby, UK<br>Basingstoke, UK<br>Exeter, UK<br>Newcastle Upon Tyne, UK<br>Truro, UK<br>Glasgow, UK</details> | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99326) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-2027-degree-apprenticeship-engineering-b890e9f485db?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
