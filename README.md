@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 544 new-grad roles by category
+### Browse 541 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (184)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (157)
 
 ---
 
@@ -618,10 +618,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **AlpHa Measurement Solutions** | Mechanical Engineer 🛂 | Houston, TX |  | [![Apply](assets/apply.svg)](https://careers.enpro.com/jobs/mechanical-engineer-houston-texas-united-states-b7ed5cac-4f4f-4f56-8f73-e3044a552682) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alpha-measurement-solutions-mechanical-engineer-dd0dcdbb2053?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **General Dynamics Mission Systems** | Undersea Systems Engineer 🇺🇸 🛡️ | Pittsfield, MA | $95.4K–⁠105.8K/yr | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/85299/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-undersea-systems-engineer-a0b0efcbae74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **General Dynamics Ordnance and Tactical Systems** | R&amp;D Engineer I | Marion, IL | $59K–⁠80K/yr | [![Apply](assets/apply.svg)](https://careers-gd-ots.icims.com/jobs/38030/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-ordnance-and-tactical-systems-r-and-d-engineer-i-6416329ec346?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **HII** | ENGINEER WELDING 1 🇺🇸 | Newport News, VA | $78K–⁠98K/yr | [![Apply](assets/apply.svg)](https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-WELDING-1-ET&D-HIRING-EVENT-Virg/1453379700/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hii-engineer-welding-1-9fc6bb892854?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Verdantas** | Associate I, Engineering | Philadelphia, PA | $67K–⁠72K/yr | [![Apply](assets/apply.svg)](https://verdantas.wd108.myworkdayjobs.com/en-US/Verdantas/job/Philadelphia-PA/Associate-I--Engineering_R-101271) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verdantas-associate-i-engineering-acce1bb98f52?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verista** | 6633 - Project Engineer / Risk Management (Pharma/Med Device) | Indianapolis, IN | $73.9K–⁠113.5K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/veristainc/jobs/5493559008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verista-inc-6633-project-engineer-risk-management-pharma-med-device-ad2c11a3f0a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Northrop Grumman** | 2027 Associate Systems Architect Engineer/Systems Architect Engineer 🛡️ | Melbourne, FL | $68K–⁠101.5K/yr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075516605?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-associate-systems-architect-engineer-systems-3c65e2f3e6b0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Associate Mechanical Engineer - Pathway Program | Houston, TX |  | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45863) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-associate-mechanical-engineer-pathway-program-b50504f7b32a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **LG Electronics** | Development Engineer | Troy, MI |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/lgelectronics/jobs/5487006008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lg-electronics-development-engineer-0da1676b75ff?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Relativity Space** | New Grad 2027 - Materials &amp; Processes Engineer I | Long Beach, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/relativity/jobs/8948712002?gh_jid=8948712002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/relativity-space-new-grad-2027-materials-and-processes-engineer-i-bf1290b91d5c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
