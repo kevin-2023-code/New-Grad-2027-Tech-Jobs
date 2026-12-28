@@ -10,9 +10,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 ### Browse 534 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (180)
+💻 **[Software Engineering](#-software-engineering)** (179)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -232,7 +232,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Tools for Humanity** | TFH Engineering Fellowship | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tools-for-humanity-tfh-engineering-fellowship-fcadb76d3867?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Trace3** | DevOps | Irvine, CA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/trace3/jobs/596239) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trace3-devops-49df642de83f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Built** | Innovation Software Engineer 1 | Nashville, TN | $80K–⁠110K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/built-innovation-software-engineer-1-413e1968d87a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Prudentia Sciences** | QA Engineer | <details><summary><strong>4 locations</strong> (hybrid)</summary>San Francisco, CA<br>Boston, MA<br>Dublin, Ireland<br>New York, NY</details> | $135K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/prudentia-sciences/5dc7a742-e9ce-4ded-ad39-07423dc0f024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/prudentia-sciences-qa-engineer-1268c1c69b1e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -241,7 +240,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Alberta Machine Intelligence Institute** | Machine Learning Resident - BioAro (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/266?postedDate=2026-12-24) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-5a5cca51346c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
-| ↳ | Machine Learning Resident - Xevyo (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/263?postedDate=2026-12-23) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-7081e7059d9f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
+| 🔥 **KLA** | Algorithm Research Scientist | Milpitas, CA | $136.3K–⁠231.7K/yr | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Algorithm-Research-Scientist_2644673) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-algorithm-research-scientist-79362e848cc7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
+| **Alberta Machine Intelligence Institute** | Machine Learning Resident - Xevyo (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/263?postedDate=2026-12-23) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-7081e7059d9f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Centene Corporation** | Data Analyst I Healthcare Analytics 🛂 | Remote (US) | $56.2K–⁠101K/yr | [![Apply](assets/apply.svg)](https://jobs.centene.com/us/en/jobs/1676622/data-analyst-i-healthcare-analytics/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/centene-corporation-data-analyst-i-healthcare-analytics-cd6036f2f19a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Cognitiv** | Machine Learning Engineer, Features: New Grad (2027) | San Mateo, CA (hybrid) | $145K–⁠175K/yr | [![Apply](assets/apply.svg)](https://grnh.se/jsgf7yck9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cognitiv-machine-learning-engineer-features-new-grad-2027-078a075d0a70?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | San Francisco, CA<br>New York, NY<br>Remote |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/databricks/jobs/8975456002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-ai-fde-forward-deployed-engineer-master-s-phd-new-grad-0e1fb2adf7a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
