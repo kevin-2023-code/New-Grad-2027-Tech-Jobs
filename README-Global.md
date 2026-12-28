@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 188 new-grad roles by category
+### Browse 186 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (82)
+💻 **[Software Engineering](#-software-engineering)** (81)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (61)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -109,7 +109,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **GSA Capital** | IT Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gsacapital/jobs/4010431002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gsa-capital-it-engineer-541f484e5c84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Reolink** | Network Operation Center Analyst | The Orient Square, Philippines | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4524577009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-network-operation-center-analyst-e4b4f1b2e57c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TATA ELXSI** | Python Developer with Networking Experience | India | [![Apply](assets/apply.svg)](https://www.tataelxsi.com/careers/job-openings/python-developer-with-networking-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tata-elxsi-python-developer-with-networking-experience-907e0f7828a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Adhoc Softwares** | DotNet Developer | India | [![Apply](assets/apply.svg)](https://www.adhocsoftwares.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/adhoc-softwares-inc-dotnet-developer-425b4a554c41?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Fulminous Software** | Vue.js Developer | India | [![Apply](assets/apply.svg)](https://fulminoussoftware.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fulminous-software-vue-js-developer-d6c31971dcbc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hevo Data** | Associate SDE- Pune | Pune, Maharashtra | [![Apply](assets/apply.svg)](https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hevo-data-associate-sde-pune-42756047d9de?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Oracle** | Advanced Services Engineer 1 | India | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/351385) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-advanced-services-engineer-1-1a0e5e48411c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -196,7 +195,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **TPP** | Graduate AI and Machine Learning Software Engineer | Leeds, UK | [![Apply](assets/apply.svg)](https://tpp-careers.com/roles/graduate-ai-and-machine-learning-software-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tpp-graduate-ai-and-machine-learning-software-engineer-08e520fbdb31?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Visa** | Data Science Graduate | תל אביב -יפו, Israel (hybrid) | [![Apply](assets/apply.svg)](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/IL---Tel-Aviv-Israel/Data-Science-Graduate_REF086090W) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/visa-data-science-graduate-f710ae695bb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Wpp Media** | Associate, Measurement and Analytics, Italy | Milan, Italy | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wppmedia/jobs/5496200008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wpp-media-associate-measurement-and-analytics-italy-ef94d1ea342e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
-| **Dassault Systèmes** | Apprentice - SIMULIA AI/ML Modeling &amp; Simulation Engineer | India | [![Apply](assets/apply.svg)](https://www.3ds.com/careers/jobs/apprentice-simulia-ai-ml-modeling-simulation-engineer-550289) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dassault-systemes-apprentice-simulia-ai-ml-modeling-and-simulation-601338ade590?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Clinchoice** | Database Designer I | Yerevan, Armenia | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/clinchoice/jobs/5030074101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clinchoice-database-designer-i-c42f68647f3a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

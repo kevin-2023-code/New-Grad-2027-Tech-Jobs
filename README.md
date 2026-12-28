@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 540 new-grad roles by category
+### Browse 539 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (183)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (157)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (156)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (188)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (186)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -615,7 +615,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Technip Energies** | Engineer I | Houston, TX |  | [![Apply](assets/apply.svg)](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/16583) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/technip-energies-engineer-i-f5ee4d0104c8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Vestas** | Engineering, R&amp;D &amp; Innovation, USA - Vestas Graduate Program 🛂 | Brighton, CO<br>Windsor, CO |  | [![Apply](assets/apply.svg)](https://careers.vestas.com/job/Brighton-Engineering%2C-R&D-&-Innovation%2C-USA-Vestas-Graduate-Program-CO-80603/1461913333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vestas-engineering-r-and-d-and-innovation-usa-vestas-graduate-79e1e3185d8a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **AlpHa Measurement Solutions** | Mechanical Engineer 🛂 | Houston, TX |  | [![Apply](assets/apply.svg)](https://careers.enpro.com/jobs/mechanical-engineer-houston-texas-united-states-b7ed5cac-4f4f-4f56-8f73-e3044a552682) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alpha-measurement-solutions-mechanical-engineer-dd0dcdbb2053?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **General Dynamics Mission Systems** | Undersea Systems Engineer 🇺🇸 🛡️ | Pittsfield, MA | $95.4K–⁠105.8K/yr | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/85299/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-undersea-systems-engineer-a0b0efcbae74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **General Dynamics Ordnance and Tactical Systems** | R&amp;D Engineer I | Marion, IL | $59K–⁠80K/yr | [![Apply](assets/apply.svg)](https://careers-gd-ots.icims.com/jobs/38030/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-ordnance-and-tactical-systems-r-and-d-engineer-i-6416329ec346?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verista** | 6633 - Project Engineer / Risk Management (Pharma/Med Device) | Indianapolis, IN | $73.9K–⁠113.5K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/veristainc/jobs/5493559008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verista-inc-6633-project-engineer-risk-management-pharma-med-device-ad2c11a3f0a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Associate Mechanical Engineer - Pathway Program | Houston, TX |  | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45863) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-associate-mechanical-engineer-pathway-program-b50504f7b32a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
