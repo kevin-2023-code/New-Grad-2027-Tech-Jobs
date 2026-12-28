@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 201 new-grad roles by category
+### Browse 200 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (86)
+💻 **[Software Engineering](#-software-engineering)** (85)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
 
@@ -52,7 +52,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Universal Stream Solution** | Full Stack Developer | Gujarat, India | [![Apply](assets/apply.svg)](https://www.universalstreamsolution.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/universal-stream-solution-llc-full-stack-developer-cea0a18e365d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | 🔥 **Amazon** | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-system-development-engineer-kindle-ingestion-experience-cafe425ccbf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 4d |
 | **ExtraHop Networks** | Security Analyst I \| Security Operations | Remote (hybrid) | [![Apply](assets/apply.svg)](https://grnh.se/3bhjy4x24us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/extrahop-networks-security-analyst-i-security-operations-a5e836320bf1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **Lockheed Martin** | Graduate Software Engineer - August 2027 intake 🪪 🛡️ | Mawson Lakes, Australia<br>Williamtown, Australia | [![Apply](assets/apply.svg)](https://lockheedmartin.eightfold.ai/careers/job/996478573934?domain=lockheedmartin.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-graduate-software-engineer-august-2027-intake-ae79ab5b79c3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
