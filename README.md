@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 534 new-grad roles by category
+### Browse 536 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (179)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (77)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (155)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (156)
 
 ---
 
@@ -266,6 +266,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Leader Bank** | AI &amp; Automation Engineer | Arlington, MA (hybrid) | $75K–⁠85K/yr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/EE0616E76810211575513AE4A5A477F7/jobs/236917) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/leader-bank-ai-and-automation-engineer-913c6920ad55?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Roche** | Machine Learning Scientist, Frontier Research, AI for Drug Discovery | South San Francisco | $147.6K–⁠274K/yr | [![Apply](assets/apply.svg)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roche-machine-learning-scientist-frontier-research-ai-for-drug-addb6bf8cd87?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | 🔥 **Apple** | AIML Resident - Machine Learning Research | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200700410/aiml-resident-machine-learning-research) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-aiml-resident-machine-learning-research-ce460022bf5d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
+| **Kyndryl** | Early Career Consult Program - Associate AI Engineer 🛂 | Dallas, TX | $77K/yr | [![Apply](assets/apply.svg)](https://kyndryl.avature.net/careersmarketplace/JobDetail/Early-Career-Consult-Program-Associate-AI-Engineer/13161?qtvc=0f91c8e2843d804f7636dab607d2d5d8b13c4a1175ff57dee40fb1ca8d26972e) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kyndryl-early-career-consult-program-associate-ai-engineer-1f81f1fad84d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career 🛂 | San Mateo, CA | $153.1K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/roblox/jobs/8486186) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roblox-2027-machine-learning-engineer-early-career-b7624063598a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **LBMC** | Entry-Level Data and AI Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://lbmccareers.ttcportals.com/jobs/18578670-entry-level-data-and-ai-engineer?tm_job=80&tm_event=view&tm_company=96074) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lbmc-entry-level-data-and-ai-engineer-1ff6f17937fa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
 | **SEI Investments** | AI &amp; Data Decision Analyst 🛂 | Oaks, PA |  | [![Apply](assets/apply.svg)](https://seic.wd1.myworkdayjobs.com/en-US/SEI_Global_Services/job/USA---PA---Oaks/AI---Data-Decision-Analyst_R0039465) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sei-investments-ai-and-data-decision-analyst-ef889bac4bda?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
@@ -599,6 +600,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **HIGHRES** | Associate System Design Engineer | Beverly, MA | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/A490811F8035AE70DC4C2BD27F50067F/jobs/291830) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/highres-associate-system-design-engineer-d80b974745d2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | 🔥 **Intel** | MDCE Defect Metrology Engineer | Hillsboro, OR (hybrid) | $85.2K–⁠139.8K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/MDCE-Defect-Metrology-Engineer_JR0289638) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-corporation-mdce-defect-metrology-engineer-e65b4da4d6b7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Molex** | Quality Engineer, AQP 🛂 | Conway, AR |  | [![Apply](assets/apply.svg)](https://ars2.equest.com/?response_id=ab280feed9197b154f0296dfb31f1180) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/molex-quality-engineer-aqp-9d778d995401?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
+| **New Wire Marine** | Manufacturing Process Engineer | North Charleston, SC |  | [![Apply](assets/apply.svg)](https://new-wire-marine.breezy.hr/p/2cae8420836b-manufacturing-process-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/new-wire-marine-manufacturing-process-engineer-4024a3f9c3e4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Northrop Grumman** | 2027 Associate Quality Engineer - Baltimore MD 🇺🇸 🛡️ | Baltimore, MD | $68K–⁠102K/yr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075668926?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-associate-quality-engineer-baltimore-md-c0b3cf15d621?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **OPmobility** | BU ENGINEERING &amp; DEVELOPMENT PRODUCT PROFESSIONAL | Troy, MI |  | [![Apply](assets/apply.svg)](https://careers.opmobility.com/job/Troy-Michigan-BU-ENGINEERING-&-DEVELOPMENT-PRODUCT-PROFESSIONAL-CA-48098/1462209033/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opmobility-bu-engineering-and-development-product-professional-85c35f0cc77a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **TE Connectivity** | R&amp;D/PRODUCT DVL ENGINEER I | Carpinteria, CA | $79.4K–⁠119K/yr | [![Apply](assets/apply.svg)](https://careers.te.com/job/R&DPRODUCT-DVL-ENGINEER-I/162645-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/te-connectivity-r-and-d-product-dvl-engineer-i-530d3405be4c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
