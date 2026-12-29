@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 538 new-grad roles by category
+### Browse 539 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (176) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (177) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
@@ -53,6 +53,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **LaunchTech** | Satellite Ground System Engineer - SSFB 🛡️ | Colorado Springs, CO | $130K–⁠170K/yr | [![Apply](assets/apply.svg)](https://launchtech.applytojob.com/apply/OZSjGNItZu/Satellite-Ground-System-Engineer-SSFB?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/launchtech-satellite-ground-system-engineer-ssfb-5452a5b28f8f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | 🔥 **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau, QC, Canada (hybrid) | $70K–⁠90K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-site-reliability-engineer-ecm-ebd8525fce46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Corpay** | AWS Quick Sight Developer | Corporate Lake, MO<br>USA Remote - Corporate Overhead, United States of America<br>Remote |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/USA-Remote---Corporate-Overhead/AWS-Quick-Sight-Developer_14897) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-aws-quick-sight-developer-616202c434d8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
