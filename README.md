@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 537 new-grad roles by category
+### Browse 541 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (175) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (178) · 3 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (79) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -53,8 +53,11 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| 🔥 **Google** | Platform Customer Engineer Startups, Google Cloud | Austin, TX | $87K–⁠123K/yr | [![Apply](assets/apply.svg)](https://careers.google.com/jobs/results/137245359217746630-platform-customer-engineer-startups/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/google-platform-customer-engineer-startups-google-cloud-013cd20296ba?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **New York City Department of Transportation** | BUREAU OF BRIDGES- Performance Management Programmer | New York, NY (hybrid) | $69.5K–⁠97.3K/yr | [![Apply](assets/apply.svg)](https://cityjobs.nyc.gov/job/bureau-of-bridges-performance-management-programmer-in-nyc-all-boros-jid-50712) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/new-york-city-department-of-transportation-bureau-of-bridges-b1793a393a7c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | 🔥 **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau, QC, Canada (hybrid) | $70K–⁠90K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-site-reliability-engineer-ecm-ebd8525fce46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **State of Colorado** | Oil and Gas Permit Engineer - EIT I 🛂 | Denver, CO (hybrid) | $69.7K–⁠103K/yr | [![Apply](assets/apply.svg)](https://www.governmentjobs.com/careers/colorado/jobs/5587423/oil-and-gas-permit-engineer-eit-i) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/state-of-colorado-oil-and-gas-permit-engineer-eit-i-920d937fd513?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Corpay** | AWS Quick Sight Developer | Corporate Lake, MO<br>USA Remote - Corporate Overhead, United States of America<br>Remote |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/USA-Remote---Corporate-Overhead/AWS-Quick-Sight-Developer_14897) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-aws-quick-sight-developer-616202c434d8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | ↳ | Full Stack Developer | Toronto, ON, Canada<br>Toronto - Corporate Overhead, Canada |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/Toronto---Corporate-Overhead/Full-Stack-Developer_DF14418) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-full-stack-developer-a1019bc7bf76?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **DataLab USA** | Production Programmer - Entry Level SQL Developer 122326 🛂 | Germantown, MD | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/datalab-usa-production-programmer-entry-level-sql-developer-122326-cad8da1ef6e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
@@ -235,6 +238,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **US Agricultural Research Service** | Research Soil Scientist / Agricultural Engineer / Hydrologist 🇺🇸 | Portageville, MO (hybrid) | $89.5K–⁠138.4K/yr | [![Apply](assets/apply.svg)](https://www.usajobs.gov/job/897996800) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/us-agricultural-research-service-research-soil-scientist-f7d5adcaba47?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Alberta Machine Intelligence Institute** | Machine Learning Resident - BioAro (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/266?postedDate=2026-12-24) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-5a5cca51346c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
