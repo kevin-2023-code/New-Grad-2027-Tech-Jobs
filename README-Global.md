@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 190 new-grad roles by category
+### Browse 191 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (78)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (67) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -137,6 +137,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Ｅ・ウェルスマネジメント株式会社** | AIを活用したゲームデバッカー | 中部, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15037814) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-38ca024e964f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Buesken Strategy &amp; Consulting** | Business Intelligence &amp; CRM Specialist (m/w/d) | Essen, Germany | [![Apply](assets/apply.svg)](https://join.com/companies/buesken-consultingde/17077168-business-intelligence-und-crm-specialist-m-w-d?pid=a13795120131dbe48464) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/buesken-strategy-and-consulting-business-intelligence-and-crm-283968067650?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **株式会社ビーザワンテクノロジー** | AI活用・開発エンジニア | 神田駿河台, Japan | [![Apply](assets/apply.svg)](https://jobop-recruitment.jp/hp_8005326001/detail/tokyo/ct_101/17624039/?shopId=1128398) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-b279fbb41681?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **生活協同組合コープさっぽろ** | AIには届けられない仕事\|浦河のトドックお届けスタッフ | 向が丘東, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/tvpqtr3yog95gpm/14730946) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-dc4cb6adfb95?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
