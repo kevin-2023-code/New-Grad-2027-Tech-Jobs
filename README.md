@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 541 new-grad roles by category
+### Browse 540 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (179) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (178) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (190)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (191)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -55,7 +55,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | --- | :---: | --- |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | 🔥 **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau, QC, Canada (hybrid) | $70K–⁠90K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-site-reliability-engineer-ecm-ebd8525fce46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
-| **Navstar** | Software Engineer, SME 🛡️ | McLean, VA | $180K–⁠220K/yr | [![Apply](assets/apply.svg)](https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=NAVSTAR&cws=37&rid=1064) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/navstar-software-engineer-sme-8153def7d9b1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Corpay** | AWS Quick Sight Developer | Corporate Lake, MO<br>USA Remote - Corporate Overhead, United States of America<br>Remote |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/USA-Remote---Corporate-Overhead/AWS-Quick-Sight-Developer_14897) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-aws-quick-sight-developer-616202c434d8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | ↳ | Full Stack Developer | Toronto, ON, Canada<br>Toronto - Corporate Overhead, Canada |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/Toronto---Corporate-Overhead/Full-Stack-Developer_DF14418) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-full-stack-developer-a1019bc7bf76?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **DataLab USA** | Production Programmer - Entry Level SQL Developer 122326 🛂 | Germantown, MD | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/datalab-usa-production-programmer-entry-level-sql-developer-122326-cad8da1ef6e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |

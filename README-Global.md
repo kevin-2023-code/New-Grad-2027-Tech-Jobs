@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 190 new-grad roles by category
+### Browse 191 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (79)
+💻 **[Software Engineering](#-software-engineering)** (80)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
 
@@ -52,6 +52,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Afterservice** | Software Developer | Eindhoven, Netherlands | [![Apply](assets/apply.svg)](https://afterservice.nl/jobs/software-developer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/afterservice-software-developer-9edaab186fcf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **NVIDIA** | AI Storage Software Architect | יקנעם עילית, Israel | [![Apply](assets/apply.svg)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Israel-Yokneam/AI-Storage-Software-Architect_JR2032015) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nvidia-ai-storage-software-architect-470b7be1be40?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Amazon** | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-system-development-engineer-kindle-ingestion-experience-cafe425ccbf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | **ExtraHop Networks** | Security Analyst I \| Security Operations | Remote (hybrid) | [![Apply](assets/apply.svg)](https://grnh.se/3bhjy4x24us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/extrahop-networks-security-analyst-i-security-operations-a5e836320bf1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
