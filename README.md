@@ -8,19 +8,19 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 543 new-grad roles by category
+### Browse 539 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (178) · 5 new today
+💻 **[Software Engineering](#-software-engineering)** (175) · 2 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (80) · 2 new today
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (113)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (113) · 1 new today
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160) · 1 new today
 
 ---
 
@@ -53,9 +53,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **Clair Global Corporation** | Systems Integration Project Engineer | Houston, TX |  | [![Apply](assets/apply.svg)](https://clairglobal.isolvedhire.com/jobs/1928701-169192.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clair-global-corporation-systems-integration-project-engineer-b80191976523?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
-| **Relativity Space** | Avionics Test Engineer I | Long Beach, CA | $106K–⁠160K/yr | [![Apply](assets/apply.svg)](https://grnh.se/ox3d9nud2us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/relativity-space-avionics-test-engineer-i-8d2c6a37ad85?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
-| **Scull Construction Service** | Project Engineer | Rapid City, SD |  | [![Apply](assets/apply.svg)](https://jobs.ourcareerpages.com/job/1023548) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scull-construction-service-project-engineer-e3159496c7f3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Texas Department of Transportation** | Cybersecurity Analyst I | Austin, TX |  | [![Apply](assets/apply.svg)](https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/job/293) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-department-of-transportation-cybersecurity-analyst-i-902dfade6deb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | 🔥 **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau, QC, Canada (hybrid) | $70K–⁠90K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-site-reliability-engineer-ecm-ebd8525fce46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -238,8 +235,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **Seattle Institute for Biomedical and Clinical Research** | Data Analyst I or II - Ioannou | Remote (US) | $36–⁠50/hr | [![Apply](assets/apply.svg)](https://jobs.ourcareerpages.com/job/1023567) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/seattle-institute-for-biomedical-and-clinical-research-data-analyst-95c2968d1377?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
-| **SkyePoint Decisions** | Data Analyst 🇺🇸 🛡️ | Washington, DC (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/dlf27arx9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyepoint-decisions-data-analyst-c659baa50be2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Alberta Machine Intelligence Institute** | Machine Learning Resident - BioAro (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/266?postedDate=2026-12-24) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-5a5cca51346c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
@@ -338,6 +333,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | Santa Clara, CA | $81.8K–⁠141.7K/yr | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770505809) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-cpu-ip-design-engineer-2027-new-college-graduate-33c9dd21643f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **IMEG** | Electrical Engineering New Graduate \| New York, NY 🛂 | Manhattan, NY (hybrid) | $85K–⁠89K/yr | [![Apply](assets/apply.svg)](https://wd1.myworkdaysite.com/en-US/recruiting/imeg/Imeg_Careers/job/Manhattan--Broadway/Electrical-Engineering-New-Graduate---New-York--NY_R-17104) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/imeg-electrical-engineering-new-graduate-new-york-ny-20e6b024ffe0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Valkyrie Enterprises** | Electronics Engineer/ Optics Engineer (Job ID:4765) 🛡️ | White Sands, NM | $85K–⁠110K/yr | [![Apply](assets/apply.svg)](https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78859ea2397f1201a29aa5ae6c267e) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/valkyrie-enterprises-electronics-engineer-optics-engineer-job-id-bd5b37e026e7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Oceaneering** | Electrical Engineer I | Houston, TX |  | [![Apply](assets/apply.svg)](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/12218) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oceaneering-electrical-engineer-i-df31ff8109b5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
@@ -450,7 +446,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | New Graduate Engineer, Mechanical - Satellites (Starlink) | Redmond, WA | $100K–⁠135K/yr | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/spacex/jobs/8931509002?gh_jid=8931509002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/spacex-new-graduate-engineer-mechanical-satellites-starlink-8d39565a26b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | Electrical Engineering Graduate | Vancouver, BC, Canada |  | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28869) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-electrical-engineering-graduate-0ddf55668775?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Sharkninja** | Test Engineer | Needham, MA | $58.5K–⁠84K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4724153006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-test-engineer-1feeed04165d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **CHAOS Industries** | Antenna Engineer 🛡️ | Los Angeles, CA<br>El Segundo, CA | $138K–⁠154K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/chaosindustries/jobs/5280525007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chaos-industries-antenna-engineer-ab690aef78a6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 📱 Product & Design
 
@@ -472,6 +467,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Salas O'Brien** | Entry-level Mechanical Engineer | Eau Claire, WI (hybrid) | $75K–⁠80K/yr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/SAL1016SALO/JobBoard/3347ce03-ba60-4bdc-8af2-26369c80b18f/OpportunityDetail?opportunityId=f6534872-853c-4639-b8bb-834549c95648&postingId=6c1cc4a0-1090-4e6f-ac4f-9519771512ae) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/salas-o-brien-entry-level-mechanical-engineer-356e95c0a29c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Lester Sales Company** | Applications Engineer | Indianapolis, IN (hybrid) |  | [![Apply](assets/apply.svg)](https://www.lestersalesco.com/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lester-sales-company-applications-engineer-f5e7876efe32?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | $104K–⁠176K/yr | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/46206024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-new-college-grad-engineer-memory-innovation-cmbu-56fab045653b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Slate Auto** | IT Network Technician | Warsaw, IN |  | [![Apply](assets/apply.svg)](https://recar.wd108.myworkdayjobs.com/en-US/SLATEcareers/job/Warsaw-Indiana/IT-Network-Technician_JR101961) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/slate-auto-it-network-technician-ac509091ea25?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
