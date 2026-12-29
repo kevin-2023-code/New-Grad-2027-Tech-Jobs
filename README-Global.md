@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 191 new-grad roles by category
+### Browse 190 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (80)
+💻 **[Software Engineering](#-software-engineering)** (79)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (65)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (6)
+📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (9)
 
@@ -106,7 +106,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Teradyne** | Student Worker | Regensburg, Germany | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/Regensburg-Student-Worker-%28mfd%29%2C-Special-Purpose-Equipment-%28SPE%29/1454276400/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-student-worker-58b0934668c8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **イリオスター株式会社** | クラウドアプリ開発(AWS\|Web系\|詳細設計) | 新宿, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/qb54hmrp29n5qtp/14416832) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aws-web-ad819e2cd657?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **株式会社ＳＫＶ** | PHPでのWebサービス開発エンジニア | 岩本町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/j6lfa6czjug9z0d/14463738) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skv-php-web-1678f91c17b7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **MainCode** | Graduate Software Engineer (Sydney) | Australia | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/maincode/404bf909-e3e2-4a1d-9e43-f48554fc1a39) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maincode-graduate-software-engineer-sydney-98d9d138049c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GSA Capital** | IT Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gsacapital/jobs/4010431002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gsa-capital-it-engineer-541f484e5c84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Reolink** | Network Operation Center Analyst | The Orient Square, Philippines | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4524577009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-network-operation-center-analyst-e4b4f1b2e57c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hevo Data** | Associate SDE- Pune | Pune, Maharashtra | [![Apply](assets/apply.svg)](https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hevo-data-associate-sde-pune-42756047d9de?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -139,6 +138,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Buesken Strategy &amp; Consulting** | Business Intelligence &amp; CRM Specialist (m/w/d) | Essen, Germany | [![Apply](assets/apply.svg)](https://join.com/companies/buesken-consultingde/17077168-business-intelligence-und-crm-specialist-m-w-d?pid=a13795120131dbe48464) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/buesken-strategy-and-consulting-business-intelligence-and-crm-283968067650?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **株式会社ビーザワンテクノロジー** | AI活用・開発エンジニア | 神田駿河台, Japan | [![Apply](assets/apply.svg)](https://jobop-recruitment.jp/hp_8005326001/detail/tokyo/ct_101/17624039/?shopId=1128398) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-b279fbb41681?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **生活協同組合コープさっぽろ** | AIには届けられない仕事\|浦河のトドックお届けスタッフ | 向が丘東, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/tvpqtr3yog95gpm/14730946) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ai-dc4cb6adfb95?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Ｅ・ウェルスマネジメント株式会社** | AIを活用したCAD事務 | 桜木町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/g638wlla7ncio6k/15030748) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/e-ai-cad-9b13eb8044fc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -213,7 +213,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **NK Securities** | Quant Researcher - 2027 Batch | Gurugram/Gandhinagar/Singapore | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/nksecuritiesresearch/jobs/5003460101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nk-securities-quant-researcher-2027-batch-59f7228f6ea1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **DBS Bank** | 2027 Management Associate Programme - GFM004 Structured Credit (Structuring) | Singapore | [![Apply](assets/apply.svg)](https://dbs.wd3.myworkdayjobs.com/en-US/DBS_Careers/job/Singapore---Central/XMLNAME-2027-Management-Associate-Programme---GFM004-Structured-Credit--Structuring-_WD91234) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dbs-bank-2027-management-associate-programme-gfm004-structured-b7a8e2c3ed46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **Swiss Re** | Quantitative Risk Analyst - Graduate, London (GB) | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://www.swissre.com/careers/job/Quantitative-Risk-Analyst-Graduate/1461584133) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/swiss-re-quantitative-risk-analyst-graduate-london-gb-29dac77a0111?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Optiver** | Expressions of Interest - Graduate Quantitative Researcher 2027 | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8450287002/?gh_jid=8450287002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-expressions-of-interest-graduate-quantitative-researcher-1c19b81c1f61?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Tower Research Capital** | Quantitative Trader/Researcher Graduate Programme 2027 | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://www.tower-research.com/open-positions/?gh_jid=8037824) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tower-research-capital-quantitative-trader-researcher-graduate-7b5e25dc4ee4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Optiver** | Expressions of Interest - Graduate Quantitative Trader 2027 | Sydney, Australia | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8450282002/?gh_jid=8450282002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-expressions-of-interest-graduate-quantitative-trader-2027-2794bdfe61d6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
