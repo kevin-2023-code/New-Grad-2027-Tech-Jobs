@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 539 new-grad roles by category
+### Browse 542 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (177)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (79)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (158)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (191)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (200)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -237,6 +237,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Alberta Machine Intelligence Institute** | Machine Learning Resident - BioAro (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/266?postedDate=2026-12-24) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-5a5cca51346c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | 🔥 **KLA** | Algorithm Research Scientist | Milpitas, CA | $136.3K–⁠231.7K/yr | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Algorithm-Research-Scientist_2644673) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-algorithm-research-scientist-79362e848cc7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
@@ -469,7 +470,9 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Agilent Technologies** | Manufacturing Engineer | Folsom, CA | $90.1K–⁠140.7K/yr | [![Apply](assets/apply.svg)](https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Folsom/Manufacturing-Engineer_4041208) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/agilent-technologies-manufacturing-engineer-d17767a879e2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lester Sales Company** | Applications Engineer | Indianapolis, IN (hybrid) |  | [![Apply](assets/apply.svg)](https://www.lestersalesco.com/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lester-sales-company-applications-engineer-f5e7876efe32?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| 🔥 **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | $104K–⁠176K/yr | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/46206024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-new-college-grad-engineer-memory-innovation-cmbu-56fab045653b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Slate Auto** | IT Network Technician | Warsaw, IN |  | [![Apply](assets/apply.svg)](https://recar.wd108.myworkdayjobs.com/en-US/SLATEcareers/job/Warsaw-Indiana/IT-Network-Technician_JR101961) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/slate-auto-it-network-technician-ac509091ea25?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Verdantas** | Associate, Engineering I | Wilmington, DE | $65K–⁠70K/yr | [![Apply](assets/apply.svg)](https://verdantas.wd108.myworkdayjobs.com/en-US/Verdantas/job/Wilmington-DE/Associate--Engineering-I_R-101316-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verdantas-associate-engineering-i-5f96b514adef?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Analog Devices** | Systems Integration Engineer 🇺🇸 | Wilmington, MA | $87.2K–⁠119.9K/yr | [![Apply](assets/apply.svg)](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Systems-Integration-Engineer_R266634) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/analog-devices-systems-integration-engineer-291af78047a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
