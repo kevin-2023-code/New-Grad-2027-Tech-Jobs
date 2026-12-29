@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 191 new-grad roles by category
+### Browse 192 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (80)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (23)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
 
 ---
 
@@ -259,6 +259,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Applied Materials** | Applications Development Engineer | Karnataka, India | [![Apply](assets/apply.svg)](https://careers.appliedmaterials.com/careers/job/790319023462) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-materials-applications-development-engineer-9c1203a38eca?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | **Lockheed Martin** | Graduate Configuration Engineer - August 2027 intake 🪪 🛡️ | Melbourne, Australia<br>Mawson Lakes, Australia<br>Williamtown, Australia | [![Apply](assets/apply.svg)](https://lockheedmartin.eightfold.ai/careers/job/996478503310?domain=lockheedmartin.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-graduate-configuration-engineer-august-2027-intake-cbf8e3ed158a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **Vantive** | Project Engineer | Castlebar, Ireland | [![Apply](assets/apply.svg)](https://jobs.vantive.com/job/-/-/47727/104882064928) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vantive-project-engineer-800e377334a3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
+| 🔥 **Amazon** | Network Dev Engineer | Dublin, Ireland | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10629304/network-dev-engineer?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-network-dev-engineer-b81548e7bb68?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
 | **Airbus** | Powerplant Integration Engineer | Getafe, Spain (hybrid) | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Powerplant-Integration-Engineer_JR10461723-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-powerplant-integration-engineer-dc55559d6eb8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **Equinix** | Data Center Customer Operations Engineer (Entry-level) 🛡️ | Alexandria, Australia | [![Apply](assets/apply.svg)](https://careers.equinix.com/data-center-customer-operations-engineer-entry-level/job/JR-165189) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/equinix-data-center-customer-operations-engineer-entry-level-a32f8c455317?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 15d |
 | **CPB Contractors** | 2027 Graduate Mechanical Engineer | Melbourne, Australia | [![Apply](assets/apply.svg)](https://careers.pageuppeople.com/434/caw/en/job/1006685/2027-graduate-mechanical-engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cpb-contractors-2027-graduate-mechanical-engineer-bdc5f008615c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 21d |
