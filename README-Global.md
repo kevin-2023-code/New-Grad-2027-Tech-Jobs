@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 191 new-grad roles by category
+### Browse 190 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (79)
+💻 **[Software Engineering](#-software-engineering)** (78)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (66)
 
@@ -130,7 +130,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Welo Global** | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Arabic | Remote | [![Apply](assets/apply.svg)](https://jobs.lever.co/weloglobal/ce88bfaf-f0d4-4f41-a2b4-351920f841b7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/welo-global-project-sceptrum-multilingual-ai-coding-evaluation-e748826cc973?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **JPMorgan Chase** | Software Engineer Program Early Careers - April 2027 | Ciudad Autónoma de Buenos Aires, Argentina | [![Apply](assets/apply.svg)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805519) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jpmorgan-chase-software-engineer-program-early-careers-april-2027-da9d23b5e02f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Voodoo** | AI Marketing Artist - Yuzu | Paris, France | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/voodoo/04f5b759-79f3-43da-b8a7-ad43f212db90) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/voodoo-ai-marketing-artist-yuzu-0eb208fed3fd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Coderio** | Full-Stack Software Engineer (ReactJs, NodeJs, Typescript) - Híbrido | Santiago de Chile | [![Apply](assets/apply.svg)](https://jobs.lever.co/coderio/be090b8f-101a-4c0e-bd3a-7c5d36e07c75) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coderio-full-stack-software-engineer-reactjs-nodejs-typescript-ca16d12235bd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 

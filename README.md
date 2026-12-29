@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 539 new-grad roles by category
+### Browse 537 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (176) · 2 new today
+💻 **[Software Engineering](#-software-engineering)** (175) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159) · 1 new today
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (158)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (191)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (190)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -53,7 +53,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **Cimarron Software Services** | Systems Engineer 🇺🇸 | Houston, TX |  | [![Apply](assets/apply.svg)](https://cimarroninc.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=2848&site_id=148) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cimarron-software-services-inc-systems-engineer-7d98d3cb2c6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | 🔥 **Motorola Solutions** | Site Reliability Engineer - ECM | Gatineau, QC, Canada (hybrid) | $70K–⁠90K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Gatineau-Canada/Site-Reliability-Engineer---ECM_R69845) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-site-reliability-engineer-ecm-ebd8525fce46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Corpay** | AWS Quick Sight Developer | Corporate Lake, MO<br>USA Remote - Corporate Overhead, United States of America<br>Remote |  | [![Apply](assets/apply.svg)](https://corpay.wd103.myworkdayjobs.com/Ext_001/job/USA-Remote---Corporate-Overhead/AWS-Quick-Sight-Developer_14897) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/corpay-aws-quick-sight-developer-616202c434d8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
@@ -468,7 +467,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| 🔥 **Applied Materials** | Process Engineer | Kalispell, MT | $86.5K–⁠119K/yr | [![Apply](assets/apply.svg)](https://careers.appliedmaterials.com/careers/job/790320311743) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-materials-process-engineer-7fb3c929e5d7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Lester Sales Company** | Applications Engineer | Indianapolis, IN (hybrid) |  | [![Apply](assets/apply.svg)](https://www.lestersalesco.com/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lester-sales-company-applications-engineer-f5e7876efe32?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Micron Technology** | New College Grad: Engineer, Memory Innovation (CMBU) | San Jose, CA | $104K–⁠176K/yr | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/46206024) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-new-college-grad-engineer-memory-innovation-cmbu-56fab045653b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Slate Auto** | IT Network Technician | Warsaw, IN |  | [![Apply](assets/apply.svg)](https://recar.wd108.myworkdayjobs.com/en-US/SLATEcareers/job/Warsaw-Indiana/IT-Network-Technician_JR101961) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/slate-auto-it-network-technician-ac509091ea25?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
