@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 176 new-grad roles by category
+### Browse 175 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (74)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (59)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (4)
 
@@ -186,7 +186,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Identixweb** | AI Engineer - Fresher | India | [![Apply](assets/apply.svg)](https://identixweb.keka.com/careers/jobdetails/98607) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/identixweb-ai-engineer-fresher-2f8495985727?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Tantransh Solutions** | AI Developers | India | [![Apply](assets/apply.svg)](https://www.tantranshsolutions.com/careerIndex) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tantransh-solutions-ai-developers-7bdcd5947bd7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **UniAthena** | AI Learning Experience Developer | India | [![Apply](assets/apply.svg)](https://uniathena.keka.com/careers/jobdetails/98654) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniathena-ai-learning-experience-developer-d2d28f708e0d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **Laing O'Rourke** | 2027 AI Engineering Graduate | Dartford, UK | [![Apply](assets/apply.svg)](https://career.laingorourke.com/jobs/vacancy/9050/description?_channelid=41) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/laing-o-rourke-2027-ai-engineering-graduate-d485c97dde6a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Wpp Media** | Associate, Measurement and Analytics, Italy | Milan, Italy | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wppmedia/jobs/5496200008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wpp-media-associate-measurement-and-analytics-italy-ef94d1ea342e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
