@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 197 new-grad roles by category
+### Browse 199 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (80)
+💻 **[Software Engineering](#-software-engineering)** (82)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (70)
 
@@ -52,8 +52,10 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Bending Spoons** | Registration of interest - Software engineer, London | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1d7ac3f9fa2ea8a94be7de) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-registration-of-interest-software-engineer-london-497de7e54394?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Panaro Tech** | Software Development Engineer (SDE) (Entry level) | Tamil Nadu, India | [![Apply](assets/apply.svg)](https://panarotech.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/panaro-tech-software-development-engineer-sde-entry-level-7fa22abd4779?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Rezifi** | Backend Developer Fresher | Remote (India) | [![Apply](assets/apply.svg)](https://rezifi.com/careers/remote-backend-developer-fresher) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rezifi-backend-developer-fresher-5fd221dc145b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Techary** | Graduate Developer | Orpington, UK | [![Apply](assets/apply.svg)](https://grnh.se/8rgmlai2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/techary-graduate-developer-6345d9623e84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Afterservice** | Software Developer | Eindhoven, Netherlands | [![Apply](assets/apply.svg)](https://afterservice.nl/jobs/software-developer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/afterservice-software-developer-9edaab186fcf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | 🔥 **Amazon** | System Development Engineer, Kindle Ingestion eXperience | Bengaluru, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-system-development-engineer-kindle-ingestion-experience-cafe425ccbf4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 6d |
 | **ExtraHop Networks** | Security Analyst I \| Security Operations | Remote (hybrid) | [![Apply](assets/apply.svg)](https://grnh.se/3bhjy4x24us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/extrahop-networks-security-analyst-i-security-operations-a5e836320bf1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 7d |
