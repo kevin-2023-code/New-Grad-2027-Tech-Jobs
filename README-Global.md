@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 177 new-grad roles by category
+### Browse 176 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (74)
 
@@ -16,7 +16,7 @@
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (4)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (8)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (7)
 
 📱 **[Product & Design](#-product--design)** (7)
 
@@ -214,7 +214,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **SGS** | Graduate Mechatronics Engineer - Robotics | Alexandria, Australia | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/SGS/744000168458238-graduate-mechatronics-engineer-robotics) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sgs-graduate-mechatronics-engineer-robotics-4b306e32bb0e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
 | 🔥 **Texas Instruments** | Validation Engineer m/f/d | Freising, Germany | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020603) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-validation-engineer-m-f-d-b3f77d48eca0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Ericsson** | Early Career / 第二新卒 Radio HW Development Engineer | Japan | [![Apply](assets/apply.svg)](https://jobs.ericsson.com/careers/job/563121777699204?domain=ericsson.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ericsson-early-career-radio-hw-development-engineer-8c2f030018f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **GlobalFoundries** | Trainee Associate Engineer (Factory Automation) | Singapore | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770478488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-trainee-associate-engineer-factory-automation-f6920aa3ffd2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 - Electrical Engineering (Buildings &amp; Power) - Melbourne | Melbourne, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29556) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-electrical-engineering-buildings-03f3771d5e5d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Graduate Electrical Engineer | Inverurie, UK | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45842) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-graduate-electrical-engineer-9d043656cb12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GHD** | GHD Graduate Program 2026/27 – Brisbane – Graduate Electrical Engineer | Brisbane, Australia | [![Apply](assets/apply.svg)](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29488) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gdh-ghd-graduate-program-2026-27-brisbane-graduate-electrical-d3c424fc9d6a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
