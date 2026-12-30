@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 525 new-grad roles by category
+### Browse 524 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (163) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (162) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
 
@@ -196,7 +196,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 ✅ | San Mateo, CA | $120K–⁠140K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/verkada/jobs/5298961007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-embedded-software-engineer-university-graduate-2027-61e65371af05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Zurich Insurance** | Cyber Security Analyst 🛂 | St. Louis, MO (hybrid) | $59.9K–⁠90K/yr | [![Apply](assets/apply.svg)](https://www.careers.zurich.com/job/St_-Louis-Cyber-Security-Analyst-MO-63101/1378990357/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zurich-insurance-cyber-security-analyst-a07eb66b9846?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Jet Aviation** | Associate Cybersecurity Operations | West Palm Beach, FL (hybrid) | $81K–⁠91K/yr | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/West-Palm-Beach-Associate-Cybersecurity-Operations-FL-33409/1378864557/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-associate-cybersecurity-operations-48851064889a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Veradigm®** | Associate Software Engineer 🛂 | Raleigh, NC (hybrid) |  | [![Apply](assets/apply.svg)](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/veradigm-associate-software-engineer-68a8aa0c65c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **XPENG** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | $124.1K–⁠210K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xpeng-software-engineer-computing-platform-new-graduate-9e1881b7258b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eight Sleep** | New Grad - Engineering (full-time) | <details><summary><strong>4 locations</strong></summary>San Francisco, CA<br>New York, NY<br>Milan<br>Boston Area</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eight-sleep-new-grad-engineering-full-time-cc8bb57a3ed5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Modal** | Customer Engineer | New York, NY<br>San Francisco, CA | $150K–⁠200K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/modal-customer-engineer-e76d15b7fd12?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
