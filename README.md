@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 524 new-grad roles by category
+### Browse 529 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (162) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (164) · 3 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74) · 2 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159) · 2 new today
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160) · 3 new today
 
 ---
 
@@ -53,7 +53,9 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **City of Sterling Heights, MI** | Engineer Aide | Sterling Heights, MI | $37/hr | [![Apply](assets/apply.svg)](https://secure6.saashr.com/ta/6155388.careers?ShowJob=788924418) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/city-of-sterling-heights-mi-engineer-aide-f9f29e8a1397?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **eGourmet Solutions** | Junior Software Developer | Kansas City, KS |  | [![Apply](assets/apply.svg)](https://ht-jobs.net/jzyg2u6?s=in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/egourmet-solutions-inc-junior-software-developer-6e85d66ba1c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **HX5** | Network and Computer Engineer 🛡️ | Dayton, OH |  | [![Apply](assets/apply.svg)](https://phe.tbe.taleo.net/phe01/ats/careers/v2/viewRequisition?org=ACDY28&cws=37&rid=5699) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hx5-network-and-computer-engineer-864c20bb2929?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Bitdeer Technologies Group** | Software Engineer, SRE &amp; Monitoring Platform | San Jose, CA | $105K–⁠155K/yr | [![Apply](assets/apply.svg)](https://bitdeer.breezy.hr/p/ed6314823d0c-software-engineer-sre-monitoring-platform) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bitdeer-technologies-group-software-engineer-sre-and-monitoring-6dd8045b8166?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **QuidelOrtho** | Informatics Solution Engineer 🛂 | Remote (US) | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://orthoclinical.wd1.myworkdayjobs.com/en-US/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quidelortho-informatics-solution-engineer-fc699bc90c05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Texas Department of Transportation** | Cybersecurity Analyst I | Austin, TX |  | [![Apply](assets/apply.svg)](https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/job/293) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-department-of-transportation-cybersecurity-analyst-i-902dfade6deb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -222,6 +224,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Government of the District of Columbia** | Data Scientist | Washington, DC | $80.8K–⁠103.3K/yr | [![Apply](assets/apply.svg)](https://careers.dc.gov/psp/erecruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=34022&PostingSeq=1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/government-of-the-district-of-columbia-data-scientist-6edb3d262f1b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Lenovo** | AI Solution Architect - Global Future Leaders Program (2027) 🛂 | Raleigh-Durham-Chapel Hill Area<br>Morrisville, NC |  | [![Apply](assets/apply.svg)](https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lenovo-ai-solution-architect-global-future-leaders-program-2027-892e5440f6d9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **PCL Construction** | Data Science Student | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15470&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pcl-construction-data-science-student-069000cebf30?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
@@ -454,6 +458,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Colorado Springs Utilities** | Gas Pipeline Integrity Engineer 🛂 🇺🇸 | Colorado Springs, CO | $102.3K–⁠107.4K/yr | [![Apply](assets/apply.svg)](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19672) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/colorado-springs-utilities-gas-pipeline-integrity-engineer-65b8357dd41c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Legrand** | Mechanical Engineer I | Kenosha, WI | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/job/2368) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/legrand-mechanical-engineer-i-f0adf09c6b83?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Veolia** | Associate Project Engineer, Mechanical | Richmond, VA | $75K–⁠85K/yr | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Veolia/744000169421498-associate-project-engineer-mechanical) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/veolia-associate-project-engineer-mechanical-da8a6bd2634b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Hyve Solutions** | Engineering Operations Lead | Fremont, CA | $85K–⁠125K/yr | [![Apply](assets/apply.svg)](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Engineering-Operations-Lead_R59294) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hyve-solutions-engineering-operations-lead-ab525df422c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Micron Technology** | New College Grad - Diffusion Process Engineer | Boise, ID |  | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/46439148) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-new-college-grad-diffusion-process-engineer-fc96f4cf0c94?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
