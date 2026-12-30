@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 538 new-grad roles by category
+### Browse 536 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (172) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (170) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (179)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (177)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -55,7 +55,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | --- | :---: | --- |
 | **eGourmet Solutions** | Junior Software Developer | Kansas City, KS |  | [![Apply](assets/apply.svg)](https://ht-jobs.net/jzyg2u6?s=in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/egourmet-solutions-inc-junior-software-developer-6e85d66ba1c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Bitdeer Technologies Group** | Software Engineer, SRE &amp; Monitoring Platform | San Jose, CA | $105K–⁠155K/yr | [![Apply](assets/apply.svg)](https://bitdeer.breezy.hr/p/ed6314823d0c-software-engineer-sre-monitoring-platform) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bitdeer-technologies-group-software-engineer-sre-and-monitoring-6dd8045b8166?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
-| **Cognizant** | Oracle Integration Cloud Developer - 00071705051 | Buffalo, NY (hybrid) | $83.3K–⁠112.5K/yr | [![Apply](assets/apply.svg)](https://careers.cognizant.com/global-en/jobs/00071705051/oracle-integration-cloud-developer-00071705051/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cognizant-oracle-integration-cloud-developer-00071705051-8102305e133d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **QuidelOrtho** | Informatics Solution Engineer 🛂 | Remote (US) | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://orthoclinical.wd1.myworkdayjobs.com/en-US/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quidelortho-informatics-solution-engineer-fc699bc90c05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Texas Department of Transportation** | Cybersecurity Analyst I | Austin, TX |  | [![Apply](assets/apply.svg)](https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/job/293) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-department-of-transportation-cybersecurity-analyst-i-902dfade6deb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Treatspace** | Associate Full-Stack Product Engineer (AI-Forward) | Pittsburgh, PA |  | [![Apply](assets/apply.svg)](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/treatspace-associate-full-stack-product-engineer-ai-forward-fa8fb22e7091?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -204,7 +203,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Jet Aviation** | Associate Cybersecurity Operations | West Palm Beach, FL (hybrid) | $81K–⁠91K/yr | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/West-Palm-Beach-Associate-Cybersecurity-Operations-FL-33409/1378864557/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-associate-cybersecurity-operations-48851064889a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | ↳ | Associate Cybersecurity Operations Specialist | West Palm Beach, FL (hybrid) | $81K–⁠91K/yr | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/West-Palm-Beach-Associate-Cybersecurity-Operations-Specialist-FL-33409/1378864557/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-associate-cybersecurity-operations-specialist-4ddc2814e980?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Neptune Technology Group** | Firmware QA Engineer I 🛂 | Tallassee, AL |  | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/ROP1001ROPER/JobBoard/9e6d300d-93f8-4db8-b9df-53a127fb74af/OpportunityDetail?opportunityId=09dbce96-62dd-491e-979d-b296bca28c61&postingId=63ce1b4e-8ca8-42b5-9846-52a1d1590ce4) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/neptune-technology-group-firmware-qa-engineer-i-2febc28ee9e4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **U.S. Venture** | Security Analyst 🛂 | Appleton, WI |  | [![Apply](assets/apply.svg)](https://careers.usventure.com/us/en/job/USVEUSR9641/Security-Analyst) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/u-s-venture-inc-security-analyst-e862f680abbd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Veradigm®** | Associate Software Engineer 🛂 | Raleigh, NC (hybrid) |  | [![Apply](assets/apply.svg)](https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Raleigh-NC/Associate-Software-Engineer_JR11219) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/veradigm-associate-software-engineer-68a8aa0c65c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **XPENG** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | $124.1K–⁠210K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xpeng-software-engineer-computing-platform-new-graduate-9e1881b7258b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eight Sleep** | New Grad - Engineering (full-time) | <details><summary><strong>4 locations</strong></summary>San Francisco, CA<br>New York, NY<br>Milan<br>Boston Area</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eight-sleep-new-grad-engineering-full-time-cc8bb57a3ed5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
