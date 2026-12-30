@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 182 new-grad roles by category
+### Browse 179 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (77)
+💻 **[Software Engineering](#-software-engineering)** (75)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (62)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (61)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (4)
 
@@ -103,8 +103,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Wolt** | Software Engineer I, Benefits | Helsinki, Finland (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wolt/jobs/8420675) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wolt-software-engineer-i-benefits-a9d4aeb7b480?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Neara** | Graduate Software Engineer | Sydney, Australia | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/neara/0b339114-7d60-4236-b464-8f44de16b9da) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/neara-graduate-software-engineer-f72e8f1ac525?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NW** | Product Engineer H/F - CDI | Paris, France | [![Apply](assets/apply.svg)](https://jobs.nw-groupe.com/jobs/8811949-product-engineer-h-f-cdi) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nw-product-engineer-h-f-cdi-dec75d83fef7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Teradyne** | Student Worker | Regensburg, Germany | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/Regensburg-Student-Worker-%28mfd%29%2C-Special-Purpose-Equipment-%28SPE%29/1454276400/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-student-worker-58b0934668c8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **株式会社ＳＫＶ** | PHPでのWebサービス開発エンジニア | 岩本町, Japan | [![Apply](assets/apply.svg)](https://arwrk.net/recruit/j6lfa6czjug9z0d/14463738) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skv-php-web-1678f91c17b7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **GSA Capital** | IT Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gsacapital/jobs/4010431002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gsa-capital-it-engineer-541f484e5c84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Reolink** | Network Operation Center Analyst | The Orient Square, Philippines | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4524577009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-network-operation-center-analyst-e4b4f1b2e57c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Hevo Data** | Associate SDE- Pune | Pune, Maharashtra | [![Apply](assets/apply.svg)](https://jobs.lever.co/hevodata/21fbe701-e71b-4f45-b865-a497a62a6482) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hevo-data-associate-sde-pune-42756047d9de?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -189,7 +187,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Identixweb** | AI Engineer - Fresher | India | [![Apply](assets/apply.svg)](https://identixweb.keka.com/careers/jobdetails/98607) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/identixweb-ai-engineer-fresher-2f8495985727?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Tantransh Solutions** | AI Developers | India | [![Apply](assets/apply.svg)](https://www.tantranshsolutions.com/careerIndex) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tantransh-solutions-ai-developers-7bdcd5947bd7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **UniAthena** | AI Learning Experience Developer | India | [![Apply](assets/apply.svg)](https://uniathena.keka.com/careers/jobdetails/98654) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniathena-ai-learning-experience-developer-d2d28f708e0d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **AXA / France** | CDD 6 mois - Data Engineer (F/H) | Nanterre, France | [![Apply](assets/apply.svg)](https://recrutement.axa.fr/emploi/nanterre/cdd-6-mois-data-engineer-f-h/3441/47377450432) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/axa-france-cdd-6-mois-data-engineer-f-h-2bf63a350058?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **IFPEN** | Ingénieur traitement du signal &amp; image H/F | Rueil-Malmaison, France | [![Apply](assets/apply.svg)](https://emploi.ifpen.fr/offre-de-emploi/emploi-ingenieur-traitement-du-signal-image-h-f_2516.aspx) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ifpen-ingenieur-traitement-du-signal-and-image-h-f-e1fe640fe37d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Laing O'Rourke** | 2027 AI Engineering Graduate | Dartford, UK | [![Apply](assets/apply.svg)](https://career.laingorourke.com/jobs/vacancy/9050/description?_channelid=41) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/laing-o-rourke-2027-ai-engineering-graduate-d485c97dde6a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Wpp Media** | Associate, Measurement and Analytics, Italy | Milan, Italy | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wppmedia/jobs/5496200008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wpp-media-associate-measurement-and-analytics-italy-ef94d1ea342e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
