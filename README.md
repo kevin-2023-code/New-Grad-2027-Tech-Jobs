@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 529 new-grad roles by category
+### Browse 528 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (167) · 2 new today
+💻 **[Software Engineering](#-software-engineering)** (166) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
@@ -53,7 +53,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **DeepMind** | Software Engineer, Hardware Accelerators Performance for Gemini, DeepMind | Mountain View, CA<br>San Francisco, CA | $147K–⁠210K/yr | [![Apply](assets/apply.svg)](https://careers.google.com/jobs/results/102271887203017414-software-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/deepmind-software-engineer-hardware-accelerators-performance-cfd5a3e12b42?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **eGourmet Solutions** | Junior Software Developer | Kansas City, KS |  | [![Apply](assets/apply.svg)](https://ht-jobs.net/jzyg2u6?s=in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/egourmet-solutions-inc-junior-software-developer-6e85d66ba1c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Bitdeer Technologies Group** | Software Engineer, SRE &amp; Monitoring Platform | San Jose, CA | $105K–⁠155K/yr | [![Apply](assets/apply.svg)](https://bitdeer.breezy.hr/p/ed6314823d0c-software-engineer-sre-monitoring-platform) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bitdeer-technologies-group-software-engineer-sre-and-monitoring-6dd8045b8166?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **QuidelOrtho** | Informatics Solution Engineer 🛂 | Remote (US) | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://orthoclinical.wd1.myworkdayjobs.com/en-US/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quidelortho-informatics-solution-engineer-fc699bc90c05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
