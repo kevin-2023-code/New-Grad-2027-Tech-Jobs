@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 528 new-grad roles by category
+### Browse 531 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (166) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (167) · 2 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -54,6 +54,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **eGourmet Solutions** | Junior Software Developer | Kansas City, KS |  | [![Apply](assets/apply.svg)](https://ht-jobs.net/jzyg2u6?s=in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/egourmet-solutions-inc-junior-software-developer-6e85d66ba1c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **US Agricultural Research Service** | Research Plant Physiologist/Research Horticulturist/Research Agricultural Engineer 🇺🇸 | Prosser, WA (hybrid) | $89.5K–⁠163.5K/yr | [![Apply](assets/apply.svg)](https://www.usajobs.gov/job/898215100) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/us-agricultural-research-service-research-plant-physiologist-97c1008f3002?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Bitdeer Technologies Group** | Software Engineer, SRE &amp; Monitoring Platform | San Jose, CA | $105K–⁠155K/yr | [![Apply](assets/apply.svg)](https://bitdeer.breezy.hr/p/ed6314823d0c-software-engineer-sre-monitoring-platform) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bitdeer-technologies-group-software-engineer-sre-and-monitoring-6dd8045b8166?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **QuidelOrtho** | Informatics Solution Engineer 🛂 | Remote (US) | $65K–⁠75K/yr | [![Apply](assets/apply.svg)](https://orthoclinical.wd1.myworkdayjobs.com/en-US/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quidelortho-informatics-solution-engineer-fc699bc90c05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Texas Department of Transportation** | Cybersecurity Analyst I | Austin, TX |  | [![Apply](assets/apply.svg)](https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/job/293) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-department-of-transportation-cybersecurity-analyst-i-902dfade6deb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
@@ -226,6 +227,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Dept. of Homeless Services** | DATA RESEARCH ANALYST | Manhattan, NY | $112.9K/yr | [![Apply](assets/apply.svg)](https://cityjobs.nyc.gov/job/data-research-analyst-in-manhattan-jid-50746) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dept-of-homeless-services-data-research-analyst-b3009433cce3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
+| **Ballad Health** | Data Analyst (8a-5p) Johnson City, TN | Johnson City, TN |  | [![Apply](assets/apply.svg)](https://gen-balladhealth-prd.inforcloudsuite.com/hcm/xmlhttp/shorturl.do?key=B3Y) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ballad-health-data-analyst-8a-5p-johnson-city-tn-cd29f2d8ad3f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **PCL Construction** | Data Science Student | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15470&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pcl-construction-data-science-student-069000cebf30?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
