@@ -8,15 +8,15 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 542 new-grad roles by category
+### Browse 543 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (174) · 1 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (116) · 1 new today
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (115)
 
 📱 **[Product & Design](#-product--design)** (8)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (192)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (185)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -234,6 +234,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Klamath Basin Behavioral Health** | Data Analyst I | Klamath Falls, OR (hybrid) | $51.4K–⁠64.3K/yr | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b45ddace-5444-499a-a949-a67340a3a17f&ccId=19000101_000001&jobId=577636&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/klamath-basin-behavioral-health-data-analyst-i-2e1d78bdfc05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **PCL Construction** | Data Science Student | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15470&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pcl-construction-data-science-student-069000cebf30?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Lawrence Livermore National Laboratory** | Machine Learning Materials Scientist - Academic Graduate Appointee 🇺🇸 🛡️ | Livermore, CA | $6,748–⁠7,718/mo | [![Apply](assets/apply.svg)](https://www.llnl.gov/join-our-team/careers/find-your-job/all/all/3743990017639836) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lawrence-livermore-national-laboratory-machine-learning-materials-084452601507?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
@@ -251,6 +252,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Verisk** | Data Analyst - Commercial Property Insurance Programs | Jersey City, NJ | $62K–⁠72K/yr | [![Apply](assets/apply.svg)](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5278) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verisk-data-analyst-commercial-property-insurance-programs-73b1c3fa551c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
 | **LCS** | Data Engineering Associate | Des Moines, IA | $87K–⁠108K/yr | [![Apply](assets/apply.svg)](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/42985) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lcs-data-engineering-associate-404db17b8be0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 9d |
 | **Gartner** | Associate Data Analyst 🛂 | Stamford, CT<br>Remote<br>Irving, TX (hybrid) | $59K–⁠78K/yr | [![Apply](assets/apply.svg)](https://gartner.wd5.myworkdayjobs.com/en-US/EXT/job/Stamford-CT/Associate-Data-Analyst_116838) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gartner-associate-data-analyst-2d03b4b12af8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
+| 🔥 **Amazon** | Drone Controls Research Scientist, Prime Air, Drone Guidance Navigation and Controls | Seattle, WA | $136K–⁠184K/yr | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10638944/drone-controls-research-scientist-prime-air-drone-guidance-navigation-and-controls?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-drone-controls-research-scientist-prime-air-drone-a4c07391f021?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **General Dynamics Information Technology** | AI Engineer Associate 🇺🇸 🛡️ | Falls Church, VA (hybrid) | $95.5K/yr | [![Apply](assets/apply.svg)](https://www.gdit.com/careers/job/ff8ff6c48/ai-engineer-associate/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-information-technology-ai-engineer-associate-750783dbdf46?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Procter &amp; Gamble** | Data Engineer 🛂 | Cincinnati, OH | $92K–⁠122.2K/yr | [![Apply](assets/apply.svg)](https://www.pgcareers.com/global/en/job/R000165031) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/procter-and-gamble-data-engineer-b24ea098e8a5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Alberta Machine Intelligence Institute** | Machine Learning Resident (12 month term) | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://amii.bamboohr.com/careers/260?postedDate=2026-12-18) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alberta-machine-intelligence-institute-machine-learning-resident-12-63da6b7391dd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
@@ -330,7 +332,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **Qualis** | Early Career Electrical Design Engineer 🇺🇸 | Huntsville, AL |  | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&ccId=19000101_000001&jobId=565614&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualis-llc-early-career-electrical-design-engineer-ee7c8acfc411?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 0d |
 | **Freese and Nichols** | 2027 Facilities Engineer I Jobs - Electrical | Houston, TX (hybrid) |  | [![Apply](assets/apply.svg)](https://freese.wd1.myworkdayjobs.com/en-US/Freese_Nichols_External/job/Houston-Texas/XMLNAME-2027-Facilities-Engineer-I-Jobs---Electrical_JR104105) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/freese-and-nichols-2027-facilities-engineer-i-jobs-electrical-cd2743a8ae95?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | Santa Clara, CA | $81.8K–⁠141.7K/yr | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770505809) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-cpu-ip-design-engineer-2027-new-college-graduate-33c9dd21643f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Jacobs** | Entry Level Electrical Engineer - Federal 🇺🇸 | Irvine, CA (hybrid) | $70K–⁠100K/yr | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Electrical-Engineer-Federal/49530) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-entry-level-electrical-engineer-federal-7237a3c2a643?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
