@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 168 new-grad roles by category
+### Browse 167 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (73)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (54)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (53)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (4)
 
@@ -179,7 +179,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Honeywell Aerospace** | Advanced AI Engineer – Aerospace Electronic Solutions – m/f/d | Kraków, Poland (hybrid) | [![Apply](assets/apply.svg)](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/130116) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/honeywell-aerospace-advanced-ai-engineer-aerospace-electronic-dd637e1cebe7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 27d |
 | **Reolink** | Agentic AI Engineer / Specialist (Algorithms) | Tai Seng Exchange | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4531758009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-agentic-ai-engineer-specialist-algorithms-39ad3078a5ef?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | ↳ | Artificial Intelligence Engineer (AI Specialist) | Tai Seng MRT, Singapore | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/reolink/jobs/4531759009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reolink-artificial-intelligence-engineer-ai-specialist-7f139218707e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
-| **UniAthena** | AI Learning Experience Developer | India | [![Apply](assets/apply.svg)](https://uniathena.keka.com/careers/jobdetails/98654) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/uniathena-ai-learning-experience-developer-d2d28f708e0d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Wpp Media** | Associate, Measurement and Analytics, Italy | Milan, Italy | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/wppmedia/jobs/5496200008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wpp-media-associate-measurement-and-analytics-italy-ef94d1ea342e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Mthree Recruiting Portal** | Junior Data Engineer – London or Glasgow | UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4732454006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-data-engineer-london-or-glasgow-7265c0cfe3e9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rws Trainai** | AI Data Specialist - Bengali (Singapore) | Remote (Singapore) | [![Apply](assets/apply.svg)](https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rws-trainai-ai-data-specialist-bengali-singapore-ae4a7dd3309d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
