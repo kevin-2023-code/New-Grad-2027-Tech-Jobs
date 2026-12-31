@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 522 new-grad roles by category
+### Browse 523 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (160)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (185)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (192)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -220,6 +220,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) | New York, NY | $150K–⁠160K/yr | [![Apply](assets/apply.svg)](https://www.databricks.com/company/careers/professional-services-operations/ai-fde-forward-deployed-engineer---new-grad-2027-8975456002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-ai-fde-forward-deployed-engineer-new-grad-2027-1a2be670e5f3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lenovo** | AI Solution Architect - Global Future Leaders Program (2027) 🛂 | Raleigh-Durham-Chapel Hill Area<br>Morrisville, NC |  | [![Apply](assets/apply.svg)](https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lenovo-ai-solution-architect-global-future-leaders-program-2027-892e5440f6d9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **PCL Construction** | Data Science Student | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15470&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pcl-construction-data-science-student-069000cebf30?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
@@ -283,7 +284,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Publix** | Master Data Maintenance Analyst, HS4, Corporate Accounting | Lakeland, FL | $20–⁠28/hr | [![Apply](assets/apply.svg)](https://sjobs.brassring.com/TGNewUI/Search/Home/Homewithpreload?partnerid=26173&siteid=5197&Pagetype=jobdetails&jobid=1444342) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/publix-master-data-maintenance-analyst-hs4-corporate-accounting-a724ae5e618e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Cone Health** | Cone Health HeartCare Data Analyst | Jamestown, NC |  | [![Apply](assets/apply.svg)](https://careers.conehealth.com/us/en/job/JR157595) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cone-health-heartcare-data-analyst-9ec8424ef78a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **DHR Health** | Data Analyst, RMF Revenue Cycle | Edinburg, TX |  | [![Apply](assets/apply.svg)](https://css-pf7dmpe5vb7ydcw4-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281,22982,1%29.JobPostingDisplayNav?csk.HROrganization=1&csk.JobBoard=EXTERNAL) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dhr-health-data-analyst-rmf-revenue-cycle-921bee25f46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **DriveTime** | Data Scientist 🛂 | Tempe, AZ (hybrid) |  | [![Apply](assets/apply.svg)](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Scientist_R16755-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/drivetime-data-scientist-c587e59a0ecb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Federal Reserve Bank of Atlanta** | Associate Data and Information Specialist 🛂 | Atlanta, GA |  | [![Apply](assets/apply.svg)](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/federal-reserve-bank-of-atlanta-associate-data-and-information-f0ed67aa2818?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Penn State University** | Research Data Scientist - Public Health Sciences 🛂 | Hershey, PA<br>University Park, PA | $59.6K–⁠86.4K/yr | [![Apply](assets/apply.svg)](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/College-of-Medicine/Research-Data-Scientist---Public-Health-Sciences_REQ_0000084500-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/penn-state-university-research-data-scientist-public-health-984b73869fbf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Pfizer** | Data Science Associate, Global Commercial Analytics | New York, NY (hybrid) |  | [![Apply](assets/apply.svg)](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pfizer-data-science-associate-global-commercial-analytics-d0f6bf1c99a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -451,6 +451,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Atlas Copco Group** | Lean Engineer Apprentice - Chandler | Chandler, AZ |  | [![Apply](assets/apply.svg)](https://www.jobs.atlascopcogroup.com/job/Lean-Engineer-Apprentice-Chandler/179524-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/atlas-copco-group-lean-engineer-apprentice-chandler-da9060754064?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Colorado Springs Utilities** | Gas Pipeline Integrity Engineer 🛂 🇺🇸 | Colorado Springs, CO | $102.3K–⁠107.4K/yr | [![Apply](assets/apply.svg)](https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=19672) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/colorado-springs-utilities-gas-pipeline-integrity-engineer-65b8357dd41c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Veolia** | Associate Project Engineer, Mechanical | Richmond, VA | $75K–⁠85K/yr | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/Veolia/744000169421498-associate-project-engineer-mechanical) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/veolia-associate-project-engineer-mechanical-da8a6bd2634b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Hyve Solutions** | Engineering Operations Lead | Fremont, CA | $85K–⁠125K/yr | [![Apply](assets/apply.svg)](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Engineering-Operations-Lead_R59294) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hyve-solutions-engineering-operations-lead-ab525df422c1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
