@@ -8,19 +8,19 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 524 new-grad roles by category
+### Browse 523 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (159)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (117)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (118)
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (158)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (172)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (168)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -285,7 +285,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Cognizant** | AI-First Business and Data Analyst | Dallas, TX |  | [![Apply](assets/apply.svg)](https://careers.cognizant.com/global-en/jobs/00070989952/ai-first-business-and-data-analyst/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cognizant-ai-first-business-and-data-analyst-c99edebfb716?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Publix** | Master Data Maintenance Analyst, HS4, Corporate Accounting | Lakeland, FL | $20–⁠28/hr | [![Apply](assets/apply.svg)](https://sjobs.brassring.com/TGNewUI/Search/Home/Homewithpreload?partnerid=26173&siteid=5197&Pagetype=jobdetails&jobid=1444342) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/publix-master-data-maintenance-analyst-hs4-corporate-accounting-a724ae5e618e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Cone Health** | Cone Health HeartCare Data Analyst | Jamestown, NC |  | [![Apply](assets/apply.svg)](https://careers.conehealth.com/us/en/job/JR157595) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cone-health-heartcare-data-analyst-9ec8424ef78a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **DHR Health** | Data Analyst, RMF Revenue Cycle | Edinburg, TX |  | [![Apply](assets/apply.svg)](https://css-pf7dmpe5vb7ydcw4-prd.inforcloudsuite.com/hcm/Jobs/navigation/JobPosting%5BJobPostingSet%5D%281,22982,1%29.JobPostingDisplayNav?csk.HROrganization=1&csk.JobBoard=EXTERNAL) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dhr-health-data-analyst-rmf-revenue-cycle-921bee25f46b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Federal Reserve Bank of Atlanta** | Associate Data and Information Specialist 🛂 | Atlanta, GA |  | [![Apply](assets/apply.svg)](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Atlanta-GA/Associate-Data-and-Information-Specialist_R-0000034216-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/federal-reserve-bank-of-atlanta-associate-data-and-information-f0ed67aa2818?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Penn State University** | Research Data Scientist - Public Health Sciences 🛂 | Hershey, PA<br>University Park, PA | $59.6K–⁠86.4K/yr | [![Apply](assets/apply.svg)](https://psu.wd1.myworkdayjobs.com/en-US/PSU_Staff/job/College-of-Medicine/Research-Data-Scientist---Public-Health-Sciences_REQ_0000084500-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/penn-state-university-research-data-scientist-public-health-984b73869fbf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Pfizer** | Data Science Associate, Global Commercial Analytics | New York, NY (hybrid) |  | [![Apply](assets/apply.svg)](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--Global-Commercial-Analytics_4968708-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pfizer-data-science-associate-global-commercial-analytics-d0f6bf1c99a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -317,6 +316,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Hallam-ICS** | Controls Engineer I | Mansfield, MA | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://secure7.saashr.com/ta/6211585.careers?ShowJob=671556936) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hallam-ics-controls-engineer-i-c37be8368873?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | 🔥 **Qualcomm** | SoC Power Design Engineer | San Diego, CA | $101.4K–⁠152.2K/yr | [![Apply](assets/apply.svg)](https://app.eightfold.ai/careers/job/446721658131?domain=qualcomm.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualcomm-soc-power-design-engineer-057edac8d1b4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Qualis** | Early Career Electrical Design Engineer 🇺🇸 | Huntsville, AL |  | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&ccId=19000101_000001&jobId=565614&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qualis-llc-early-career-electrical-design-engineer-ee7c8acfc411?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Quanta Manufacturing Nashville** | System Validation Engineer: Level 1 | Fremont, CA |  | [![Apply](assets/apply.svg)](https://secure.entertimeonline.com/ta/QuantaMfg.careers?ShowJob=922895937) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quanta-manufacturing-nashville-system-validation-engineer-level-1-2ab3a50ea871?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Freese and Nichols** | 2027 Facilities Engineer I Jobs - Electrical | Houston, TX<br>Dallas, TX (hybrid) |  | [![Apply](assets/apply.svg)](https://freese.wd1.myworkdayjobs.com/en-US/Freese_Nichols_External/job/Houston-Texas/XMLNAME-2027-Facilities-Engineer-I-Jobs---Electrical_JR104105) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/freese-and-nichols-2027-facilities-engineer-i-jobs-electrical-cd2743a8ae95?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **GlobalFoundries** | CPU IP Design Engineer (2027 New College Graduate) | Santa Clara, CA | $81.8K–⁠141.7K/yr | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770505809) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-cpu-ip-design-engineer-2027-new-college-graduate-33c9dd21643f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Jacobs** | Entry Level Electrical Engineer - Federal 🇺🇸 | Irvine, CA (hybrid) | $70K–⁠100K/yr | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Entry-Level-Electrical-Engineer-Federal/49530) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-entry-level-electrical-engineer-federal-7237a3c2a643?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
@@ -591,7 +591,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Raytheon** | Manufacturing Engineer I - Onsite 🇺🇸 🛡️ | Huntsville, AL | $57.2K–⁠108.8K/yr | [![Apply](assets/apply.svg)](https://careers.rtx.com/global/en/job/01891633) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/raytheon-manufacturing-engineer-i-onsite-cae3d94d0cea?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **American Electric Power** | CEMS Engineer Associate (entry-level) \| GENERATION FLEET | Columbus, OH | $86K–⁠90K/yr | [![Apply](assets/apply.svg)](https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Columbus-OH/CEMS-Engineer-Associate--entry-level----GENERATION-FLEET_R17881) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/american-electric-power-cems-engineer-associate-entry-level-c09beb69efa6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Aston Technologies** | Network Engineer - Entry Level | Minneapolis, MN |  | [![Apply](assets/apply.svg)](https://www.astontech.com/careers/position/2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aston-technologies-inc-network-engineer-entry-level-040be48a466e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Chromalloy** | Associate CNC Programming &amp; Machining Engineer | Carson City, NV | $70.6K–⁠92.6K/yr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/42209) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chromalloy-associate-cnc-programming-and-machining-engineer-4483ce64015b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Cummins** | Service Engineer | Seymour, IN |  | [![Apply](assets/apply.svg)](https://cummins.jobs/DB94F8D84E8C41EFA18655FAF1C27E29/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cummins-service-engineer-9aec07ecd84a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Demand Side Analytics** | Energy Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://demandsideanalytics.com/about-us/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/demand-side-analytics-energy-engineer-d2a16a7d3cb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eagle Technologies** | Mechanical Engineer I 🇺🇸 | Newport News, VA | $65K–⁠78K/yr | [![Apply](assets/apply.svg)](https://eagle-technologies-llc.breezy.hr/p/cea285a653d0-mechanical-engineer-i) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eagle-technologies-llc-mechanical-engineer-i-7a04933e43a7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
