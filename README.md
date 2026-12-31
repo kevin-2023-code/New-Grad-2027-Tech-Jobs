@@ -10,13 +10,13 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 ### Browse 527 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (160)
+💻 **[Software Engineering](#-software-engineering)** (159)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (117)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (118)
 
 📱 **[Product & Design](#-product--design)** (8)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (181)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (182)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -183,7 +183,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **SuperApp** | Software Engineer - Early Careers | San Francisco, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/odc9vetw2us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/superapp-software-engineer-early-careers-cc3fffbb096a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Toyota North America** | Engineer – Software Development Engineering 🛂 | Plano, TX |  | [![Apply](assets/apply.svg)](https://careers.toyota.com/us/en/job/10340953/Engineer-Software-Development-Engineering) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/toyota-north-america-engineer-software-development-engineering-6df383930933?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Varsity Spirit** | Full Stack Developer | Indianapolis, IN |  | [![Apply](assets/apply.svg)](https://careers.varsitybrands.com/us/en/job/VABRUSJR114516EXTERNALENUS/Full-Stack-Developer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/varsity-spirit-full-stack-developer-455b18b8464e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **Allspring Global Investments** | 2027 NextGen Analyst - Engineering &amp; Technology - Milwaukee, WI 🛂 | Milwaukee, WI (hybrid) | $85K–⁠90K/yr | [![Apply](assets/apply.svg)](https://careers-allspringglobal.icims.com/jobs/1337/2027-nextgen-analyst---engineering-%26-technology---milwaukee%2c-wi/job?in_iframe=1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/allspring-global-investments-2027-nextgen-analyst-engineering-bb29cfd6bd3b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Coco** | System Software Engineer | <details><summary><strong>4 locations</strong></summary>Palo Alto, CA<br>San Francisco, CA<br>Los Angeles, CA<br>Palo Also, CA</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coco-system-software-engineer-65377232e876?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Crossword Staffing Solutions** | Software Engineer Locals | New York, NY (hybrid) | $55–⁠60/hr | [![Apply](assets/apply.svg)](https://jsco.re/hwv8w) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/crossword-staffing-solutions-software-engineer-locals-3e33c2b1c9cf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **HP** | Software Engineer, Device Experience - HP IQ | San Francisco, CA | $84.9K–⁠143.3K/yr | [![Apply](assets/apply.svg)](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Engineer--Device-Experience---HP-IQ_UNI4820-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hp-software-engineer-device-experience-hp-iq-80f5e5363840?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -345,6 +344,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Daimler Truck North America** | Vehicle Control and Upfit Engineer 🛂 | Portland, OR (hybrid) | $78K–⁠100K/yr | [![Apply](assets/apply.svg)](https://dtna.wd5.myworkdayjobs.com/en-US/DTNA_external/job/Portland-OR-US/Vehicle-Control-and-Upfit-Engineer_DT-21066-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/daimler-truck-north-america-vehicle-control-and-upfit-engineer-2bd49a34d0ce?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
 | **Ford Motor Company** | Electronics Hardware Engineer – Failure Analysis 🛂 | Long Beach, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://www.careers.ford.com/en/job/long-beach/electronics-hardware-engineer-failure-analysis/48560/104726679776) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ford-motor-company-electronics-hardware-engineer-failure-analysis-ed1b704ebbd3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
 | **RK** | Electrical Project Engineer | Denver, CO | $70K–⁠87K/yr | [![Apply](assets/apply.svg)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o0ffBfwP) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rk-electrical-project-engineer-e466f1346a64?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
+| **The Aerospace Corporation** | 2027 Analog Circuit Electrical Engineer 🇺🇸 🛡️ | El Segundo, CA | $81.7K–⁠122.5K/yr | [![Apply](assets/apply.svg)](https://aero.wd5.myworkdayjobs.com/en-US/External/job/El-Segundo-CA/XMLNAME-2027-Analog-Circuit-Electrical-Engineer_R017536) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/the-aerospace-corporation-2027-analog-circuit-electrical-engineer-d46af9db20e0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
 | **Ambiq Micro** | Digital Verification Engineer 🛂 | Austin, TX |  | [![Apply](assets/apply.svg)](https://grnh.se/d9ja01pu9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ambiq-micro-inc-digital-verification-engineer-064bbd06f3e6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
 | **GE Vernova** | Controls Engineer 🛂 | Greenville, SC | $72K–⁠108K/yr | [![Apply](assets/apply.svg)](https://careers.gevernova.com/controls-engineer/job/R5061339) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ge-vernova-controls-engineer-b2fd8abd3c7c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
 | **GlobalFoundries** | RF Technology Development Device Engineer (2027 New College Graduate) | Essex Junction, VT | $85K–⁠146K/yr | [![Apply](assets/apply.svg)](https://careers.gf.com/careers/job/563980770506158) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalfoundries-rf-technology-development-device-engineer-2027-new-b233f95bf841?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 14d |
