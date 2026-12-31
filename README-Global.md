@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 175 new-grad roles by category
+### Browse 185 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (74)
+💻 **[Software Engineering](#-software-engineering)** (80)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (59)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (62)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (4)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
 
 ---
 
@@ -52,8 +52,14 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Clann Staffing** | Palantir Foundry Fullstack Engineer | Telangana, India | [![Apply](assets/apply.svg)](https://clannstaffing.hiresome.ai/apply_form/palantir-foundry-fullstack-engineer-6b349c7dc724ed49aa139172) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clann-staffing-palantir-foundry-fullstack-engineer-b8bd662bfb96?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **DP World** | Performance Engineer I | Andhra Pradesh, India | [![Apply](assets/apply.svg)](https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/6790) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dp-world-performance-engineer-i-f895a00a2f6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Maxlink IT Solutions** | QA Engineer | Gujarat, India | [![Apply](assets/apply.svg)](https://www.maxlinkitsolutions.com/jobs/qa-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maxlink-it-solutions-qa-engineer-72071ff9709c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Bending Spoons** | Registration of interest - Software engineer, London | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1d7ac3f9fa2ea8a94be7de) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-registration-of-interest-software-engineer-london-497de7e54394?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
-| **Panaro Tech** | Software Development Engineer (SDE) (Entry level) | Tamil Nadu, India | [![Apply](assets/apply.svg)](https://panarotech.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/panaro-tech-software-development-engineer-sde-entry-level-7fa22abd4779?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| **Cargill** | Software Engineer | Karnataka, India | [![Apply](assets/apply.svg)](https://careers.cargill.com/en/job/-/-/23251/105213303840) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cargill-software-engineer-010f2492c583?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| **Medline Industries** | Assoc Developer Analyst IT | Maharashtra, India | [![Apply](assets/apply.svg)](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Assoc-Developer-Analyst-IT_R2625428) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/medline-industries-assoc-developer-analyst-it-b19b97ec4388?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| **NTT DATA** | MS Engineer L2-VMware | Maharashtra, India | [![Apply](assets/apply.svg)](https://careers.nttdata.com/global/en/job/R-153947) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ntt-data-ms-engineer-l2-vmware-8250440e2c64?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
+| **Panaro Tech** | DevOps Engineer (Entry level) | Tamil Nadu, India | [![Apply](assets/apply.svg)](https://panarotech.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/panaro-tech-devops-engineer-entry-level-f05f374d86ac?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Rezifi** | Backend Developer Fresher | Remote (India) | [![Apply](assets/apply.svg)](https://rezifi.com/careers/remote-backend-developer-fresher) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rezifi-backend-developer-fresher-5fd221dc145b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Techary** | Graduate Developer | Orpington, UK | [![Apply](assets/apply.svg)](https://grnh.se/8rgmlai2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/techary-graduate-developer-6345d9623e84?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Afterservice** | Software Developer | Eindhoven, Netherlands | [![Apply](assets/apply.svg)](https://afterservice.nl/jobs/software-developer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/afterservice-software-developer-9edaab186fcf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
@@ -133,6 +139,9 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Quest Global** | Design Engineer – AI-Driven CAD Automation | Karnataka, India | [![Apply](assets/apply.svg)](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125696EXTERNALENGLOBAL/Design-Engineer-AI-Driven-CAD-Automation) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quest-global-design-engineer-ai-driven-cad-automation-65347448cf43?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Somaiya Vidyavihar University** | Research Scientist - SVU/SIRAC/1010/2026 | Maharashtra, India | [![Apply](assets/apply.svg)](https://careers.somaiya.edu/job/300778) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/somaiya-vidyavihar-university-research-scientist-svu-sirac-1010-492773ac2403?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **TELUS Digital** | Online Data Analyst Odia (IN) | India | [![Apply](assets/apply.svg)](https://jobs.telusdigital.com/jobs/17666512-online-data-analyst-odia-in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/telus-digital-online-data-analyst-odia-f917afdca4f4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Fox Corporation** | Apprentice - AI-Enabled Software Quality &amp; Delivery Engineering | Karnataka, India | [![Apply](assets/apply.svg)](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Apprentice---AI-Enabled-Software-Quality---Delivery-Engineering_R50034773) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fox-corporation-apprentice-ai-enabled-software-quality-and-delivery-4d7d8b18414c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Rezifi** | AI Engineer Fresher | Remote (India) | [![Apply](assets/apply.svg)](https://rezifi.com/careers/remote-ai-engineer-fresher) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rezifi-ai-engineer-fresher-c56c665be689?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Trainee Academy** | Traineeship Jr. Data Engineer | Tiel, Netherlands | [![Apply](assets/apply.svg)](https://detraineeacademy.nl/vacature/traineeship-jr-data-engineer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trainee-academy-traineeship-jr-data-engineer-0d7fedf00d1b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
@@ -238,6 +247,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Trane Technologies** | Service Engineer - Data Center | Maharashtra, India | [![Apply](assets/apply.svg)](https://careers.tranetechnologies.com/global/en/job/JR-22032) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trane-technologies-service-engineer-data-center-8120fa62c8dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Yokogawa** | Proposal Engineer | Karnataka, India | [![Apply](assets/apply.svg)](https://wd3.myworkdaysite.com/en-US/recruiting/yokogawa/yokogawa-career-site/job/YIL_Bangalore-SATP-5th-Floor-Corporate-Office/Proposal-Engineer_R-12164) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/yokogawa-proposal-engineer-4da24481b283?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
 | 🔥 **Applied Materials** | Applications Development Engineer | Karnataka, India | [![Apply](assets/apply.svg)](https://careers.appliedmaterials.com/careers/job/790319023462) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-materials-applications-development-engineer-9c1203a38eca?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 5d |
 | 🔥 **KLA** | Engineer, Product Applications | Tamil Nadu, India | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Chennai-India/Engineer--Product-Applications_2644616-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-engineer-product-applications-6ef6aff4d4fa?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 8d |
