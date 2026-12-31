@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 506 new-grad roles by category
+### Browse 503 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (154)
+💻 **[Software Engineering](#-software-engineering)** (152)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (150)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (149)
 
 ---
 
@@ -183,9 +183,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Toyota North America** | Engineer – Software Development Engineering 🛂 | Plano, TX |  | [![Apply](assets/apply.svg)](https://careers.toyota.com/us/en/job/10340953/Engineer-Software-Development-Engineering) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/toyota-north-america-engineer-software-development-engineering-6df383930933?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Varsity Spirit** | Full Stack Developer | Indianapolis, IN |  | [![Apply](assets/apply.svg)](https://careers.varsitybrands.com/us/en/job/VABRUSJR114516EXTERNALENUS/Full-Stack-Developer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/varsity-spirit-full-stack-developer-455b18b8464e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Coco** | System Software Engineer | <details><summary><strong>4 locations</strong></summary>Palo Alto, CA<br>San Francisco, CA<br>Los Angeles, CA<br>Palo Also, CA</details> |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coco-system-software-engineer-65377232e876?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Crossword Staffing Solutions** | Software Engineer Locals | New York, NY (hybrid) | $55–⁠60/hr | [![Apply](assets/apply.svg)](https://jsco.re/hwv8w) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/crossword-staffing-solutions-software-engineer-locals-3e33c2b1c9cf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **ID.me** | Product Security Engineer | Mountain View, CA | $122K–⁠157K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/idme/jobs/8211018003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/id-me-product-security-engineer-94fb6234234a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **PMG Digital Company** | Graduate Leadership Program - AI &amp; Software Engineering (June Start) 🛂 | Dallas, TX |  | [![Apply](assets/apply.svg)](https://grnh.se/04g17t242us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pmg-digital-company-graduate-leadership-program-ai-and-software-efbee8aa564b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Rolls-Royce** | Test and Measurement Software Engineer 🇺🇸 | Indianapolis, IN | $66.3K–⁠107.7K/yr | [![Apply](assets/apply.svg)](https://rollsroyce.wd3.myworkdayjobs.com/en-US/professional/job/Indianapolis/Test-and-Measurement-Software-Engineer_JR6163350) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rolls-royce-test-and-measurement-software-engineer-f5bf0a525a60?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verkada** | Embedded Software Engineer - University Graduate 2027 ✅ | San Mateo, CA | $120K–⁠140K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/verkada/jobs/5298961007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-embedded-software-engineer-university-graduate-2027-61e65371af05?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **XPENG** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | $124.1K–⁠210K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xpeng-software-engineer-computing-platform-new-graduate-9e1881b7258b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -581,7 +579,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Lockheed Martin** | Quality Engineer Asc - Early Career 🇺🇸 🛡️ | Remote (US) |  | [![Apply](assets/apply.svg)](https://lockheedmartin.eightfold.ai/careers/job/996478247421?domain=lockheedmartin.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-quality-engineer-asc-early-career-d0c08a90228f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **NextEra Energy** | Nuclear Engineering Analyst Associate - Configuration Management | Palo, IA |  | [![Apply](assets/apply.svg)](https://jobs.nexteraenergy.com/job/Palo-Nuclear-Engineering-Analyst-Associate-Configuration-Management-IA-52324/1455283100/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nextera-energy-nuclear-engineering-analyst-associate-configuration-546ed8710d74?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
 | **Raytheon** | Manufacturing Engineer I - Onsite 🇺🇸 🛡️ | Huntsville, AL | $57.2K–⁠108.8K/yr | [![Apply](assets/apply.svg)](https://careers.rtx.com/global/en/job/01891633) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/raytheon-manufacturing-engineer-i-onsite-cae3d94d0cea?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 29d |
-| **Eagle Technologies** | Mechanical Engineer I 🇺🇸 | Newport News, VA | $65K–⁠78K/yr | [![Apply](assets/apply.svg)](https://eagle-technologies-llc.breezy.hr/p/cea285a653d0-mechanical-engineer-i) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eagle-technologies-llc-mechanical-engineer-i-7a04933e43a7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **LG Electronics** | Quality R&amp;D Engineer Associate | Clarksville, TN | $63K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/lgelectronics/jobs/5496776008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lg-electronics-quality-r-and-d-engineer-associate-a9645ade9b20?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Verista** | 6633 - Project Engineer / Risk Management (Pharma/Med Device) | Indianapolis, IN | $73.9K–⁠113.5K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/veristainc/jobs/5493559008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verista-inc-6633-project-engineer-risk-management-pharma-med-device-ad2c11a3f0a2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Associate Mechanical Engineer - Pathway Program | Houston, TX |  | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45863) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-associate-mechanical-engineer-pathway-program-b50504f7b32a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
