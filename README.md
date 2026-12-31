@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 527 new-grad roles by category
+### Browse 524 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (159)
 
@@ -16,11 +16,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (118)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (117)
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (161)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (159)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (182)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (172)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -420,7 +420,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **ARCO Companies** | Electrical Engineer I | Chicago, IL<br>Downers Grove, IL | $80K–⁠100K/yr | [![Apply](assets/apply.svg)](https://grnh.se/pum9xorg9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/arco-companies-electrical-engineer-i-39c9e860dc20?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Cesiumastro** | Electrical Engineer I | Westminster, CO | $96K–⁠115K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/CesiumAstro/aa782df1-6dc3-405b-a32f-afe235f8f6c0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cesiumastro-electrical-engineer-i-465a91889f6f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **General Dynamics Electric Boat** | Robotics Construction Support Engineer (EI or EII) | Remote (US) |  | [![Apply](assets/apply.svg)](https://careers-gdeb.icims.com/jobs/18282/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-electric-boat-robotics-construction-support-083e48ce7758?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Tesla** | Engineering Technician, Sensors | Palo Alto, CA | $24–⁠50/hr | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/291301) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-engineering-technician-sensors-54d3b3ed9530?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Texas Instruments** | Career Accelerator Program - Digital Design Verification Engr | Tucson, AZ |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020590) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-digital-design-3a5a7a517f6d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Ford Motor Company** | High Voltage Battery Modeling Engineer 🛂 | Dearborn, MI (hybrid) | $65.1K–⁠166.2K/yr | [![Apply](assets/apply.svg)](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74418) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ford-motor-company-high-voltage-battery-modeling-engineer-fb73a3326ac1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Brindley Engineering** | Associate Instrumentation Engineer | Lisle, IL | $90K–⁠140K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/brindleyengineering/a8d91925-91e7-40de-80e4-ea522c4301ee) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brindley-engineering-associate-instrumentation-engineer-05fd4c6007d1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
@@ -594,12 +593,10 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Aston Technologies** | Network Engineer - Entry Level | Minneapolis, MN |  | [![Apply](assets/apply.svg)](https://www.astontech.com/careers/position/2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aston-technologies-inc-network-engineer-entry-level-040be48a466e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Chromalloy** | Associate CNC Programming &amp; Machining Engineer | Carson City, NV | $70.6K–⁠92.6K/yr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/42209) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chromalloy-associate-cnc-programming-and-machining-engineer-4483ce64015b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Cummins** | Service Engineer | Seymour, IN |  | [![Apply](assets/apply.svg)](https://cummins.jobs/DB94F8D84E8C41EFA18655FAF1C27E29/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cummins-service-engineer-9aec07ecd84a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Cygnus** | Financial / Industrial Engineer Operations Trainee | Ponderay, ID |  | [![Apply](assets/apply.svg)](https://cygnus.breezy.hr/p/a9ea44b39aeb-financial-industrial-engineer-operations-trainee) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cygnus-inc-financial-industrial-engineer-operations-trainee-49d8c7d69de3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Demand Side Analytics** | Energy Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://demandsideanalytics.com/about-us/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/demand-side-analytics-energy-engineer-d2a16a7d3cb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eagle Technologies** | Mechanical Engineer I 🇺🇸 | Newport News, VA | $65K–⁠78K/yr | [![Apply](assets/apply.svg)](https://eagle-technologies-llc.breezy.hr/p/cea285a653d0-mechanical-engineer-i) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eagle-technologies-llc-mechanical-engineer-i-7a04933e43a7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **HIGHRES** | Associate System Design Engineer | Beverly, MA | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/A490811F8035AE70DC4C2BD27F50067F/jobs/291830) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/highres-associate-system-design-engineer-d80b974745d2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | 🔥 **Intel** | MDCE Defect Metrology Engineer | Hillsboro, OR (hybrid) | $85.2K–⁠139.8K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/MDCE-Defect-Metrology-Engineer_JR0289638) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-corporation-mdce-defect-metrology-engineer-e65b4da4d6b7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Molex** | Quality Engineer, AQP 🛂 | Conway, AR |  | [![Apply](assets/apply.svg)](https://ars2.equest.com/?response_id=ab280feed9197b154f0296dfb31f1180) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/molex-quality-engineer-aqp-9d778d995401?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Northrop Grumman** | 2027 Associate Quality Engineer - Baltimore MD 🇺🇸 🛡️ | Baltimore, MD | $68K–⁠102K/yr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075668926?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-associate-quality-engineer-baltimore-md-c0b3cf15d621?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **OPmobility** | BU ENGINEERING &amp; DEVELOPMENT PRODUCT PROFESSIONAL | Troy, MI |  | [![Apply](assets/apply.svg)](https://careers.opmobility.com/job/Troy-Michigan-BU-ENGINEERING-&-DEVELOPMENT-PRODUCT-PROFESSIONAL-CA-48098/1462209033/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opmobility-bu-engineering-and-development-product-professional-85c35f0cc77a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **TE Connectivity** | R&amp;D/PRODUCT DVL ENGINEER I | Carpinteria, CA | $79.4K–⁠119K/yr | [![Apply](assets/apply.svg)](https://careers.te.com/job/R&DPRODUCT-DVL-ENGINEER-I/162645-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/te-connectivity-r-and-d-product-dvl-engineer-i-530d3405be4c?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
