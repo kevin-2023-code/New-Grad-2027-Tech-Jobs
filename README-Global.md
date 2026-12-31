@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 180 new-grad roles by category
+### Browse 181 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (78)
+💻 **[Software Engineering](#-software-engineering)** (79)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (60)
 
@@ -70,6 +70,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | ↳ | Associate Software Engineer (R-20349) | Dublin - Ireland (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/dnb/606adf5d-670a-418c-a376-7733c62c8fa0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dun-and-bradstreet-associate-software-engineer-r-20349-4dc55ae38479?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **HP** | Graduate Software Robotics Engineer | Spain | [![Apply](assets/apply.svg)](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hp-graduate-software-robotics-engineer-2226afb57098?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
 | **Trafigura** | Associate Forward Deployed Engineer - Geneva | Geneva, Switzerland | [![Apply](assets/apply.svg)](https://trafigura.wd3.myworkdayjobs.com/en-US/TrafiguraCareerSite/job/Geneva-Switzerland/Associate-Forward-Deployed-Engineer---Geneva_R-019224) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trafigura-associate-forward-deployed-engineer-geneva-99c9befd2b28?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 13d |
+| **Agency for Science, Technology and Research (A\*STAR)** | Full-stack Software Engineer, Embodied AI Centre (EAIC) | Singapore | [![Apply](assets/apply.svg)](https://careers.a-star.edu.sg/default/job/Full-stack-Software-Engineer%2C-Embodied-AI-Centre-%28EAIC%29/3724-en_GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/agency-for-science-technology-and-research-a-star-full-stack-4da54dc512e2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 17d |
 | **GE Vernova** | Software Engineer – SCADA &amp; EDGE | Salzbergen, Germany | [![Apply](assets/apply.svg)](https://careers.gevernova.com/software-engineer-scada-edge/job/R5060695) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ge-vernova-software-engineer-scada-and-edge-5a24fe575bf9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 20d |
 | **GlobeTech** | Localisation QA Engineer with English - British Market | Cork, Ireland | [![Apply](assets/apply.svg)](https://grnh.se/pg8tgik2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globetech-localisation-qa-engineer-with-english-british-market-b177096a7778?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 20d |
 | ↳ | Localisation QA Engineer with Slovenian | Cork, Ireland | [![Apply](assets/apply.svg)](https://grnh.se/wclp5ux2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globetech-localisation-qa-engineer-with-slovenian-b71f6b117e73?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 20d |

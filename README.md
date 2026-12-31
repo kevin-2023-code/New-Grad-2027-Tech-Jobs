@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 525 new-grad roles by category
+### Browse 527 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (160)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (160)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (161)
 
 ---
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (180)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (181)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -223,6 +223,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Databricks** | AI FDE (Forward Deployed Engineer) - New Grad (2027) | New York, NY | $150K–⁠160K/yr | [![Apply](assets/apply.svg)](https://www.databricks.com/company/careers/professional-services-operations/ai-fde-forward-deployed-engineer---new-grad-2027-8975456002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-ai-fde-forward-deployed-engineer-new-grad-2027-1a2be670e5f3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **Lenovo** | AI Solution Architect - Global Future Leaders Program (2027) 🛂 | Raleigh-Durham-Chapel Hill Area<br>Morrisville, NC |  | [![Apply](assets/apply.svg)](https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lenovo-ai-solution-architect-global-future-leaders-program-2027-892e5440f6d9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **TELUS Digital** | Online Data Analyst Canada (French Language) | Remote (Canada) |  | [![Apply](assets/apply.svg)](https://jobs.telusdigital.com/jobs/17286815-online-data-analyst-canada-french-language) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/telus-digital-online-data-analyst-canada-french-language-3f3450d97e0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
+| **Watlow** | Rotational Engineer- AI Champion | St Louis, MO<br>St. Louis, MO |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/watlow-rotational-engineer-ai-champion-14ed0b7492fb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1d |
 | **ALSTOM** | Engineering Data Analyst | Toronto, ON, Canada | $80K–⁠105K/yr | [![Apply](assets/apply.svg)](https://jobsearch.alstom.com/job/Toronto-Engineering-Data-Analyst-ON/1469682233/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alstom-engineering-data-analyst-01c1155f4903?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **PCL Construction** | Data Science Student | Edmonton, Canada |  | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15470&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pcl-construction-data-science-student-069000cebf30?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2d |
 | **Air Liquide** | VIE - Data Scientist | Wilmington, DE |  | [![Apply](assets/apply.svg)](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Wilmington-DE-LLC-Support---Management/VIE---Data-Scientist_R10107915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/air-liquide-vie-data-scientist-27c823f25ba9?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 3d |
@@ -593,6 +594,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Aston Technologies** | Network Engineer - Entry Level | Minneapolis, MN |  | [![Apply](assets/apply.svg)](https://www.astontech.com/careers/position/2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aston-technologies-inc-network-engineer-entry-level-040be48a466e?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Chromalloy** | Associate CNC Programming &amp; Machining Engineer | Carson City, NV | $70.6K–⁠92.6K/yr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/42209) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chromalloy-associate-cnc-programming-and-machining-engineer-4483ce64015b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Cummins** | Service Engineer | Seymour, IN |  | [![Apply](assets/apply.svg)](https://cummins.jobs/DB94F8D84E8C41EFA18655FAF1C27E29/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cummins-service-engineer-9aec07ecd84a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
+| **Cygnus** | Financial / Industrial Engineer Operations Trainee | Ponderay, ID |  | [![Apply](assets/apply.svg)](https://cygnus.breezy.hr/p/a9ea44b39aeb-financial-industrial-engineer-operations-trainee) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cygnus-inc-financial-industrial-engineer-operations-trainee-49d8c7d69de3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Demand Side Analytics** | Energy Engineer | Remote (US) |  | [![Apply](assets/apply.svg)](https://demandsideanalytics.com/about-us/careers/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/demand-side-analytics-energy-engineer-d2a16a7d3cb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Eagle Technologies** | Mechanical Engineer I 🇺🇸 | Newport News, VA | $65K–⁠78K/yr | [![Apply](assets/apply.svg)](https://eagle-technologies-llc.breezy.hr/p/cea285a653d0-mechanical-engineer-i) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eagle-technologies-llc-mechanical-engineer-i-7a04933e43a7?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **HIGHRES** | Associate System Design Engineer | Beverly, MA | $70K–⁠85K/yr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/A490811F8035AE70DC4C2BD27F50067F/jobs/291830) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/highres-associate-system-design-engineer-d80b974745d2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
