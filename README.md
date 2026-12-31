@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 503 new-grad roles by category
+### Browse 502 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (152)
+💻 **[Software Engineering](#-software-engineering)** (151)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
 
@@ -139,7 +139,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Global Lending Services** | Software Developer | Greenville, SC |  | [![Apply](assets/apply.svg)](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/global-lending-services-software-developer-8f3809c6de4b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **LexisNexis Risk Solutions** | ServiceNow ITOM Engineer | United States | $95.3K–⁠158.8K/yr | [![Apply](assets/apply.svg)](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Missouri/ServiceNow-ITOM-Engineer_R121940) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lexisnexis-risk-solutions-servicenow-itom-engineer-657cde7b3684?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Motion Controls Robotics** | Computer Science Engineer | Fremont, OH | $65K–⁠70K/yr | [![Apply](assets/apply.svg)](https://apply.appone.com/job/6b19c1ac46150a7bef457594) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motion-controls-robotics-inc-computer-science-engineer-92e5ed532404?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
-| **Netsmart** | Software Engineer- .NET Experience(Onsite- Overland Park, KS) 🛂 | Overland Park, KS |  | [![Apply](assets/apply.svg)](https://ntst.wd1.myworkdayjobs.com/en-US/Careers/job/Overland-Park-KS/Software-Engineer--NET-Experience-Onsite--Overland-Park--KS-_R015939) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netsmart-software-engineer-net-experience-onsite-overland-park-ks-3faaec8c1e9f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Northrop Grumman** | 2027 Associate Software Systems Engineer / Software Systems Engineer - Huntsville AL 🇺🇸 🛡️ | Huntsville, AL | $72.7K–⁠109.1K/yr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075765183?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-associate-software-systems-engineer-software-55ff98929ea1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Sinclair Broadcast Group** | Associate Engineer, Software Development 🛂 | Seattle, WA |  | [![Apply](assets/apply.svg)](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17757) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sinclair-broadcast-group-associate-engineer-software-development-c48cc9427cc0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Talent Matrix** | Software Developer (Indianapolis, IN) | Indianapolis, IN<br>Remote |  | [![Apply](assets/apply.svg)](https://www.talentmatrixinc.com/careers) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/talent-matrix-software-developer-indianapolis-b22aa15ce025?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
