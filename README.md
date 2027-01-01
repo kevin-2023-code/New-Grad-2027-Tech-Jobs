@@ -8,11 +8,11 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 500 new-grad roles by category
+### Browse 499 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (151)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (71)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -282,7 +282,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Lila Sciences** | ML Scientist, Retrieval &amp; RAG for Scientific Literature | San Francisco, CA<br>Cambridge, MA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lila-sciences-ml-scientist-retrieval-and-rag-for-scientific-cbe3b0dab54b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Shield AI** | Perception Engineer - Multimodal &amp; Embodied AI (R6022) | San Diego, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-perception-engineer-multimodal-and-embodied-ai-r6022-8c7df8ca86a4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Anthropic** | Anthropic Fellows Program, ML Systems &amp; Reinforcement Learning 🛂 | <details><summary><strong>4 locations</strong> (hybrid)</summary>San Francisco, CA<br>London, UK<br>Ontario, Canada<br>Remote (US)</details> |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anthropic-fellows-program-ml-systems-and-reinforcement-learning-29efd562f17f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Physical Intelligence** | Research Scientist | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/physicalintelligence/f83ba447-2261-4832-95db-a2f88454e0ba) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/physical-intelligence-research-scientist-5ad84cc8cec6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 📈 Quantitative Finance
 
