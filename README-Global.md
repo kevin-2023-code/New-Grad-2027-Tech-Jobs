@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 165 new-grad roles by category
+### Browse 164 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (72)
+💻 **[Software Engineering](#-software-engineering)** (71)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (53)
 
@@ -123,7 +123,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Databricks** | Software Engineer - New Grad (2027 Start) - Aarhus | Berlin, Germany<br>Amsterdam, Netherlands<br>Aarhus, Denmark | [![Apply](assets/apply.svg)](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-software-engineer-new-grad-2027-start-aarhus-8b9fc3070b9d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **NOV** | Software Engineer - NOV Pathway Program 🛂 | Kristiansand S, Norway<br>Stavanger, Norway | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45543) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-software-engineer-nov-pathway-program-5c6a69419f10?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Welo Global** | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Arabic | Remote | [![Apply](assets/apply.svg)](https://jobs.lever.co/weloglobal/ce88bfaf-f0d4-4f41-a2b4-351920f841b7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/welo-global-project-sceptrum-multilingual-ai-coding-evaluation-e748826cc973?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Voodoo** | AI Marketing Artist - Yuzu | Paris, France | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/voodoo/04f5b759-79f3-43da-b8a7-ad43f212db90) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/voodoo-ai-marketing-artist-yuzu-0eb208fed3fd?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
