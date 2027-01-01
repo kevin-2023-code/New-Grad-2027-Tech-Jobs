@@ -8,7 +8,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 501 new-grad roles by category
+### Browse 500 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (151)
 
@@ -20,7 +20,7 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 📱 **[Product & Design](#-product--design)** (8)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (149)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (148)
 
 ---
 
@@ -588,7 +588,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | 🔥 **Texas Instruments** | Career Accelerator Program - Failure Analysis Engineer - MS/PhD - Lehi, UT 🛂 🎓 | Lehi, UT |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25015887) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-career-accelerator-program-failure-analysis-25882bb1a8b6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Cirrus Logic** | Applications Engineering Rotation | Austin, TX |  | [![Apply](assets/apply.svg)](https://jobs.eu.lever.co/cirrus/fab8d815-73d0-4aac-ade9-0ac0e686f5b5) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cirrus-logic-applications-engineering-rotation-4a6824b72695?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Socomec Group** | Manufacturing Engineer | Suwanee, GA<br>Crystal Lake, IL | $90K–⁠100K/yr | [![Apply](assets/apply.svg)](https://iahxgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/462) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/socomec-group-manufacturing-engineer-57b341b73fb1?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **WSP** | Early Career Substation Engineer | Buffalo, NY | $71.7K–⁠87.7K/yr | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98679) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-early-career-substation-engineer-85104a4c3b98?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 <!-- LISTINGS:END -->
 
