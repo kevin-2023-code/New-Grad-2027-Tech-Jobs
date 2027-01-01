@@ -8,9 +8,9 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 499 new-grad roles by category
+### Browse 498 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (151)
+💻 **[Software Engineering](#-software-engineering)** (150)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (71)
 
@@ -203,7 +203,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **DV Trading** | Graduate Software Engineer (DV Commodities) | New York, NY<br>London | $135K–⁠150K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/dvtrading/jobs/4719126005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dv-trading-llc-graduate-software-engineer-dv-commodities-5a539217f62b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **StubHub** | Software Engineer I (New Grad) - Consumer Experience | New York, NY (hybrid) | $120K–⁠150K/yr | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stubhub-software-engineer-i-new-grad-consumer-experience-7134877247fc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Tools for Humanity** | TFH Engineering Fellowship | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Tools%20for%20Humanity/5e076db5-ef04-46d2-a586-dc7675485808) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tools-for-humanity-tfh-engineering-fellowship-fcadb76d3867?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
-| **Trace3** | DevOps | Irvine, CA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/trace3/jobs/596239) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trace3-devops-49df642de83f?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
