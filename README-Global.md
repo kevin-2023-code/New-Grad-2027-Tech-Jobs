@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 266 new-grad roles by category
+### Browse 267 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (95)
+💻 **[Software Engineering](#-software-engineering)** (96)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (73)
 
@@ -103,6 +103,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **GitLab** | Associate Backend Engineer | Remote (UK) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gitlab/jobs/8955474002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gitlab-inc-associate-backend-engineer-31b65bc1c580?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | 🔥 **Motorola Solutions** | Software Engineer (Fresh Graduate) | Penang, Malaysia | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Penang-Malaysia/Software-Engineer--Fresh-Graduate-_R71410) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-software-engineer-fresh-graduate-11239b980e40?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | 🔥 **Amazon** | Software Dev Engineer I, Amazon University Talent Acquisition | Bengaluru, India<br>Hyderabad, India | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-software-dev-engineer-i-amazon-university-talent-acquisition-16419a0ca262?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
+| **Axcelis Technologies** | Applications Engineer | Tokyo, Japan | [![Apply](assets/apply.svg)](https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Tokyo-Japan/Applications-Engineer_12155) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/axcelis-technologies-applications-engineer-3fe446f26711?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Highradius** | Forward Deployed Engineer - Amsterdam | Amsterdam, Netherlands | [![Apply](assets/apply.svg)](https://www.highradius.com/about/careers-list/?gh_jid=8228441003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/highradius-forward-deployed-engineer-amsterdam-5b486bb61277?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **Mthree Recruiting Portal** | Junior Full Stack Software Engineer (Java &amp; React) 🛂 | Ireland | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4734645006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mthree-recruiting-portal-junior-full-stack-software-engineer-java-030b6be6afd3?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
 | **TFE HOTELS** | Junior Software Engineer 🛂 | Ultimo, Australia | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-AU/tfehotels/107605/jobs/32452) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tfe-hotels-junior-software-engineer-5ba616fe1c69?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 25d |
