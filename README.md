@@ -8,15 +8,15 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 509 new-grad roles by category
+### Browse 511 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (153)
+💻 **[Software Engineering](#-software-engineering)** (154)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (117)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (118)
 
 📱 **[Product & Design](#-product--design)** (9)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (205)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (204)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -135,6 +135,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **University of South Carolina** | IT Student Developer | United States |  | [![Apply](assets/apply.svg)](https://uscjobs.sc.edu/postings/218176) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/university-of-south-carolina-it-student-developer-7eb960aeb302?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 22d |
 | **Amentum** | Software (FSW) Requirements Engineer (Early Career) ES3 🇺🇸 | Huntsville, AL |  | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/software-fsw-requirements-engineer-early-career-es3-huntsville-alabama-united-states) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-software-fsw-requirements-engineer-early-career-es3-e0912ecf6bf6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **BAE Systems USA** | Cyber Security, Information Systems Security Officer (ISSO) | Nashua, NH | $79.4K–⁠134.9K/yr | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/133608BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-usa-cyber-security-information-systems-security-officer-4b7c2e10b565?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
+| **PARASAIL** | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parasail-forward-deploy-engineer-model-inference-new-graduate-27-53061903ec0a?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **Wipro** | Databrick Engineer | Minneapolis, MN | $80K–⁠158K/yr | [![Apply](assets/apply.svg)](https://careers.wipro.com/job/Databrick-Engineer/226204-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wipro-databrick-engineer-118d09433b70?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 23d |
 | **BNH** | Early Career Model-Based Systems Engineer 🛂 🇺🇸 🛡️ | Arnold AFB, TN | $90K–⁠120.5K/yr | [![Apply](assets/apply.svg)](https://careers-bnh.icims.com/jobs/26679/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bnh-early-career-model-based-systems-engineer-e093c85e34bb?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
 | **Caterpillar** | Physical AI and Construction Autonomy: Robotics, Simulation and Software Engineering 🛂 | Irving, TX | $89.2K–⁠145K/yr | [![Apply](assets/apply.svg)](https://careers.caterpillar.com/en/jobs/r0000409026/physical-ai-and-construction-autonomy-robotics-simulation-and-software-engineering/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caterpillar-inc-physical-ai-and-construction-autonomy-robotics-7330be3a53d5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 24d |
@@ -326,6 +327,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **GE Vernova** | GE Vernova Test Engineer 🛂 | Greenville, SC | $76K–⁠114K/yr | [![Apply](assets/apply.svg)](https://careers.gevernova.com/ge-vernova-test-engineer/job/R5063017) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ge-vernova-test-engineer-a001c003dbb2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **Lake Superior Consulting** | Electrical Engineer I (Power) | Omaha, NE | $77K–⁠105K/yr | [![Apply](assets/apply.svg)](https://career41.sapsf.com/career?company=lakesuperi&career_ns=job_listing&career_job_req_id=36872&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lake-superior-consulting-electrical-engineer-i-power-874bc68a276d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **Bantrel** | Control Systems - Engineer-in-Training | Edmonton, Canada (hybrid) |  | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/BantrelCo1/744000168619779-control-systems-engineer-in-training) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bantrel-control-systems-engineer-in-training-1e90ee53ffd5?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
+| **Hitachi Energy** | Protection &amp; Control CAD Designer 🛂 | Raleigh, NC |  | [![Apply](assets/apply.svg)](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hitachi-energy-protection-and-control-cad-designer-535773a96bdf?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Imperative Care** | R&amp;D Test Engineer I | Campbell, CA | $90K–⁠106K/yr | [![Apply](assets/apply.svg)](https://imperativecare.applytojob.com/apply/sEZSgEoS2o/RD-Test-Engineer-I?%7E=) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/imperative-care-r-and-d-test-engineer-i-de5d5c5424d6?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **Mercury Systems** | RF MMIC Engineer, Rotational Engineering Program 🇺🇸 🛡️ | Peachtree Corners, GA | $58.4K–⁠116.8K/yr | [![Apply](assets/apply.svg)](https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243832006&c=1162151&d=jobs.mrcy.com&idUnique=5001243832006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mercury-systems-rf-mmic-engineer-rotational-engineering-program-f2e5fb077ba4?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
 | **MITRE** | Associate RF Systems Engineer 🇺🇸 🛡️ | Bedford, MA | $89.2K–⁠111.5K/yr | [![Apply](assets/apply.svg)](https://careers.mitre.org/us/en/job/MITRUSR118250EXTERNALENUS/Associate-RF-Systems-Engineer) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mitre-associate-rf-systems-engineer-9452266c477b?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 11d |
