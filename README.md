@@ -8,13 +8,13 @@ Use this list to find **entry-level, full-time tech roles** in software engineer
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 494 new-grad roles by category
+### Browse 493 new-grad roles by category
 
 💻 **[Software Engineering](#-software-engineering)** (149)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (70)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (6)
+📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (113)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (162)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (161)  
 > 🎓 For internships, see [Summer-2027-Tech-Internships](https://github.com/kevin-2023-code/Summer-2027-Tech-Internships)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -286,7 +286,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
-| **Potomac** | Investment Analyst, Quantitative Research | Bethesda, MD<br>Washington DC-Baltimore Area | $75K–⁠105K/yr | [![Apply](assets/apply.svg)](https://ats.rippling.com/potomac/jobs/e943be00-d3f7-4c71-b9a1-4ddecc9d0e95) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/potomac-investment-analyst-quantitative-research-7894fd21c4dc?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 10d |
 | **ION** | Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale 🛂 | Uniondale, NY | $80K–⁠90K/yr | [![Apply](assets/apply.svg)](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ion-product-management-quantitative-analyst-2027-leadership-0db798a08799?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 12d |
 | **Seven Research** | Quantitative Developer | New York, NY | $200K–⁠300K/yr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sevenresearch/jobs/5503412008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/seven-research-quantitative-developer-ed27954e26f2?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 28d |
 | **Optiver** | Graduate Quantitative Researcher, PhD (2027 Start) 🎓 | New York, NY<br>Austin, TX<br>Chicago, IL | $200K/yr | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8451762002/?gh_jid=8451762002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-graduate-quantitative-researcher-phd-2027-start-d7126b6846a8?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |

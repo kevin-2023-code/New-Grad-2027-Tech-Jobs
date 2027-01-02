@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 162 new-grad roles by category
+### Browse 161 new-grad roles by category
 
-💻 **[Software Engineering](#-software-engineering)** (70)
+💻 **[Software Engineering](#-software-engineering)** (69)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (52)
 
@@ -120,7 +120,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Owkin** | Spontaneous Application - Engineering | Paris<br>Germany<br>UK | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/owkin/5655e4da-b3a6-4566-bb84-cdf0052d26cd) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/owkin-spontaneous-application-engineering-c61ae7266b33?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Secfix** | GTM Engineer (Fresh grad, India) | Remote (India) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/secfix/59670476-4f25-48a3-a11e-66c7a72416bf) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/secfix-gtm-engineer-fresh-grad-india-1e6b615ac2f0?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
 | **Bybit** | Test Engineer | Hong Kong<br>Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://job-boards.eu.greenhouse.io/bybit/jobs/5026957101) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bybit-test-engineer-7635cd15cf4d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 1mo |
-| **Databricks** | Software Engineer - New Grad (2027 Start) - Aarhus | Berlin, Germany<br>Amsterdam, Netherlands<br>Aarhus, Denmark | [![Apply](assets/apply.svg)](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/databricks-software-engineer-new-grad-2027-start-aarhus-8b9fc3070b9d?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 | **Welo Global** | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Arabic | Remote | [![Apply](assets/apply.svg)](https://jobs.lever.co/weloglobal/ce88bfaf-f0d4-4f41-a2b4-351920f841b7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/welo-global-project-sceptrum-multilingual-ai-coding-evaluation-e748826cc973?utm_source=github&utm_medium=repo&utm_campaign=new-grad-2027-tech-jobs) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
